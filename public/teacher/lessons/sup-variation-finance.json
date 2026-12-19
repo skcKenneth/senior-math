@@ -1,0 +1,870 @@
+{
+ "id": "sup-variation-finance",
+ "chapter": "supplement",
+ "kind": "lesson",
+ "title": {
+  "zh": "變分及財務模型",
+  "en": "Variation and financial models"
+ },
+ "path": "teaching/senior-math/lessons/sup-variation-finance/",
+ "count": 13,
+ "summary": {
+  "zh": "辨認正變、反變、聯變及部分變，運用指定利息或折舊模型。",
+  "en": "Identify direct, inverse, joint and partial variation and apply stated interest or depreciation models."
+ },
+ "questions": [
+  {
+   "id": "sup-variation-finance-example-1",
+   "number": 1,
+   "lessonId": "sup-variation-finance",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "y 隨 x 正變；x=2 時 y=t。求 x=6 時 y。\n$t=2$",
+    "en": "y varies directly with x; y=t when x=2. Find y when x=6.\n$t=2$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=(2/2)6=6$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=(2/2)6=6$"
+    },
+    {
+     "zh": "保持比值 y/x 不變。",
+     "en": "The constant ratio y/x is preserved."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$y=kx;\\quad k=t/2$",
+     "en": "Use this intermediate relation.\n$y=kx;\\quad k=t/2$"
+    }
+   ]
+  },
+  {
+   "id": "sup-variation-finance-example-2",
+   "number": 2,
+   "lessonId": "sup-variation-finance",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "假設本金為100t，以年利率10%按年複利兩年。求期末結餘。\n$t=3$",
+    "en": "A hypothetical balance starts at 100t and compounds annually at 10% for 2 years. Find final balance.\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求值為 363。",
+    "en": "The requested value is 363."
+   },
+   "steps": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A=100(3)(1.1)^2=363$",
+     "en": "Apply the stated relation and retain its conditions.\n$A=100(3)(1.1)^2=363$"
+    },
+    {
+     "zh": "這是題定課堂模型，沒有額外存款、費用或舍入規則。",
+     "en": "This is a stated classroom model, with no extra deposits, charges or rounding policy."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$A=P(1+r)^2$",
+     "en": "Use this intermediate relation.\n$A=P(1+r)^2$"
+    }
+   ]
+  },
+  {
+   "id": "sup-variation-finance-example-3",
+   "number": 3,
+   "lessonId": "sup-variation-finance",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "假設金額100t 以每年 ln2 的連續增長率增長。求一年後的值。\n$t=4$",
+    "en": "A hypothetical amount 100t grows continuously at rate ln2 per year. Find its value after one year.\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求值為 800。",
+    "en": "The requested value is 800."
+   },
+   "steps": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A=100(4)e^{\\ln2}=800$",
+     "en": "Apply the stated relation and retain its conditions.\n$A=100(4)e^{\\ln2}=800$"
+    },
+    {
+     "zh": "連續比率放在指數函數中，不是離散按年複利因子。",
+     "en": "A continuous rate is used in an exponential, not in the annual discrete-compound factor."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$A=Pe^{ru}$",
+     "en": "Use this intermediate relation.\n$A=Pe^{ru}$"
+    }
+   ]
+  },
+  {
+   "id": "sup-variation-finance-number-4",
+   "number": 4,
+   "lessonId": "sup-variation-finance",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "y 隨 x 正變；x=2 時 y=t。求 x=6 時 y。\n$t=5$",
+    "en": "y varies directly with x; y=t when x=2. Find y when x=6.\n$t=5$"
+   },
+   "answer": {
+    "zh": "所求值為 15。",
+    "en": "The requested value is 15."
+   },
+   "steps": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=(5/2)6=15$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=(5/2)6=15$"
+    },
+    {
+     "zh": "保持比值 y/x 不變。",
+     "en": "The constant ratio y/x is preserved."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$y=kx;\\quad k=t/2$",
+     "en": "Use this intermediate relation.\n$y=kx;\\quad k=t/2$"
+    }
+   ]
+  },
+  {
+   "id": "sup-variation-finance-number-5",
+   "number": 5,
+   "lessonId": "sup-variation-finance",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "y 隨 x 反變；x=2 時 y=t。求 x=4 時 y。\n$t=6$",
+    "en": "y varies inversely with x; y=t at x=2. Find y at x=4.\n$t=6$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=12/4=3$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=12/4=3$"
+    },
+    {
+     "zh": "反變模型中 x 加倍會使 y 減半。",
+     "en": "Doubling x halves y in an inverse model."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$xy=k=2t$",
+     "en": "Use this intermediate relation.\n$xy=k=2t$"
+    }
+   ]
+  },
+  {
+   "id": "sup-variation-finance-number-6",
+   "number": 6,
+   "lessonId": "sup-variation-finance",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "y 隨 x、z 聯變；x=z=1 時 y=t。求 x=2、z=3 時 y。\n$t=7$",
+    "en": "y varies jointly with x,z and equals t at x=z=1. Find y at x=2,z=3.\n$t=7$"
+   },
+   "answer": {
+    "zh": "所求值為 42。",
+    "en": "The requested value is 42."
+   },
+   "steps": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=7\\cdot2\\cdot3=42$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=7\\cdot2\\cdot3=42$"
+    },
+    {
+     "zh": "模型包含兩個独立的乘法因子。",
+     "en": "Both independent multiplicative factors enter the model."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$y=kxz;\\quad k=t$",
+     "en": "Use this intermediate relation.\n$y=kxz;\\quad k=t$"
+    }
+   ]
+  },
+  {
+   "id": "sup-variation-finance-number-7",
+   "number": 7,
+   "lessonId": "sup-variation-finance",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "y=a+kx；x=0 時 y=t，x=2 時 y=t+6。求 x=3 時 y。\n$t=8$",
+    "en": "y=a+kx; y=t at x=0 and y=t+6 at x=2. Find y at x=3.\n$t=8$"
+   },
+   "answer": {
+    "zh": "所求值為 17。",
+    "en": "The requested value is 17."
+   },
+   "steps": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$k=3,\\quad y(3)=8+9=17$",
+     "en": "Apply the stated relation and retain its conditions.\n$k=3,\\quad y(3)=8+9=17$"
+    },
+    {
+     "zh": "部分變同時具有固定部分及比例部分。",
+     "en": "Partial variation has a fixed part as well as a proportional part."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a=t;\\quad 2k=6$",
+     "en": "Use this intermediate relation.\n$a=t;\\quad 2k=6$"
+    }
+   ]
+  },
+  {
+   "id": "sup-variation-finance-number-8",
+   "number": 8,
+   "lessonId": "sup-variation-finance",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "y=a+kx；x=0 時 y=t，x=2 時 y=t+6。求 x=3 時 y。\n$t=9$",
+    "en": "y=a+kx; y=t at x=0 and y=t+6 at x=2. Find y at x=3.\n$t=9$"
+   },
+   "answer": {
+    "zh": "所求值為 18。",
+    "en": "The requested value is 18."
+   },
+   "steps": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$k=3,\\quad y(3)=9+9=18$",
+     "en": "Apply the stated relation and retain its conditions.\n$k=3,\\quad y(3)=9+9=18$"
+    },
+    {
+     "zh": "部分變同時具有固定部分及比例部分。",
+     "en": "Partial variation has a fixed part as well as a proportional part."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a=t;\\quad 2k=6$",
+     "en": "Use this intermediate relation.\n$a=t;\\quad 2k=6$"
+    }
+   ]
+  },
+  {
+   "id": "sup-variation-finance-number-9",
+   "number": 9,
+   "lessonId": "sup-variation-finance",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "假設本金為100t，以年利率10%按年複利兩年。求期末結餘。\n$t=10$",
+    "en": "A hypothetical balance starts at 100t and compounds annually at 10% for 2 years. Find final balance.\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求值為 1210。",
+    "en": "The requested value is 1210."
+   },
+   "steps": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A=100(10)(1.1)^2=1210$",
+     "en": "Apply the stated relation and retain its conditions.\n$A=100(10)(1.1)^2=1210$"
+    },
+    {
+     "zh": "這是題定課堂模型，沒有額外存款、費用或舍入規則。",
+     "en": "This is a stated classroom model, with no extra deposits, charges or rounding policy."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$A=P(1+r)^2$",
+     "en": "Use this intermediate relation.\n$A=P(1+r)^2$"
+    }
+   ]
+  },
+  {
+   "id": "sup-variation-finance-number-10",
+   "number": 10,
+   "lessonId": "sup-variation-finance",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "價值100t 的資產每年折舊20%，兩年後值多少？\n$t=11$",
+    "en": "An asset worth 100t loses 20% each year for 2 years. Find final value.\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求值為 704。",
+    "en": "The requested value is 704."
+   },
+   "steps": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$V=100(11)(0.8)^2=704$",
+     "en": "Apply the stated relation and retain its conditions.\n$V=100(11)(0.8)^2=704$"
+    },
+    {
+     "zh": "每年折舊作用於當時剩餘價值。",
+     "en": "Depreciation applies to the remaining value each year."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$V=P(1-0.2)^2$",
+     "en": "Use this intermediate relation.\n$V=P(1-0.2)^2$"
+    }
+   ]
+  },
+  {
+   "id": "sup-variation-finance-number-11",
+   "number": 11,
+   "lessonId": "sup-variation-finance",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "假設金額100t 以每年 ln2 的連續增長率增長。求一年後的值。\n$t=12$",
+    "en": "A hypothetical amount 100t grows continuously at rate ln2 per year. Find its value after one year.\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求值為 2400。",
+    "en": "The requested value is 2400."
+   },
+   "steps": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A=100(12)e^{\\ln2}=2400$",
+     "en": "Apply the stated relation and retain its conditions.\n$A=100(12)e^{\\ln2}=2400$"
+    },
+    {
+     "zh": "連續比率放在指數函數中，不是離散按年複利因子。",
+     "en": "A continuous rate is used in an exponential, not in the annual discrete-compound factor."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$A=Pe^{ru}$",
+     "en": "Use this intermediate relation.\n$A=Pe^{ru}$"
+    }
+   ]
+  },
+  {
+   "id": "sup-variation-finance-number-12",
+   "number": 12,
+   "lessonId": "sup-variation-finance",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "價值100t 的資產每年折舊20%，兩年後值多少？\n$t=13$",
+    "en": "An asset worth 100t loses 20% each year for 2 years. Find final value.\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求值為 832。",
+    "en": "The requested value is 832."
+   },
+   "steps": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$V=100(13)(0.8)^2=832$",
+     "en": "Apply the stated relation and retain its conditions.\n$V=100(13)(0.8)^2=832$"
+    },
+    {
+     "zh": "每年折舊作用於當時剩餘價值。",
+     "en": "Depreciation applies to the remaining value each year."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$V=P(1-0.2)^2$",
+     "en": "Use this intermediate relation.\n$V=P(1-0.2)^2$"
+    }
+   ]
+  },
+  {
+   "id": "sup-variation-finance-number-13",
+   "number": 13,
+   "lessonId": "sup-variation-finance",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "假設金額100t 以每年 ln2 的連續增長率增長。求一年後的值。\n$t=14$",
+    "en": "A hypothetical amount 100t grows continuously at rate ln2 per year. Find its value after one year.\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求值為 2800。",
+    "en": "The requested value is 2800."
+   },
+   "steps": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A=100(14)e^{\\ln2}=2800$",
+     "en": "Apply the stated relation and retain its conditions.\n$A=100(14)e^{\\ln2}=2800$"
+    },
+    {
+     "zh": "連續比率放在指數函數中，不是離散按年複利因子。",
+     "en": "A continuous rate is used in an exponential, not in the annual discrete-compound factor."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示現金流或比例關係，再計算。",
+     "en": "Express the cash flow or proportional relation before calculating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$A=Pe^{ru}$",
+     "en": "Use this intermediate relation.\n$A=Pe^{ru}$"
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "變分及財務模型",
+    "en": "Variation and financial models"
+   },
+   "body": {
+    "zh": "辨認正變、反變、聯變及部分變，運用指定利息或折舊模型。",
+    "en": "Identify direct, inverse, joint and partial variation and apply stated interest or depreciation models."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "模型或定義：辨認正變、反變、聯變及部分變，運用指定利息或折舊模型。\n適用條件：百分率先轉小數；所有數值均為理想模型，須依指定期間及複利規則計算。",
+    "en": "Model or definition: Identify direct, inverse, joint and partial variation and apply stated interest or depreciation models.\nConditions: Rates are decimals; all values are idealized models with the stated period and compounding rule."
+   }
+  },
+  {
+   "title": {
+    "zh": "模型或定義",
+    "en": "Model or definition"
+   },
+   "body": {
+    "zh": "辨認正變、反變、聯變及部分變，運用指定利息或折舊模型。",
+    "en": "Identify direct, inverse, joint and partial variation and apply stated interest or depreciation models."
+   },
+   "steps": [
+    {
+     "zh": "$y=kx;\\ y=k/x;\\ y=kxz;\\ y=a+kx;\\ A=P(1+r)^n$",
+     "en": "$y=kx;\\ y=k/x;\\ y=kxz;\\ y=a+kx;\\ A=P(1+r)^n$"
+    }
+   ],
+   "notes": {
+    "zh": "連續百分率變化應把變化因子相乘，不是把比率相加。",
+    "en": "Successive percentage changes multiply their factors rather than add their rates."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "百分率先轉小數；所有數值均為理想模型，須依指定期間及複利規則計算。",
+    "en": "Rates are decimals; all values are idealized models with the stated period and compounding rule."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "連續百分率變化應把變化因子相乘，不是把比率相加。",
+    "en": "Successive percentage changes multiply their factors rather than add their rates."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "某量由 100 上升 10%，再下降 10%。最後是多少？",
+    "en": "A quantity starts at 100, rises 10% and falls 10%. Find the result."
+   },
+   "steps": [
+    {
+     "zh": "先到 110，再減 11，得 99。",
+     "en": "Rise to 110, then subtract 11 for 99."
+    },
+    {
+     "zh": "連乘因子 (1 + 0.1)(1 − 0.1) = 1 − 0.01。",
+     "en": "Multiply (1 + 0.1)(1 − 0.1) = 1 − 0.01."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n先到 110，再減 11，得 99。\n連乘因子 (1 + 0.1)(1 − 0.1) = 1 − 0.01。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nRise to 110, then subtract 11 for 99.\nMultiply (1 + 0.1)(1 − 0.1) = 1 − 0.01."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示現金流或比例關係，再計算。",
+    "en": "Express the cash flow or proportional relation before calculating."
+   },
+   "questionId": "sup-variation-finance-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示現金流或比例關係，再計算。",
+    "en": "Express the cash flow or proportional relation before calculating."
+   },
+   "questionId": "sup-variation-finance-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示現金流或比例關係，再計算。",
+    "en": "Express the cash flow or proportional relation before calculating."
+   },
+   "questionId": "sup-variation-finance-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "某量由 100 上升 10%，再下降 10%。最後是多少？\n調換兩次變化次序，結果相同。",
+    "en": "A quantity starts at 100, rises 10% and falls 10%. Find the result.\nReversing the order gives the same result."
+   },
+   "steps": [
+    {
+     "zh": "兩個乘數可以交換次序。",
+     "en": "The two factors commute."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n兩個乘數可以交換次序。\n連續百分率變化應把變化因子相乘，不是把比率相加。",
+    "en": "True\nThe two factors commute.\nSuccessive percentage changes multiply their factors rather than add their rates."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 兩個乘數可以交換次序。",
+      "en": "Correct. The two factors commute."
+     },
+     {
+      "zh": "再檢查條件。 兩個乘數可以交換次序。",
+      "en": "Recheck the conditions. The two factors commute."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示現金流或比例關係，再計算。",
+    "en": "Express the cash flow or proportional relation before calculating."
+   },
+   "questionId": "sup-variation-finance-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示現金流或比例關係，再計算。",
+    "en": "Express the cash flow or proportional relation before calculating."
+   },
+   "questionId": "sup-variation-finance-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示現金流或比例關係，再計算。",
+    "en": "Express the cash flow or proportional relation before calculating."
+   },
+   "questionId": "sup-variation-finance-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示現金流或比例關係，再計算。",
+    "en": "Express the cash flow or proportional relation before calculating."
+   },
+   "questionId": "sup-variation-finance-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示現金流或比例關係，再計算。",
+    "en": "Express the cash flow or proportional relation before calculating."
+   },
+   "questionId": "sup-variation-finance-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示現金流或比例關係，再計算。",
+    "en": "Express the cash flow or proportional relation before calculating."
+   },
+   "questionId": "sup-variation-finance-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示現金流或比例關係，再計算。",
+    "en": "Express the cash flow or proportional relation before calculating."
+   },
+   "questionId": "sup-variation-finance-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示現金流或比例關係，再計算。",
+    "en": "Express the cash flow or proportional relation before calculating."
+   },
+   "questionId": "sup-variation-finance-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示現金流或比例關係，再計算。",
+    "en": "Express the cash flow or proportional relation before calculating."
+   },
+   "questionId": "sup-variation-finance-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示現金流或比例關係，再計算。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Express the cash flow or proportional relation before calculating.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "sup-variation-finance-number-13"
+  }
+ ]
+}

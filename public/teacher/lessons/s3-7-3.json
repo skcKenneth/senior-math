@@ -1,0 +1,870 @@
+{
+ "id": "s3-7-3",
+ "chapter": "s3-7",
+ "kind": "lesson",
+ "title": {
+  "zh": "離散型隨機變量的數字特徵",
+  "en": "Numerical characteristics of random variables"
+ },
+ "path": "teaching/senior-math/lessons/s3-7-3/",
+ "count": 13,
+ "summary": {
+  "zh": "計算期望及方差，區分取值變換與隨機獨立性。",
+  "en": "Compute expectation and variance and distinguish transformation from random independence."
+ },
+ "questions": [
+  {
+   "id": "s3-7-3-example-1",
+   "number": 1,
+   "lessonId": "s3-7-3",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求 E(X)。\n$X=0,2;\\quad P=1/2,1/2$",
+    "en": "Find E(X).\n$X=0,2;\\quad P=1/2,1/2$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$E(X)=2/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$E(X)=2/2$"
+    },
+    {
+     "zh": "期望是加權平均，不一定是可能取值。",
+     "en": "Expectation is a weighted average, not necessarily a possible outcome."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$E(X)=0/2+t/2$",
+     "en": "Use this intermediate relation.\n$E(X)=0/2+t/2$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-3-example-2",
+   "number": 2,
+   "lessonId": "s3-7-3",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求 Var(3X+2)。\n$Var(X)=3$",
+    "en": "Find Var(3X+2).\n$Var(X)=3$"
+   },
+   "answer": {
+    "zh": "所求值為 27。",
+    "en": "The requested value is 27."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$Var(3X+2)=9(3)=27$",
+     "en": "Apply the stated relation and retain its conditions.\n$Var(3X+2)=9(3)=27$"
+    },
+    {
+     "zh": "平移常數不影響方差。",
+     "en": "A constant shift has no effect on variance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$Var(aX+b)=a^2Var(X)$",
+     "en": "Use this intermediate relation.\n$Var(aX+b)=a^2Var(X)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-3-example-3",
+   "number": 3,
+   "lessonId": "s3-7-3",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "遊戲以1/4概率派發 t，否則為0；入場費為2。求預期淨收益。\n$t=4$",
+    "en": "A game pays t with probability 1/4 and 0 otherwise; entry fee is 2. Find expected net gain.\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求值為 -1。",
+    "en": "The requested value is -1."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$E(G)=4/4-2=-1$",
+     "en": "Apply the stated relation and retain its conditions.\n$E(G)=4/4-2=-1$"
+    },
+    {
+     "zh": "預期淨收益不同於預期總派發額，也不是保證獲得的結果。",
+     "en": "Expected net gain differs from the gross expected payment and is not a guaranteed outcome."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "淨收益＝派發額−2。",
+     "en": "Net gain=payment-2."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-3-number-4",
+   "number": 4,
+   "lessonId": "s3-7-3",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 E(X)。\n$X=0,5;\\quad P=1/2,1/2$",
+    "en": "Find E(X).\n$X=0,5;\\quad P=1/2,1/2$"
+   },
+   "answer": {
+    "zh": "所求值為 2.5。",
+    "en": "The requested value is 2.5."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$E(X)=5/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$E(X)=5/2$"
+    },
+    {
+     "zh": "期望是加權平均，不一定是可能取值。",
+     "en": "Expectation is a weighted average, not necessarily a possible outcome."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$E(X)=0/2+t/2$",
+     "en": "Use this intermediate relation.\n$E(X)=0/2+t/2$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-3-number-5",
+   "number": 5,
+   "lessonId": "s3-7-3",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 E(X²)。\n$X=0,6;\\quad P=1/2,1/2$",
+    "en": "Find E(X²).\n$X=0,6;\\quad P=1/2,1/2$"
+   },
+   "answer": {
+    "zh": "所求值為 18。",
+    "en": "The requested value is 18."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$E(X^2)=0/2+36/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$E(X^2)=0/2+36/2$"
+    },
+    {
+     "zh": "先把取值平方再平均；不要改成把期望平方。",
+     "en": "Square outcomes before averaging; do not square the expectation instead."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "先把取值平方，再取加權平均。",
+     "en": "Square the outcomes before averaging."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-3-number-6",
+   "number": 6,
+   "lessonId": "s3-7-3",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 Var(X)。\n$X=0,7;\\quad P=1/2,1/2$",
+    "en": "Find Var(X).\n$X=0,7;\\quad P=1/2,1/2$"
+   },
+   "answer": {
+    "zh": "所求值為 12.25。",
+    "en": "The requested value is 12.25."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$Var(X)=49/2-(7/2)^2=49/4$",
+     "en": "Apply the stated relation and retain its conditions.\n$Var(X)=49/2-(7/2)^2=49/4$"
+    },
+    {
+     "zh": "方差的單位為取值單位的平方。",
+     "en": "The variance has squared outcome units."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$Var(X)=E(X^2)-E(X)^2$",
+     "en": "Use this intermediate relation.\n$Var(X)=E(X^2)-E(X)^2$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-3-number-7",
+   "number": 7,
+   "lessonId": "s3-7-3",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 E(3X+2)。\n$E(X)=8$",
+    "en": "Find E(3X+2).\n$E(X)=8$"
+   },
+   "answer": {
+    "zh": "所求值為 26。",
+    "en": "The requested value is 26."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$E(3X+2)=3(8)+2=26$",
+     "en": "Apply the stated relation and retain its conditions.\n$E(3X+2)=3(8)+2=26$"
+    },
+    {
+     "zh": "期望的線性性不需要獨立性。",
+     "en": "Linearity of expectation does not require independence."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$E(aX+b)=aE(X)+b$",
+     "en": "Use this intermediate relation.\n$E(aX+b)=aE(X)+b$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-3-number-8",
+   "number": 8,
+   "lessonId": "s3-7-3",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 E(3X+2)。\n$E(X)=9$",
+    "en": "Find E(3X+2).\n$E(X)=9$"
+   },
+   "answer": {
+    "zh": "所求值為 29。",
+    "en": "The requested value is 29."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$E(3X+2)=3(9)+2=29$",
+     "en": "Apply the stated relation and retain its conditions.\n$E(3X+2)=3(9)+2=29$"
+    },
+    {
+     "zh": "期望的線性性不需要獨立性。",
+     "en": "Linearity of expectation does not require independence."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$E(aX+b)=aE(X)+b$",
+     "en": "Use this intermediate relation.\n$E(aX+b)=aE(X)+b$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-3-number-9",
+   "number": 9,
+   "lessonId": "s3-7-3",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 Var(3X+2)。\n$Var(X)=10$",
+    "en": "Find Var(3X+2).\n$Var(X)=10$"
+   },
+   "answer": {
+    "zh": "所求值為 90。",
+    "en": "The requested value is 90."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$Var(3X+2)=9(10)=90$",
+     "en": "Apply the stated relation and retain its conditions.\n$Var(3X+2)=9(10)=90$"
+    },
+    {
+     "zh": "平移常數不影響方差。",
+     "en": "A constant shift has no effect on variance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$Var(aX+b)=a^2Var(X)$",
+     "en": "Use this intermediate relation.\n$Var(aX+b)=a^2Var(X)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-3-number-10",
+   "number": 10,
+   "lessonId": "s3-7-3",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "獨立 X、Y 的方差為 t 及2。求 Var(X+Y)。\n$t=11$",
+    "en": "Independent X,Y have variances t and 2. Find Var(X+Y).\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求值為 13。",
+    "en": "The requested value is 13."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$Var(X+Y)=11+2=13$",
+     "en": "Apply the stated relation and retain its conditions.\n$Var(X+Y)=11+2=13$"
+    },
+    {
+     "zh": "此處獨立性使協方差為零。",
+     "en": "Independence supplies zero covariance here."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$Var(X+Y)=Var(X)+Var(Y)$",
+     "en": "Use this intermediate relation.\n$Var(X+Y)=Var(X)+Var(Y)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-3-number-11",
+   "number": 11,
+   "lessonId": "s3-7-3",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "遊戲以1/4概率派發 t，否則為0；入場費為2。求預期淨收益。\n$t=12$",
+    "en": "A game pays t with probability 1/4 and 0 otherwise; entry fee is 2. Find expected net gain.\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$E(G)=12/4-2=1$",
+     "en": "Apply the stated relation and retain its conditions.\n$E(G)=12/4-2=1$"
+    },
+    {
+     "zh": "預期淨收益不同於預期總派發額，也不是保證獲得的結果。",
+     "en": "Expected net gain differs from the gross expected payment and is not a guaranteed outcome."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "淨收益＝派發額−2。",
+     "en": "Net gain=payment-2."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-3-number-12",
+   "number": 12,
+   "lessonId": "s3-7-3",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "獨立 X、Y 的方差為 t 及2。求 Var(X+Y)。\n$t=13$",
+    "en": "Independent X,Y have variances t and 2. Find Var(X+Y).\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求值為 15。",
+    "en": "The requested value is 15."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$Var(X+Y)=13+2=15$",
+     "en": "Apply the stated relation and retain its conditions.\n$Var(X+Y)=13+2=15$"
+    },
+    {
+     "zh": "此處獨立性使協方差為零。",
+     "en": "Independence supplies zero covariance here."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$Var(X+Y)=Var(X)+Var(Y)$",
+     "en": "Use this intermediate relation.\n$Var(X+Y)=Var(X)+Var(Y)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-3-number-13",
+   "number": 13,
+   "lessonId": "s3-7-3",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "遊戲以1/4概率派發 t，否則為0；入場費為2。求預期淨收益。\n$t=14$",
+    "en": "A game pays t with probability 1/4 and 0 otherwise; entry fee is 2. Find expected net gain.\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求值為 1.5。",
+    "en": "The requested value is 1.5."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$E(G)=14/4-2=1.5$",
+     "en": "Apply the stated relation and retain its conditions.\n$E(G)=14/4-2=1.5$"
+    },
+    {
+     "zh": "預期淨收益不同於預期總派發額，也不是保證獲得的結果。",
+     "en": "Expected net gain differs from the gross expected payment and is not a guaranteed outcome."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "淨收益＝派發額−2。",
+     "en": "Net gain=payment-2."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "離散型隨機變量的數字特徵",
+    "en": "Numerical characteristics of random variables"
+   },
+   "body": {
+    "zh": "計算期望及方差，區分取值變換與隨機獨立性。",
+    "en": "Compute expectation and variance and distinguish transformation from random independence."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：計算期望及方差，區分取值變換與隨機獨立性。\n適用條件：方差非負；求和的方差須包含協方差，除非有獨立性支持。",
+    "en": "Defining relation: Compute expectation and variance and distinguish transformation from random independence.\nConditions: Variance is nonnegative; variance of a sum includes covariance unless independence is justified."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "計算期望及方差，區分取值變換與隨機獨立性。",
+    "en": "Compute expectation and variance and distinguish transformation from random independence."
+   },
+   "steps": [
+    {
+     "zh": "$E(X)=\\sum xp_x;\\quad\\operatorname{Var}(X)=E(X^2)-[E(X)]^2$",
+     "en": "$E(X)=\\sum xp_x;\\quad\\operatorname{Var}(X)=E(X^2)-[E(X)]^2$"
+    }
+   ],
+   "notes": {
+    "zh": "E(X²) 通常不等於 [E(X)]²。",
+    "en": "E(X²) is generally not [E(X)]²."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "方差非負；求和的方差須包含協方差，除非有獨立性支持。",
+    "en": "Variance is nonnegative; variance of a sum includes covariance unless independence is justified."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "E(X²) 通常不等於 [E(X)]²。",
+    "en": "E(X²) is generally not [E(X)]²."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "X 等可能取 1 和 3。求方差。",
+    "en": "X takes 1 and 3 with equal probability. Find its variance."
+   },
+   "steps": [
+    {
+     "zh": "平均 2，兩個離差平方都是 1。",
+     "en": "The mean is 2 and both squared deviations are 1."
+    },
+    {
+     "zh": "二次矩為 5，減平均的平方 4。",
+     "en": "Subtract the squared mean 4 from the second moment 5."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n平均 2，兩個離差平方都是 1。\n二次矩為 5，減平均的平方 4。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe mean is 2 and both squared deviations are 1.\nSubtract the squared mean 4 from the second moment 5."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-3-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-3-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-3-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "X 等可能取 1 和 3。求方差。\nX 加常數 3，方差不變。",
+    "en": "X takes 1 and 3 with equal probability. Find its variance.\nAdding 3 to X leaves its variance unchanged."
+   },
+   "steps": [
+    {
+     "zh": "每個數和平均數一起平移，離差不變。",
+     "en": "Both the values and the mean shift, leaving deviations unchanged."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n每個數和平均數一起平移，離差不變。\nE(X²) 通常不等於 [E(X)]²。",
+    "en": "True\nBoth the values and the mean shift, leaving deviations unchanged.\nE(X²) is generally not [E(X)]²."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 每個數和平均數一起平移，離差不變。",
+      "en": "Correct. Both the values and the mean shift, leaving deviations unchanged."
+     },
+     {
+      "zh": "再檢查條件。 每個數和平均數一起平移，離差不變。",
+      "en": "Recheck the conditions. Both the values and the mean shift, leaving deviations unchanged."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-3-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-3-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-3-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-3-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-3-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-3-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-3-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-3-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "List the possible values and probabilities before computing moments.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s3-7-3-number-13"
+  }
+ ]
+}

@@ -1,0 +1,1002 @@
+{
+ "id": "sup-partial-fractions",
+ "chapter": "supplement",
+ "kind": "lesson",
+ "title": {
+  "zh": "多項式除法及部分分式",
+  "en": "Polynomial division and partial fractions"
+ },
+ "path": "teaching/senior-math/lessons/sup-partial-fractions/",
+ "count": 13,
+ "summary": {
+  "zh": "多項式除法後，按各分母因子選取部分分式的分子。",
+  "en": "Divide polynomials and choose decomposition numerators matched to each denominator factor."
+ },
+ "questions": [
+  {
+   "id": "sup-partial-fractions-example-1",
+   "number": 1,
+   "lessonId": "sup-partial-fractions",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求 x²+t 除以 x−2 的餘式。\n$t=2$",
+    "en": "Find the remainder when x²+t is divided by x−2.\n$t=2$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$R=2^2+2=6$",
+     "en": "Apply the stated relation and retain its conditions.\n$R=2^2+2=6$"
+    },
+    {
+     "zh": "餘式定理使用除式的零點。",
+     "en": "The remainder theorem evaluates at the zero of the divisor."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$R=f(2)$",
+     "en": "Use this intermediate relation.\n$R=f(2)$"
+    }
+   ]
+  },
+  {
+   "id": "sup-partial-fractions-example-2",
+   "number": 2,
+   "lessonId": "sup-partial-fractions",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "把含重複分母因子的有理式分解。\n$(x+3)/x^2$",
+    "en": "Decompose the rational expression with its repeated denominator factor.\n$(x+3)/x^2$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$1/x+3/x^2$",
+    "en": "The requested relation or conclusion is shown below.\n$1/x+3/x^2$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$Ax+B=x+3\\Rightarrow A=1,\\ B=3$",
+     "en": "Apply the stated relation and retain its conditions.\n$Ax+B=x+3\\Rightarrow A=1,\\ B=3$"
+    },
+    {
+     "zh": "須同時保留 x、x² 的分式項；漏掉其中一項便不能配合分子。",
+     "en": "Both x and x² terms appear; omitting one cannot match the numerator."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$A/x+B/x^2$",
+     "en": "Use this intermediate relation.\n$A/x+B/x^2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-partial-fractions-example-3",
+   "number": 3,
+   "lessonId": "sup-partial-fractions",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "說明 f、g 作為函數有何差別。\n$f(x)=(x^2-16)/(x-4),\\quad g(x)=x+4$",
+    "en": "Explain the difference between f and g as functions.\n$f(x)=(x^2-16)/(x-4),\\quad g(x)=x+4$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$f(x)=g(x)\\ (x\\ne4);\\quad f(4)\\text{ undefined}$",
+    "en": "The requested relation or conclusion is shown below.\n$f(x)=g(x)\\ (x\\ne4);\\quad f(4)\\text{ undefined}$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f(x)=x+4\\quad(x\\ne4)$",
+     "en": "Apply the stated relation and retain its conditions.\n$f(x)=x+4\\quad(x\\ne4)$"
+    },
+    {
+     "zh": "化簡式在共同定義域內相等，但不能填補 f 的缺點。",
+     "en": "The simplified expression agrees on the shared domain but does not fill the hole in f."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x^2-t^2=(x-t)(x+t)$",
+     "en": "Use this intermediate relation.\n$x^2-t^2=(x-t)(x+t)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-partial-fractions-number-4",
+   "number": 4,
+   "lessonId": "sup-partial-fractions",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 x²+t 除以 x−2 的餘式。\n$t=5$",
+    "en": "Find the remainder when x²+t is divided by x−2.\n$t=5$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$R=2^2+5=9$",
+     "en": "Apply the stated relation and retain its conditions.\n$R=2^2+5=9$"
+    },
+    {
+     "zh": "餘式定理使用除式的零點。",
+     "en": "The remainder theorem evaluates at the zero of the divisor."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$R=f(2)$",
+     "en": "Use this intermediate relation.\n$R=f(2)$"
+    }
+   ]
+  },
+  {
+   "id": "sup-partial-fractions-written-5",
+   "number": 5,
+   "lessonId": "sup-partial-fractions",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "把 x²+t x+1 除以 x。\n$t=6$",
+    "en": "Divide x²+t x+1 by x.\n$t=6$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x+6+1/x$",
+    "en": "The requested relation or conclusion is shown below.\n$x+6+1/x$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(x^2+6x+1)/x=x+6+1/x$",
+     "en": "Apply the stated relation and retain its conditions.\n$(x^2+6x+1)/x=x+6+1/x$"
+    },
+    {
+     "zh": "原定義域排除 x=0。",
+     "en": "The original domain excludes x=0."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "把每項分別除以 x。",
+     "en": "Divide each term by x."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-partial-fractions-number-6",
+   "number": 6,
+   "lessonId": "sup-partial-fractions",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "在 t/[x(x+1)]=A/x+B/(x+1) 中，求 A。\n$t=7$",
+    "en": "In t/[x(x+1)]=A/x+B/(x+1), find A.\n$t=7$"
+   },
+   "answer": {
+    "zh": "所求值為 7。",
+    "en": "The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=0\\Rightarrow A=7$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=0\\Rightarrow A=7$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$B=-7$",
+     "en": "Apply the stated relation and retain its conditions.\n$B=-7$"
+    },
+    {
+     "zh": "乘去分母後比較多項式恆等式；有理式恆等式仍排除0及−1。",
+     "en": "Compare polynomial identities after multiplying denominators; the rational identity still excludes 0 and −1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$t=A(x+1)+Bx$",
+     "en": "Use this intermediate relation.\n$t=A(x+1)+Bx$"
+    }
+   ]
+  },
+  {
+   "id": "sup-partial-fractions-number-7",
+   "number": 7,
+   "lessonId": "sup-partial-fractions",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "在所列部分分式中，求 A。\n$t=8,\\quad (x+8)/[(x-1)(x+1)]$",
+    "en": "In (x+t)/[(x−1)(x+1)]=A/(x−1)+B/(x+1), find A.\n$t=8,\\quad (x+8)/[(x-1)(x+1)]$"
+   },
+   "answer": {
+    "zh": "所求值為 4.5。",
+    "en": "The requested value is 4.5."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=1\\Rightarrow 1+8=2A$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=1\\Rightarrow 1+8=2A$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A=4.5$",
+     "en": "Apply the stated relation and retain its conditions.\n$A=4.5$"
+    },
+    {
+     "zh": "即使原分式排除 x=1，仍可在已乘去分母的多項式恆等式代入該值。",
+     "en": "Evaluating the cleared polynomial identity at x=1 is permitted even though the original fraction excludes that input."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x+t=A(x+1)+B(x-1)$",
+     "en": "Use this intermediate relation.\n$x+t=A(x+1)+B(x-1)$"
+    }
+   ]
+  },
+  {
+   "id": "sup-partial-fractions-number-8",
+   "number": 8,
+   "lessonId": "sup-partial-fractions",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "在所列部分分式中，求 A。\n$t=9,\\quad (x+9)/[(x-1)(x+1)]$",
+    "en": "In (x+t)/[(x−1)(x+1)]=A/(x−1)+B/(x+1), find A.\n$t=9,\\quad (x+9)/[(x-1)(x+1)]$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=1\\Rightarrow 1+9=2A$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=1\\Rightarrow 1+9=2A$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A=5$",
+     "en": "Apply the stated relation and retain its conditions.\n$A=5$"
+    },
+    {
+     "zh": "即使原分式排除 x=1，仍可在已乘去分母的多項式恆等式代入該值。",
+     "en": "Evaluating the cleared polynomial identity at x=1 is permitted even though the original fraction excludes that input."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x+t=A(x+1)+B(x-1)$",
+     "en": "Use this intermediate relation.\n$x+t=A(x+1)+B(x-1)$"
+    }
+   ]
+  },
+  {
+   "id": "sup-partial-fractions-written-9",
+   "number": 9,
+   "lessonId": "sup-partial-fractions",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "把含重複分母因子的有理式分解。\n$(x+10)/x^2$",
+    "en": "Decompose the rational expression with its repeated denominator factor.\n$(x+10)/x^2$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$1/x+10/x^2$",
+    "en": "The requested relation or conclusion is shown below.\n$1/x+10/x^2$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$Ax+B=x+10\\Rightarrow A=1,\\ B=10$",
+     "en": "Apply the stated relation and retain its conditions.\n$Ax+B=x+10\\Rightarrow A=1,\\ B=10$"
+    },
+    {
+     "zh": "須同時保留 x、x² 的分式項；漏掉其中一項便不能配合分子。",
+     "en": "Both x and x² terms appear; omitting one cannot match the numerator."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$A/x+B/x^2$",
+     "en": "Use this intermediate relation.\n$A/x+B/x^2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-partial-fractions-written-10",
+   "number": 10,
+   "lessonId": "sup-partial-fractions",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求商及餘式，再表示此假分式。\n$(x^2+11)/(x-1)$",
+    "en": "Find quotient and remainder, then express the improper fraction.\n$(x^2+11)/(x-1)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x+1+12/(x-1)$",
+    "en": "The requested relation or conclusion is shown below.\n$x+1+12/(x-1)$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(x-1)(x+1)=x^2-1$",
+     "en": "Apply the stated relation and retain its conditions.\n$(x-1)(x+1)=x^2-1$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$R=12$",
+     "en": "Apply the stated relation and retain its conditions.\n$R=12$"
+    },
+    {
+     "zh": "假分式分解前須保留多項式部分。",
+     "en": "A polynomial part is needed before partial fractions of an improper fraction."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x^2+t=(x-1)(x+1)+(t+1)$",
+     "en": "Use this intermediate relation.\n$x^2+t=(x-1)(x+1)+(t+1)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-partial-fractions-written-11",
+   "number": 11,
+   "lessonId": "sup-partial-fractions",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "說明 f、g 作為函數有何差別。\n$f(x)=(x^2-144)/(x-12),\\quad g(x)=x+12$",
+    "en": "Explain the difference between f and g as functions.\n$f(x)=(x^2-144)/(x-12),\\quad g(x)=x+12$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$f(x)=g(x)\\ (x\\ne12);\\quad f(12)\\text{ undefined}$",
+    "en": "The requested relation or conclusion is shown below.\n$f(x)=g(x)\\ (x\\ne12);\\quad f(12)\\text{ undefined}$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f(x)=x+12\\quad(x\\ne12)$",
+     "en": "Apply the stated relation and retain its conditions.\n$f(x)=x+12\\quad(x\\ne12)$"
+    },
+    {
+     "zh": "化簡式在共同定義域內相等，但不能填補 f 的缺點。",
+     "en": "The simplified expression agrees on the shared domain but does not fill the hole in f."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x^2-t^2=(x-t)(x+t)$",
+     "en": "Use this intermediate relation.\n$x^2-t^2=(x-t)(x+t)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-partial-fractions-written-12",
+   "number": 12,
+   "lessonId": "sup-partial-fractions",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求商及餘式，再表示此假分式。\n$(x^2+13)/(x-1)$",
+    "en": "Find quotient and remainder, then express the improper fraction.\n$(x^2+13)/(x-1)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x+1+14/(x-1)$",
+    "en": "The requested relation or conclusion is shown below.\n$x+1+14/(x-1)$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(x-1)(x+1)=x^2-1$",
+     "en": "Apply the stated relation and retain its conditions.\n$(x-1)(x+1)=x^2-1$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$R=14$",
+     "en": "Apply the stated relation and retain its conditions.\n$R=14$"
+    },
+    {
+     "zh": "假分式分解前須保留多項式部分。",
+     "en": "A polynomial part is needed before partial fractions of an improper fraction."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x^2+t=(x-1)(x+1)+(t+1)$",
+     "en": "Use this intermediate relation.\n$x^2+t=(x-1)(x+1)+(t+1)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-partial-fractions-written-13",
+   "number": 13,
+   "lessonId": "sup-partial-fractions",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "說明 f、g 作為函數有何差別。\n$f(x)=(x^2-196)/(x-14),\\quad g(x)=x+14$",
+    "en": "Explain the difference between f and g as functions.\n$f(x)=(x^2-196)/(x-14),\\quad g(x)=x+14$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$f(x)=g(x)\\ (x\\ne14);\\quad f(14)\\text{ undefined}$",
+    "en": "The requested relation or conclusion is shown below.\n$f(x)=g(x)\\ (x\\ne14);\\quad f(14)\\text{ undefined}$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f(x)=x+14\\quad(x\\ne14)$",
+     "en": "Apply the stated relation and retain its conditions.\n$f(x)=x+14\\quad(x\\ne14)$"
+    },
+    {
+     "zh": "化簡式在共同定義域內相等，但不能填補 f 的缺點。",
+     "en": "The simplified expression agrees on the shared domain but does not fill the hole in f."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x^2-t^2=(x-t)(x+t)$",
+     "en": "Use this intermediate relation.\n$x^2-t^2=(x-t)(x+t)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "多項式除法及部分分式",
+    "en": "Polynomial division and partial fractions"
+   },
+   "body": {
+    "zh": "多項式除法後，按各分母因子選取部分分式的分子。",
+    "en": "Divide polynomials and choose decomposition numerators matched to each denominator factor."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "模型或定義：多項式除法後，按各分母因子選取部分分式的分子。\n適用條件：保留原式所有排除根；假分式先作除法，重因子須包括每個次方。",
+    "en": "Model or definition: Divide polynomials and choose decomposition numerators matched to each denominator factor.\nConditions: Record all original excluded roots. Divide improper fractions first; a repeated factor needs every power."
+   }
+  },
+  {
+   "title": {
+    "zh": "模型或定義",
+    "en": "Model or definition"
+   },
+   "body": {
+    "zh": "多項式除法後，按各分母因子選取部分分式的分子。",
+    "en": "Divide polynomials and choose decomposition numerators matched to each denominator factor."
+   },
+   "steps": [
+    {
+     "zh": "$R(x)=Q(x)+A/(x-a)+B/(x-b)$",
+     "en": "$R(x)=Q(x)+A/(x-a)+B/(x-b)$"
+    }
+   ],
+   "notes": {
+    "zh": "約去因子不能把被排除的點加回原定義域。",
+    "en": "Canceling a factor does not restore an excluded point to the original domain."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "保留原式所有排除根；假分式先作除法，重因子須包括每個次方。",
+    "en": "Record all original excluded roots. Divide improper fractions first; a repeated factor needs every power."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "約去因子不能把被排除的點加回原定義域。",
+    "en": "Canceling a factor does not restore an excluded point to the original domain."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "分拆 $1/[x(x+1)]$。",
+    "en": "Decompose $1/[x(x+1)]$."
+   },
+   "steps": [
+    {
+     "zh": "設分子 1 = A(x + 1) + Bx。取 0、−1 得 A = 1、B = −1。",
+     "en": "Set 1 = A(x + 1) + Bx. Evaluate the identity at 0 and −1 to get 1 and −1."
+    },
+    {
+     "zh": "比較係數得 A = 1、A + B = 0，故為 $1/x-1/(x+1)$，x ≠ 0, −1。",
+     "en": "Match coefficients for A = 1 and A + B = 0. The result is $1/x-1/(x+1)$ for x ≠ 0, −1."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n設分子 1 = A(x + 1) + Bx。取 0、−1 得 A = 1、B = −1。\n比較係數得 A = 1、A + B = 0，故為 $1/x-1/(x+1)$，x ≠ 0, −1。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nSet 1 = A(x + 1) + Bx. Evaluate the identity at 0 and −1 to get 1 and −1.\nMatch coefficients for A = 1 and A + B = 0. The result is $1/x-1/(x+1)$ for x ≠ 0, −1."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-partial-fractions-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-partial-fractions-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-partial-fractions-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "分拆 $1/[x(x+1)]$。\n原分式可取 x = 0，因為比較係數時可代 0。",
+    "en": "Decompose $1/[x(x+1)]$.\nThe original fraction allows x = 0 because the identity does."
+   },
+   "steps": [
+    {
+     "zh": "代入的是多項式恆等式。原分母仍須非零。",
+     "en": "The polynomial identity allows 0. The original denominator must remain nonzero."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n代入的是多項式恆等式。原分母仍須非零。\n約去因子不能把被排除的點加回原定義域。",
+    "en": "False\nThe polynomial identity allows 0. The original denominator must remain nonzero.\nCanceling a factor does not restore an excluded point to the original domain."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 代入的是多項式恆等式。原分母仍須非零。",
+      "en": "Recheck the conditions. The polynomial identity allows 0. The original denominator must remain nonzero."
+     },
+     {
+      "zh": "答對了。 代入的是多項式恆等式。原分母仍須非零。",
+      "en": "Correct. The polynomial identity allows 0. The original denominator must remain nonzero."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-partial-fractions-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-partial-fractions-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-partial-fractions-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-partial-fractions-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-partial-fractions-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-partial-fractions-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-partial-fractions-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-partial-fractions-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-partial-fractions-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "sup-partial-fractions-written-13"
+  }
+ ]
+}

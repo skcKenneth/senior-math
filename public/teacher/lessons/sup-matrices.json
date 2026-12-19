@@ -1,0 +1,968 @@
+{
+ "id": "sup-matrices",
+ "chapter": "supplement",
+ "kind": "lesson",
+ "title": {
+  "zh": "矩陣、行列式及線性方程組",
+  "en": "Matrices, determinants and linear systems"
+ },
+ "path": "teaching/senior-math/lessons/sup-matrices/",
+ "count": 13,
+ "summary": {
+  "zh": "矩陣加乘、使用行列式及解方程組，避免假設所有矩陣均可逆。",
+  "en": "Add and multiply matrices, use determinants and solve systems without assuming invertibility."
+ },
+ "questions": [
+  {
+   "id": "sup-matrices-example-1",
+   "number": 1,
+   "lessonId": "sup-matrices",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求 det A。\n$A=\\begin{pmatrix}2&1\\\\2&3\\end{pmatrix}$",
+    "en": "Find det A.\n$A=\\begin{pmatrix}2&1\\\\2&3\\end{pmatrix}$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$det A=3(2)-2=4$",
+     "en": "Apply the stated relation and retain its conditions.\n$det A=3(2)-2=4$"
+    },
+    {
+     "zh": "以正確相減次序計算兩條對角線乘積。",
+     "en": "Multiply diagonals with the correct subtraction order."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$det A=ad-bc$",
+     "en": "Use this intermediate relation.\n$det A=ad-bc$"
+    }
+   ]
+  },
+  {
+   "id": "sup-matrices-example-2",
+   "number": 2,
+   "lessonId": "sup-matrices",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求三階三角矩陣的行列式。\n$A=\\begin{pmatrix}3&1&2\\\\0&2&3\\\\0&0&4\\end{pmatrix}$",
+    "en": "Find the determinant of the triangular 3×3 matrix.\n$A=\\begin{pmatrix}3&1&2\\\\0&2&3\\\\0&0&4\\end{pmatrix}$"
+   },
+   "answer": {
+    "zh": "所求值為 24。",
+    "en": "The requested value is 24."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$det A=3\\cdot2\\cdot4=24$",
+     "en": "Apply the stated relation and retain its conditions.\n$det A=3\\cdot2\\cdot4=24$"
+    },
+    {
+     "zh": "三角矩陣的非對角元素不改變行列式。",
+     "en": "Off-diagonal entries do not change a triangular determinant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "三角矩陣的行列式為對角元素乘積。",
+     "en": "A triangular determinant is the diagonal product."
+    }
+   ]
+  },
+  {
+   "id": "sup-matrices-example-3",
+   "number": 3,
+   "lessonId": "sup-matrices",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "對所給矩陣證明 AB≠BA。\n$A=\\begin{pmatrix}1&4\\\\0&1\\end{pmatrix},\\ B=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$",
+    "en": "Show AB≠BA for the specified matrices.\n$A=\\begin{pmatrix}1&4\\\\0&1\\end{pmatrix},\\ B=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$AB=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},\\ BA=\\begin{pmatrix}1&4\\\\0&0\\end{pmatrix}$",
+    "en": "The requested relation or conclusion is shown below.\n$AB=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},\\ BA=\\begin{pmatrix}1&4\\\\0&0\\end{pmatrix}$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(AB)_{12}=0,\\quad(BA)_{12}=4\\ne0$",
+     "en": "Apply the stated relation and retain its conditions.\n$(AB)_{12}=0,\\quad(BA)_{12}=4\\ne0$"
+    },
+    {
+     "zh": "只須一個元素不同即可反證交換性。",
+     "en": "One unequal entry is sufficient to disprove commutativity."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "把兩個乘積分別計算。",
+     "en": "Compute both products separately."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-matrices-number-4",
+   "number": 4,
+   "lessonId": "sup-matrices",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 det A。\n$A=\\begin{pmatrix}5&1\\\\2&3\\end{pmatrix}$",
+    "en": "Find det A.\n$A=\\begin{pmatrix}5&1\\\\2&3\\end{pmatrix}$"
+   },
+   "answer": {
+    "zh": "所求值為 13。",
+    "en": "The requested value is 13."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$det A=3(5)-2=13$",
+     "en": "Apply the stated relation and retain its conditions.\n$det A=3(5)-2=13$"
+    },
+    {
+     "zh": "以正確相減次序計算兩條對角線乘積。",
+     "en": "Multiply diagonals with the correct subtraction order."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$det A=ad-bc$",
+     "en": "Use this intermediate relation.\n$det A=ad-bc$"
+    }
+   ]
+  },
+  {
+   "id": "sup-matrices-number-5",
+   "number": 5,
+   "lessonId": "sup-matrices",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 AB 的 (1,2) 元素。\n$A=\\begin{pmatrix}1&6\\\\0&1\\end{pmatrix},\\ B=\\begin{pmatrix}2&3\\\\1&4\\end{pmatrix}$",
+    "en": "Find the (1,2) entry of AB.\n$A=\\begin{pmatrix}1&6\\\\0&1\\end{pmatrix},\\ B=\\begin{pmatrix}2&3\\\\1&4\\end{pmatrix}$"
+   },
+   "answer": {
+    "zh": "所求值為 27。",
+    "en": "The requested value is 27."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(AB)_{12}=3+4(6)=27$",
+     "en": "Apply the stated relation and retain its conditions.\n$(AB)_{12}=3+4(6)=27$"
+    },
+    {
+     "zh": "使用 A 的一列及 B 的一欄，不是把同位置元素相乘。",
+     "en": "Use a row of A and a column of B, not matching positions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$(AB)_{12}=A_{11}B_{12}+A_{12}B_{22}$",
+     "en": "Use this intermediate relation.\n$(AB)_{12}=A_{11}B_{12}+A_{12}B_{22}$"
+    }
+   ]
+  },
+  {
+   "id": "sup-matrices-number-6",
+   "number": 6,
+   "lessonId": "sup-matrices",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求聯立方程中的 x。\n$x+y=9,\\quad x-y=7$",
+    "en": "Find x in the system.\n$x+y=9,\\quad x-y=7$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2x=16\\Rightarrow x=8$",
+     "en": "Apply the stated relation and retain its conditions.\n$2x=16\\Rightarrow x=8$"
+    },
+    {
+     "zh": "係數行列式非零，因此解唯一。",
+     "en": "The coefficient determinant is nonzero, so the solution is unique."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "把兩式相加以消去 y。",
+     "en": "Add equations to eliminate y."
+    }
+   ]
+  },
+  {
+   "id": "sup-matrices-written-7",
+   "number": 7,
+   "lessonId": "sup-matrices",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求 A⁻¹。\n$A=\\begin{pmatrix}1&8\\\\0&1\\end{pmatrix}$",
+    "en": "Find A⁻¹.\n$A=\\begin{pmatrix}1&8\\\\0&1\\end{pmatrix}$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$A^{-1}=\\begin{pmatrix}1&-8\\\\0&1\\end{pmatrix}$",
+    "en": "The requested relation or conclusion is shown below.\n$A^{-1}=\\begin{pmatrix}1&-8\\\\0&1\\end{pmatrix}$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\begin{pmatrix}1&8\\\\0&1\\end{pmatrix}\\begin{pmatrix}1&-8\\\\0&1\\end{pmatrix}=I$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\begin{pmatrix}1&8\\\\0&1\\end{pmatrix}\\begin{pmatrix}1&-8\\\\0&1\\end{pmatrix}=I$"
+    },
+    {
+     "zh": "明確乘積可驗證逆矩陣，避免只靠記憶正負模式。",
+     "en": "An explicit product verifies the inverse without relying on a memorized sign pattern."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "求三角矩陣的逆，並驗證 AA⁻¹=I。",
+     "en": "Use the triangular inverse and verify AA^{-1}=I."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-matrices-written-8",
+   "number": 8,
+   "lessonId": "sup-matrices",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求 A⁻¹。\n$A=\\begin{pmatrix}1&9\\\\0&1\\end{pmatrix}$",
+    "en": "Find A⁻¹.\n$A=\\begin{pmatrix}1&9\\\\0&1\\end{pmatrix}$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$A^{-1}=\\begin{pmatrix}1&-9\\\\0&1\\end{pmatrix}$",
+    "en": "The requested relation or conclusion is shown below.\n$A^{-1}=\\begin{pmatrix}1&-9\\\\0&1\\end{pmatrix}$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\begin{pmatrix}1&9\\\\0&1\\end{pmatrix}\\begin{pmatrix}1&-9\\\\0&1\\end{pmatrix}=I$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\begin{pmatrix}1&9\\\\0&1\\end{pmatrix}\\begin{pmatrix}1&-9\\\\0&1\\end{pmatrix}=I$"
+    },
+    {
+     "zh": "明確乘積可驗證逆矩陣，避免只靠記憶正負模式。",
+     "en": "An explicit product verifies the inverse without relying on a memorized sign pattern."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "求三角矩陣的逆，並驗證 AA⁻¹=I。",
+     "en": "Use the triangular inverse and verify AA^{-1}=I."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-matrices-number-9",
+   "number": 9,
+   "lessonId": "sup-matrices",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求三階三角矩陣的行列式。\n$A=\\begin{pmatrix}10&1&2\\\\0&2&3\\\\0&0&4\\end{pmatrix}$",
+    "en": "Find the determinant of the triangular 3×3 matrix.\n$A=\\begin{pmatrix}10&1&2\\\\0&2&3\\\\0&0&4\\end{pmatrix}$"
+   },
+   "answer": {
+    "zh": "所求值為 80。",
+    "en": "The requested value is 80."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$det A=10\\cdot2\\cdot4=80$",
+     "en": "Apply the stated relation and retain its conditions.\n$det A=10\\cdot2\\cdot4=80$"
+    },
+    {
+     "zh": "三角矩陣的非對角元素不改變行列式。",
+     "en": "Off-diagonal entries do not change a triangular determinant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "三角矩陣的行列式為對角元素乘積。",
+     "en": "A triangular determinant is the diagonal product."
+    }
+   ]
+  },
+  {
+   "id": "sup-matrices-written-10",
+   "number": 10,
+   "lessonId": "sup-matrices",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "分類此聯立方程的解。\n$x+y=11,\\quad2x+2y=22$",
+    "en": "Classify the solutions of the system.\n$x+y=11,\\quad2x+2y=22$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$(x,y)=(s,11-s),\\ s\\in\\mathbb R$",
+    "en": "The requested relation or conclusion is shown below.\n$(x,y)=(s,11-s),\\ s\\in\\mathbb R$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=11-x$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=11-x$"
+    },
+    {
+     "zh": "行列式為零本身不表示無解；此相容系統有無限多解。",
+     "en": "A zero determinant does not by itself mean no solution; this consistent system has infinitely many."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "第二式為第一式的兩倍。",
+     "en": "The second equation is twice the first."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-matrices-written-11",
+   "number": 11,
+   "lessonId": "sup-matrices",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "對所給矩陣證明 AB≠BA。\n$A=\\begin{pmatrix}1&12\\\\0&1\\end{pmatrix},\\ B=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$",
+    "en": "Show AB≠BA for the specified matrices.\n$A=\\begin{pmatrix}1&12\\\\0&1\\end{pmatrix},\\ B=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$AB=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},\\ BA=\\begin{pmatrix}1&12\\\\0&0\\end{pmatrix}$",
+    "en": "The requested relation or conclusion is shown below.\n$AB=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},\\ BA=\\begin{pmatrix}1&12\\\\0&0\\end{pmatrix}$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(AB)_{12}=0,\\quad(BA)_{12}=12\\ne0$",
+     "en": "Apply the stated relation and retain its conditions.\n$(AB)_{12}=0,\\quad(BA)_{12}=12\\ne0$"
+    },
+    {
+     "zh": "只須一個元素不同即可反證交換性。",
+     "en": "One unequal entry is sufficient to disprove commutativity."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "把兩個乘積分別計算。",
+     "en": "Compute both products separately."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-matrices-written-12",
+   "number": 12,
+   "lessonId": "sup-matrices",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "分類此聯立方程的解。\n$x+y=13,\\quad2x+2y=26$",
+    "en": "Classify the solutions of the system.\n$x+y=13,\\quad2x+2y=26$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$(x,y)=(s,13-s),\\ s\\in\\mathbb R$",
+    "en": "The requested relation or conclusion is shown below.\n$(x,y)=(s,13-s),\\ s\\in\\mathbb R$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=13-x$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=13-x$"
+    },
+    {
+     "zh": "行列式為零本身不表示無解；此相容系統有無限多解。",
+     "en": "A zero determinant does not by itself mean no solution; this consistent system has infinitely many."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "第二式為第一式的兩倍。",
+     "en": "The second equation is twice the first."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-matrices-written-13",
+   "number": 13,
+   "lessonId": "sup-matrices",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "對所給矩陣證明 AB≠BA。\n$A=\\begin{pmatrix}1&14\\\\0&1\\end{pmatrix},\\ B=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$",
+    "en": "Show AB≠BA for the specified matrices.\n$A=\\begin{pmatrix}1&14\\\\0&1\\end{pmatrix},\\ B=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$AB=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},\\ BA=\\begin{pmatrix}1&14\\\\0&0\\end{pmatrix}$",
+    "en": "The requested relation or conclusion is shown below.\n$AB=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix},\\ BA=\\begin{pmatrix}1&14\\\\0&0\\end{pmatrix}$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(AB)_{12}=0,\\quad(BA)_{12}=14\\ne0$",
+     "en": "Apply the stated relation and retain its conditions.\n$(AB)_{12}=0,\\quad(BA)_{12}=14\\ne0$"
+    },
+    {
+     "zh": "只須一個元素不同即可反證交換性。",
+     "en": "One unequal entry is sufficient to disprove commutativity."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "把兩個乘積分別計算。",
+     "en": "Compute both products separately."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "矩陣、行列式及線性方程組",
+    "en": "Matrices, determinants and linear systems"
+   },
+   "body": {
+    "zh": "矩陣加乘、使用行列式及解方程組，避免假設所有矩陣均可逆。",
+    "en": "Add and multiply matrices, use determinants and solve systems without assuming invertibility."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "模型或定義：矩陣加乘、使用行列式及解方程組，避免假設所有矩陣均可逆。\n適用條件：矩陣乘法的內側維度須相同；方陣只有行列式非零時才有逆矩陣。",
+    "en": "Model or definition: Add and multiply matrices, use determinants and solve systems without assuming invertibility.\nConditions: Matrix products require matched inner dimensions; a square matrix has an inverse only if its determinant is nonzero."
+   }
+  },
+  {
+   "title": {
+    "zh": "模型或定義",
+    "en": "Model or definition"
+   },
+   "body": {
+    "zh": "矩陣加乘、使用行列式及解方程組，避免假設所有矩陣均可逆。",
+    "en": "Add and multiply matrices, use determinants and solve systems without assuming invertibility."
+   },
+   "steps": [
+    {
+     "zh": "$\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc$",
+     "en": "$\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc$"
+    }
+   ],
+   "notes": {
+    "zh": "矩陣乘法通常不交換。",
+    "en": "Matrix multiplication is not generally commutative."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "矩陣乘法的內側維度須相同；方陣只有行列式非零時才有逆矩陣。",
+    "en": "Matrix products require matched inner dimensions; a square matrix has an inverse only if its determinant is nonzero."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "矩陣乘法通常不交換。",
+    "en": "Matrix multiplication is not generally commutative."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "解 x + y = 5、x − y = 1。",
+    "en": "Solve x + y = 5 and x − y = 1."
+   },
+   "steps": [
+    {
+     "zh": "兩式相加得 2x = 6，故 x = 3、y = 2。",
+     "en": "Add to get 2x = 6, hence x = 3 and y = 2."
+    },
+    {
+     "zh": "行列式為 −2，兩個替換行列式為 −6、−4，分別相除。",
+     "en": "The determinant is −2. Divide the replacement determinants −6 and −4 by it."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n兩式相加得 2x = 6，故 x = 3、y = 2。\n行列式為 −2，兩個替換行列式為 −6、−4，分別相除。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nAdd to get 2x = 6, hence x = 3 and y = 2.\nThe determinant is −2. Divide the replacement determinants −6 and −4 by it."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-matrices-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-matrices-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-matrices-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "解 x + y = 5、x − y = 1。\n把第二式改為 2x + 2y = 10，仍有唯一解。",
+    "en": "Solve x + y = 5 and x − y = 1.\nReplacing the second by 2x + 2y = 10 leaves a unique solution."
+   },
+   "steps": [
+    {
+     "zh": "兩式相依，整條直線都是解。",
+     "en": "The equations are dependent. The entire line solves both."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n兩式相依，整條直線都是解。\n矩陣乘法通常不交換。",
+    "en": "False\nThe equations are dependent. The entire line solves both.\nMatrix multiplication is not generally commutative."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 兩式相依，整條直線都是解。",
+      "en": "Recheck the conditions. The equations are dependent. The entire line solves both."
+     },
+     {
+      "zh": "答對了。 兩式相依，整條直線都是解。",
+      "en": "Correct. The equations are dependent. The entire line solves both."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-matrices-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-matrices-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-matrices-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-matrices-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-matrices-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-matrices-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-matrices-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-matrices-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-matrices-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "sup-matrices-written-13"
+  }
+ ]
+}

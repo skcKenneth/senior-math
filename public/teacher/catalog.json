@@ -1,0 +1,2022 @@
+[
+ {
+  "id": "c1-1-1",
+  "chapter": "c1-1",
+  "kind": "lesson",
+  "title": {
+   "zh": "集合的概念",
+   "en": "Concept of a set"
+  },
+  "path": "teaching/senior-math/lessons/c1-1-1/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握集合的概念。",
+   "en": "Build understanding of concept of a set through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-1-2",
+  "chapter": "c1-1",
+  "kind": "lesson",
+  "title": {
+   "zh": "集合間的基本關係",
+   "en": "Basic relations between sets"
+  },
+  "path": "teaching/senior-math/lessons/c1-1-2/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握集合間的基本關係。",
+   "en": "Build understanding of basic relations between sets through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-1-3",
+  "chapter": "c1-1",
+  "kind": "lesson",
+  "title": {
+   "zh": "集合的基本運算",
+   "en": "Basic operations on sets"
+  },
+  "path": "teaching/senior-math/lessons/c1-1-3/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握集合的基本運算。",
+   "en": "Build understanding of basic operations on sets through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-1-4",
+  "chapter": "c1-1",
+  "kind": "lesson",
+  "title": {
+   "zh": "充分條件與必要條件",
+   "en": "Sufficient and necessary conditions"
+  },
+  "path": "teaching/senior-math/lessons/c1-1-4/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握充分條件與必要條件。",
+   "en": "Build understanding of sufficient and necessary conditions through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-1-5",
+  "chapter": "c1-1",
+  "kind": "lesson",
+  "title": {
+   "zh": "全稱量詞與存在量詞",
+   "en": "Universal and existential quantifiers"
+  },
+  "path": "teaching/senior-math/lessons/c1-1-5/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握全稱量詞與存在量詞。",
+   "en": "Build understanding of universal and existential quantifiers through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "review-c1-1",
+  "chapter": "c1-1",
+  "kind": "lesson",
+  "title": {
+   "zh": "集合與常用邏輯用語：綜合評估",
+   "en": "Sets and commonly used logic: mixed assessment"
+  },
+  "path": "teaching/senior-math/lessons/review-c1-1/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "c1-2-1",
+  "chapter": "c1-2",
+  "kind": "lesson",
+  "title": {
+   "zh": "等式性質與不等式性質",
+   "en": "Properties of equalities and inequalities"
+  },
+  "path": "teaching/senior-math/lessons/c1-2-1/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握等式性質與不等式性質。",
+   "en": "Build understanding of properties of equalities and inequalities through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-2-2",
+  "chapter": "c1-2",
+  "kind": "lesson",
+  "title": {
+   "zh": "基本不等式",
+   "en": "Basic inequality: AM–GM"
+  },
+  "path": "teaching/senior-math/lessons/c1-2-2/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握基本不等式。",
+   "en": "Build understanding of basic inequality: am–gm through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-2-3",
+  "chapter": "c1-2",
+  "kind": "lesson",
+  "title": {
+   "zh": "二次函數、方程與不等式",
+   "en": "Quadratic functions, equations and inequalities"
+  },
+  "path": "teaching/senior-math/lessons/c1-2-3/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握二次函數、方程與不等式。",
+   "en": "Build understanding of quadratic functions, equations and inequalities through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "review-c1-2",
+  "chapter": "c1-2",
+  "kind": "lesson",
+  "title": {
+   "zh": "一元二次函數、方程和不等式：綜合評估",
+   "en": "Quadratic functions, equations and inequalities: mixed assessment"
+  },
+  "path": "teaching/senior-math/lessons/review-c1-2/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "c1-3-1",
+  "chapter": "c1-3",
+  "kind": "lesson",
+  "title": {
+   "zh": "函數的概念及其表示",
+   "en": "Function concept and representations"
+  },
+  "path": "teaching/senior-math/lessons/c1-3-1/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握函數的概念及其表示。",
+   "en": "Build understanding of function concept and representations through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-3-2",
+  "chapter": "c1-3",
+  "kind": "lesson",
+  "title": {
+   "zh": "函數的基本性質",
+   "en": "Basic properties of functions"
+  },
+  "path": "teaching/senior-math/lessons/c1-3-2/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握函數的基本性質。",
+   "en": "Build understanding of basic properties of functions through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-3-3",
+  "chapter": "c1-3",
+  "kind": "lesson",
+  "title": {
+   "zh": "冪函數",
+   "en": "Power functions"
+  },
+  "path": "teaching/senior-math/lessons/c1-3-3/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握冪函數。",
+   "en": "Build understanding of power functions through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-3-4",
+  "chapter": "c1-3",
+  "kind": "lesson",
+  "title": {
+   "zh": "函數的應用（一）",
+   "en": "Applications of functions I"
+  },
+  "path": "teaching/senior-math/lessons/c1-3-4/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握函數的應用（一）。",
+   "en": "Build understanding of applications of functions i through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "review-c1-3",
+  "chapter": "c1-3",
+  "kind": "lesson",
+  "title": {
+   "zh": "函數的概念與性質：綜合評估",
+   "en": "Functions: concept and properties: mixed assessment"
+  },
+  "path": "teaching/senior-math/lessons/review-c1-3/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "c1-4-1",
+  "chapter": "c1-4",
+  "kind": "lesson",
+  "title": {
+   "zh": "指數",
+   "en": "Exponents"
+  },
+  "path": "teaching/senior-math/lessons/c1-4-1/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握指數。",
+   "en": "Build understanding of exponents through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-4-2",
+  "chapter": "c1-4",
+  "kind": "lesson",
+  "title": {
+   "zh": "指數函數",
+   "en": "Exponential functions"
+  },
+  "path": "teaching/senior-math/lessons/c1-4-2/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握指數函數。",
+   "en": "Build understanding of exponential functions through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-4-3",
+  "chapter": "c1-4",
+  "kind": "lesson",
+  "title": {
+   "zh": "對數",
+   "en": "Logarithms"
+  },
+  "path": "teaching/senior-math/lessons/c1-4-3/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握對數。",
+   "en": "Build understanding of logarithms through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-4-4",
+  "chapter": "c1-4",
+  "kind": "lesson",
+  "title": {
+   "zh": "對數函數",
+   "en": "Logarithmic functions"
+  },
+  "path": "teaching/senior-math/lessons/c1-4-4/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握對數函數。",
+   "en": "Build understanding of logarithmic functions through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-4-5",
+  "chapter": "c1-4",
+  "kind": "lesson",
+  "title": {
+   "zh": "函數的應用（二）",
+   "en": "Applications of functions II"
+  },
+  "path": "teaching/senior-math/lessons/c1-4-5/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握函數的應用（二）。",
+   "en": "Build understanding of applications of functions ii through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "review-c1-4",
+  "chapter": "c1-4",
+  "kind": "lesson",
+  "title": {
+   "zh": "指數函數與對數函數：綜合評估",
+   "en": "Exponential and logarithmic functions: mixed assessment"
+  },
+  "path": "teaching/senior-math/lessons/review-c1-4/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "c1-5-1",
+  "chapter": "c1-5",
+  "kind": "lesson",
+  "title": {
+   "zh": "任意角和弧度制",
+   "en": "General angles and radian measure"
+  },
+  "path": "teaching/senior-math/lessons/c1-5-1/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握任意角和弧度制。",
+   "en": "Build understanding of general angles and radian measure through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-5-2",
+  "chapter": "c1-5",
+  "kind": "lesson",
+  "title": {
+   "zh": "三角函數的概念",
+   "en": "Concept of trigonometric functions"
+  },
+  "path": "teaching/senior-math/lessons/c1-5-2/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握三角函數的概念。",
+   "en": "Build understanding of concept of trigonometric functions through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-5-3",
+  "chapter": "c1-5",
+  "kind": "lesson",
+  "title": {
+   "zh": "誘導公式",
+   "en": "Reduction formulas"
+  },
+  "path": "teaching/senior-math/lessons/c1-5-3/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握誘導公式。",
+   "en": "Build understanding of reduction formulas through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-5-4",
+  "chapter": "c1-5",
+  "kind": "lesson",
+  "title": {
+   "zh": "三角函數的圖像與性質",
+   "en": "Graphs and properties of trigonometric functions"
+  },
+  "path": "teaching/senior-math/lessons/c1-5-4/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握三角函數的圖像與性質。",
+   "en": "Build understanding of graphs and properties of trigonometric functions through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-5-5",
+  "chapter": "c1-5",
+  "kind": "lesson",
+  "title": {
+   "zh": "三角恆等變換",
+   "en": "Trigonometric identities and transformations"
+  },
+  "path": "teaching/senior-math/lessons/c1-5-5/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握三角恆等變換。",
+   "en": "Build understanding of trigonometric identities and transformations through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-5-6",
+  "chapter": "c1-5",
+  "kind": "lesson",
+  "title": {
+   "zh": "函數 y=A sin(ωx+φ)",
+   "en": "The function y=A sin(ωx+φ)"
+  },
+  "path": "teaching/senior-math/lessons/c1-5-6/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握函數 y=A sin(ωx+φ)。",
+   "en": "Build understanding of the function y=a sin(ωx+φ) through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c1-5-7",
+  "chapter": "c1-5",
+  "kind": "lesson",
+  "title": {
+   "zh": "三角函數的應用",
+   "en": "Applications of trigonometric functions"
+  },
+  "path": "teaching/senior-math/lessons/c1-5-7/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握三角函數的應用。",
+   "en": "Build understanding of applications of trigonometric functions through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "review-c1-5",
+  "chapter": "c1-5",
+  "kind": "lesson",
+  "title": {
+   "zh": "三角函數：綜合評估",
+   "en": "Trigonometric functions: mixed assessment"
+  },
+  "path": "teaching/senior-math/lessons/review-c1-5/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "c2-6-1",
+  "chapter": "c2-6",
+  "kind": "lesson",
+  "title": {
+   "zh": "平面向量的概念",
+   "en": "Concept of plane vectors"
+  },
+  "path": "teaching/senior-math/lessons/c2-6-1/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握平面向量的概念。",
+   "en": "Build understanding of concept of plane vectors through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c2-6-2",
+  "chapter": "c2-6",
+  "kind": "lesson",
+  "title": {
+   "zh": "平面向量的運算",
+   "en": "Operations on plane vectors"
+  },
+  "path": "teaching/senior-math/lessons/c2-6-2/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握平面向量的運算。",
+   "en": "Build understanding of operations on plane vectors through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c2-6-3",
+  "chapter": "c2-6",
+  "kind": "lesson",
+  "title": {
+   "zh": "平面向量基本定理及坐標表示",
+   "en": "Basis theorem and coordinate representation"
+  },
+  "path": "teaching/senior-math/lessons/c2-6-3/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握平面向量基本定理及坐標表示。",
+   "en": "Build understanding of basis theorem and coordinate representation through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c2-6-4",
+  "chapter": "c2-6",
+  "kind": "lesson",
+  "title": {
+   "zh": "平面向量的應用",
+   "en": "Applications of plane vectors"
+  },
+  "path": "teaching/senior-math/lessons/c2-6-4/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握平面向量的應用。",
+   "en": "Build understanding of applications of plane vectors through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "review-c2-6",
+  "chapter": "c2-6",
+  "kind": "lesson",
+  "title": {
+   "zh": "平面向量及其應用：綜合評估",
+   "en": "Plane vectors and applications: mixed assessment"
+  },
+  "path": "teaching/senior-math/lessons/review-c2-6/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "c2-7-1",
+  "chapter": "c2-7",
+  "kind": "lesson",
+  "title": {
+   "zh": "複數的概念",
+   "en": "Concept of complex numbers"
+  },
+  "path": "teaching/senior-math/lessons/c2-7-1/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握複數的概念。",
+   "en": "Build understanding of concept of complex numbers through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c2-7-2",
+  "chapter": "c2-7",
+  "kind": "lesson",
+  "title": {
+   "zh": "複數的四則運算",
+   "en": "Arithmetic of complex numbers"
+  },
+  "path": "teaching/senior-math/lessons/c2-7-2/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握複數的四則運算。",
+   "en": "Build understanding of arithmetic of complex numbers through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c2-7-3",
+  "chapter": "c2-7",
+  "kind": "lesson",
+  "title": {
+   "zh": "複數的三角表示（星號選學）",
+   "en": "Trigonometric representation of complex numbers (starred)"
+  },
+  "path": "teaching/senior-math/lessons/c2-7-3/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握複數的三角表示（星號選學）。",
+   "en": "Build understanding of trigonometric representation of complex numbers (starred) through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "review-c2-7",
+  "chapter": "c2-7",
+  "kind": "lesson",
+  "title": {
+   "zh": "複數：綜合評估",
+   "en": "Complex numbers: mixed assessment"
+  },
+  "path": "teaching/senior-math/lessons/review-c2-7/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "c2-8-1",
+  "chapter": "c2-8",
+  "kind": "lesson",
+  "title": {
+   "zh": "基本立體圖形",
+   "en": "Basic solid figures"
+  },
+  "path": "teaching/senior-math/lessons/c2-8-1/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握基本立體圖形。",
+   "en": "Build understanding of basic solid figures through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c2-8-2",
+  "chapter": "c2-8",
+  "kind": "lesson",
+  "title": {
+   "zh": "立體圖形的直觀圖",
+   "en": "Oblique drawings of solids"
+  },
+  "path": "teaching/senior-math/lessons/c2-8-2/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握立體圖形的直觀圖。",
+   "en": "Build understanding of oblique drawings of solids through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c2-8-3",
+  "chapter": "c2-8",
+  "kind": "lesson",
+  "title": {
+   "zh": "簡單幾何體的表面積與體積",
+   "en": "Surface areas and volumes of simple solids"
+  },
+  "path": "teaching/senior-math/lessons/c2-8-3/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握簡單幾何體的表面積與體積。",
+   "en": "Build understanding of surface areas and volumes of simple solids through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c2-8-4",
+  "chapter": "c2-8",
+  "kind": "lesson",
+  "title": {
+   "zh": "空間點、直線、平面之間的位置關係",
+   "en": "Positions of points, lines and planes in space"
+  },
+  "path": "teaching/senior-math/lessons/c2-8-4/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握空間點、直線、平面之間的位置關係。",
+   "en": "Build understanding of positions of points, lines and planes in space through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c2-8-5",
+  "chapter": "c2-8",
+  "kind": "lesson",
+  "title": {
+   "zh": "空間直線、平面的平行",
+   "en": "Parallel lines and planes in space"
+  },
+  "path": "teaching/senior-math/lessons/c2-8-5/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握空間直線、平面的平行。",
+   "en": "Build understanding of parallel lines and planes in space through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c2-8-6",
+  "chapter": "c2-8",
+  "kind": "lesson",
+  "title": {
+   "zh": "空間直線、平面的垂直",
+   "en": "Perpendicular lines and planes in space"
+  },
+  "path": "teaching/senior-math/lessons/c2-8-6/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握空間直線、平面的垂直。",
+   "en": "Build understanding of perpendicular lines and planes in space through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "review-c2-8",
+  "chapter": "c2-8",
+  "kind": "lesson",
+  "title": {
+   "zh": "立體幾何初步：綜合評估",
+   "en": "Introduction to solid geometry: mixed assessment"
+  },
+  "path": "teaching/senior-math/lessons/review-c2-8/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "c2-9-1",
+  "chapter": "c2-9",
+  "kind": "lesson",
+  "title": {
+   "zh": "隨機抽樣",
+   "en": "Random sampling"
+  },
+  "path": "teaching/senior-math/lessons/c2-9-1/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握隨機抽樣。",
+   "en": "Build understanding of random sampling through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c2-9-2",
+  "chapter": "c2-9",
+  "kind": "lesson",
+  "title": {
+   "zh": "用樣本估計總體",
+   "en": "Estimating a population from a sample"
+  },
+  "path": "teaching/senior-math/lessons/c2-9-2/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握用樣本估計總體。",
+   "en": "Build understanding of estimating a population from a sample through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c2-9-3",
+  "chapter": "c2-9",
+  "kind": "lesson",
+  "title": {
+   "zh": "統計案例",
+   "en": "Statistical case study"
+  },
+  "path": "teaching/senior-math/lessons/c2-9-3/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握統計案例。",
+   "en": "Build understanding of statistical case study through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "review-c2-9",
+  "chapter": "c2-9",
+  "kind": "lesson",
+  "title": {
+   "zh": "統計：綜合評估",
+   "en": "Statistics: mixed assessment"
+  },
+  "path": "teaching/senior-math/lessons/review-c2-9/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "c2-10-1",
+  "chapter": "c2-10",
+  "kind": "lesson",
+  "title": {
+   "zh": "隨機事件與概率",
+   "en": "Random events and probability"
+  },
+  "path": "teaching/senior-math/lessons/c2-10-1/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握隨機事件與概率。",
+   "en": "Build understanding of random events and probability through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c2-10-2",
+  "chapter": "c2-10",
+  "kind": "lesson",
+  "title": {
+   "zh": "事件的相互獨立性",
+   "en": "Independence of events"
+  },
+  "path": "teaching/senior-math/lessons/c2-10-2/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握事件的相互獨立性。",
+   "en": "Build understanding of independence of events through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "c2-10-3",
+  "chapter": "c2-10",
+  "kind": "lesson",
+  "title": {
+   "zh": "頻率與概率",
+   "en": "Frequency and probability"
+  },
+  "path": "teaching/senior-math/lessons/c2-10-3/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握頻率與概率。",
+   "en": "Build understanding of frequency and probability through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "review-c2-10",
+  "chapter": "c2-10",
+  "kind": "lesson",
+  "title": {
+   "zh": "概率：綜合評估",
+   "en": "Probability: mixed assessment"
+  },
+  "path": "teaching/senior-math/lessons/review-c2-10/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "s1-1-1",
+  "chapter": "s1-1",
+  "kind": "lesson",
+  "title": {
+   "zh": "空間向量及其運算",
+   "en": "Space vectors and their operations"
+  },
+  "path": "teaching/senior-math/lessons/s1-1-1/",
+  "count": 13,
+  "summary": {
+   "zh": "對空間向量作加法、數乘及內積，區分純量與向量結果。",
+   "en": "Add, scale and multiply space vectors; distinguish scalar and vector results."
+  }
+ },
+ {
+  "id": "s1-1-2",
+  "chapter": "s1-1",
+  "kind": "lesson",
+  "title": {
+   "zh": "空間向量基本定理",
+   "en": "The fundamental theorem of space vectors"
+  },
+  "path": "teaching/senior-math/lessons/s1-1-2/",
+  "count": 13,
+  "summary": {
+   "zh": "辨認基底，運用向量座標的唯一性及仿射組合。",
+   "en": "Recognise a basis and use unique vector coordinates and affine combinations."
+  }
+ },
+ {
+  "id": "s1-1-3",
+  "chapter": "s1-1",
+  "kind": "lesson",
+  "title": {
+   "zh": "空間向量及其座標表示",
+   "en": "Coordinate representation of space vectors"
+  },
+  "path": "teaching/senior-math/lessons/s1-1-3/",
+  "count": 13,
+  "summary": {
+   "zh": "利用座標計算空間長度、角度、投影及垂直方向。",
+   "en": "Calculate spatial lengths, angles, projections and perpendicular directions from coordinates."
+  }
+ },
+ {
+  "id": "s1-1-4",
+  "chapter": "s1-1",
+  "kind": "lesson",
+  "title": {
+   "zh": "空間向量的應用",
+   "en": "Applications of space vectors"
+  },
+  "path": "teaching/senior-math/lessons/s1-1-4/",
+  "count": 13,
+  "summary": {
+   "zh": "用方向及法向量建立角度、距離及空間位置關係。",
+   "en": "Use direction and normal vectors to establish angles, distances and spatial relations."
+  }
+ },
+ {
+  "id": "review-s1-1",
+  "chapter": "s1-1",
+  "kind": "lesson",
+  "title": {
+   "zh": "空間向量與立體幾何：混合複習",
+   "en": "Space vectors and solid geometry: mixed review"
+  },
+  "path": "teaching/senior-math/lessons/review-s1-1/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "s1-2-1",
+  "chapter": "s1-2",
+  "kind": "lesson",
+  "title": {
+   "zh": "直線的傾斜角與斜率",
+   "en": "Inclination and slope of a line"
+  },
+  "path": "teaching/senior-math/lessons/s1-2-1/",
+  "count": 13,
+  "summary": {
+   "zh": "連結斜率、傾斜角及平行垂直方向，並處理鉛直直線。",
+   "en": "Connect slope, inclination and parallel/perpendicular directions, including vertical lines."
+  }
+ },
+ {
+  "id": "s1-2-2",
+  "chapter": "s1-2",
+  "kind": "lesson",
+  "title": {
+   "zh": "直線的方程",
+   "en": "Equations of a line"
+  },
+  "path": "teaching/senior-math/lessons/s1-2-2/",
+  "count": 13,
+  "summary": {
+   "zh": "選擇點斜式、兩點式、截距式或一般式，避免漏掉特殊直線。",
+   "en": "Choose point-slope, two-point, intercept or general form without losing exceptional lines."
+  }
+ },
+ {
+  "id": "s1-2-3",
+  "chapter": "s1-2",
+  "kind": "lesson",
+  "title": {
+   "zh": "直線的交點座標與距離公式",
+   "en": "Intersections and distance formulas"
+  },
+  "path": "teaching/senior-math/lessons/s1-2-3/",
+  "count": 13,
+  "summary": {
+   "zh": "求直線交點，計算點到直線及平行直線距離，並作幾何檢查。",
+   "en": "Solve intersections and calculate point-line and parallel-line distances with geometric checks."
+  }
+ },
+ {
+  "id": "s1-2-4",
+  "chapter": "s1-2",
+  "kind": "lesson",
+  "title": {
+   "zh": "圓的方程",
+   "en": "Equations of a circle"
+  },
+  "path": "teaching/senior-math/lessons/s1-2-4/",
+  "count": 13,
+  "summary": {
+   "zh": "由圓心、半徑、直徑及點的條件建立圓的方程。",
+   "en": "Construct circle equations from centers, radii, diameters and point constraints."
+  }
+ },
+ {
+  "id": "s1-2-5",
+  "chapter": "s1-2",
+  "kind": "lesson",
+  "title": {
+   "zh": "直線與圓、圓與圓的位置關係",
+   "en": "Relations between lines and circles"
+  },
+  "path": "teaching/senior-math/lessons/s1-2-5/",
+  "count": 13,
+  "summary": {
+   "zh": "用距離、判別式及公共弦分類相交與相切關係。",
+   "en": "Classify intersection and tangency using distances, discriminants and common chords."
+  }
+ },
+ {
+  "id": "review-s1-2",
+  "chapter": "s1-2",
+  "kind": "lesson",
+  "title": {
+   "zh": "直線和圓的方程：混合複習",
+   "en": "Equations of lines and circles: mixed review"
+  },
+  "path": "teaching/senior-math/lessons/review-s1-2/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "s1-3-1",
+  "chapter": "s1-3",
+  "kind": "lesson",
+  "title": {
+   "zh": "橢圓",
+   "en": "Ellipse"
+  },
+  "path": "teaching/senior-math/lessons/s1-3-1/",
+  "count": 13,
+  "summary": {
+   "zh": "運用橢圓的焦點定義、標準方程及幾何性質。",
+   "en": "Use the focal definition, standard equation and geometric properties of an ellipse."
+  }
+ },
+ {
+  "id": "s1-3-2",
+  "chapter": "s1-3",
+  "kind": "lesson",
+  "title": {
+   "zh": "雙曲線",
+   "en": "Hyperbola"
+  },
+  "path": "teaching/senior-math/lessons/s1-3-2/",
+  "count": 13,
+  "summary": {
+   "zh": "運用距離差定義、漸近線及分支限制。",
+   "en": "Use the distance-difference definition, asymptotes and branch restrictions."
+  }
+ },
+ {
+  "id": "s1-3-3",
+  "chapter": "s1-3",
+  "kind": "lesson",
+  "title": {
+   "zh": "拋物線",
+   "en": "Parabola"
+  },
+  "path": "teaching/senior-math/lessons/s1-3-3/",
+  "count": 13,
+  "summary": {
+   "zh": "連結焦點、準線及頂點，並在直線與拋物線相交時保留條件。",
+   "en": "Relate focus, directrix and vertex, and retain conditions in line-parabola intersections."
+  }
+ },
+ {
+  "id": "review-s1-3",
+  "chapter": "s1-3",
+  "kind": "lesson",
+  "title": {
+   "zh": "圓錐曲線的方程：混合複習",
+   "en": "Conic sections: mixed review"
+  },
+  "path": "teaching/senior-math/lessons/review-s1-3/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "s2-4-1",
+  "chapter": "s2-4",
+  "kind": "lesson",
+  "title": {
+   "zh": "數列的概念",
+   "en": "Concept of a sequence"
+  },
+  "path": "teaching/senior-math/lessons/s2-4-1/",
+  "count": 13,
+  "summary": {
+   "zh": "連結通項、遞推關係及部分和。",
+   "en": "Connect general terms, recurrence relations and partial sums."
+  }
+ },
+ {
+  "id": "s2-4-2",
+  "chapter": "s2-4",
+  "kind": "lesson",
+  "title": {
+   "zh": "等差數列",
+   "en": "Arithmetic sequences"
+  },
+  "path": "teaching/senior-math/lessons/s2-4-2/",
+  "count": 13,
+  "summary": {
+   "zh": "推導等差數列的項與和，解決含下標的等差模型。",
+   "en": "Derive terms and sums and solve indexed arithmetic models."
+  }
+ },
+ {
+  "id": "s2-4-3",
+  "chapter": "s2-4",
+  "kind": "lesson",
+  "title": {
+   "zh": "等比數列",
+   "en": "Geometric sequences"
+  },
+  "path": "teaching/senior-math/lessons/s2-4-3/",
+  "count": 13,
+  "summary": {
+   "zh": "連結公比、下標次方及有限等比和。",
+   "en": "Connect ratios, indexed powers and finite geometric sums."
+  }
+ },
+ {
+  "id": "s2-4-4",
+  "chapter": "s2-4",
+  "kind": "lesson",
+  "title": {
+   "zh": "數學歸納法",
+   "en": "Mathematical induction"
+  },
+  "path": "teaching/senior-math/lessons/s2-4-4/",
+  "count": 13,
+  "summary": {
+   "zh": "用已驗證的起點、明確歸納假設及有效歸納步驟建立證明。",
+   "en": "Build proofs with a verified base, an explicit induction hypothesis and a valid step."
+  }
+ },
+ {
+  "id": "review-s2-4",
+  "chapter": "s2-4",
+  "kind": "lesson",
+  "title": {
+   "zh": "數列：混合複習",
+   "en": "Sequences: mixed review"
+  },
+  "path": "teaching/senior-math/lessons/review-s2-4/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "s2-5-1",
+  "chapter": "s2-5",
+  "kind": "lesson",
+  "title": {
+   "zh": "導數的概念及其意義",
+   "en": "Derivative: concept and meaning"
+  },
+  "path": "teaching/senior-math/lessons/s2-5-1/",
+  "count": 13,
+  "summary": {
+   "zh": "區分平均與瞬時變化率，從極限推導切線。",
+   "en": "Distinguish average and instantaneous rates and derive tangents from a limit."
+  }
+ },
+ {
+  "id": "s2-5-2",
+  "chapter": "s2-5",
+  "kind": "lesson",
+  "title": {
+   "zh": "導數的運算",
+   "en": "Derivative operations"
+  },
+  "path": "teaching/senior-math/lessons/s2-5-2/",
+  "count": 13,
+  "summary": {
+   "zh": "配合基本函數導數，運用冪、乘積、商及鏈式法則。",
+   "en": "Apply power, product, quotient and chain rules with elementary derivatives."
+  }
+ },
+ {
+  "id": "s2-5-3",
+  "chapter": "s2-5",
+  "kind": "lesson",
+  "title": {
+   "zh": "導數在研究函數中的應用",
+   "en": "Applications of derivatives"
+  },
+  "path": "teaching/senior-math/lessons/s2-5-3/",
+  "count": 13,
+  "summary": {
+   "zh": "用導數符號、邊界值及模型，說明極值與最佳化。",
+   "en": "Use derivative signs, boundary values and models to justify extrema and optimization."
+  }
+ },
+ {
+  "id": "review-s2-5",
+  "chapter": "s2-5",
+  "kind": "lesson",
+  "title": {
+   "zh": "一元函數的導數及其應用：混合複習",
+   "en": "Derivatives and their applications: mixed review"
+  },
+  "path": "teaching/senior-math/lessons/review-s2-5/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "s3-6-1",
+  "chapter": "s3-6",
+  "kind": "lesson",
+  "title": {
+   "zh": "分類加法與分步乘法計數原理",
+   "en": "Addition and multiplication counting principles"
+  },
+  "path": "teaching/senior-math/lessons/s3-6-1/",
+  "count": 13,
+  "summary": {
+   "zh": "對互斥分類及連續選擇作計數，避免重複或漏算。",
+   "en": "Count disjoint alternatives and sequential choices without overlap or omission."
+  }
+ },
+ {
+  "id": "s3-6-2",
+  "chapter": "s3-6",
+  "kind": "lesson",
+  "title": {
+   "zh": "排列與組合",
+   "en": "Permutations and combinations"
+  },
+  "path": "teaching/senior-math/lessons/s3-6-2/",
+  "count": 13,
+  "summary": {
+   "zh": "區分有序選取、無序集合及排列中的對稱性。",
+   "en": "Distinguish ordered selections, unordered sets and symmetry in arrangements."
+  }
+ },
+ {
+  "id": "s3-6-3",
+  "chapter": "s3-6",
+  "kind": "lesson",
+  "title": {
+   "zh": "二項式定理",
+   "en": "Binomial theorem"
+  },
+  "path": "teaching/senior-math/lessons/s3-6-3/",
+  "count": 13,
+  "summary": {
+   "zh": "用通項找出係數、常數項及係數和。",
+   "en": "Use the general term to locate coefficients, constants and coefficient sums."
+  }
+ },
+ {
+  "id": "review-s3-6",
+  "chapter": "s3-6",
+  "kind": "lesson",
+  "title": {
+   "zh": "計數原理：混合複習",
+   "en": "Counting principles: mixed review"
+  },
+  "path": "teaching/senior-math/lessons/review-s3-6/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "s3-7-1",
+  "chapter": "s3-7",
+  "kind": "lesson",
+  "title": {
+   "zh": "條件概率與全概率公式",
+   "en": "Conditional and total probability"
+  },
+  "path": "teaching/senior-math/lessons/s3-7-1/",
+  "count": 13,
+  "summary": {
+   "zh": "使用條件分母、互斥分割及貝葉斯反向推論。",
+   "en": "Use conditional denominators, disjoint partitions and Bayes inversion."
+  }
+ },
+ {
+  "id": "s3-7-2",
+  "chapter": "s3-7",
+  "kind": "lesson",
+  "title": {
+   "zh": "離散型隨機變量及其分佈列",
+   "en": "Discrete random variables and distributions"
+  },
+  "path": "teaching/senior-math/lessons/s3-7-2/",
+  "count": 13,
+  "summary": {
+   "zh": "建立分佈列，從可能值集合計算事件概率。",
+   "en": "Construct a distribution and compute event probabilities from its support."
+  }
+ },
+ {
+  "id": "s3-7-3",
+  "chapter": "s3-7",
+  "kind": "lesson",
+  "title": {
+   "zh": "離散型隨機變量的數字特徵",
+   "en": "Numerical characteristics of random variables"
+  },
+  "path": "teaching/senior-math/lessons/s3-7-3/",
+  "count": 13,
+  "summary": {
+   "zh": "計算期望及方差，區分取值變換與隨機獨立性。",
+   "en": "Compute expectation and variance and distinguish transformation from random independence."
+  }
+ },
+ {
+  "id": "s3-7-4",
+  "chapter": "s3-7",
+  "kind": "lesson",
+  "title": {
+   "zh": "二項分佈與超幾何分佈",
+   "en": "Binomial and hypergeometric distributions"
+  },
+  "path": "teaching/senior-math/lessons/s3-7-4/",
+  "count": 13,
+  "summary": {
+   "zh": "為重複獨立試驗或不放回抽樣選擇正確模型。",
+   "en": "Choose the correct model for repeated independent trials or sampling without replacement."
+  }
+ },
+ {
+  "id": "s3-7-5",
+  "chapter": "s3-7",
+  "kind": "lesson",
+  "title": {
+   "zh": "正態分佈",
+   "en": "Normal distribution"
+  },
+  "path": "teaching/senior-math/lessons/s3-7-5/",
+  "count": 13,
+  "summary": {
+   "zh": "把正態變量標準化，解釋所提供的表概率及對稱性。",
+   "en": "Standardise a normal variable and interpret supplied table probabilities and symmetry."
+  }
+ },
+ {
+  "id": "review-s3-7",
+  "chapter": "s3-7",
+  "kind": "lesson",
+  "title": {
+   "zh": "隨機變量及其分佈：混合複習",
+   "en": "Random variables and distributions: mixed review"
+  },
+  "path": "teaching/senior-math/lessons/review-s3-7/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "s3-8-1",
+  "chapter": "s3-8",
+  "kind": "lesson",
+  "title": {
+   "zh": "成對數據的統計相關性",
+   "en": "Correlation of paired data"
+  },
+  "path": "teaching/senior-math/lessons/s3-8-1/",
+  "count": 13,
+  "summary": {
+   "zh": "解釋散點模式，從中心化配對摘要計算相關係數。",
+   "en": "Interpret scatter patterns and compute a correlation from centered paired summaries."
+  }
+ },
+ {
+  "id": "s3-8-2",
+  "chapter": "s3-8",
+  "kind": "lesson",
+  "title": {
+   "zh": "一元線性回歸模型及其應用",
+   "en": "Linear regression and applications"
+  },
+  "path": "teaching/senior-math/lessons/s3-8-2/",
+  "count": 13,
+  "summary": {
+   "zh": "配適最小二乘直線，區分預測、殘差及外推。",
+   "en": "Fit a least-squares line and distinguish prediction, residual and extrapolation."
+  }
+ },
+ {
+  "id": "s3-8-3",
+  "chapter": "s3-8",
+  "kind": "lesson",
+  "title": {
+   "zh": "列聯表與獨立性檢驗",
+   "en": "Contingency tables and independence tests"
+  },
+  "path": "teaching/senior-math/lessons/s3-8-3/",
+  "count": 13,
+  "summary": {
+   "zh": "計算期望頻數及卡方統計量，並作有界限的結論。",
+   "en": "Compute expected counts and a chi-square statistic and state a bounded conclusion."
+  }
+ },
+ {
+  "id": "review-s3-8",
+  "chapter": "s3-8",
+  "kind": "lesson",
+  "title": {
+   "zh": "成對數據的統計分析：混合複習",
+   "en": "Statistical analysis of paired data: mixed review"
+  },
+  "path": "teaching/senior-math/lessons/review-s3-8/",
+  "count": 15,
+  "summary": {
+   "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+   "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+  }
+ },
+ {
+  "id": "sup-absolute-inequalities",
+  "chapter": "supplement",
+  "kind": "lesson",
+  "title": {
+   "zh": "絕對值與解集",
+   "en": "Absolute values and solution sets"
+  },
+  "path": "teaching/senior-math/lessons/sup-absolute-inequalities/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握絕對值與解集。",
+   "en": "Build understanding of absolute values and solution sets through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "sup-euclidean-circles",
+  "chapter": "supplement",
+  "kind": "lesson",
+  "title": {
+   "zh": "平面圖形及圓幾何定理",
+   "en": "Euclidean figures and circle theorems"
+  },
+  "path": "teaching/senior-math/lessons/sup-euclidean-circles/",
+  "count": 13,
+  "summary": {
+   "zh": "用有標示的點及相應弧，運用相似、角度及圓幾何定理。",
+   "en": "Use similarity, angle and circle theorems with labeled points and compatible arcs."
+  }
+ },
+ {
+  "id": "sup-exponential-log-equations",
+  "chapter": "supplement",
+  "kind": "lesson",
+  "title": {
+   "zh": "指數與對數方程",
+   "en": "Exponential and logarithmic equations"
+  },
+  "path": "teaching/senior-math/lessons/sup-exponential-log-equations/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握指數與對數方程。",
+   "en": "Build understanding of exponential and logarithmic equations through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "sup-infinite-series",
+  "chapter": "supplement",
+  "kind": "lesson",
+  "title": {
+   "zh": "無窮等比級數及誤差控制",
+   "en": "Infinite geometric series and error control"
+  },
+  "path": "teaching/senior-math/lessons/sup-infinite-series/",
+  "count": 13,
+  "summary": {
+   "zh": "先檢查收斂，再求和，解釋循環小數及截斷誤差。",
+   "en": "Check convergence before summing and interpret recurring decimals and truncation errors."
+  }
+ },
+ {
+  "id": "sup-integrals",
+  "chapter": "supplement",
+  "kind": "lesson",
+  "title": {
+   "zh": "積分、面積及校本延伸",
+   "en": "Integration, area and school extensions"
+  },
+  "path": "teaching/senior-math/lessons/sup-integrals/",
+  "count": 13,
+  "summary": {
+   "zh": "求原函數及定積分，區分有向累積與幾何面積。",
+   "en": "Find antiderivatives, evaluate definite integrals and distinguish signed accumulation from geometric area."
+  }
+ },
+ {
+  "id": "sup-inverse-functions",
+  "chapter": "supplement",
+  "kind": "lesson",
+  "title": {
+   "zh": "反函數與定義域限制",
+   "en": "Inverse functions and domain restrictions"
+  },
+  "path": "teaching/senior-math/lessons/sup-inverse-functions/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握反函數與定義域限制。",
+   "en": "Build understanding of inverse functions and domain restrictions through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "sup-linear-programming",
+  "chapter": "supplement",
+  "kind": "lesson",
+  "title": {
+   "zh": "線性規劃及整數可行性",
+   "en": "Linear programming and discrete feasibility"
+  },
+  "path": "teaching/senior-math/lessons/sup-linear-programming/",
+  "count": 13,
+  "summary": {
+   "zh": "繪出可行區域並優化線性目標；需要時再檢查整數限制。",
+   "en": "Draw a feasible region and optimise a linear objective, then check integer restrictions when required."
+  }
+ },
+ {
+  "id": "sup-matrices",
+  "chapter": "supplement",
+  "kind": "lesson",
+  "title": {
+   "zh": "矩陣、行列式及線性方程組",
+   "en": "Matrices, determinants and linear systems"
+  },
+  "path": "teaching/senior-math/lessons/sup-matrices/",
+  "count": 13,
+  "summary": {
+   "zh": "矩陣加乘、使用行列式及解方程組，避免假設所有矩陣均可逆。",
+   "en": "Add and multiply matrices, use determinants and solve systems without assuming invertibility."
+  }
+ },
+ {
+  "id": "sup-parameter-equations",
+  "chapter": "supplement",
+  "kind": "lesson",
+  "title": {
+   "zh": "參數曲線及範圍保留",
+   "en": "Parametric curves and preserved domains"
+  },
+  "path": "teaching/senior-math/lessons/sup-parameter-equations/",
+  "count": 13,
+  "summary": {
+   "zh": "消去參數，同時保留範圍、缺點及軌跡的幾何意義。",
+   "en": "Eliminate parameters while retaining ranges, missing points and the geometry of the locus."
+  }
+ },
+ {
+  "id": "sup-partial-fractions",
+  "chapter": "supplement",
+  "kind": "lesson",
+  "title": {
+   "zh": "多項式除法及部分分式",
+   "en": "Polynomial division and partial fractions"
+  },
+  "path": "teaching/senior-math/lessons/sup-partial-fractions/",
+  "count": 13,
+  "summary": {
+   "zh": "多項式除法後，按各分母因子選取部分分式的分子。",
+   "en": "Divide polynomials and choose decomposition numerators matched to each denominator factor."
+  }
+ },
+ {
+  "id": "sup-polar",
+  "chapter": "supplement",
+  "kind": "lesson",
+  "title": {
+   "zh": "極座標",
+   "en": "Polar coordinates"
+  },
+  "path": "teaching/senior-math/lessons/sup-polar/",
+  "count": 13,
+  "summary": {
+   "zh": "轉換座標表示，消去極座標變量時保留幾何範圍。",
+   "en": "Convert representations and eliminate polar variables without losing the geometric range."
+  }
+ },
+ {
+  "id": "sup-real-algebra",
+  "chapter": "supplement",
+  "kind": "lesson",
+  "title": {
+   "zh": "根式、分式方程與聯立方程",
+   "en": "Radicals, rational equations and simultaneous equations"
+  },
+  "path": "teaching/senior-math/lessons/sup-real-algebra/",
+  "count": 13,
+  "summary": {
+   "zh": "透過定義、對照例子及有理據的應用，掌握根式、分式方程與聯立方程。",
+   "en": "Build understanding of radicals, rational equations and simultaneous equations through definitions, contrasting cases and justified applications."
+  }
+ },
+ {
+  "id": "sup-spatial-equations",
+  "chapter": "supplement",
+  "kind": "lesson",
+  "title": {
+   "zh": "空間直線、平面、球及外積",
+   "en": "Spatial lines, planes, spheres and cross products"
+  },
+  "path": "teaching/senior-math/lessons/sup-spatial-equations/",
+  "count": 13,
+  "summary": {
+   "zh": "建立空間方程，運用法向量、外積及方向檢驗。",
+   "en": "Construct spatial equations and use normals, cross products and direction tests."
+  }
+ },
+ {
+  "id": "sup-variation-finance",
+  "chapter": "supplement",
+  "kind": "lesson",
+  "title": {
+   "zh": "變分及財務模型",
+   "en": "Variation and financial models"
+  },
+  "path": "teaching/senior-math/lessons/sup-variation-finance/",
+  "count": 13,
+  "summary": {
+   "zh": "辨認正變、反變、聯變及部分變，運用指定利息或折舊模型。",
+   "en": "Identify direct, inverse, joint and partial variation and apply stated interest or depreciation models."
+  }
+ },
+ {
+  "id": "quadratics-inequalities",
+  "chapter": "c1-2",
+  "kind": "skill",
+  "title": {
+   "zh": "二次式符號與解集",
+   "en": "Quadratic signs and solution sets"
+  },
+  "path": "teaching/senior-math/skills/quadratics-inequalities/",
+  "count": 15,
+  "summary": {
+   "zh": "用根分割數線，再保留端點及定義域條件。",
+   "en": "Use roots to partition a line, then retain endpoint and domain conditions."
+  },
+  "parents": [
+   "c1-2-3"
+  ]
+ },
+ {
+  "id": "quadratics-roots",
+  "chapter": "c1-2",
+  "kind": "skill",
+  "title": {
+   "zh": "根及解集完整性",
+   "en": "Roots and completeness of solutions"
+  },
+  "path": "teaching/senior-math/skills/quadratics-roots/",
+  "count": 15,
+  "summary": {
+   "zh": "選擇求根方法，再檢查實數性、位置及原定義域。",
+   "en": "Choose a root method, then check reality, location and the original domain."
+  },
+  "parents": [
+   "c1-2-3",
+   "c1-4-5"
+  ]
+ },
+ {
+  "id": "quadratics-vertex",
+  "chapter": "c1-2",
+  "kind": "skill",
+  "title": {
+   "zh": "頂點式與配方法",
+   "en": "Vertex form and completing the square"
+  },
+  "path": "teaching/senior-math/skills/quadratics-vertex/",
+  "count": 15,
+  "summary": {
+   "zh": "透過平方解釋轉折點、對稱及受限制最值。",
+   "en": "Explain turning points, symmetry and constrained optima through a square."
+  },
+  "parents": [
+   "c1-2-3",
+   "c1-3-2"
+  ]
+ },
+ {
+  "id": "quadratics-intervals",
+  "chapter": "c1-3",
+  "kind": "skill",
+  "title": {
+   "zh": "限制區間上的二次函數最值",
+   "en": "Quadratic extrema on restricted intervals"
+  },
+  "path": "teaching/senior-math/skills/quadratics-intervals/",
+  "count": 15,
+  "summary": {
+   "zh": "比較可行頂點及端點，包括開區間及移動區間。",
+   "en": "Compare admissible vertex and endpoints, including open and moving intervals."
+  },
+  "parents": [
+   "c1-3-2",
+   "c1-2-3"
+  ]
+ },
+ {
+  "id": "trig-equations",
+  "chapter": "c1-5",
+  "kind": "skill",
+  "title": {
+   "zh": "完整三角方程解集",
+   "en": "Complete trigonometric solution sets"
+  },
+  "path": "teaching/senior-math/skills/trig-equations/",
+  "count": 15,
+  "summary": {
+   "zh": "解變換角、還原所有分支，再與原區間取交集。",
+   "en": "Solve a transformed angle, recover every branch and intersect the original interval."
+  },
+  "parents": [
+   "c1-5-4",
+   "c1-5-5"
+  ]
+ },
+ {
+  "id": "trig-identities",
+  "chapter": "c1-5",
+  "kind": "skill",
+  "title": {
+   "zh": "恆等式選擇及定義域保留",
+   "en": "Identity choice and domain preservation"
+  },
+  "path": "teaching/senior-math/skills/trig-identities/",
+  "count": 15,
+  "summary": {
+   "zh": "有目的地變換式子，解釋排除角並檢驗誘人的錯規則。",
+   "en": "Transform expressions with a purpose, explain excluded angles and test tempting false rules."
+  },
+  "parents": [
+   "c1-5-5",
+   "c1-5-3"
+  ]
+ },
+ {
+  "id": "trig-transformations",
+  "chapter": "c1-5",
+  "kind": "skill",
+  "title": {
+   "zh": "模型中的振幅、週期及相位",
+   "en": "Amplitude, period and phase in models"
+  },
+  "path": "teaching/senior-math/skills/trig-transformations/",
+  "count": 15,
+  "summary": {
+   "zh": "把參數讀成可觀察改變，還原模型並保留歧義。",
+   "en": "Read parameters as observable changes and reconstruct models without hiding ambiguity."
+  },
+  "parents": [
+   "c1-5-6",
+   "c1-5-4"
+  ]
+ },
+ {
+  "id": "trig-unit-circle",
+  "chapter": "c1-5",
+  "kind": "skill",
+  "title": {
+   "zh": "單位圓坐標及符號",
+   "en": "Unit-circle coordinates and signs"
+  },
+  "path": "teaching/senior-math/skills/trig-unit-circle/",
+  "count": 15,
+  "summary": {
+   "zh": "以坐標讀正弦及餘弦，保留角方向及象限資料。",
+   "en": "Read sine and cosine as coordinates, retaining angle direction and quadrant information."
+  },
+  "parents": [
+   "c1-5-2",
+   "c1-5-3"
+  ]
+ },
+ {
+  "id": "vectors-coordinates",
+  "chapter": "c2-6",
+  "kind": "skill",
+  "title": {
+   "zh": "坐標、基底與分點",
+   "en": "Coordinates, bases and division"
+  },
+  "path": "teaching/senior-math/skills/vectors-coordinates/",
+  "count": 15,
+  "summary": {
+   "zh": "把箭頭化為坐標、還原未知端點，檢查基底能否唯一決定坐標。",
+   "en": "Convert arrows to coordinates, recover unknown endpoints and test when a basis actually determines coordinates."
+  },
+  "parents": [
+   "c2-6-3"
+  ]
+ },
+ {
+  "id": "vectors-dot",
+  "chapter": "c2-6",
+  "kind": "skill",
+  "title": {
+   "zh": "數量積與受限投影",
+   "en": "Dot products and constrained projection"
+  },
+  "path": "teaching/senior-math/skills/vectors-dot/",
+  "count": 15,
+  "summary": {
+   "zh": "連結有向投影、夾角及距離平方，分辨直線投影與線段最近點。",
+   "en": "Connect signed projection, angle and squared distance; distinguish a line projection from a nearest point on a segment."
+  },
+  "parents": [
+   "c2-6-2"
+  ]
+ },
+ {
+  "id": "vectors-geometric",
+  "chapter": "c2-6",
+  "kind": "skill",
+  "title": {
+   "zh": "向量作為位移",
+   "en": "Vectors as displacements"
+  },
+  "path": "teaching/senior-math/skills/vectors-geometric/",
+  "count": 15,
+  "summary": {
+   "zh": "平移、相加及數乘箭頭，分辨路程與淨位移。",
+   "en": "Translate, add and scale arrows; distinguish a journey from its net displacement."
+  },
+  "parents": [
+   "c2-6-1"
+  ]
+ },
+ {
+  "id": "vectors-proof-triangles",
+  "chapter": "c2-6",
+  "kind": "skill",
+  "title": {
+   "zh": "三角形的向量證明",
+   "en": "Vector proofs in triangles"
+  },
+  "path": "teaching/senior-math/skills/vectors-proof-triangles/",
+  "count": 15,
+  "summary": {
+   "zh": "把幾何假設轉為向量方程，清楚列出條件地證明中點、重心及垂心性質。",
+   "en": "Turn geometric hypotheses into vector equations; prove midpoint, centroid and orthocenter properties with their assumptions visible."
+  },
+  "parents": [
+   "c2-6-4"
+  ]
+ },
+ {
+  "id": "conics-ellipse",
+  "chapter": "s1-3",
+  "kind": "skill",
+  "title": {
+   "zh": "橢圓：定義、軸與限制",
+   "en": "Ellipse: definition, axes and constraints"
+  },
+  "path": "teaching/senior-math/skills/conics-ellipse/",
+  "count": 15,
+  "summary": {
+   "zh": "由距離和建立橢圓，辨認長軸方向，分辨真正橢圓與邊界軌跡。",
+   "en": "Build an ellipse from a distance sum, identify its major direction and distinguish a genuine ellipse from boundary loci."
+  },
+  "parents": [
+   "s1-3-1"
+  ]
+ },
+ {
+  "id": "conics-hyperbola",
+  "chapter": "s1-3",
+  "kind": "skill",
+  "title": {
+   "zh": "雙曲線：分支與漸近線",
+   "en": "Hyperbola: branches and asymptotes"
+  },
+  "path": "teaching/senior-math/skills/conics-hyperbola/",
+  "count": 15,
+  "summary": {
+   "zh": "分清有符號及絕對焦距差；直線平行漸近線時檢查方程降次。",
+   "en": "Keep signed and absolute focal differences separate; inspect degree loss when a line is parallel to an asymptote."
+  },
+  "parents": [
+   "s1-3-2"
+  ]
+ },
+ {
+  "id": "conics-intersections",
+  "chapter": "s1-3",
+  "kind": "skill",
+  "title": {
+   "zh": "圓錐曲線交點、弦與逆問題",
+   "en": "Conic intersections, chords and inverse problems"
+  },
+  "path": "teaching/senior-math/skills/conics-intersections/",
+  "count": 15,
+  "summary": {
+   "zh": "檢查次數及定義域後解直線曲線聯立式；用韋達求中點軌跡，由中點還原弦。",
+   "en": "Solve line–conic systems with degree and domain checks; use Vieta for midpoint loci and reconstruct a chord from its midpoint."
+  },
+  "parents": [
+   "s1-3-1",
+   "s1-3-2",
+   "s1-3-3"
+  ]
+ },
+ {
+  "id": "conics-parabola",
+  "chapter": "s1-3",
+  "kind": "skill",
+  "title": {
+   "zh": "拋物線：焦點與準線",
+   "en": "Parabola: focus and directrix"
+  },
+  "path": "teaching/senior-math/skills/conics-parabola/",
+  "count": 15,
+  "summary": {
+   "zh": "由等距推導拋物線，追蹤平移後方向，並用定義處理距離最值。",
+   "en": "Derive a parabola from equal distances, track orientation under translation and use the definition in a distance optimization."
+  },
+  "parents": [
+   "s1-3-3"
+  ]
+ },
+ {
+  "id": "calculus-extrema",
+  "chapter": "skills-calculus",
+  "kind": "skill",
+  "title": {
+   "zh": "單調性與受限極值",
+   "en": "Monotonicity and constrained extrema"
+  },
+  "path": "teaching/senior-math/skills/calculus-extrema/",
+  "count": 15,
+  "summary": {
+   "zh": "用導數變號、端點及可行定義域區分局部極值及全域最佳值。",
+   "en": "Use derivative sign changes, endpoints and feasible domains to distinguish local extrema from global optima."
+  },
+  "parents": [
+   "s2-5-3"
+  ]
+ },
+ {
+  "id": "calculus-inflection",
+  "chapter": "skills-calculus",
+  "kind": "skill",
+  "title": {
+   "zh": "凹凸性、拐點與導數圖",
+   "en": "Curvature, inflections and derivative graphs"
+  },
+  "path": "teaching/senior-math/skills/calculus-inflection/",
+  "count": 15,
+  "summary": {
+   "zh": "確認曲線上一點的凹凸性轉變，區分拐點及駐點。",
+   "en": "Verify a concavity change at a point on the curve, distinguishing inflections from stationary points."
+  },
+  "parents": [
+   "s2-5-3"
+  ]
+ },
+ {
+  "id": "calculus-rules",
+  "chapter": "skills-calculus",
+  "kind": "skill",
+  "title": {
+   "zh": "求導法則與定義域",
+   "en": "Derivative rules and domains"
+  },
+  "path": "teaching/senior-math/skills/calculus-rules/",
+  "count": 15,
+  "summary": {
+   "zh": "按式子結構選冪、乘積、商或鏈式法則，保留定義域。",
+   "en": "Choose power, product, quotient or chain rules from the expression structure, retaining domains."
+  },
+  "parents": [
+   "s2-5-2"
+  ]
+ },
+ {
+  "id": "calculus-tangent",
+  "chapter": "skills-calculus",
+  "kind": "skill",
+  "title": {
+   "zh": "變化率與切線意義",
+   "en": "Rates and tangent meaning"
+  },
+  "path": "teaching/senior-math/skills/calculus-tangent/",
+  "count": 15,
+  "summary": {
+   "zh": "由逐漸縮小的割線推導切線斜率，再連結斜率、切點及局部近似。",
+   "en": "Derive tangent slope from shrinking secants, then connect slope, point and local approximation."
+  },
+  "parents": [
+   "s2-5-1"
+  ]
+ },
+ {
+  "id": "probability-conditional",
+  "chapter": "skills-probability-statistics",
+  "kind": "skill",
+  "title": {
+   "zh": "條件、分割與後驗概率",
+   "en": "Conditions, partitions and posterior probability"
+  },
+  "path": "teaching/senior-math/skills/probability-conditional/",
+  "count": 15,
+  "summary": {
+   "zh": "辨識條件組、核對分割，按觀察證據更新先驗。",
+   "en": "Identify the conditioning group, verify partitions, and update priors with observed evidence."
+  },
+  "parents": [
+   "s3-7-1",
+   "c2-10-2"
+  ]
+ },
+ {
+  "id": "probability-models",
+  "chapter": "skills-probability-statistics",
+  "kind": "skill",
+  "title": {
+   "zh": "選擇二項、超幾何與正態模型",
+   "en": "Choosing binomial, hypergeometric and normal models"
+  },
+  "path": "teaching/senior-math/skills/probability-models/",
+  "count": 15,
+  "summary": {
+   "zh": "先按假設及可能值選模型，再計概率或數字特徵。",
+   "en": "Choose a model from its assumptions and support before computing its probability or moments."
+  },
+  "parents": [
+   "s3-7-4",
+   "s3-7-5"
+  ]
+ },
+ {
+  "id": "probability-moments",
+  "chapter": "skills-probability-statistics",
+  "kind": "skill",
+  "title": {
+   "zh": "分佈期望、方差與相依",
+   "en": "Distribution means, variances and dependence"
+  },
+  "path": "teaching/senior-math/skills/probability-moments/",
+  "count": 15,
+  "summary": {
+   "zh": "計算加權數字特徵，按正確單位及相依條件使用平移與倍數公式。",
+   "en": "Compute weighted moments and apply shifts/scales with correct units and dependence conditions."
+  },
+  "parents": [
+   "s3-7-2",
+   "s3-7-3"
+  ]
+ },
+ {
+  "id": "statistics-regression",
+  "chapter": "skills-probability-statistics",
+  "kind": "skill",
+  "title": {
+   "zh": "配對數據、回歸直線與有據預測",
+   "en": "Paired data, fitted lines and responsible prediction"
+  },
+  "path": "teaching/senior-math/skills/statistics-regression/",
+  "count": 15,
+  "summary": {
+   "zh": "由配對中心化數據求最小二乘直線，解釋殘差及單位。",
+   "en": "Calculate a least-squares line from paired centered data and interpret residuals and units."
+  },
+  "parents": [
+   "s3-8-1",
+   "s3-8-2"
+  ]
+ }
+]

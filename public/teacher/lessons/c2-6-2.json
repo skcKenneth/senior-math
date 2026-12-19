@@ -1,0 +1,930 @@
+{
+ "id": "c2-6-2",
+ "chapter": "c2-6",
+ "kind": "lesson",
+ "title": {
+  "zh": "平面向量的運算",
+  "en": "Operations on plane vectors"
+ },
+ "path": "teaching/senior-math/lessons/c2-6-2/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握平面向量的運算。",
+  "en": "Build understanding of operations on plane vectors through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c2-6-2-example-1",
+   "number": 1,
+   "lessonId": "c2-6-2",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求 a+b 的 x 坐標。\n$\\mathbf a=(2,2),\\quad\\mathbf b=(3,-1)$",
+    "en": "Find the x-coordinate of a+b.\n$\\mathbf a=(2,2),\\quad\\mathbf b=(3,-1)$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "$\\mathbf a+\\mathbf b=(5,1)$",
+     "en": "$\\mathbf a+\\mathbf b=(5,1)$"
+    },
+    {
+     "zh": "向量相加逐分量合併位移。",
+     "en": "Vector addition combines displacements component by component."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "把對應坐標相加。",
+     "en": "Add corresponding coordinates."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-2-example-2",
+   "number": 2,
+   "lessonId": "c2-6-2",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "計算數量積。\n$\\mathbf a=(2,2),\\quad\\mathbf b=(3,2)$",
+    "en": "Calculate the dot product.\n$\\mathbf a=(2,2),\\quad\\mathbf b=(3,2)$"
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "$\\mathbf a\\cdot\\mathbf b=3(2)+2(2)=10$",
+     "en": "$\\mathbf a\\cdot\\mathbf b=3(2)+2(2)=10$"
+    },
+    {
+     "zh": "結果為標量，不是向量。",
+     "en": "The result is a scalar, not a vector."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "對應坐標相乘後相加。",
+     "en": "Multiply corresponding coordinates and add."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-2-example-3",
+   "number": 3,
+   "lessonId": "c2-6-2",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "數量積能否寫成結合律 (a·b)·c=a·(b·c)？解釋類型問題。",
+    "en": "Is vector dot product associative as (a·b)·c=a·(b·c)? Explain the type issue."
+   },
+   "answer": {
+    "zh": "不能：a·b 是標量，該式的第二次向量數量積沒有定義。",
+    "en": "No: a·b is a scalar, so a second vector dot product is not defined in that expression."
+   },
+   "steps": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "$\\mathbf a\\cdot\\mathbf b\\in\\mathbb R$",
+     "en": "$\\mathbf a\\cdot\\mathbf b\\in\\mathbb R$"
+    },
+    {
+     "zh": "數乘與向量數量積是不同運算。",
+     "en": "Scalar multiplication and vector dot product are different operations."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "先辨識括號內結果的類型。",
+     "en": "Identify the type of the inner result first."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-2-number-4",
+   "number": 4,
+   "lessonId": "c2-6-2",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 a+b 的 x 坐標。\n$\\mathbf a=(3,2),\\quad\\mathbf b=(3,-1)$",
+    "en": "Find the x-coordinate of a+b.\n$\\mathbf a=(3,2),\\quad\\mathbf b=(3,-1)$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "$\\mathbf a+\\mathbf b=(6,1)$",
+     "en": "$\\mathbf a+\\mathbf b=(6,1)$"
+    },
+    {
+     "zh": "向量相加逐分量合併位移。",
+     "en": "Vector addition combines displacements component by component."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "把對應坐標相加。",
+     "en": "Add corresponding coordinates."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-2-number-5",
+   "number": 5,
+   "lessonId": "c2-6-2",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "計算數量積。\n$\\mathbf a=(3,2),\\quad\\mathbf b=(3,3)$",
+    "en": "Calculate the dot product.\n$\\mathbf a=(3,2),\\quad\\mathbf b=(3,3)$"
+   },
+   "answer": {
+    "zh": "所求值為 15。",
+    "en": "The requested value is 15."
+   },
+   "steps": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "$\\mathbf a\\cdot\\mathbf b=3(3)+2(3)=15$",
+     "en": "$\\mathbf a\\cdot\\mathbf b=3(3)+2(3)=15$"
+    },
+    {
+     "zh": "結果為標量，不是向量。",
+     "en": "The result is a scalar, not a vector."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "對應坐標相乘後相加。",
+     "en": "Multiply corresponding coordinates and add."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-2-number-6",
+   "number": 6,
+   "lessonId": "c2-6-2",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求數乘後的模。\n$|\\mathbf a|=3,\\quad|-3\\mathbf a|$",
+    "en": "Find the magnitude after scalar multiplication.\n$|\\mathbf a|=3,\\quad|-3\\mathbf a|$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "$|-3\\mathbf a|=|-3||\\mathbf a|=9$",
+     "en": "$|-3\\mathbf a|=|-3||\\mathbf a|=9$"
+    },
+    {
+     "zh": "負號反轉方向，但不會使長度為負。",
+     "en": "The negative sign reverses direction but does not make length negative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "乘數取絕對值。",
+     "en": "Take the absolute value of the multiplier."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-2-written-7",
+   "number": 7,
+   "lessonId": "c2-6-2",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "用三角形法則化簡。\n$\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CA}$",
+    "en": "Simplify using the triangle rule.\n$\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CA}$"
+   },
+   "answer": {
+    "zh": "零向量。",
+    "en": "The zero vector."
+   },
+   "steps": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "$\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC};\\quad\\overrightarrow{AC}+\\overrightarrow{CA}=\\mathbf0$",
+     "en": "$\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC};\\quad\\overrightarrow{AC}+\\overrightarrow{CA}=\\mathbf0$"
+    },
+    {
+     "zh": "回到起點表示總位移為零。",
+     "en": "Returning to the start gives zero total displacement."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "沿封閉路徑追蹤位移。",
+     "en": "Follow the closed path."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-2-number-8",
+   "number": 8,
+   "lessonId": "c2-6-2",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求兩個非零向量的夾角，單位為度。\n$\\mathbf a=(3,0),\\quad\\mathbf b=(0,4)$",
+    "en": "Find the angle in degrees between these nonzero vectors.\n$\\mathbf a=(3,0),\\quad\\mathbf b=(0,4)$"
+   },
+   "answer": {
+    "zh": "所求值為 90。",
+    "en": "The requested value is 90."
+   },
+   "steps": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "$\\mathbf a\\cdot\\mathbf b=0\\Rightarrow\\cos\\theta=0$",
+     "en": "$\\mathbf a\\cdot\\mathbf b=0\\Rightarrow\\cos\\theta=0$"
+    },
+    {
+     "zh": "定義夾角要求兩向量非零。",
+     "en": "Nonzero assumptions are required to define the angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "非零向量數量積零表示垂直。",
+     "en": "A zero dot product gives perpendicular nonzero vectors."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-2-written-9",
+   "number": 9,
+   "lessonId": "c2-6-2",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "展開模的平方並解釋交叉項。\n$|\\mathbf a+\\mathbf b|^2$",
+    "en": "Expand the squared norm and explain the cross term.\n$|\\mathbf a+\\mathbf b|^2$"
+   },
+   "answer": {
+    "zh": "|a|²+2a·b+|b|²。",
+    "en": "|a|²+2a·b+|b|²."
+   },
+   "steps": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "$(\\mathbf a+\\mathbf b)\\cdot(\\mathbf a+\\mathbf b)=|\\mathbf a|^2+2\\mathbf a\\cdot\\mathbf b+|\\mathbf b|^2$",
+     "en": "$(\\mathbf a+\\mathbf b)\\cdot(\\mathbf a+\\mathbf b)=|\\mathbf a|^2+2\\mathbf a\\cdot\\mathbf b+|\\mathbf b|^2$"
+    },
+    {
+     "zh": "交叉項消失當且僅當數量積為零；亦包括零向量情況，但不為零向量指定夾角。",
+     "en": "The cross term vanishes exactly when the dot product is zero; this includes zero-vector cases without assigning them an angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "使用數量積的分配律。",
+     "en": "Use distributivity of the dot product."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-2-written-10",
+   "number": 10,
+   "lessonId": "c2-6-2",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "垂直向量長度為 3、4，比較 |a+b| 與 |a|+|b|。\n$\\mathbf a\\perp\\mathbf b,\\quad|\\mathbf a|=3,\\ |\\mathbf b|=4$",
+    "en": "For perpendicular vectors of lengths 3 and 4, compare |a+b| with |a|+|b|.\n$\\mathbf a\\perp\\mathbf b,\\quad|\\mathbf a|=3,\\ |\\mathbf b|=4$"
+   },
+   "answer": {
+    "zh": "5<7。",
+    "en": "5<7."
+   },
+   "steps": [
+    {
+     "zh": "垂直向量的交叉項為零。",
+     "en": "Use the zero cross term for perpendicular vectors."
+    },
+    {
+     "zh": "$|\\mathbf a+\\mathbf b|^2=9+16=25;\\quad|\\mathbf a|+|\\mathbf b|=7$",
+     "en": "$|\\mathbf a+\\mathbf b|^2=9+16=25;\\quad|\\mathbf a|+|\\mathbf b|=7$"
+    },
+    {
+     "zh": "三角不等式可為嚴格不等式。",
+     "en": "The triangle inequality may be strict."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "垂直向量的交叉項為零。",
+     "en": "Use the zero cross term for perpendicular vectors."
+    },
+    {
+     "zh": "比較相加後的模與模之和。",
+     "en": "Compare the norm after addition with the sum of norms."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-2-number-11",
+   "number": 11,
+   "lessonId": "c2-6-2",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 a+b 的 x 坐標。\n$\\mathbf a=(4,2),\\quad\\mathbf b=(3,-1)$",
+    "en": "Find the x-coordinate of a+b.\n$\\mathbf a=(4,2),\\quad\\mathbf b=(3,-1)$"
+   },
+   "answer": {
+    "zh": "所求值為 7。",
+    "en": "The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "$\\mathbf a+\\mathbf b=(7,1)$",
+     "en": "$\\mathbf a+\\mathbf b=(7,1)$"
+    },
+    {
+     "zh": "向量相加逐分量合併位移。",
+     "en": "Vector addition combines displacements component by component."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "把對應坐標相加。",
+     "en": "Add corresponding coordinates."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-2-number-12",
+   "number": 12,
+   "lessonId": "c2-6-2",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "計算數量積。\n$\\mathbf a=(4,2),\\quad\\mathbf b=(3,4)$",
+    "en": "Calculate the dot product.\n$\\mathbf a=(4,2),\\quad\\mathbf b=(3,4)$"
+   },
+   "answer": {
+    "zh": "所求值為 20。",
+    "en": "The requested value is 20."
+   },
+   "steps": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "$\\mathbf a\\cdot\\mathbf b=3(4)+2(4)=20$",
+     "en": "$\\mathbf a\\cdot\\mathbf b=3(4)+2(4)=20$"
+    },
+    {
+     "zh": "結果為標量，不是向量。",
+     "en": "The result is a scalar, not a vector."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "對應坐標相乘後相加。",
+     "en": "Multiply corresponding coordinates and add."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-2-number-13",
+   "number": 13,
+   "lessonId": "c2-6-2",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求數乘後的模。\n$|\\mathbf a|=4,\\quad|-3\\mathbf a|$",
+    "en": "Find the magnitude after scalar multiplication.\n$|\\mathbf a|=4,\\quad|-3\\mathbf a|$"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "$|-3\\mathbf a|=|-3||\\mathbf a|=12$",
+     "en": "$|-3\\mathbf a|=|-3||\\mathbf a|=12$"
+    },
+    {
+     "zh": "負號反轉方向，但不會使長度為負。",
+     "en": "The negative sign reverses direction but does not make length negative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "乘數取絕對值。",
+     "en": "Take the absolute value of the multiplier."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "平面向量的運算",
+    "en": "Operations on plane vectors"
+   },
+   "body": {
+    "zh": "連結平面向量的運算的幾何與代數表示。",
+    "en": "Connect geometric and algebraic forms of operations on plane vectors."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "連結平面向量的運算的幾何與代數表示。\n相加與數乘：以三角形法則合併位移，以數的絕對值伸縮長度。\n數量積：數量積是衡量方向相合程度的標量。",
+    "en": "Connect geometric and algebraic forms of operations on plane vectors.\nAddition and scaling: Combine displacements by the triangle rule and scale length by absolute scalar value.\nDot product: The dot product is a scalar measuring directional alignment."
+   }
+  },
+  {
+   "title": {
+    "zh": "相加與數乘",
+    "en": "Addition and scaling"
+   },
+   "body": {
+    "zh": "以三角形法則合併位移，以數的絕對值伸縮長度。",
+    "en": "Combine displacements by the triangle rule and scale length by absolute scalar value."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：以三角形法則合併位移，以數的絕對值伸縮長度。",
+    "en": "Expected reasoning: Combine displacements by the triangle rule and scale length by absolute scalar value."
+   }
+  },
+  {
+   "title": {
+    "zh": "數量積",
+    "en": "Dot product"
+   },
+   "body": {
+    "zh": "數量積是衡量方向相合程度的標量。",
+    "en": "The dot product is a scalar measuring directional alignment."
+   },
+   "steps": [
+    {
+     "zh": "$\\mathbf a\\cdot\\mathbf b=|\\mathbf a||\\mathbf b|\\cos\\theta$",
+     "en": "$\\mathbf a\\cdot\\mathbf b=|\\mathbf a||\\mathbf b|\\cos\\theta$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：以三角形法則合併位移，以數的絕對值伸縮長度。",
+    "en": "Expected reasoning: Combine displacements by the triangle rule and scale length by absolute scalar value."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "判斷 (2,1) 與 (−1,2) 是否垂直。",
+    "en": "Are (2,1) and (−1,2) perpendicular?"
+   },
+   "steps": [
+    {
+     "zh": "數量積為 −2 + 2 = 0，兩向量均非零。",
+     "en": "The dot product is −2 + 2 = 0 and both are nonzero."
+    },
+    {
+     "zh": "第一個向量逆時針旋轉 90° 得第二個。",
+     "en": "Rotate the first vector 90° anticlockwise to get the second."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n數量積為 −2 + 2 = 0，兩向量均非零。\n第一個向量逆時針旋轉 90° 得第二個。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe dot product is −2 + 2 = 0 and both are nonzero.\nRotate the first vector 90° anticlockwise to get the second."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量運算法則，並區分向量與標量。",
+    "en": "Use the vector operation law and preserve vector versus scalar types."
+   },
+   "questionId": "c2-6-2-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量運算法則，並區分向量與標量。",
+    "en": "Use the vector operation law and preserve vector versus scalar types."
+   },
+   "questionId": "c2-6-2-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量運算法則，並區分向量與標量。",
+    "en": "Use the vector operation law and preserve vector versus scalar types."
+   },
+   "questionId": "c2-6-2-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "判斷 (2,1) 與 (−1,2) 是否垂直。\n把第二個向量乘 −3，仍互相垂直。",
+    "en": "Are (2,1) and (−1,2) perpendicular?\nMultiplying the second by −3 preserves perpendicularity."
+   },
+   "steps": [
+    {
+     "zh": "數量積仍為零，兩向量仍非零。",
+     "en": "The product stays zero and neither vector vanishes."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n數量積仍為零，兩向量仍非零。\n數量積與數乘的類型不同。",
+    "en": "True\nThe product stays zero and neither vector vanishes.\nDot product and scalar multiplication have different types."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 數量積仍為零，兩向量仍非零。",
+      "en": "Correct. The product stays zero and neither vector vanishes."
+     },
+     {
+      "zh": "再檢查條件。 數量積仍為零，兩向量仍非零。",
+      "en": "Recheck the conditions. The product stays zero and neither vector vanishes."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量運算法則，並區分向量與標量。",
+    "en": "Use the vector operation law and preserve vector versus scalar types."
+   },
+   "questionId": "c2-6-2-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量運算法則，並區分向量與標量。",
+    "en": "Use the vector operation law and preserve vector versus scalar types."
+   },
+   "questionId": "c2-6-2-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量運算法則，並區分向量與標量。",
+    "en": "Use the vector operation law and preserve vector versus scalar types."
+   },
+   "questionId": "c2-6-2-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量運算法則，並區分向量與標量。",
+    "en": "Use the vector operation law and preserve vector versus scalar types."
+   },
+   "questionId": "c2-6-2-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量運算法則，並區分向量與標量。",
+    "en": "Use the vector operation law and preserve vector versus scalar types."
+   },
+   "questionId": "c2-6-2-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量運算法則，並區分向量與標量。",
+    "en": "Use the vector operation law and preserve vector versus scalar types."
+   },
+   "questionId": "c2-6-2-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "垂直向量的交叉項為零。",
+    "en": "Use the zero cross term for perpendicular vectors."
+   },
+   "questionId": "c2-6-2-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量運算法則，並區分向量與標量。",
+    "en": "Use the vector operation law and preserve vector versus scalar types."
+   },
+   "questionId": "c2-6-2-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量運算法則，並區分向量與標量。",
+    "en": "Use the vector operation law and preserve vector versus scalar types."
+   },
+   "questionId": "c2-6-2-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量運算法則，並區分向量與標量。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Use the vector operation law and preserve vector versus scalar types.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c2-6-2-number-13"
+  }
+ ]
+}

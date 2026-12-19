@@ -1,0 +1,925 @@
+{
+ "id": "c1-4-5",
+ "chapter": "c1-4",
+ "kind": "lesson",
+ "title": {
+  "zh": "函數的應用（二）",
+  "en": "Applications of functions II"
+ },
+ "path": "teaching/senior-math/lessons/c1-4-5/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握函數的應用（二）。",
+  "en": "Build understanding of applications of functions ii through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-4-5-example-1",
+   "number": 1,
+   "lessonId": "c1-4-5",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "人口為 200，每年增加 10%，求兩年後模型數值。",
+    "en": "A population is 200 and increases by 10% each year. Find it after two years."
+   },
+   "answer": {
+    "zh": "所求值為 242。",
+    "en": "The requested value is 242."
+   },
+   "steps": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "$200(1.1)^2=242$",
+     "en": "$200(1.1)^2=242$"
+    },
+    {
+     "zh": "此為複合增長，不是一次增加 20%。",
+     "en": "This is compounding, not a single 20% increase."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "第二年的百分比以增長後人口為基數。",
+     "en": "The second percentage applies to the enlarged population."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-5-example-2",
+   "number": 2,
+   "lessonId": "c1-4-5",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "樣本初始 160 mg，每 3 天減半，求 9 天後質量。",
+    "en": "A sample starts at 160 mg and halves every 3 days. Find its mass after 9 days."
+   },
+   "answer": {
+    "zh": "所求值為 20。",
+    "en": "The requested value is 20."
+   },
+   "steps": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "$160(1/2)^{9/3}=20$",
+     "en": "$160(1/2)^{9/3}=20$"
+    },
+    {
+     "zh": "指數中的時間單位須一致。",
+     "en": "Use matching time units in the exponent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "九天包含三個半衰期。",
+     "en": "Nine days contains three half-lives."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-5-example-3",
+   "number": 3,
+   "lessonId": "c1-4-5",
+   "chapter": "c1-4",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "對數轉換數據圖近似直線，是否證明原過程在所有時間均呈指數變化？說明。",
+    "en": "A log-transformed data plot looks straight. Does this prove the original process is exponential at all times? Explain."
+   },
+   "answer": {
+    "zh": "否；這只支持觀測範圍內的模型，不能證明機制或無限外推。",
+    "en": "No; it supports a model within the observed range but does not prove the mechanism or unlimited extrapolation."
+   },
+   "steps": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "作預測前須檢查殘差、測量誤差、其他模型及時間範圍。",
+     "en": "Inspect residuals, measurement error, alternative models and the time interval before using predictions."
+    },
+    {
+     "zh": "作實數對數轉換還要求數據為正。",
+     "en": "Positive data are also required for a real logarithmic transform."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "區分描述擬合與因果證據。",
+     "en": "Separate descriptive fit from causal evidence."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-5-number-4",
+   "number": 4,
+   "lessonId": "c1-4-5",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "人口為 300，每年增加 10%，求兩年後模型數值。",
+    "en": "A population is 300 and increases by 10% each year. Find it after two years."
+   },
+   "answer": {
+    "zh": "所求值為 363。",
+    "en": "The requested value is 363."
+   },
+   "steps": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "$300(1.1)^2=363$",
+     "en": "$300(1.1)^2=363$"
+    },
+    {
+     "zh": "此為複合增長，不是一次增加 20%。",
+     "en": "This is compounding, not a single 20% increase."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "第二年的百分比以增長後人口為基數。",
+     "en": "The second percentage applies to the enlarged population."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-5-number-5",
+   "number": 5,
+   "lessonId": "c1-4-5",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "樣本初始 240 mg，每 3 天減半，求 9 天後質量。",
+    "en": "A sample starts at 240 mg and halves every 3 days. Find its mass after 9 days."
+   },
+   "answer": {
+    "zh": "所求值為 30。",
+    "en": "The requested value is 30."
+   },
+   "steps": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "$240(1/2)^{9/3}=30$",
+     "en": "$240(1/2)^{9/3}=30$"
+    },
+    {
+     "zh": "指數中的時間單位須一致。",
+     "en": "Use matching time units in the exponent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "九天包含三個半衰期。",
+     "en": "Nine days contains three half-lives."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-5-number-6",
+   "number": 6,
+   "lessonId": "c1-4-5",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "某量由 3 增至 24，每 2 小時倍增，經過多少小時？",
+    "en": "An exponential amount grows from 3 to 24 with doubling every 2 hours. How many hours elapsed?"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "$32^{t/2}=24\\Rightarrow2^{t/2}=8\\Rightarrow t=6$",
+     "en": "$32^{t/2}=24\\Rightarrow2^{t/2}=8\\Rightarrow t=6$"
+    },
+    {
+     "zh": "三次倍增共需六小時。",
+     "en": "Three doublings require six hours."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "先約去初始量。",
+     "en": "First remove the initial amount."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-5-number-7",
+   "number": 7,
+   "lessonId": "c1-4-5",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "正數量增加至原來 1000 倍，求其常用對數的增量。\n$\\log_{10}(1000x)-\\log_{10}x$",
+    "en": "Find the base-10 logarithmic increase when a positive quantity is multiplied by 1000.\n$\\log_{10}(1000x)-\\log_{10}x$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "$\\log_{10}(1000x/x)=\\log_{10}1000=3$",
+     "en": "$\\log_{10}(1000x/x)=\\log_{10}1000=3$"
+    },
+    {
+     "zh": "結果不依賴初始正值 x。",
+     "en": "The result is independent of the initial positive x."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "比值轉成對數差。",
+     "en": "A ratio becomes a logarithmic difference."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-5-written-8",
+   "number": 8,
+   "lessonId": "c1-4-5",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "說明 f(x)=2ˣ−3 在 1 與 2 之間有零點，並解釋為何唯一。\n$f(x)=2^x-3$",
+    "en": "Show that f(x)=2ˣ−3 has a zero between 1 and 2, and explain what else makes the zero unique.\n$f(x)=2^x-3$"
+   },
+   "answer": {
+    "zh": "連續性給出存在，嚴格遞增給出唯一。",
+    "en": "Continuity gives existence; strict increase gives uniqueness."
+   },
+   "steps": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "$f(1)=-1<0,\\quad f(2)=1>0$",
+     "en": "$f(1)=-1<0,\\quad f(2)=1>0$"
+    },
+    {
+     "zh": "只靠符號改變不能證明唯一。",
+     "en": "A sign change alone does not establish uniqueness."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "符號改變須配合連續性才能保證零點。",
+     "en": "A sign change needs continuity for a zero guarantee."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-5-written-9",
+   "number": 9,
+   "lessonId": "c1-4-5",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "比較 L(t)=3t 與 E(t)=3·2ᵗ 在等長單位時間內的變化。",
+    "en": "Compare the changes over equal unit intervals for L(t)=3t and E(t)=3·2ᵗ."
+   },
+   "answer": {
+    "zh": "L 有固定增量；E 有固定比率。",
+    "en": "L has constant increments; E has constant ratios."
+   },
+   "steps": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "$L(t+1)-L(t)=3;\\quad E(t+1)/E(t)=2$",
+     "en": "$L(t+1)-L(t)=3;\\quad E(t+1)/E(t)=2$"
+    },
+    {
+     "zh": "等比與等差描述不同機制。",
+     "en": "Equal ratios and equal differences describe different mechanisms."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "一個模型比較差，另一個比較商。",
+     "en": "Compare differences for one model and quotients for the other."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-5-written-10",
+   "number": 10,
+   "lessonId": "c1-4-5",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "連續人口模型預測 121.5 個個體，應如何合理報告？",
+    "en": "A continuous population model predicts 121.5 individuals. Explain how to report this result responsibly."
+   },
+   "answer": {
+    "zh": "把 121.5 視為模型估計；若需整數計數則交代取整規則，並保留不確定性。",
+    "en": "Treat 121.5 as a model estimate, state a rounding rule if a whole count is required, and retain uncertainty."
+   },
+   "steps": [
+    {
+     "zh": "區分模型輸出與測量量。",
+     "en": "Distinguish the model output from the measured quantity."
+    },
+    {
+     "zh": "模型連續而實際數目離散，小數預測不是觀測到半個個體。",
+     "en": "The model is continuous but the actual count is discrete; a decimal prediction is not an observation of a fractional individual."
+    },
+    {
+     "zh": "取整不會消除模型誤差或使結果精確。",
+     "en": "Rounding does not remove model error or establish exactness."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分模型輸出與測量量。",
+     "en": "Distinguish the model output from the measured quantity."
+    },
+    {
+     "zh": "考慮「個體」單位容許甚麼數值。",
+     "en": "Think about what the unit “individual” permits."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-5-number-11",
+   "number": 11,
+   "lessonId": "c1-4-5",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "人口為 400，每年增加 10%，求兩年後模型數值。",
+    "en": "A population is 400 and increases by 10% each year. Find it after two years."
+   },
+   "answer": {
+    "zh": "所求值為 484。",
+    "en": "The requested value is 484."
+   },
+   "steps": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "$400(1.1)^2=484$",
+     "en": "$400(1.1)^2=484$"
+    },
+    {
+     "zh": "此為複合增長，不是一次增加 20%。",
+     "en": "This is compounding, not a single 20% increase."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "第二年的百分比以增長後人口為基數。",
+     "en": "The second percentage applies to the enlarged population."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-5-number-12",
+   "number": 12,
+   "lessonId": "c1-4-5",
+   "chapter": "c1-4",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "樣本初始 320 mg，每 3 天減半，求 9 天後質量。",
+    "en": "A sample starts at 320 mg and halves every 3 days. Find its mass after 9 days."
+   },
+   "answer": {
+    "zh": "所求值為 40。",
+    "en": "The requested value is 40."
+   },
+   "steps": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "$320(1/2)^{9/3}=40$",
+     "en": "$320(1/2)^{9/3}=40$"
+    },
+    {
+     "zh": "指數中的時間單位須一致。",
+     "en": "Use matching time units in the exponent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "九天包含三個半衰期。",
+     "en": "Nine days contains three half-lives."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-5-number-13",
+   "number": 13,
+   "lessonId": "c1-4-5",
+   "chapter": "c1-4",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "某量由 4 增至 32，每 2 小時倍增，經過多少小時？",
+    "en": "An exponential amount grows from 4 to 32 with doubling every 2 hours. How many hours elapsed?"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "$42^{t/2}=32\\Rightarrow2^{t/2}=8\\Rightarrow t=6$",
+     "en": "$42^{t/2}=32\\Rightarrow2^{t/2}=8\\Rightarrow t=6$"
+    },
+    {
+     "zh": "三次倍增共需六小時。",
+     "en": "Three doublings require six hours."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+     "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+    },
+    {
+     "zh": "先約去初始量。",
+     "en": "First remove the initial amount."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "函數的應用（二）",
+    "en": "Applications of functions II"
+   },
+   "body": {
+    "zh": "解讀及運用函數的應用（二），並檢查定義域。",
+    "en": "Interpret and use applications of functions ii with domain checks."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "解讀及運用函數的應用（二），並檢查定義域。\n乘法變化：固定比率導向指數模型；對數可解經過時間問題。\n零點與證據：連續性加符號改變給出零點；模型有效性仍需證據。",
+    "en": "Interpret and use applications of functions ii with domain checks.\nMultiplicative change: Constant ratios lead to exponential models; logarithms solve elapsed-time questions.\nZeros and evidence: Continuity plus a sign change gives a zero; model validity still needs evidence."
+   }
+  },
+  {
+   "title": {
+    "zh": "乘法變化",
+    "en": "Multiplicative change"
+   },
+   "body": {
+    "zh": "固定比率導向指數模型；對數可解經過時間問題。",
+    "en": "Constant ratios lead to exponential models; logarithms solve elapsed-time questions."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：固定比率導向指數模型；對數可解經過時間問題。",
+    "en": "Expected reasoning: Constant ratios lead to exponential models; logarithms solve elapsed-time questions."
+   }
+  },
+  {
+   "title": {
+    "zh": "零點與證據",
+    "en": "Zeros and evidence"
+   },
+   "body": {
+    "zh": "連續性加符號改變給出零點；模型有效性仍需證據。",
+    "en": "Continuity plus a sign change gives a zero; model validity still needs evidence."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：固定比率導向指數模型；對數可解經過時間問題。",
+    "en": "Expected reasoning: Constant ratios lead to exponential models; logarithms solve elapsed-time questions."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "一個量每天翻倍，由 3 開始，哪天首次超過 40？",
+    "en": "A quantity starts at 3 and doubles daily. When does it first exceed 40?"
+   },
+   "steps": [
+    {
+     "zh": "逐天列 3、6、12、24、48，需 4 天。",
+     "en": "List 3, 6, 12, 24, 48. This takes 4 days."
+    },
+    {
+     "zh": "解 $2^n>40/3$，由 8 < 40/3 < 16 得最小整數 n = 4。",
+     "en": "Solve $2^n>40/3$. Since 8 < 40/3 < 16, the first integer is 4."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n逐天列 3、6、12、24、48，需 4 天。\n解 $2^n>40/3$，由 8 < 40/3 < 16 得最小整數 n = 4。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nList 3, 6, 12, 24, 48. This takes 4 days.\nSolve $2^n>40/3$. Since 8 < 40/3 < 16, the first integer is 4."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+    "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+   },
+   "questionId": "c1-4-5-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+    "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+   },
+   "questionId": "c1-4-5-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+    "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+   },
+   "questionId": "c1-4-5-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "一個量每天翻倍，由 3 開始，哪天首次超過 40？\n若要求超過 48，仍是第 4 天。",
+    "en": "A quantity starts at 3 and doubles daily. When does it first exceed 40?\nDay 4 also suffices to exceed 48."
+   },
+   "steps": [
+    {
+     "zh": "第 4 天剛好等於 48，須再過一天。",
+     "en": "Day 4 equals 48, so one more day is needed."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n第 4 天剛好等於 48，須再過一天。\n擬合趨勢不支持無限外推。",
+    "en": "False\nDay 4 equals 48, so one more day is needed.\nA fitted trend does not justify unlimited extrapolation."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 第 4 天剛好等於 48，須再過一天。",
+      "en": "Recheck the conditions. Day 4 equals 48, so one more day is needed."
+     },
+     {
+      "zh": "答對了。 第 4 天剛好等於 48，須再過一天。",
+      "en": "Correct. Day 4 equals 48, so one more day is needed."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+    "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+   },
+   "questionId": "c1-4-5-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+    "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+   },
+   "questionId": "c1-4-5-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+    "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+   },
+   "questionId": "c1-4-5-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+    "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+   },
+   "questionId": "c1-4-5-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+    "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+   },
+   "questionId": "c1-4-5-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+    "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+   },
+   "questionId": "c1-4-5-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分模型輸出與測量量。",
+    "en": "Distinguish the model output from the measured quantity."
+   },
+   "questionId": "c1-4-5-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+    "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+   },
+   "questionId": "c1-4-5-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把情境轉成指數或對數方程，並檢查模型假設。",
+    "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes."
+   },
+   "questionId": "c1-4-5-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把情境轉成指數或對數方程，並檢查模型假設。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Translate the context into an exponential or logarithmic equation and check what the model assumes.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-4-5-number-13"
+  }
+ ]
+}

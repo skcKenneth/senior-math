@@ -1,0 +1,942 @@
+{
+ "id": "c2-10-3",
+ "chapter": "c2-10",
+ "kind": "lesson",
+ "title": {
+  "zh": "頻率與概率",
+  "en": "Frequency and probability"
+ },
+ "path": "teaching/senior-math/lessons/c2-10-3/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握頻率與概率。",
+  "en": "Build understanding of frequency and probability through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c2-10-3-example-1",
+   "number": 1,
+   "lessonId": "c2-10-3",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "事件在10k次試驗中發生3k次。求相對頻率。\n$k=2$",
+    "en": "An event occurs 3k times in 10k trials. Find its relative frequency.\n$k=2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.3。",
+    "en": "The requested value is 0.3."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "$f=6/20=0.3$",
+     "en": "$f=6/20=0.3$"
+    },
+    {
+     "zh": "觀察頻率是數據，不是未來結果的精確保證。",
+     "en": "Observed frequency is data, not an exact guarantee of future outcomes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "發生次數除以試驗次數。",
+     "en": "Use occurrences divided by trials."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-3-example-2",
+   "number": 2,
+   "lessonId": "c2-10-3",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "兩批分別5k次中2k成功、10k次中3k成功。求合併相對頻率。\n$k=2$",
+    "en": "Two batches have 2k successes in 5k trials and 3k in 10k. Find pooled relative frequency.\n$k=2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.33333333。",
+    "en": "The requested value is 0.33333333."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "$f=(4+6)/(10+20)=1/3$",
+     "en": "$f=(4+6)/(10+20)=1/3$"
+    },
+    {
+     "zh": "直接平均兩批百分率會忽略不同樣本量。",
+     "en": "A simple average of batch percentages ignores their unequal sizes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "先合併成功數及總試驗數再相除。",
+     "en": "Pool counts and trial totals before dividing."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-3-example-3",
+   "number": 3,
+   "lessonId": "c2-10-3",
+   "chapter": "c2-10",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "k次試驗中事件從未發生，其真正概率必為零嗎？說明。\n$k=2$",
+    "en": "In k trials, the event never occurs. Must its true probability be zero? Explain.\n$k=2$"
+   },
+   "answer": {
+    "zh": "不必。正概率事件仍可在有限樣本中沒有出現。",
+    "en": "No. A positive-probability event can be absent in a finite sample."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "作為反例，選取k次獨立伯努利試驗，每次事件概率同為0<p<1。",
+     "en": "For a counterexample, choose k independent Bernoulli trials with the same event probability 0<p<1."
+    },
+    {
+     "zh": "$P(\\text{zero occurrences})=(1-p)^k>0\\quad(0<p<1)$",
+     "en": "$P(\\text{zero occurrences})=(1-p)^k>0\\quad(0<p<1)$"
+    },
+    {
+     "zh": "只憑有限樣本未出現，不能確定事件不可能。",
+     "en": "A finite sample cannot establish impossibility merely through non-occurrence."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "區分有限觀察及普遍模型聲稱。",
+     "en": "Distinguish a finite observation from a universal model claim."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-3-number-4",
+   "number": 4,
+   "lessonId": "c2-10-3",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "事件在10k次試驗中發生3k次。求相對頻率。\n$k=3$",
+    "en": "An event occurs 3k times in 10k trials. Find its relative frequency.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.3。",
+    "en": "The requested value is 0.3."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "$f=9/30=0.3$",
+     "en": "$f=9/30=0.3$"
+    },
+    {
+     "zh": "觀察頻率是數據，不是未來結果的精確保證。",
+     "en": "Observed frequency is data, not an exact guarantee of future outcomes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "發生次數除以試驗次數。",
+     "en": "Use occurrences divided by trials."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-3-number-5",
+   "number": 5,
+   "lessonId": "c2-10-3",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "兩批分別5k次中2k成功、10k次中3k成功。求合併相對頻率。\n$k=3$",
+    "en": "Two batches have 2k successes in 5k trials and 3k in 10k. Find pooled relative frequency.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.33333333。",
+    "en": "The requested value is 0.33333333."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "$f=(6+9)/(15+30)=1/3$",
+     "en": "$f=(6+9)/(15+30)=1/3$"
+    },
+    {
+     "zh": "直接平均兩批百分率會忽略不同樣本量。",
+     "en": "A simple average of batch percentages ignores their unequal sizes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "先合併成功數及總試驗數再相除。",
+     "en": "Pool counts and trial totals before dividing."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-3-number-6",
+   "number": 6,
+   "lessonId": "c2-10-3",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "模型 p=1/4；20k次獨立試驗，求預期發生次數。\n$k=3$",
+    "en": "A model has p=1/4. In 20k independent trials, find the expected number of occurrences.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 15。",
+    "en": "The requested value is 15."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "$E(N)=np=60/4=15$",
+     "en": "$E(N)=np=60/4=15$"
+    },
+    {
+     "zh": "實際整數次數不必等於期望。",
+     "en": "The actual integer count need not equal its expectation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "預期次數為試驗數乘模型概率。",
+     "en": "Expected count equals trial number times model probability."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-3-number-7",
+   "number": 7,
+   "lessonId": "c2-10-3",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "獨立公平硬幣連續k次正面後，下次正面概率是多少？\n$k=3$",
+    "en": "After k consecutive heads from an independent fair coin, what is the probability the next toss is heads?\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "$P(H_{next}|H_1,…,H_k)=1/2$",
+     "en": "$P(H_{next}|H_1,…,H_k)=1/2$"
+    },
+    {
+     "zh": "硬幣不會補償先前結果。",
+     "en": "The coin does not compensate for previous outcomes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "獨立性保持下次概率不變。",
+     "en": "Independence keeps the next-trial probability unchanged."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-3-number-8",
+   "number": 8,
+   "lessonId": "c2-10-3",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "模擬從1至k標號作10k次等可能選取。標號1的模型概率是多少？\n$k=3$",
+    "en": "A simulation makes 10k equally likely selections from labels 1,…,k. What model probability does label 1 have?\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.33333333。",
+    "en": "The requested value is 0.33333333."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "$p=1/3$",
+     "en": "$p=1/3$"
+    },
+    {
+     "zh": "增加模擬改善經驗證據，不改變題定概率。",
+     "en": "More simulations improve empirical evidence; they do not alter the specified probability."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "分清每次模型及模擬次數。",
+     "en": "Separate the per-trial model from the number of simulations."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-3-written-9",
+   "number": 9,
+   "lessonId": "c2-10-3",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "程式重用相同種子的偽隨機輸出。每次重跑都提供新的獨立證據嗎？\n$n=30$",
+    "en": "A program’s pseudo-random outputs are reused with the same seed. Does that create new independent evidence each rerun?\n$n=30$"
+   },
+   "answer": {
+    "zh": "否；相同數列重現只是重複同一批模擬觀察。",
+    "en": "No; reproducing the same sequence repeats the same simulated observations."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "$\\text{same seed}\\Rightarrow\\text{same deterministic sequence}$",
+     "en": "$\\text{same seed}\\Rightarrow\\text{same deterministic sequence}$"
+    },
+    {
+     "zh": "可重現有價值，但不會增加獨立運行數。",
+     "en": "Reproducibility is valuable but does not multiply the number of independent runs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "檢查數列是否實際改變。",
+     "en": "Inspect whether the sequence actually changes."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-3-written-10",
+   "number": 10,
+   "lessonId": "c2-10-3",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "k次試驗中事件從未發生，其真正概率必為零嗎？說明。\n$k=3$",
+    "en": "In k trials, the event never occurs. Must its true probability be zero? Explain.\n$k=3$"
+   },
+   "answer": {
+    "zh": "不必。正概率事件仍可在有限樣本中沒有出現。",
+    "en": "No. A positive-probability event can be absent in a finite sample."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "作為反例，選取k次獨立伯努利試驗，每次事件概率同為0<p<1。",
+     "en": "For a counterexample, choose k independent Bernoulli trials with the same event probability 0<p<1."
+    },
+    {
+     "zh": "$P(\\text{zero occurrences})=(1-p)^k>0\\quad(0<p<1)$",
+     "en": "$P(\\text{zero occurrences})=(1-p)^k>0\\quad(0<p<1)$"
+    },
+    {
+     "zh": "只憑有限樣本未出現，不能確定事件不可能。",
+     "en": "A finite sample cannot establish impossibility merely through non-occurrence."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "區分有限觀察及普遍模型聲稱。",
+     "en": "Distinguish a finite observation from a universal model claim."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-3-number-11",
+   "number": 11,
+   "lessonId": "c2-10-3",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "事件在10k次試驗中發生3k次。求相對頻率。\n$k=4$",
+    "en": "An event occurs 3k times in 10k trials. Find its relative frequency.\n$k=4$"
+   },
+   "answer": {
+    "zh": "所求值為 0.3。",
+    "en": "The requested value is 0.3."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "$f=12/40=0.3$",
+     "en": "$f=12/40=0.3$"
+    },
+    {
+     "zh": "觀察頻率是數據，不是未來結果的精確保證。",
+     "en": "Observed frequency is data, not an exact guarantee of future outcomes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "發生次數除以試驗次數。",
+     "en": "Use occurrences divided by trials."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-3-number-12",
+   "number": 12,
+   "lessonId": "c2-10-3",
+   "chapter": "c2-10",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "兩批分別5k次中2k成功、10k次中3k成功。求合併相對頻率。\n$k=4$",
+    "en": "Two batches have 2k successes in 5k trials and 3k in 10k. Find pooled relative frequency.\n$k=4$"
+   },
+   "answer": {
+    "zh": "所求值為 0.33333333。",
+    "en": "The requested value is 0.33333333."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "$f=(8+12)/(20+40)=1/3$",
+     "en": "$f=(8+12)/(20+40)=1/3$"
+    },
+    {
+     "zh": "直接平均兩批百分率會忽略不同樣本量。",
+     "en": "A simple average of batch percentages ignores their unequal sizes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "先合併成功數及總試驗數再相除。",
+     "en": "Pool counts and trial totals before dividing."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-3-number-13",
+   "number": 13,
+   "lessonId": "c2-10-3",
+   "chapter": "c2-10",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "模型 p=1/4；20k次獨立試驗，求預期發生次數。\n$k=4$",
+    "en": "A model has p=1/4. In 20k independent trials, find the expected number of occurrences.\n$k=4$"
+   },
+   "answer": {
+    "zh": "所求值為 20。",
+    "en": "The requested value is 20."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "$E(N)=np=80/4=20$",
+     "en": "$E(N)=np=80/4=20$"
+    },
+    {
+     "zh": "實際整數次數不必等於期望。",
+     "en": "The actual integer count need not equal its expectation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "預期次數為試驗數乘模型概率。",
+     "en": "Expected count equals trial number times model probability."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "頻率與概率",
+    "en": "Frequency and probability"
+   },
+   "body": {
+    "zh": "運用頻率與概率，作有理據的結論。",
+    "en": "Use frequency and probability to state a justified conclusion."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "運用頻率與概率，作有理據的結論。\n相對頻率：觀察比例在重複試驗中估計模型概率。\n有限樣本不確定性：長期趨勢不強迫每個有限樣本精確一致。",
+    "en": "Use frequency and probability to state a justified conclusion.\nRelative frequency: The observed fraction estimates a model probability over repeated trials.\nFinite-sample uncertainty: A long-run tendency does not force exact agreement in every finite sample."
+   }
+  },
+  {
+   "title": {
+    "zh": "相對頻率",
+    "en": "Relative frequency"
+   },
+   "body": {
+    "zh": "觀察比例在重複試驗中估計模型概率。",
+    "en": "The observed fraction estimates a model probability over repeated trials."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：觀察比例在重複試驗中估計模型概率。",
+    "en": "Expected reasoning: The observed fraction estimates a model probability over repeated trials."
+   }
+  },
+  {
+   "title": {
+    "zh": "有限樣本不確定性",
+    "en": "Finite-sample uncertainty"
+   },
+   "body": {
+    "zh": "長期趨勢不強迫每個有限樣本精確一致。",
+    "en": "A long-run tendency does not force exact agreement in every finite sample."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：觀察比例在重複試驗中估計模型概率。",
+    "en": "Expected reasoning: The observed fraction estimates a model probability over repeated trials."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "同一枚硬幣先有 6/10 正面，再有 44/90 正面。總頻率是多少？",
+    "en": "One coin shows 6 heads in 10 tosses, then 44 in 90. Find the pooled relative frequency."
+   },
+   "steps": [
+    {
+     "zh": "合計 50/100 = 0.5。",
+     "en": "Combine counts to obtain 50/100 = 0.5."
+    },
+    {
+     "zh": "以 10 和 90 作權重，對兩次頻率取加權平均。",
+     "en": "Weight the two relative frequencies by 10 and 90."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n合計 50/100 = 0.5。\n以 10 和 90 作權重，對兩次頻率取加權平均。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nCombine counts to obtain 50/100 = 0.5.\nWeight the two relative frequencies by 10 and 90."
+   }
+  },
+  {
+   "title": {
+    "zh": "兩批樣本",
+    "en": "Two samples"
+   },
+   "body": {
+    "zh": "固定成功概率。先試 10 次，再增加 100 次。相對頻率一定更近理論值嗎？",
+    "en": "Fix the success probability. Try 10 trials and add 100. Must the relative frequency get closer?"
+   },
+   "steps": [
+    {
+     "zh": "有限樣本仍會有波動，個別一步沒有保證。",
+     "en": "Finite samples fluctuate. No single update guarantees improvement."
+    }
+   ],
+   "notes": {
+    "zh": "使用示範中的實際頻數，分開記錄次數和比例。",
+    "en": "Record the actual counts and proportions separately."
+   },
+   "interactive": {
+    "type": "probability"
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+   },
+   "questionId": "c2-10-3-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+   },
+   "questionId": "c2-10-3-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+   },
+   "questionId": "c2-10-3-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "同一枚硬幣先有 6/10 正面，再有 44/90 正面。總頻率是多少？\n頻率剛好 0.5 就證明硬幣公平。",
+    "en": "One coin shows 6 heads in 10 tosses, then 44 in 90. Find the pooled relative frequency.\nA relative frequency of 0.5 proves fairness."
+   },
+   "steps": [
+    {
+     "zh": "有限樣本可在不同真實概率下出現。",
+     "en": "Different underlying probabilities can produce the same finite sample."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n有限樣本可在不同真實概率下出現。\n先前獨立結果不會使下次試驗作補償。",
+    "en": "False\nDifferent underlying probabilities can produce the same finite sample.\nPrevious independent outcomes do not create compensation on the next trial."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 有限樣本可在不同真實概率下出現。",
+      "en": "Recheck the conditions. Different underlying probabilities can produce the same finite sample."
+     },
+     {
+      "zh": "答對了。 有限樣本可在不同真實概率下出現。",
+      "en": "Correct. Different underlying probabilities can produce the same finite sample."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+   },
+   "questionId": "c2-10-3-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+   },
+   "questionId": "c2-10-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+   },
+   "questionId": "c2-10-3-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+   },
+   "questionId": "c2-10-3-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+   },
+   "questionId": "c2-10-3-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+   },
+   "questionId": "c2-10-3-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+   },
+   "questionId": "c2-10-3-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+   },
+   "questionId": "c2-10-3-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+   },
+   "questionId": "c2-10-3-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c2-10-3-number-13"
+  }
+ ]
+}

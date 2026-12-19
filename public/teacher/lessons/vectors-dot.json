@@ -1,0 +1,1085 @@
+{
+ "id": "vectors-dot",
+ "chapter": "c2-6",
+ "kind": "skill",
+ "title": {
+  "zh": "數量積與受限投影",
+  "en": "Dot products and constrained projection"
+ },
+ "path": "teaching/senior-math/skills/vectors-dot/",
+ "count": 15,
+ "summary": {
+  "zh": "連結有向投影、夾角及距離平方，分辨直線投影與線段最近點。",
+  "en": "Connect signed projection, angle and squared distance; distinguish a line projection from a nearest point on a segment."
+ },
+ "parents": [
+  "c2-6-2"
+ ],
+ "questions": [
+  {
+   "id": "skill-vectors-dot-example-1",
+   "number": 1,
+   "lessonId": "vectors-dot",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "計算u·v，解釋其符號。\n$u=(2,1),\\ v=(3,-4)$",
+    "en": "Calculate u·v and interpret its sign.\n$u=(2,1),\\ v=(3,-4)$"
+   },
+   "answer": {
+    "zh": "數量積2；夾角為銳角。",
+    "en": "Dot product 2; the angle is acute."
+   },
+   "steps": [
+    {
+     "zh": "把兩乘積相加。\n$u\\cdot v=6-4=2$",
+     "en": "Add the two products.\n$u\\cdot v=6-4=2$"
+    },
+    {
+     "zh": "餘弦為正，表示銳角。",
+     "en": "A positive cosine means an acute angle."
+    },
+    {
+     "zh": "數量積是標量，不是坐標對。",
+     "en": "Dot product is a scalar, not a pair of coordinates."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把對應分量相乘。",
+     "en": "Multiply corresponding components."
+    },
+    {
+     "zh": "非零向量時，符號與cosθ相同。",
+     "en": "For nonzero vectors, the sign matches cosθ."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-dot-example-2",
+   "number": 2,
+   "lessonId": "vectors-dot",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求夾角，單位為度。\n$u=(1,0),\\ v=(1,1)$",
+    "en": "Find the angle in degrees.\n$u=(1,0),\\ v=(1,1)$"
+   },
+   "answer": {
+    "zh": "45°。",
+    "en": "45°."
+   },
+   "steps": [
+    {
+     "zh": "標準化數量積為1/√2。\n$\\cos\\theta=1/(1\\cdot\\sqrt2)$",
+     "en": "The normalized dot product is 1/√2.\n$\\cos\\theta=1/(1\\cdot\\sqrt2)$"
+    },
+    {
+     "zh": "取[0°,180°]內的角。\n$\\theta=45^\\circ$",
+     "en": "Choose the angle in [0°,180°].\n$\\theta=45^\\circ$"
+    },
+    {
+     "zh": "向量夾角使用指定主值區間。",
+     "en": "A vector angle uses the specified principal interval."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "求數量積及兩個模。",
+     "en": "Compute dot product and both lengths."
+    },
+    {
+     "zh": "除以兩個非零模的乘積。",
+     "en": "Divide by the product of nonzero lengths."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-dot-example-3",
+   "number": 3,
+   "lessonId": "vectors-dot",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求使|v−tu|最小的t，並解釋幾何意義。\n$u=(2,0),\\ v=(3,4)$",
+    "en": "Find t minimizing |v−tu| and explain the geometry.\n$u=(2,0),\\ v=(3,4)$"
+   },
+   "answer": {
+    "zh": "t=3/2；最小距離4。",
+    "en": "t=3/2; minimum distance 4."
+   },
+   "steps": [
+    {
+     "zh": "寫出距離平方。\n$|v-tu|^2=(3-2t)^2+16$",
+     "en": "Write the squared distance.\n$|v-tu|^2=(3-2t)^2+16$"
+    },
+    {
+     "zh": "射影處的平方項為零。\n$t=3/2,\\ v-tu=(0,4)$",
+     "en": "Its square term vanishes at the projection.\n$t=3/2,\\ v-tu=(0,4)$"
+    },
+    {
+     "zh": "|u|≠1時，係數t不等於射影長度。",
+     "en": "The coefficient t is not itself the projection length when |u|≠1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "餘向量應垂直u。",
+     "en": "The residual should be perpendicular to u."
+    },
+    {
+     "zh": "也可用配方。",
+     "en": "Alternatively complete a square."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-dot-number-4",
+   "number": 4,
+   "lessonId": "vectors-dot",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求k，使u垂直v。\n$u=(1,2),\\ v=(k,3)$",
+    "en": "Find k making u perpendicular to v.\n$u=(1,2),\\ v=(k,3)$"
+   },
+   "answer": {
+    "zh": "k=−6。",
+    "en": "k=−6."
+   },
+   "steps": [
+    {
+     "zh": "建立標量方程。\n$k+2\\cdot3=0$",
+     "en": "Form the scalar equation.\n$k+2\\cdot3=0$"
+    },
+    {
+     "zh": "求參數。\n$k=-6$",
+     "en": "Solve the parameter.\n$k=-6$"
+    },
+    {
+     "zh": "平行用行列式，不是數量積為零。",
+     "en": "Parallelism uses a determinant, not a zero dot product."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "令數量積為零。",
+     "en": "Set the dot product to zero."
+    },
+    {
+     "zh": "兩向量均非零。",
+     "en": "Both vectors are nonzero."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-dot-number-5",
+   "number": 5,
+   "lessonId": "vectors-dot",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求|u+v|²。\n$|u|=3,\\ |v|=4,\\ u\\cdot v=2$",
+    "en": "Find |u+v|².\n$|u|=3,\\ |v|=4,\\ u\\cdot v=2$"
+   },
+   "answer": {
+    "zh": "29。",
+    "en": "29."
+   },
+   "steps": [
+    {
+     "zh": "使用模平方恆等式。\n$|u+v|^2=|u|^2+2u\\cdot v+|v|^2$",
+     "en": "Use the norm identity.\n$|u+v|^2=|u|^2+2u\\cdot v+|v|^2$"
+    },
+    {
+     "zh": "代入三個量。\n$9+4+16=29$",
+     "en": "Substitute all three quantities.\n$9+4+16=29$"
+    },
+    {
+     "zh": "不可把2u·v誤成u·v。",
+     "en": "Do not replace 2u·v by u·v."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用數量積展開。",
+     "en": "Expand with the dot product."
+    },
+    {
+     "zh": "有兩個交叉項。",
+     "en": "There are two cross terms."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-dot-number-6",
+   "number": 6,
+   "lessonId": "vectors-dot",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求功，單位焦耳。\n$F=(3,4)\\text{ N},\\ s=(2,-1)\\text{ m}$",
+    "en": "Find the work in joules.\n$F=(3,4)\\text{ N},\\ s=(2,-1)\\text{ m}$"
+   },
+   "answer": {
+    "zh": "2焦耳。",
+    "en": "2 J."
+   },
+   "steps": [
+    {
+     "zh": "計算各方向貢獻。\n$W=3\\cdot2+4(-1)$",
+     "en": "Calculate the directional contributions.\n$W=3\\cdot2+4(-1)$"
+    },
+    {
+     "zh": "相加並加上焦耳單位。\n$W=2\\text{ J}$",
+     "en": "Combine with joule units.\n$W=2\\text{ J}$"
+    },
+    {
+     "zh": "兩模直接相乘會忽略夾角。",
+     "en": "Multiplying the two magnitudes would ignore the angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "功為力與位移的數量積。",
+     "en": "Work is force dotted with displacement."
+    },
+    {
+     "zh": "反向分量貢獻負值。",
+     "en": "Opposed components contribute negatively."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-dot-number-7",
+   "number": 7,
+   "lessonId": "vectors-dot",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求v在正x軸方向的有符號射影。\n$v=(-3,4)$",
+    "en": "Find the signed scalar projection of v onto the positive x-axis.\n$v=(-3,4)$"
+   },
+   "answer": {
+    "zh": "−3。",
+    "en": "−3."
+   },
+   "steps": [
+    {
+     "zh": "與軸的單位向量作數量積。\n$v\\cdot(1,0)=-3$",
+     "en": "Dot with the axis unit vector.\n$v\\cdot(1,0)=-3$"
+    },
+    {
+     "zh": "有符號射影須保留符號。",
+     "en": "Keep the sign for a signed projection."
+    },
+    {
+     "zh": "射影線段長為3；有符號射影則為−3。",
+     "en": "Projection length would be 3; the signed projection is −3."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用單位方向(1,0)。",
+     "en": "Use the unit direction (1,0)."
+    },
+    {
+     "zh": "負射影表示與該方向相反。",
+     "en": "A negative projection points opposite that direction."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-dot-written-8",
+   "number": 8,
+   "lessonId": "vectors-dot",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "證明等長向量的和與差數量積為零，並說明零向量的例外用語。\n$|u|=|v|$",
+    "en": "Prove that equal-length vectors have perpendicular sum and difference, with a zero-vector caveat.\n$|u|=|v|$"
+   },
+   "answer": {
+    "zh": "數量積為零；談夾角須兩向量均非零。",
+    "en": "The dot product is zero; an angle requires both vectors nonzero."
+   },
+   "steps": [
+    {
+     "zh": "用數量積對稱性。\n$(u+v)\\cdot(u-v)=|u|^2-|v|^2=0$",
+     "en": "Use symmetry of dot product.\n$(u+v)\\cdot(u-v)=|u|^2-|v|^2=0$"
+    },
+    {
+     "zh": "若兩結果向量均非零，夾角為90°；否則只使用數量積為零的敘述。",
+     "en": "If both resulting vectors are nonzero their angle is 90°; otherwise only the dot-product statement applies."
+    },
+    {
+     "zh": "u=v時差向量為零，夾角未定義。",
+     "en": "u=v makes the difference zero and its angle undefined."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開(u+v)·(u−v)。",
+     "en": "Expand (u+v)·(u−v)."
+    },
+    {
+     "zh": "交叉項抵消。",
+     "en": "The mixed terms cancel."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "數量積為零；談夾角須兩向量均非零。",
+     "en": "The dot product is zero; an angle requires both vectors nonzero."
+    },
+    {
+     "zh": "u=v時差向量為零，夾角未定義。",
+     "en": "u=v makes the difference zero and its angle undefined."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-dot-number-9",
+   "number": 9,
+   "lessonId": "vectors-dot",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "由三個模求u·v。\n$|u|=2,\\ |v|=3,\\ |u-v|=4$",
+    "en": "Find u·v from the three norms.\n$|u|=2,\\ |v|=3,\\ |u-v|=4$"
+   },
+   "answer": {
+    "zh": "−3/2。",
+    "en": "−3/2."
+   },
+   "steps": [
+    {
+     "zh": "建立平方關係。\n$16=4+9-2u\\cdot v$",
+     "en": "Relate the squares.\n$16=4+9-2u\\cdot v$"
+    },
+    {
+     "zh": "解標量方程。\n$u\\cdot v=-3/2$",
+     "en": "Solve the scalar equation.\n$u\\cdot v=-3/2$"
+    },
+    {
+     "zh": "負結果與鈍角一致。",
+     "en": "The negative result is consistent with an obtuse angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開差向量的模平方。",
+     "en": "Expand the squared difference."
+    },
+    {
+     "zh": "交叉項帶負號。",
+     "en": "The cross term has a minus sign."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-dot-written-10",
+   "number": 10,
+   "lessonId": "vectors-dot",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "學生把u=0代入夾角公式，判定θ=90°。指出無效步驟。\n$\\cos\\theta=\\frac{u\\cdot v}{|u||v|}$",
+    "en": "A student inserts u=0 into the angle formula and concludes θ=90°. Identify the invalid step.\n$\\cos\\theta=\\frac{u\\cdot v}{|u||v|}$"
+   },
+   "answer": {
+    "zh": "公式要求兩個非零向量。",
+    "en": "The formula requires two nonzero vectors."
+   },
+   "steps": [
+    {
+     "zh": "分母為零。\n$|u||v|=0$",
+     "en": "The denominator vanishes.\n$|u||v|=0$"
+    },
+    {
+     "zh": "比值及向量夾角均未定義。",
+     "en": "The ratio and vector angle are undefined."
+    },
+    {
+     "zh": "只有數量積零，不能為零向量指定夾角。",
+     "en": "A zero dot product alone cannot assign an angle to zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查分母。",
+     "en": "Check the denominator."
+    },
+    {
+     "zh": "零除以零並非零。",
+     "en": "Zero divided by zero is not zero."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "公式要求兩個非零向量。",
+     "en": "The formula requires two nonzero vectors."
+    },
+    {
+     "zh": "只有數量積零，不能為零向量指定夾角。",
+     "en": "A zero dot product alone cannot assign an angle to zero."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-dot-number-11",
+   "number": 11,
+   "lessonId": "vectors-dot",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求t，使v−tu垂直u。\n$u=(1,2),\\ v=(4,3)$",
+    "en": "Find t so v−tu is perpendicular to u.\n$u=(1,2),\\ v=(4,3)$"
+   },
+   "answer": {
+    "zh": "t=2。",
+    "en": "t=2."
+   },
+   "steps": [
+    {
+     "zh": "計算兩個數量積。\n$v\\cdot u=10,\\ u\\cdot u=5$",
+     "en": "Calculate the two dot products.\n$v\\cdot u=10,\\ u\\cdot u=5$"
+    },
+    {
+     "zh": "求係數。\n$t=10/5=2$",
+     "en": "Solve for the coefficient.\n$t=10/5=2$"
+    },
+    {
+     "zh": "分母應為模的平方。",
+     "en": "Use the squared norm in the denominator."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "令(v−tu)·u=0。",
+     "en": "Set (v−tu)·u=0."
+    },
+    {
+     "zh": "除以u·u。",
+     "en": "Divide by u·u."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-dot-written-12",
+   "number": 12,
+   "lessonId": "vectors-dot",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求線段AB上最接近P的點；說明為何無限制射影不足夠。\n$A=(0,0),B=(2,0),P=(3,4)$",
+    "en": "Find the point of segment AB closest to P; explain why unrestricted projection is insufficient.\n$A=(0,0),B=(2,0),P=(3,4)$"
+   },
+   "answer": {
+    "zh": "B最近；距離√17。",
+    "en": "B is nearest; distance √17."
+   },
+   "steps": [
+    {
+     "zh": "直線射影的x=3，不在[0,2]。\n$|(x,0)-P|^2=(x-3)^2+16$",
+     "en": "The line projection has x=3, outside [0,2].\n$|(x,0)-P|^2=(x-3)^2+16$"
+    },
+    {
+     "zh": "在[0,2]平方項遞減，因此最近點為端點。\n$Q=B=(2,0),\\ PQ=\\sqrt{17}$",
+     "en": "On [0,2] the square decreases, so the nearest point is the endpoint.\n$Q=B=(2,0),\\ PQ=\\sqrt{17}$"
+    },
+    {
+     "zh": "垂足在線段外時，不是可行最小點。",
+     "en": "A foot outside the segment is not a feasible minimizer."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先射影到整條直線。",
+     "en": "First project onto the whole line."
+    },
+    {
+     "zh": "再加上線段參數區間。",
+     "en": "Then impose the segment parameter interval."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "B最近；距離√17。",
+     "en": "B is nearest; distance √17."
+    },
+    {
+     "zh": "垂足在線段外時，不是可行最小點。",
+     "en": "A foot outside the segment is not a feasible minimizer."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-dot-written-13",
+   "number": 13,
+   "lessonId": "vectors-dot",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "描述滿足所示方程的全部X，包括A及B。\n$A=(-2,0),B=(2,0),\\ (X-A)\\cdot(X-B)=0$",
+    "en": "Describe all points X satisfying the displayed equation, including A and B.\n$A=(-2,0),B=(2,0),\\ (X-A)\\cdot(X-B)=0$"
+   },
+   "answer": {
+    "zh": "以AB為直徑的整個圓，包括端點。",
+    "en": "The complete circle with diameter AB, including its endpoints."
+   },
+   "steps": [
+    {
+     "zh": "展開數量積。\n$(x+2)(x-2)+y^2=0$",
+     "en": "Expand the dot product.\n$(x+2)(x-2)+y^2=0$"
+    },
+    {
+     "zh": "辨識圓；端點亦使乘積為零。\n$x^2+y^2=4$",
+     "en": "Recognize the circle; endpoints also give zero.\n$x^2+y^2=4$"
+    },
+    {
+     "zh": "直角解釋排除端點，但代數軌跡不排除。",
+     "en": "The right-angle interpretation excludes endpoints; the algebraic locus does not."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫X=(x,y)。",
+     "en": "Write X=(x,y)."
+    },
+    {
+     "zh": "使用代數方程不要求向量非零。",
+     "en": "Do not require nonzero vectors to use the algebraic equation."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以AB為直徑的整個圓，包括端點。",
+     "en": "The complete circle with diameter AB, including its endpoints."
+    },
+    {
+     "zh": "直角解釋排除端點，但代數軌跡不排除。",
+     "en": "The right-angle interpretation excludes endpoints; the algebraic locus does not."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-vectors-dot-1",
+   "number": 14,
+   "lessonId": "vectors-dot",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "選出(1,2)·(3,4)。\nA. $(3,8)$\nB. $11$\nC. $21$\nD. $-5$",
+    "en": "Choose (1,2)·(3,4).\nA. $(3,8)$\nB. $11$\nC. $21$\nD. $-5$"
+   },
+   "answer": {
+    "zh": "B：11。",
+    "en": "B: 11."
+   },
+   "steps": [
+    {
+     "zh": "求分量乘積。\n$1\\cdot3=3,\\quad 2\\cdot4=8$",
+     "en": "Compute the component products.\n$1\\cdot3=3,\\quad 2\\cdot4=8$"
+    },
+    {
+     "zh": "相加。\n$3+8=11$",
+     "en": "Add them.\n$3+8=11$"
+    },
+    {
+     "zh": "數量積與行列式回答不同問題。",
+     "en": "Dot product and determinant answer different questions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "數量積為標量。",
+     "en": "Dot product is scalar."
+    },
+    {
+     "zh": "把對應乘積相加。",
+     "en": "Add the corresponding products."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-vectors-dot-2",
+   "number": 15,
+   "lessonId": "vectors-dot",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "把v=(3,4)射影到u=(2,0)：選出tu中的係數t。\nA. $3$\nB. $5$\nC. $1.5$\nD. $6$",
+    "en": "Project v=(3,4) onto u=(2,0): choose the coefficient t in tu.\nA. $3$\nB. $5$\nC. $1.5$\nD. $6$"
+   },
+   "answer": {
+    "zh": "C：1.5。",
+    "en": "C: 1.5."
+   },
+   "steps": [
+    {
+     "zh": "匹配水平分量。\n$(2t,0)=(3,0)$",
+     "en": "Match the horizontal component.\n$(2t,0)=(3,0)$"
+    },
+    {
+     "zh": "除以二。\n$t=3/2$",
+     "en": "Divide by two.\n$t=3/2$"
+    },
+    {
+     "zh": "方向為單位向量時，射影標量才等於係數。",
+     "en": "The scalar projection and the coefficient agree only for a unit direction."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "射影向量為(3,0)。",
+     "en": "The projected vector is (3,0)."
+    },
+    {
+     "zh": "解2t=3。",
+     "en": "Solve 2t=3."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "數量積與受限投影",
+    "en": "Dot products and constrained projection"
+   },
+   "body": {
+    "zh": "解釋數量積的符號。",
+    "en": "Interpret the sign of a dot product."
+   },
+   "steps": [
+    {
+     "zh": "正確展開向量模的平方。",
+     "en": "Expand squared vector norms correctly."
+    },
+    {
+     "zh": "解釋夾角或最小點前，檢查零向量及線段端點。",
+     "en": "Check zero vectors and segment endpoints before interpreting an angle or minimizer."
+    }
+   ],
+   "notes": {
+    "zh": "把係數t、有向投影長t|u|及向量tu分三欄。\n畫線段外垂足，標明可行參數範圍。",
+    "en": "Keep coefficient t, signed projected length t|u| and vector tu in separate columns.\nSketch the external foot and highlight the admissible segment interval."
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "數量積為標量。",
+    "en": "Dot product is scalar."
+   },
+   "questionId": "diagnostic-vectors-dot-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "射影向量為(3,0)。",
+    "en": "The projected vector is (3,0)."
+   },
+   "questionId": "diagnostic-vectors-dot-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "預測v越過垂直方向時u·v的符號。",
+    "en": "Predict the sign of u·v as v crosses the perpendicular direction."
+   },
+   "steps": [
+    {
+     "zh": "餘向量v−tu與u數量積為零；v＝0時投影為零，但夾角未定義。",
+     "en": "The residual v−tu has zero dot product with u; when v=0, projection is zero but its angle is undefined."
+    }
+   ],
+   "notes": {
+    "zh": "把(3,4)投影到(2,0)，標係數1.5、投影長3及向量(3,0)。",
+    "en": "Project (3,4) onto (2,0): label coefficient 1.5, projected length 3 and vector (3,0)."
+   }
+  },
+  {
+   "title": {
+    "zh": "投影是正交分解",
+    "en": "Projection is an orthogonal decomposition"
+   },
+   "body": {
+    "zh": "把運動分成平行與垂直分量，便能處理最近點問題。",
+    "en": "Closest-point questions become manageable by splitting motion into parallel and perpendicular components."
+   },
+   "steps": [
+    {
+     "zh": "從v減去u的某倍數，使餘向量與u數量積為零；該倍數是投影係數，不是投影長度。",
+     "en": "Subtract a multiple of u from v so that the remainder has zero dot product with u. The resulting multiple is a projection coefficient, not a projected length."
+    },
+    {
+     "zh": "令餘向量數量積為零。\n$u\\cdot(v-tu)=0$",
+     "en": "Force the residual to have zero dot product.\n$u\\cdot(v-tu)=0$"
+    },
+    {
+     "zh": "只在方向向量非零時求解。\n$t=(u\\cdot v)/|u|^2$",
+     "en": "Solve only when the direction vector is nonzero.\n$t=(u\\cdot v)/|u|^2$"
+    }
+   ],
+   "notes": {
+    "zh": "幾何投影↔純量係數↔關於t的配方式。",
+    "en": "Geometric shadow ↔ scalar coefficient ↔ completed square in t."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$t=\\frac{u\\cdot v}{u\\cdot u},\\quad |v-tu|^2=|v|^2-2t(u\\cdot v)+t^2|u|^2$",
+    "en": "$t=\\frac{u\\cdot v}{u\\cdot u},\\quad |v-tu|^2=|v|^2-2t(u\\cdot v)+t^2|u|^2$"
+   },
+   "steps": [
+    {
+     "zh": "夾角公式要求兩向量非零。",
+     "en": "The angle formula requires two nonzero vectors."
+    },
+    {
+     "zh": "對線段A＋t(B−A)，須限制0≤t≤1，必要時比較端點。",
+     "en": "For a segment A+t(B−A), restrict 0≤t≤1 and compare endpoints when needed."
+    },
+    {
+     "zh": "垂足(3,0)在線段(0,0)至(2,0)外；線段最近點是(2,0)。",
+     "en": "A perpendicular foot at (3,0) is outside the segment from (0,0) to (2,0); the nearest segment point is (2,0)."
+    }
+   ],
+   "notes": {
+    "zh": "只改變u長度而不改方向，t及tu各如何改變？",
+    "en": "How does changing the length of u without changing its direction alter t and tu?"
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 (3,1) 在 (1,1) 上的向量投影。",
+    "en": "Project (3,1) onto (1,1)."
+   },
+   "steps": [
+    {
+     "zh": "係數為 4/2 = 2，故投影為 (2,2)。",
+     "en": "The coefficient is 4/2 = 2, giving (2,2)."
+    },
+    {
+     "zh": "設投影為 (t,t)，殘差 (3−t,1−t) 與 (1,1) 垂直，得 t = 2。",
+     "en": "Require the residual (3−t,1−t) to be perpendicular to (1,1), so t = 2."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n係數為 4/2 = 2，故投影為 (2,2)。\n設投影為 (t,t)，殘差 (3−t,1−t) 與 (1,1) 垂直，得 t = 2。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe coefficient is 4/2 = 2, giving (2,2).\nRequire the residual (3−t,1−t) to be perpendicular to (1,1), so t = 2."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把對應分量相乘。",
+    "en": "Multiply corresponding components."
+   },
+   "questionId": "skill-vectors-dot-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "求數量積及兩個模。",
+    "en": "Compute dot product and both lengths."
+   },
+   "questionId": "skill-vectors-dot-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "餘向量應垂直u。",
+    "en": "The residual should be perpendicular to u."
+   },
+   "questionId": "skill-vectors-dot-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 (3,1) 在 (1,1) 上的向量投影。\n投影長度是 2。",
+    "en": "Project (3,1) onto (1,1).\nThe projection length is 2."
+   },
+   "steps": [
+    {
+     "zh": "向量 (2,2) 的模為 2√2。",
+     "en": "The vector (2,2) has magnitude 2√2."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n向量 (2,2) 的模為 2√2。\nu·v是純量，逐分量乘積不是數量積答案。\n零向量的數量積可為零，但不能因此賦予夾角。",
+    "en": "False\nThe vector (2,2) has magnitude 2√2.\nu·v is a scalar, whereas componentwise multiplication is not the dot-product answer.\nDot product zero is valid for a zero vector but does not assign it an angle."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 向量 (2,2) 的模為 2√2。",
+      "en": "Recheck the conditions. The vector (2,2) has magnitude 2√2."
+     },
+     {
+      "zh": "答對了。 向量 (2,2) 的模為 2√2。",
+      "en": "Correct. The vector (2,2) has magnitude 2√2."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "令數量積為零。",
+    "en": "Set the dot product to zero."
+   },
+   "questionId": "skill-vectors-dot-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用數量積展開。",
+    "en": "Expand with the dot product."
+   },
+   "questionId": "skill-vectors-dot-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "功為力與位移的數量積。",
+    "en": "Work is force dotted with displacement."
+   },
+   "questionId": "skill-vectors-dot-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用單位方向(1,0)。",
+    "en": "Use the unit direction (1,0)."
+   },
+   "questionId": "skill-vectors-dot-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開(u+v)·(u−v)。",
+    "en": "Expand (u+v)·(u−v)."
+   },
+   "questionId": "skill-vectors-dot-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開差向量的模平方。",
+    "en": "Expand the squared difference."
+   },
+   "questionId": "skill-vectors-dot-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查分母。",
+    "en": "Check the denominator."
+   },
+   "questionId": "skill-vectors-dot-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "令(v−tu)·u=0。",
+    "en": "Set (v−tu)·u=0."
+   },
+   "questionId": "skill-vectors-dot-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先射影到整條直線。",
+    "en": "First project onto the whole line."
+   },
+   "questionId": "skill-vectors-dot-written-12"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "選擇投影係數為負的v，解釋投影向量方向。",
+    "en": "Choose v whose projection has negative coefficient and explain the direction of the projected vector."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "列出把數量積商解釋為餘弦前所需的兩個非零條件。",
+    "en": "Name the two assumptions needed before interpreting a dot-product quotient as a cosine."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫X=(x,y)。\n分別評核展開式、可行參數範圍及幾何解釋。示例：t＝3/2不在[0,1]，故線段最近點在t＝1。",
+    "en": "Write X=(x,y).\nCredit expansion, admissible parameter range and geometric interpretation independently. Sample: t=3/2 is outside [0,1], so the nearest segment point occurs at t=1."
+   },
+   "questionId": "skill-vectors-dot-written-13"
+  }
+ ]
+}

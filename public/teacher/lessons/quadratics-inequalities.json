@@ -1,0 +1,1258 @@
+{
+ "id": "quadratics-inequalities",
+ "chapter": "c1-2",
+ "kind": "skill",
+ "title": {
+  "zh": "二次式符號與解集",
+  "en": "Quadratic signs and solution sets"
+ },
+ "path": "teaching/senior-math/skills/quadratics-inequalities/",
+ "count": 15,
+ "summary": {
+  "zh": "用根分割數線，再保留端點及定義域條件。",
+  "en": "Use roots to partition a line, then retain endpoint and domain conditions."
+ },
+ "parents": [
+  "c1-2-3"
+ ],
+ "questions": [
+  {
+   "id": "skill-quadratics-inequalities-example-1",
+   "number": 1,
+   "lessonId": "quadratics-inequalities",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "解嚴格不等式。\n$(x-1)(x-4)>0$",
+    "en": "Solve the strict inequality.\n$(x-1)(x-4)>0$"
+   },
+   "answer": {
+    "zh": "(−∞,1)∪(4,∞)。",
+    "en": "(−∞,1)∪(4,∞)."
+   },
+   "steps": [
+    {
+     "zh": "找邊界及符號。\n$1,4;\\quad+,-,+$",
+     "en": "Locate the boundaries and signs.\n$1,4;\\quad+,-,+$"
+    },
+    {
+     "zh": "嚴格不等式排除根。\n$x<1\\text{ or }x>4$",
+     "en": "Exclude roots because the inequality is strict.\n$x<1\\text{ or }x>4$"
+    },
+    {
+     "zh": "端點使積為零而非正。",
+     "en": "The endpoints make the product zero, not positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "在兩根分割。",
+     "en": "Partition at the two roots."
+    },
+    {
+     "zh": "兩因式同號時積為正。",
+     "en": "A product is positive when both factors have the same sign."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-inequalities-example-2",
+   "number": 2,
+   "lessonId": "quadratics-inequalities",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求解並說明端點包含情況。\n$-x^2+4x-3\\ge0$",
+    "en": "Solve and justify inclusion of endpoints.\n$-x^2+4x-3\\ge0$"
+   },
+   "answer": {
+    "zh": "[1,3]。",
+    "en": "[1,3]."
+   },
+   "steps": [
+    {
+     "zh": "用首項為正的形式。\n$(x-1)(x-3)\\le0$",
+     "en": "Use the positive-leading form.\n$(x-1)(x-3)\\le0$"
+    },
+    {
+     "zh": "選內側並包含等號。\n$1\\le x\\le3$",
+     "en": "Choose the inside region with equality.\n$1\\le x\\le3$"
+    },
+    {
+     "zh": "首項符號反轉原符號排列。",
+     "en": "The leading sign reverses the usual sign pattern."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "提出負號。",
+     "en": "Factor out the negative sign."
+    },
+    {
+     "zh": "乘 −1 並反轉不等號。",
+     "en": "Multiply the inequality by −1 and reverse it."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-inequalities-example-3",
+   "number": 3,
+   "lessonId": "quadratics-inequalities",
+   "chapter": "c1-2",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求使式子對每個實數 x 均嚴格為正的所有 k。\n$x^2-2x+k>0$",
+    "en": "Find every k making the expression strictly positive for every real x.\n$x^2-2x+k>0$"
+   },
+   "answer": {
+    "zh": "k>1。",
+    "en": "k>1."
+   },
+   "steps": [
+    {
+     "zh": "顯示最小值。\n$x^2-2x+k=(x-1)^2+k-1$",
+     "en": "Expose the smallest value.\n$x^2-2x+k=(x-1)^2+k-1$"
+    },
+    {
+     "zh": "嚴格正值亦須涵蓋頂點輸入。\n$k-1>0\\Rightarrow k>1$",
+     "en": "Strict positivity includes the vertex input.\n$k-1>0\\Rightarrow k>1$"
+    },
+    {
+     "zh": "k=1 在 x=1 失敗，儘管其他輸入均為正。",
+     "en": "k=1 fails at x=1, even though all other inputs give positive values."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用全域最小值，不只試幾個輸入。",
+     "en": "Use the global minimum, not a few test inputs."
+    },
+    {
+     "zh": "以 x=1 配方。",
+     "en": "Complete the square around x=1."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-inequalities-exercise-1",
+   "number": 4,
+   "lessonId": "quadratics-inequalities",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "有多少整數滿足不等式？\n$x^2<9$",
+    "en": "How many integers satisfy the inequality?\n$x^2<9$"
+   },
+   "answer": {
+    "zh": "5。",
+    "en": "5."
+   },
+   "steps": [
+    {
+     "zh": "轉換平方界限。\n$-3<x<3$",
+     "en": "Convert the square bound.\n$-3<x<3$"
+    },
+    {
+     "zh": "列允許整數。\n$-2,-1,0,1,2$",
+     "en": "List the permitted integers.\n$-2,-1,0,1,2$"
+    },
+    {
+     "zh": "兩端點均不允許。",
+     "en": "Neither endpoint is allowed."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先在實數中解。",
+     "en": "Solve over the reals first."
+    },
+    {
+     "zh": "−3 及 3 為開端點。",
+     "en": "The interval is open at −3 and 3."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-inequalities-exercise-2",
+   "number": 5,
+   "lessonId": "quadratics-inequalities",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "說明把 > 改成 ≥ 後有何確切改變。\n$(x-2)(x-5)>0$",
+    "en": "Explain exactly what changes if > is replaced by ≥.\n$(x-2)(x-5)>0$"
+   },
+   "answer": {
+    "zh": "只增加 x=2 及 x=5。",
+    "en": "Add x=2 and x=5, and nothing else."
+   },
+   "steps": [
+    {
+     "zh": "嚴格解為兩條開射線。\n$(-\\infty,2)\\cup(5,\\infty)$",
+     "en": "The strict solution uses two open rays.\n$(-\\infty,2)\\cup(5,\\infty)$"
+    },
+    {
+     "zh": "非嚴格不等式恰增加兩根。\n$(-\\infty,2]\\cup[5,\\infty)$",
+     "en": "The weak inequality adds precisely the two roots.\n$(-\\infty,2]\\cup[5,\\infty)$"
+    },
+    {
+     "zh": "端點包含情況改變不會反轉區間符號。",
+     "en": "Changing endpoint inclusion does not reverse the interval signs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區間符號不變。",
+     "en": "The interval signs remain unchanged."
+    },
+    {
+     "zh": "只增加根處的等號。",
+     "en": "Only equality at roots is added."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "嚴格解為兩條開射線。",
+     "en": "The strict solution uses two open rays."
+    },
+    {
+     "zh": "非嚴格不等式恰增加兩根。",
+     "en": "The weak inequality adds precisely the two roots."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-inequalities-exercise-3",
+   "number": 6,
+   "lessonId": "quadratics-inequalities",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求解並說明為何不獲得一段區間。\n$(x-2)^2\\le0$",
+    "en": "Solve the inequality and explain why an interval is not obtained.\n$(x-2)^2\\le0$"
+   },
+   "answer": {
+    "zh": "單元素集合 {2}。",
+    "en": "The singleton {2}."
+   },
+   "steps": [
+    {
+     "zh": "合併非負性及已知上界。\n$0\\le(x-2)^2\\le0$",
+     "en": "Combine nonnegativity with the given bound.\n$0\\le(x-2)^2\\le0$"
+    },
+    {
+     "zh": "平方必為零。\n$x=2$",
+     "en": "The square must vanish.\n$x=2$"
+    },
+    {
+     "zh": "二重根不產生負值區域。",
+     "en": "A double root does not create a negative region."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "實數平方不可能負。",
+     "en": "A real square cannot be negative."
+    },
+    {
+     "zh": "只可能等號。",
+     "en": "Only equality is possible."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "合併非負性及已知上界。",
+     "en": "Combine nonnegativity with the given bound."
+    },
+    {
+     "zh": "平方必為零。",
+     "en": "The square must vanish."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-inequalities-exercise-4",
+   "number": 7,
+   "lessonId": "quadratics-inequalities",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求解並對每個實輸入說明。\n$x^2+x+1>0$",
+    "en": "Solve and justify the answer for every real input.\n$x^2+x+1>0$"
+   },
+   "answer": {
+    "zh": "全體實數 x。",
+    "en": "All real x."
+   },
+   "steps": [
+    {
+     "zh": "準確配方。\n$x^2+x+1=(x+1/2)^2+3/4$",
+     "en": "Complete exactly.\n$x^2+x+1=(x+1/2)^2+3/4$"
+    },
+    {
+     "zh": "每個輸出至少 3/4。\n$x^2+x+1\\ge3/4>0$",
+     "en": "Every output is at least 3/4.\n$x^2+x+1\\ge3/4>0$"
+    },
+    {
+     "zh": "單憑無根不足，還須知道函數符號。",
+     "en": "No roots alone is insufficient without the sign of the function."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "配方。",
+     "en": "Complete the square."
+    },
+    {
+     "zh": "剩餘常數為正。",
+     "en": "The remaining constant is positive."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "準確配方。",
+     "en": "Complete exactly."
+    },
+    {
+     "zh": "每個輸出至少 3/4。",
+     "en": "Every output is at least 3/4."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-inequalities-exercise-5",
+   "number": 8,
+   "lessonId": "quadratics-inequalities",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "同時解兩個限制。\n$x^2-5x+6\\le0,\\quad x>2$",
+    "en": "Solve both restrictions simultaneously.\n$x^2-5x+6\\le0,\\quad x>2$"
+   },
+   "answer": {
+    "zh": "(2,3]。",
+    "en": "(2,3]."
+   },
+   "steps": [
+    {
+     "zh": "分解並選非嚴格內區間。\n$(x-2)(x-3)\\le0\\Rightarrow x\\in[2,3]$",
+     "en": "Factor and select the weak inside interval.\n$(x-2)(x-3)\\le0\\Rightarrow x\\in[2,3]$"
+    },
+    {
+     "zh": "使用額外嚴格限制。\n$x\\in(2,3]$",
+     "en": "Apply the additional strict restriction.\n$x\\in(2,3]$"
+    },
+    {
+     "zh": "某端點符合一條件，仍可能不符合另一條件。",
+     "en": "A valid endpoint for one condition may fail the other."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先解二次限制。",
+     "en": "Solve the quadratic restriction first."
+    },
+    {
+     "zh": "把 [2,3] 與 x>2 取交。",
+     "en": "Intersect [2,3] with x>2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "分解並選非嚴格內區間。",
+     "en": "Factor and select the weak inside interval."
+    },
+    {
+     "zh": "使用額外嚴格限制。",
+     "en": "Apply the additional strict restriction."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-inequalities-exercise-6",
+   "number": 9,
+   "lessonId": "quadratics-inequalities",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "不乘以正負未明的分母，解不等式。\n$\\frac{x-1}{x+2}\\ge0$",
+    "en": "Solve without multiplying by an unknown-sign denominator.\n$\\frac{x-1}{x+2}\\ge0$"
+   },
+   "answer": {
+    "zh": "(−∞,−2)∪[1,∞)。",
+    "en": "(−∞,−2)∪[1,∞)."
+   },
+   "steps": [
+    {
+     "zh": "商在兩臨界值外為正。\n$x<-2\\text{ or }x>1$",
+     "en": "The quotient is positive outside the two critical values.\n$x<-2\\text{ or }x>1$"
+    },
+    {
+     "zh": "只包含允許零點。\n$x\\in(-\\infty,-2)\\cup[1,\\infty)$",
+     "en": "Include only the allowed zero.\n$x\\in(-\\infty,-2)\\cup[1,\\infty)$"
+    },
+    {
+     "zh": "非嚴格不等式不允許分母零值。",
+     "en": "The weak inequality does not admit the denominator zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "標 −2 為禁值、1 為零點。",
+     "en": "Mark −2 as forbidden and 1 as a zero."
+    },
+    {
+     "zh": "檢查三符號區間。",
+     "en": "Test the three sign intervals."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "商在兩臨界值外為正。",
+     "en": "The quotient is positive outside the two critical values."
+    },
+    {
+     "zh": "只包含允許零點。",
+     "en": "Include only the allowed zero."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-inequalities-exercise-7",
+   "number": 10,
+   "lessonId": "quadratics-inequalities",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求此函數的實數定義域。\n$y=\\sqrt{-x^2+6x-5}$",
+    "en": "Find the real domain of this function.\n$y=\\sqrt{-x^2+6x-5}$"
+   },
+   "answer": {
+    "zh": "[1,5]。",
+    "en": "[1,5]."
+   },
+   "steps": [
+    {
+     "zh": "轉換定義域要求。\n$-(x-1)(x-5)\\ge0$",
+     "en": "Convert the domain requirement.\n$-(x-1)(x-5)\\ge0$"
+    },
+    {
+     "zh": "使用封閉內區間。\n$x\\in[1,5]$",
+     "en": "Use the closed inside interval.\n$x\\in[1,5]$"
+    },
+    {
+     "zh": "根號內為零可接受，負值不可。",
+     "en": "A zero radicand is allowed; a negative one is not."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "根號內須非負。",
+     "en": "The radicand must be nonnegative."
+    },
+    {
+     "zh": "連同負號分解根號內式。",
+     "en": "Factor the radicand with its negative sign."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "轉換定義域要求。",
+     "en": "Convert the domain requirement."
+    },
+    {
+     "zh": "使用封閉內區間。",
+     "en": "Use the closed inside interval."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-inequalities-exercise-8",
+   "number": 11,
+   "lessonId": "quadratics-inequalities",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "學生除以 x 得 x<2。修正論證。\n$x(x-2)<0$",
+    "en": "A student divides by x and concludes x<2. Repair the argument.\n$x(x-2)<0$"
+   },
+   "answer": {
+    "zh": "0<x<2。",
+    "en": "0<x<2."
+   },
+   "steps": [
+    {
+     "zh": "在兩根分割。\n$0,2;\\quad+,-,+$",
+     "en": "Partition at both roots.\n$0,2;\\quad+,-,+$"
+    },
+    {
+     "zh": "選負區域並排除零端點。\n$0<x<2$",
+     "en": "Select the negative region and reject zero endpoints.\n$0<x<2$"
+    },
+    {
+     "zh": "x=−1 反駁學生答案：乘積為正。",
+     "en": "x=−1 refutes the student answer: the product is positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "x 的符號未明。",
+     "en": "The sign of x is not known."
+    },
+    {
+     "zh": "負積須異號。",
+     "en": "A negative product needs opposite signs."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "在兩根分割。",
+     "en": "Partition at both roots."
+    },
+    {
+     "zh": "選負區域並排除零端點。",
+     "en": "Select the negative region and reject zero endpoints."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-inequalities-exercise-9",
+   "number": 12,
+   "lessonId": "quadratics-inequalities",
+   "chapter": "c1-2",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "長方形周長 20 米。哪些正邊長使面積至少 21 平方米？另列所有可能短邊長。\n$2(x+y)=20,\\quad xy\\ge21$",
+    "en": "A rectangle has perimeter 20 m. For which positive side lengths is its area at least 21 m²? State all possible shorter-side lengths too.\n$2(x+y)=20,\\quad xy\\ge21$"
+   },
+   "answer": {
+    "zh": "邊長 x、10−x，3≤x≤7；短邊在 [3,5]。",
+    "en": "Sides x and 10−x with 3≤x≤7; shorter side lies in [3,5]."
+   },
+   "steps": [
+    {
+     "zh": "合併模型及正邊長。\n$y=10-x,\\quad x\\in[3,7]$",
+     "en": "Combine the model with positive lengths.\n$y=10-x,\\quad x\\in[3,7]$"
+    },
+    {
+     "zh": "短邊為 min(x,10−x)。\n$3\\le\\min(x,y)\\le5$",
+     "en": "The shorter side is min(x,10−x).\n$3\\le\\min(x,y)\\le5$"
+    },
+    {
+     "zh": "解代數不等式後，還須再作短邊意義的解釋。",
+     "en": "A second interpretation is required after solving the algebraic inequality."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "消去 y，再區分任一邊與短邊。",
+     "en": "Eliminate y, then distinguish an arbitrary side from the shorter side."
+    },
+    {
+     "zh": "面積條件化成 (x−3)(x−7)≤0。",
+     "en": "The area condition becomes (x−3)(x−7)≤0."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "合併模型及正邊長。",
+     "en": "Combine the model with positive lengths."
+    },
+    {
+     "zh": "短邊為 min(x,10−x)。",
+     "en": "The shorter side is min(x,10−x)."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-inequalities-exercise-10",
+   "number": 13,
+   "lessonId": "quadratics-inequalities",
+   "chapter": "c1-2",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求式子對全體實數 x 非負的所有 a，並處理退化情況。\n$(a-1)x^2+2x+1\\ge0$",
+    "en": "Find every a such that the expression is nonnegative for all real x; account for degenerate cases.\n$(a-1)x^2+2x+1\\ge0$"
+   },
+   "answer": {
+    "zh": "a≥2。",
+    "en": "a≥2."
+   },
+   "steps": [
+    {
+     "zh": "排除非正首項情況。\n$a<1: f\\to-\\infty;\\quad a=1:2x+1$",
+     "en": "Exclude nonpositive leading cases.\n$a<1: f\\to-\\infty;\\quad a=1:2x+1$"
+    },
+    {
+     "zh": "正首項係數要求不穿入負區域。\n$4-4(a-1)\\le0\\Rightarrow a\\ge2$",
+     "en": "Positive leading coefficient requires no crossing below zero.\n$4-4(a-1)\\le0\\Rightarrow a\\ge2$"
+    },
+    {
+     "zh": "a=2 時 (x+1)² 取得允許的零值。",
+     "en": "At a=2 the square (x+1)² attains zero, which is permitted."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "負首項係數在大 |x| 時失敗；a=1 為一次。",
+     "en": "A negative leading coefficient fails for large |x|; a=1 is linear."
+    },
+    {
+     "zh": "a>1 時用頂點或 Δ≤0。",
+     "en": "For a>1 use the vertex or Δ≤0."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "排除非正首項情況。",
+     "en": "Exclude nonpositive leading cases."
+    },
+    {
+     "zh": "正首項係數要求不穿入負區域。",
+     "en": "Positive leading coefficient requires no crossing below zero."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-quadratics-inequalities-1",
+   "number": 14,
+   "lessonId": "quadratics-inequalities",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "哪個是解集？\n$-(x-1)(x-3)>0$\nA. [1,3] 外側\nB. (1,3)\nC. [1,3]\nD. {1,3}",
+    "en": "Which is the solution?\n$-(x-1)(x-3)>0$\nA. Outside [1,3]\nB. (1,3)\nC. [1,3]\nD. {1,3}"
+   },
+   "answer": {
+    "zh": "B：(1,3)。",
+    "en": "B: (1,3)."
+   },
+   "steps": [
+    {
+     "zh": "反轉目標符號。\n$(x-1)(x-3)<0$",
+     "en": "Reverse the target sign.\n$(x-1)(x-3)<0$"
+    },
+    {
+     "zh": "選兩根之間。\n$1<x<3$",
+     "en": "Choose between the roots.\n$1<x<3$"
+    },
+    {
+     "zh": "首項符號改變時，死記外側規則會失敗。",
+     "en": "A memorised outside rule fails when the leading sign changes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "處理前方負號。",
+     "en": "Account for the leading minus."
+    },
+    {
+     "zh": "取負前的積須負。",
+     "en": "The product before negation must be negative."
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 前方負號反轉因式積符號；正值在兩根之間。",
+     "en": "A · The leading minus reverses the factor-product sign; positivity occurs between the roots."
+    },
+    {
+     "zh": "C · 1、3 處積為零；嚴格正排除它們。",
+     "en": "C · At 1 and 3 the product is zero; strict positivity excludes them."
+    },
+    {
+     "zh": "D · 根標邊界；嚴格不等式要式子正的區間。",
+     "en": "D · The roots mark boundaries; the strict inequality asks for intervals where the expression is positive."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-quadratics-inequalities-2",
+   "number": 15,
+   "lessonId": "quadratics-inequalities",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "解嚴格不等式。\n$(x-2)^2<0$\nA. {2}\nB. x<2\nC. 空集\nD. 全體實數",
+    "en": "Solve the strict inequality.\n$(x-2)^2<0$\nA. {2}\nB. x<2\nC. Empty set\nD. All real x"
+   },
+   "answer": {
+    "zh": "C：空集。",
+    "en": "C: empty set."
+   },
+   "steps": [
+    {
+     "zh": "限制所有輸出。\n$(x-2)^2\\ge0$",
+     "en": "Bound every output.\n$(x-2)^2\\ge0$"
+    },
+    {
+     "zh": "沒有實輸入符合嚴格界限。\n$\\varnothing$",
+     "en": "No real input meets the strict bound.\n$\\varnothing$"
+    },
+    {
+     "zh": "重根不能使平方為負。",
+     "en": "A repeated root cannot make a square negative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用實數平方非負。",
+     "en": "Use nonnegativity of a real square."
+    },
+    {
+     "zh": "即使 x=2 也為零，不是負。",
+     "en": "Even x=2 gives zero, not a negative value."
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · x=2 時平方零，不滿足嚴格負界限。",
+     "en": "A · At x=2 the square is zero, which does not satisfy a strictly negative bound."
+    },
+    {
+     "zh": "B · 負底式的平方為正；不能直接用未平方符號。",
+     "en": "B · A negative base has a positive square; its sign cannot be used without squaring."
+    },
+    {
+     "zh": "D · 每個實數平方非負，與所求嚴格負相反。",
+     "en": "D · Every real square is nonnegative, the opposite of the requested strict negativity."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "二次式符號與解集",
+    "en": "Quadratic signs and solution sets"
+   },
+   "body": {
+    "zh": "逐區間說明符號，不死記未附條件的內外規則。",
+    "en": "Justify the sign on each interval instead of memorising an unqualified inside/outside rule."
+   },
+   "steps": [
+    {
+     "zh": "把代數解集與模型及定義域限制取交集。",
+     "en": "Intersect an algebraic solution set with modelling and domain restrictions."
+    }
+   ],
+   "notes": {
+    "zh": "畫解集前先乘符號。\n與原限制取交集。",
+    "en": "Multiply signs before drawing the solution.\nIntersect with original restrictions."
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 前方負號反轉因式積符號；正值在兩根之間。\nC · 1、3 處積為零；嚴格正排除它們。\nD · 根標邊界；嚴格不等式要式子正的區間。",
+    "en": "A · The leading minus reverses the factor-product sign; positivity occurs between the roots.\nC · At 1 and 3 the product is zero; strict positivity excludes them.\nD · The roots mark boundaries; the strict inequality asks for intervals where the expression is positive."
+   },
+   "questionId": "diagnostic-quadratics-inequalities-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · x=2 時平方零，不滿足嚴格負界限。\nB · 負底式的平方為正；不能直接用未平方符號。\nD · 每個實數平方非負，與所求嚴格負相反。",
+    "en": "A · At x=2 the square is zero, which does not satisfy a strictly negative bound.\nB · A negative base has a positive square; its sign cannot be used without squaring.\nD · Every real square is nonnegative, the opposite of the requested strict negativity."
+   },
+   "questionId": "diagnostic-quadratics-inequalities-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "a 變號或兩根重合時，正值區間怎樣改變？",
+    "en": "How do the positive intervals change when a changes sign or the two roots merge?"
+   },
+   "steps": [
+    {
+     "zh": "從因式讀符號，比較嚴格及非嚴格端點。",
+     "en": "Read signs from factors and compare strict versus weak endpoints."
+    }
+   ],
+   "notes": {
+    "zh": "內外側錯誤時，重建兩因式符號表，不背口訣。",
+    "en": "For inside/outside errors, rebuild a two-factor sign chart instead of recalling a slogan."
+   }
+  },
+  {
+   "title": {
+    "zh": "根分割符號區間",
+    "en": "Roots partition sign intervals"
+   },
+   "body": {
+    "zh": "解方程給出邊界候選值，不等於不等式解集。",
+    "en": "Solving an equation gives boundary candidates, not the inequality solution set."
+   },
+   "steps": [
+    {
+     "zh": "連續二次式只可能在根處改變符號；各因式符號證明各區間的符號。",
+     "en": "A continuous quadratic can change sign only at its roots; factor signs justify each interval."
+    },
+    {
+     "zh": "r₁<r₂ 時，列各區域兩因式符號。\n$(-)(-),\\quad(+)(-),\\quad(+)(+)$",
+     "en": "For r₁<r₂, list the two factor signs in each region.\n$(-)(-),\\quad(+)(-),\\quad(+)(+)$"
+    },
+    {
+     "zh": "再乘 a 的符號。\n$a>0:+,-,+;\\quad a<0:-,+,-$",
+     "en": "Multiply by the sign of a.\n$a>0:+,-,+;\\quad a<0:-,+,-$"
+    }
+   ],
+   "notes": {
+    "zh": "連結符號表、拋物線及區間表示。",
+    "en": "Coordinate a sign chart, a parabola and interval notation."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$a(x-r_1)(x-r_2)$",
+    "en": "$a(x-r_1)(x-r_2)$"
+   },
+   "steps": [
+    {
+     "zh": "此三區表假設兩相異實根；重根及無根另處理。",
+     "en": "Distinct real roots are assumed for this three-region chart; repeated and absent roots need separate handling."
+    },
+    {
+     "zh": "−(x−1)(x−3) 在兩根內為正，不在外側。",
+     "en": "−(x−1)(x−3) is positive inside the roots, not outside."
+    }
+   ],
+   "notes": {
+    "zh": "加入分母後，哪個端點仍可保留？",
+    "en": "Which endpoint would survive after adding a denominator?"
+   }
+  },
+  {
+   "title": {
+    "zh": "端點與排除值",
+    "en": "Endpoints and excluded values"
+   },
+   "body": {
+    "zh": "空心或實心端點表示數學條件，不是畫圖偏好。",
+    "en": "An open or closed endpoint encodes a mathematical condition, not a drawing preference."
+   },
+   "steps": [
+    {
+     "zh": "非嚴格不等式可包含根，但不會恢復被禁止的分母零值。",
+     "en": "A weak inequality may include a root, but it never restores a forbidden denominator."
+    },
+    {
+     "zh": "分開分子零點及分母排除值。\n$x=1;\\quad x\\ne-2$",
+     "en": "Separate numerator zeros and denominator exclusions.\n$x=1;\\quad x\\ne-2$"
+    },
+    {
+     "zh": "檢查各區間，再包含允許的等號點。\n$(-\\infty,-2)\\cup[1,\\infty)$",
+     "en": "Test all intervals, then include only allowed equality points.\n$(-\\infty,-2)\\cup[1,\\infty)$"
+    }
+   ],
+   "notes": {
+    "zh": "檢查原定義域後才把根畫成實心或空心點。",
+    "en": "Show roots as closed or open dots only after checking the original domain."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$\\frac{x-1}{x+2}\\ge0,\\quad x\\ne-2$",
+    "en": "$\\frac{x-1}{x+2}\\ge0,\\quad x\\ne-2$"
+   },
+   "steps": [
+    {
+     "zh": "不可未分類便乘正負未明的式子。",
+     "en": "Do not multiply by an expression of unknown sign without splitting cases."
+    },
+    {
+     "zh": "x<0 時，乘 x 會反轉不等號。",
+     "en": "Multiplying by x can reverse an inequality when x<0."
+    }
+   ],
+   "notes": {
+    "zh": "加入分母後，哪個端點仍可保留？",
+    "en": "Which endpoint would survive after adding a denominator?"
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "解 $-(x-1)(x-3)>0$。",
+    "en": "Solve $-(x-1)(x-3)>0$."
+   },
+   "steps": [
+    {
+     "zh": "兩因式須異號，故 1 < x < 3。",
+     "en": "Opposite signs require 1 < x < 3."
+    },
+    {
+     "zh": "改寫為 1 − (x − 2)² > 0，離 2 小於 1。",
+     "en": "Rewrite as 1 − (x − 2)² > 0, a distance less than 1 from 2."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n兩因式須異號，故 1 < x < 3。\n改寫為 1 − (x − 2)² > 0，離 2 小於 1。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nOpposite signs require 1 < x < 3.\nRewrite as 1 − (x − 2)² > 0, a distance less than 1 from 2."
+   }
+  },
+  {
+   "title": {
+    "zh": "兩根足夠嗎？",
+    "en": "Do two roots suffice?"
+   },
+   "body": {
+    "zh": "固定兩個相異實根，讓 a 由正轉負。哪一段在橫軸上方？",
+    "en": "Keep two distinct roots fixed. Change a from positive to negative. Where is the graph above the axis?"
+   },
+   "steps": [
+    {
+     "zh": "兩根之間，兩因式異號。兩根以外，兩因式同號。",
+     "en": "The two factors have opposite signs between the roots and like signs outside."
+    },
+    {
+     "zh": "乘上負數後，正負區間對調。a = 0 時恆為零。",
+     "en": "A negative multiplier swaps the signs. At a = 0 the product vanishes everywhere."
+    }
+   ],
+   "notes": {
+    "zh": "先畫符號表，再用圖像檢查。標出嚴格不等式排除的兩個端點。",
+    "en": "Construct a sign chart and check it against the graph. Mark both excluded endpoints for a strict inequality."
+   },
+   "interactive": {
+    "type": "roots"
+   }
+  },
+  {
+   "title": {
+    "zh": "兩根重合",
+    "en": "When roots coincide"
+   },
+   "body": {
+    "zh": "比較 $(x-1)^2\\ge 0$ 與 $(x-1)^2>0$。",
+    "en": "Compare $(x-1)^2\\ge 0$ and $(x-1)^2>0$."
+   },
+   "steps": [
+    {
+     "zh": "平方恆非負，第一式在整條實數線成立。",
+     "en": "A square is nonnegative everywhere, so the first set is the real line."
+    },
+    {
+     "zh": "第二式只排除 1。圖像在該點接觸橫軸，兩側不變號。",
+     "en": "The second excludes only 1. The graph touches the axis without crossing."
+    }
+   ],
+   "notes": {
+    "zh": "變式：平方項前加負號。兩式依次只剩 1 及無解。",
+    "en": "Negate the square. The first set becomes a singleton and the second is empty."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "在兩根分割。",
+    "en": "Partition at the two roots."
+   },
+   "questionId": "skill-quadratics-inequalities-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "提出負號。",
+    "en": "Factor out the negative sign."
+   },
+   "questionId": "skill-quadratics-inequalities-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用全域最小值，不只試幾個輸入。",
+    "en": "Use the global minimum, not a few test inputs."
+   },
+   "questionId": "skill-quadratics-inequalities-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "解 $-(x-1)(x-3)>0$。\n把前面的負號刪去，原兩根便納入解集。",
+    "en": "Solve $-(x-1)(x-3)>0$.\nRemoving the leading minus includes the two roots."
+   },
+   "steps": [
+    {
+     "zh": "嚴格正值不能包括零點。",
+     "en": "Zeros cannot meet strict positivity."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n嚴格正值不能包括零點。\n只解 f(x)=0 並未解 f(x)>0。\n重根不一定改變符號。",
+    "en": "False\nZeros cannot meet strict positivity.\nSolving f(x)=0 alone does not solve f(x)>0.\nA repeated root need not be a sign change."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 嚴格正值不能包括零點。",
+      "en": "Recheck the conditions. Zeros cannot meet strict positivity."
+     },
+     {
+      "zh": "答對了。 嚴格正值不能包括零點。",
+      "en": "Correct. Zeros cannot meet strict positivity."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先在實數中解。",
+    "en": "Solve over the reals first."
+   },
+   "questionId": "skill-quadratics-inequalities-exercise-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區間符號不變。",
+    "en": "The interval signs remain unchanged."
+   },
+   "questionId": "skill-quadratics-inequalities-exercise-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "實數平方不可能負。",
+    "en": "A real square cannot be negative."
+   },
+   "questionId": "skill-quadratics-inequalities-exercise-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "配方。",
+    "en": "Complete the square."
+   },
+   "questionId": "skill-quadratics-inequalities-exercise-4"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先解二次限制。",
+    "en": "Solve the quadratic restriction first."
+   },
+   "questionId": "skill-quadratics-inequalities-exercise-5"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "標 −2 為禁值、1 為零點。",
+    "en": "Mark −2 as forbidden and 1 as a zero."
+   },
+   "questionId": "skill-quadratics-inequalities-exercise-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "根號內須非負。",
+    "en": "The radicand must be nonnegative."
+   },
+   "questionId": "skill-quadratics-inequalities-exercise-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "x 的符號未明。",
+    "en": "The sign of x is not known."
+   },
+   "questionId": "skill-quadratics-inequalities-exercise-8"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "消去 y，再區分任一邊與短邊。",
+    "en": "Eliminate y, then distinguish an arbitrary side from the shorter side."
+   },
+   "questionId": "skill-quadratics-inequalities-exercise-9"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "構造解集恰為一點的非嚴格不等式。",
+    "en": "Construct a weak inequality whose solution is exactly one point."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "解 (x−1)²≥0 及 >0，解釋單點差異。",
+    "en": "Solve (x−1)²≥0 and (x−1)²>0; explain the single-point difference."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "負首項係數在大 |x| 時失敗；a=1 為一次。\n2 分：符號區域及等號。\n2 分：模型解釋。",
+    "en": "A negative leading coefficient fails for large |x|; a=1 is linear.\n2 marks: sign regions and equality.\n2 marks: model interpretation."
+   },
+   "questionId": "skill-quadratics-inequalities-exercise-10"
+  }
+ ]
+}

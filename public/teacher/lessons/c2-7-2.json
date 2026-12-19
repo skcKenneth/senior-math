@@ -1,0 +1,939 @@
+{
+ "id": "c2-7-2",
+ "chapter": "c2-7",
+ "kind": "lesson",
+ "title": {
+  "zh": "複數的四則運算",
+  "en": "Arithmetic of complex numbers"
+ },
+ "path": "teaching/senior-math/lessons/c2-7-2/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握複數的四則運算。",
+  "en": "Build understanding of arithmetic of complex numbers through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c2-7-2-example-1",
+   "number": 1,
+   "lessonId": "c2-7-2",
+   "chapter": "c2-7",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求乘積的實部。\n$(2+i)(2-i)$",
+    "en": "Find the real part of the product.\n$(2+i)(2-i)$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$(2+i)(2-i)=5+0i$",
+     "en": "$(2+i)(2-i)=5+0i$"
+    },
+    {
+     "zh": "把實數項與 i 的係數分開。",
+     "en": "Separate the real terms from the coefficient of i."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "i(−i) 等於 +1。",
+     "en": "The product i(−i) equals +1."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-2-example-2",
+   "number": 2,
+   "lessonId": "c2-7-2",
+   "chapter": "c2-7",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "化簡商。\n$\\frac{2+2i}{1+i}$",
+    "en": "Simplify the quotient.\n$\\frac{2+2i}{1+i}$"
+   },
+   "answer": {
+    "zh": "2。",
+    "en": "2."
+   },
+   "steps": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$\\frac{2(1+i)}{1+i}=2$",
+     "en": "$\\frac{2(1+i)}{1+i}=2$"
+    },
+    {
+     "zh": "1+i 非零，所以可以約去。",
+     "en": "The factor 1+i is nonzero, so cancellation is legal."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "把分子因式分解。",
+     "en": "Factor the numerator."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-2-example-3",
+   "number": 3,
+   "lessonId": "c2-7-2",
+   "chapter": "c2-7",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "化簡總和並解釋約去。\n$1+i+i^2+i^3$",
+    "en": "Simplify the sum and explain the cancellation.\n$1+i+i^2+i^3$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$1+i-1-i=0$",
+     "en": "$1+i-1-i=0$"
+    },
+    {
+     "zh": "單位圓上四點以兩對相反點抵消。",
+     "en": "The four points cancel in opposite pairs on the unit circle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "把 i²、i³ 換成基本值。",
+     "en": "Replace i² and i³ by their elementary values."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-2-number-4",
+   "number": 4,
+   "lessonId": "c2-7-2",
+   "chapter": "c2-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求乘積的實部。\n$(3+i)(2-i)$",
+    "en": "Find the real part of the product.\n$(3+i)(2-i)$"
+   },
+   "answer": {
+    "zh": "所求值為 7。",
+    "en": "The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$(3+i)(2-i)=7+-1i$",
+     "en": "$(3+i)(2-i)=7+-1i$"
+    },
+    {
+     "zh": "把實數項與 i 的係數分開。",
+     "en": "Separate the real terms from the coefficient of i."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "i(−i) 等於 +1。",
+     "en": "The product i(−i) equals +1."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-2-written-5",
+   "number": 5,
+   "lessonId": "c2-7-2",
+   "chapter": "c2-7",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "化簡商。\n$\\frac{3+3i}{1+i}$",
+    "en": "Simplify the quotient.\n$\\frac{3+3i}{1+i}$"
+   },
+   "answer": {
+    "zh": "3。",
+    "en": "3."
+   },
+   "steps": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$\\frac{3(1+i)}{1+i}=3$",
+     "en": "$\\frac{3(1+i)}{1+i}=3$"
+    },
+    {
+     "zh": "1+i 非零，所以可以約去。",
+     "en": "The factor 1+i is nonzero, so cancellation is legal."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "把分子因式分解。",
+     "en": "Factor the numerator."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-2-number-6",
+   "number": 6,
+   "lessonId": "c2-7-2",
+   "chapter": "c2-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "計算 z 與其共軛的乘積。\n$z=3+2i$",
+    "en": "Calculate z times its conjugate.\n$z=3+2i$"
+   },
+   "answer": {
+    "zh": "所求值為 13。",
+    "en": "The requested value is 13."
+   },
+   "steps": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$z\\overline z=(3+2i)(3-2i)=9+4$",
+     "en": "$z\\overline z=(3+2i)(3-2i)=9+4$"
+    },
+    {
+     "zh": "乘積等於 |z|²，為非負實數。",
+     "en": "The product equals |z|² and is real nonnegative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "使用平方差公式。",
+     "en": "Use the difference-of-squares identity."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-2-number-7",
+   "number": 7,
+   "lessonId": "c2-7-2",
+   "chapter": "c2-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "計算冪。\n$i^{14}$",
+    "en": "Evaluate the power.\n$i^{14}$"
+   },
+   "answer": {
+    "zh": "所求值為 -1。",
+    "en": "The requested value is -1."
+   },
+   "steps": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$i^{14}=(i^4)^{3}i^2=-1$",
+     "en": "$i^{14}=(i^4)^{3}i^2=-1$"
+    },
+    {
+     "zh": "把指數按模四化簡。",
+     "en": "Reduce the exponent modulo four."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "i 的冪每四次重複。",
+     "en": "Powers of i repeat every four exponents."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-2-written-8",
+   "number": 8,
+   "lessonId": "c2-7-2",
+   "chapter": "c2-7",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "在複數範圍解二次方程。\n$z^2-6z+10=0$",
+    "en": "Solve the quadratic over the complex numbers.\n$z^2-6z+10=0$"
+   },
+   "answer": {
+    "zh": "z=3±i。",
+    "en": "z=3±i."
+   },
+   "steps": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$(z-3)^2=-1\\Rightarrow z=3±i$",
+     "en": "$(z-3)^2=-1\\Rightarrow z=3±i$"
+    },
+    {
+     "zh": "兩根代入原多項式均得零。",
+     "en": "Substituting either root gives zero in the original polynomial."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "配方。",
+     "en": "Complete the square."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-2-number-9",
+   "number": 9,
+   "lessonId": "c2-7-2",
+   "chapter": "c2-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求倒數的虛部。\n$\\frac1{3+i}$",
+    "en": "Find the imaginary part of the reciprocal.\n$\\frac1{3+i}$"
+   },
+   "answer": {
+    "zh": "所求值為 -0.1。",
+    "en": "The requested value is -0.1."
+   },
+   "steps": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$\\frac1{3+i}=\\frac{3-i}{10}$",
+     "en": "$\\frac1{3+i}=\\frac{3-i}{10}$"
+    },
+    {
+     "zh": "正分母為模的平方。",
+     "en": "The positive denominator is the squared modulus."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "分子分母同乘共軛。",
+     "en": "Multiply numerator and denominator by the conjugate."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-2-number-10",
+   "number": 10,
+   "lessonId": "c2-7-2",
+   "chapter": "c2-7",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "解釋實係數多項式有複根時，其共軛亦為根。\n$p(z)=0,\\quad p\\in\\mathbb R[z]$",
+    "en": "Explain why the conjugate of a complex root is also a root of a polynomial with real coefficients.\n$p(z)=0,\\quad p\\in\\mathbb R[z]$"
+   },
+   "answer": {
+    "zh": "每項取共軛：p(共軛 z)=p(z) 的共軛=0。",
+    "en": "Conjugate every term: p(conjugate z)=conjugate p(z)=0."
+   },
+   "steps": [
+    {
+     "zh": "共軛保留和與乘積。",
+     "en": "Conjugation preserves sums and products."
+    },
+    {
+     "zh": "$p(\\overline z)=\\overline{p(z)}=0$",
+     "en": "$p(\\overline z)=\\overline{p(z)}=0$"
+    },
+    {
+     "zh": "實係數假設不可省略。",
+     "en": "The real-coefficient assumption is essential."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "共軛保留和與乘積。",
+     "en": "Conjugation preserves sums and products."
+    },
+    {
+     "zh": "實係數在取共軛後不變。",
+     "en": "Real coefficients are unchanged by conjugation."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-2-number-11",
+   "number": 11,
+   "lessonId": "c2-7-2",
+   "chapter": "c2-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求乘積的實部。\n$(4+i)(2-i)$",
+    "en": "Find the real part of the product.\n$(4+i)(2-i)$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$(4+i)(2-i)=9+-2i$",
+     "en": "$(4+i)(2-i)=9+-2i$"
+    },
+    {
+     "zh": "把實數項與 i 的係數分開。",
+     "en": "Separate the real terms from the coefficient of i."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "i(−i) 等於 +1。",
+     "en": "The product i(−i) equals +1."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-2-written-12",
+   "number": 12,
+   "lessonId": "c2-7-2",
+   "chapter": "c2-7",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "化簡商。\n$\\frac{4+4i}{1+i}$",
+    "en": "Simplify the quotient.\n$\\frac{4+4i}{1+i}$"
+   },
+   "answer": {
+    "zh": "4。",
+    "en": "4."
+   },
+   "steps": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$\\frac{4(1+i)}{1+i}=4$",
+     "en": "$\\frac{4(1+i)}{1+i}=4$"
+    },
+    {
+     "zh": "1+i 非零，所以可以約去。",
+     "en": "The factor 1+i is nonzero, so cancellation is legal."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "把分子因式分解。",
+     "en": "Factor the numerator."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-2-number-13",
+   "number": 13,
+   "lessonId": "c2-7-2",
+   "chapter": "c2-7",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "計算 z 與其共軛的乘積。\n$z=4+2i$",
+    "en": "Calculate z times its conjugate.\n$z=4+2i$"
+   },
+   "answer": {
+    "zh": "所求值為 20。",
+    "en": "The requested value is 20."
+   },
+   "steps": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$z\\overline z=(4+2i)(4-2i)=16+4$",
+     "en": "$z\\overline z=(4+2i)(4-2i)=16+4$"
+    },
+    {
+     "zh": "乘積等於 |z|²，為非負實數。",
+     "en": "The product equals |z|² and is real nonnegative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "使用平方差公式。",
+     "en": "Use the difference-of-squares identity."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "複數的四則運算",
+    "en": "Arithmetic of complex numbers"
+   },
+   "body": {
+    "zh": "連結複數的四則運算的幾何與代數表示。",
+    "en": "Connect geometric and algebraic forms of arithmetic of complex numbers."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "連結複數的四則運算的幾何與代數表示。\n乘法：按代數展開，再把 i² 換成 −1。\n除法：共軛把非零複數分母轉成正的模平方。",
+    "en": "Connect geometric and algebraic forms of arithmetic of complex numbers.\nMultiplication: Expand algebraically and replace i² with −1.\nDivision: A conjugate turns a nonzero complex denominator into its positive squared modulus."
+   }
+  },
+  {
+   "title": {
+    "zh": "乘法",
+    "en": "Multiplication"
+   },
+   "body": {
+    "zh": "按代數展開，再把 i² 換成 −1。",
+    "en": "Expand algebraically and replace i² with −1."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：按代數展開，再把 i² 換成 −1。",
+    "en": "Expected reasoning: Expand algebraically and replace i² with −1."
+   }
+  },
+  {
+   "title": {
+    "zh": "除法",
+    "en": "Division"
+   },
+   "body": {
+    "zh": "共軛把非零複數分母轉成正的模平方。",
+    "en": "A conjugate turns a nonzero complex denominator into its positive squared modulus."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：按代數展開，再把 i² 換成 −1。",
+    "en": "Expected reasoning: Expand algebraically and replace i² with −1."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "化簡 $(1+i)/(1-i)$。",
+    "en": "Simplify $(1+i)/(1-i)$."
+   },
+   "steps": [
+    {
+     "zh": "分子分母同乘 1 + i，得 2i/2 = i。",
+     "en": "Multiply both by 1 + i to obtain 2i/2 = i."
+    },
+    {
+     "zh": "驗算 i(1 − i) = 1 + i。",
+     "en": "Verify i(1 − i) = 1 + i."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n分子分母同乘 1 + i，得 2i/2 = i。\n驗算 i(1 − i) = 1 + i。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nMultiply both by 1 + i to obtain 2i/2 = i.\nVerify i(1 − i) = 1 + i."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+    "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+   },
+   "questionId": "c2-7-2-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+    "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+   },
+   "questionId": "c2-7-2-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+    "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+   },
+   "questionId": "c2-7-2-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "化簡 $(1+i)/(1-i)$。\n交換分子分母後答案變成 −i。",
+    "en": "Simplify $(1+i)/(1-i)$.\nSwapping numerator and denominator gives −i."
+   },
+   "steps": [
+    {
+     "zh": "i 的倒數為 −i。",
+     "en": "The reciprocal of i is −i."
+    }
+   ],
+   "notes": {
+    "zh": "成立\ni 的倒數為 −i。\n不可漏掉 i² 產生的負號。",
+    "en": "True\nThe reciprocal of i is −i.\nThe sign from i² must not be lost."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 i 的倒數為 −i。",
+      "en": "Correct. The reciprocal of i is −i."
+     },
+     {
+      "zh": "再檢查條件。 i 的倒數為 −i。",
+      "en": "Recheck the conditions. The reciprocal of i is −i."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+    "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+   },
+   "questionId": "c2-7-2-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+    "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+   },
+   "questionId": "c2-7-2-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+    "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+   },
+   "questionId": "c2-7-2-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+    "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+   },
+   "questionId": "c2-7-2-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+    "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+   },
+   "questionId": "c2-7-2-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+    "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+   },
+   "questionId": "c2-7-2-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "共軛保留和與乘積。",
+    "en": "Conjugation preserves sums and products."
+   },
+   "questionId": "c2-7-2-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+    "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+   },
+   "questionId": "c2-7-2-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+    "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+   },
+   "questionId": "c2-7-2-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開時使用 i²=−1，分母含複數時乘共軛。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c2-7-2-number-13"
+  }
+ ]
+}

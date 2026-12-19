@@ -1,0 +1,1018 @@
+{
+ "id": "s1-2-2",
+ "chapter": "s1-2",
+ "kind": "lesson",
+ "title": {
+  "zh": "直線的方程",
+  "en": "Equations of a line"
+ },
+ "path": "teaching/senior-math/lessons/s1-2-2/",
+ "count": 13,
+ "summary": {
+  "zh": "選擇點斜式、兩點式、截距式或一般式，避免漏掉特殊直線。",
+  "en": "Choose point-slope, two-point, intercept or general form without losing exceptional lines."
+ },
+ "questions": [
+  {
+   "id": "s1-2-2-example-1",
+   "number": 1,
+   "lessonId": "s1-2-2",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求通過 (2,3) 且斜率為 t 的直線。\n$t=2$",
+    "en": "Find the line through (2,3) with slope t.\n$t=2$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y-3=2(x-2)$",
+    "en": "The requested relation or conclusion is shown below.\n$y-3=2(x-2)$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y-3=2(x-2)$",
+     "en": "Apply the stated relation and retain its conditions.\n$y-3=2(x-2)$"
+    },
+    {
+     "zh": "代入所給點可檢查常數。",
+     "en": "Substitution of the given point checks the constant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$y-y_0=m(x-x_0)$",
+     "en": "Use this intermediate relation.\n$y-y_0=m(x-x_0)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-2-example-2",
+   "number": 2,
+   "lessonId": "s1-2-2",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求 (0,0)、(2t,0) 的垂直平分線。\n$t=3$",
+    "en": "Find the perpendicular bisector of (0,0) and (2t,0).\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x=3$",
+    "en": "The requested relation or conclusion is shown below.\n$x=3$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$M=(3,0)$",
+     "en": "Apply the stated relation and retain its conditions.\n$M=(3,0)$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=3$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=3$"
+    },
+    {
+     "zh": "垂直平分線由到兩端點距離相同的點組成。",
+     "en": "The perpendicular bisector consists of points equidistant from the two endpoints."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$M=(t,0),\\quad AB\\text{ horizontal}$",
+     "en": "Use this intermediate relation.\n$M=(t,0),\\quad AB\\text{ horizontal}$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-2-example-3",
+   "number": 3,
+   "lessonId": "s1-2-2",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求此直線族共同通過的固定點。\n$(x-4)+\\lambda(y-8)=0$",
+    "en": "Find the fixed point shared by this line family.\n$(x-4)+\\lambda(y-8)=0$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$P=(4,8)$",
+    "en": "The requested relation or conclusion is shown below.\n$P=(4,8)$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=4, y=8$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=4, y=8$"
+    },
+    {
+     "zh": "此點適用於每個實參數。",
+     "en": "The point works for every real parameter."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "常數部分及參數係數須同時為零。",
+     "en": "Both the constant part and parameter coefficient vanish."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-2-written-4",
+   "number": 4,
+   "lessonId": "s1-2-2",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求通過 (2,3) 且斜率為 t 的直線。\n$t=5$",
+    "en": "Find the line through (2,3) with slope t.\n$t=5$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y-3=5(x-2)$",
+    "en": "The requested relation or conclusion is shown below.\n$y-3=5(x-2)$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y-3=5(x-2)$",
+     "en": "Apply the stated relation and retain its conditions.\n$y-3=5(x-2)$"
+    },
+    {
+     "zh": "代入所給點可檢查常數。",
+     "en": "Substitution of the given point checks the constant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$y-y_0=m(x-x_0)$",
+     "en": "Use this intermediate relation.\n$y-y_0=m(x-x_0)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-2-written-5",
+   "number": 5,
+   "lessonId": "s1-2-2",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求通過 (t,1)、(t,5) 的直線。\n$t=6$",
+    "en": "Find the line through (t,1) and (t,5).\n$t=6$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x=6$",
+    "en": "The requested relation or conclusion is shown below.\n$x=6$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=6$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=6$"
+    },
+    {
+     "zh": "直接使用鉛直線方程，避免在斜率公式中除以零。",
+     "en": "Use a vertical equation directly instead of dividing by zero in a slope formula."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x_1=x_2$",
+     "en": "Use this intermediate relation.\n$x_1=x_2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-2-number-6",
+   "number": 6,
+   "lessonId": "s1-2-2",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "直線的 x 截距為 t，且通過 (0,4)。求 y 截距。\n$t=7$",
+    "en": "Find the y-intercept of the line with x-intercept t and passing through (0,4).\n$t=7$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(0,4)\\Rightarrow4/b=1\\Rightarrow b=4$",
+     "en": "Apply the stated relation and retain its conditions.\n$(0,4)\\Rightarrow4/b=1\\Rightarrow b=4$"
+    },
+    {
+     "zh": "截距是帶正負號的座標，不是距離。",
+     "en": "An intercept is a signed coordinate, not a distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x/t+y/b=1$",
+     "en": "Use this intermediate relation.\n$x/t+y/b=1$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-2-number-7",
+   "number": 7,
+   "lessonId": "s1-2-2",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 C，使 Ax+By+C=0 通過 P。\n$A=2,\\ B=-3,\\ P=(8,1)$",
+    "en": "Find C so that Ax+By+C=0 passes through P.\n$A=2,\\ B=-3,\\ P=(8,1)$"
+   },
+   "answer": {
+    "zh": "所求值為 -13。",
+    "en": "The requested value is -13."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$C=-2(8)+3=-13$",
+     "en": "Apply the stated relation and retain its conditions.\n$C=-2(8)+3=-13$"
+    },
+    {
+     "zh": "點在直線上，等價於代入後的式子為零。",
+     "en": "A point satisfies the equation exactly when the substituted expression is zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C=-Ax_P-By_P$",
+     "en": "Use this intermediate relation.\n$C=-Ax_P-By_P$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-2-number-8",
+   "number": 8,
+   "lessonId": "s1-2-2",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 C，使 Ax+By+C=0 通過 P。\n$A=2,\\ B=-3,\\ P=(9,1)$",
+    "en": "Find C so that Ax+By+C=0 passes through P.\n$A=2,\\ B=-3,\\ P=(9,1)$"
+   },
+   "answer": {
+    "zh": "所求值為 -15。",
+    "en": "The requested value is -15."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$C=-2(9)+3=-15$",
+     "en": "Apply the stated relation and retain its conditions.\n$C=-2(9)+3=-15$"
+    },
+    {
+     "zh": "點在直線上，等價於代入後的式子為零。",
+     "en": "A point satisfies the equation exactly when the substituted expression is zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C=-Ax_P-By_P$",
+     "en": "Use this intermediate relation.\n$C=-Ax_P-By_P$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-2-written-9",
+   "number": 9,
+   "lessonId": "s1-2-2",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求 (0,0)、(2t,0) 的垂直平分線。\n$t=10$",
+    "en": "Find the perpendicular bisector of (0,0) and (2t,0).\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x=10$",
+    "en": "The requested relation or conclusion is shown below.\n$x=10$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$M=(10,0)$",
+     "en": "Apply the stated relation and retain its conditions.\n$M=(10,0)$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=10$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=10$"
+    },
+    {
+     "zh": "垂直平分線由到兩端點距離相同的點組成。",
+     "en": "The perpendicular bisector consists of points equidistant from the two endpoints."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$M=(t,0),\\quad AB\\text{ horizontal}$",
+     "en": "Use this intermediate relation.\n$M=(t,0),\\quad AB\\text{ horizontal}$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-2-written-10",
+   "number": 10,
+   "lessonId": "s1-2-2",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求直線關於 y 軸的對稱直線。\n$y=11x+2$",
+    "en": "Find the reflection of the line in the y-axis.\n$y=11x+2$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y=-11x+2$",
+    "en": "The requested relation or conclusion is shown below.\n$y=-11x+2$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=11(-x)+2=-11x+2$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=11(-x)+2=-11x+2$"
+    },
+    {
+     "zh": "關於 y 軸對稱會反轉 x 座標的正負，保留 y 座標。",
+     "en": "Reflection changes the x-coordinate sign while leaving y unchanged."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x\\mapsto-x$",
+     "en": "Use this intermediate relation.\n$x\\mapsto-x$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-2-written-11",
+   "number": 11,
+   "lessonId": "s1-2-2",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求此直線族共同通過的固定點。\n$(x-12)+\\lambda(y-24)=0$",
+    "en": "Find the fixed point shared by this line family.\n$(x-12)+\\lambda(y-24)=0$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$P=(12,24)$",
+    "en": "The requested relation or conclusion is shown below.\n$P=(12,24)$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=12, y=24$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=12, y=24$"
+    },
+    {
+     "zh": "此點適用於每個實參數。",
+     "en": "The point works for every real parameter."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "常數部分及參數係數須同時為零。",
+     "en": "Both the constant part and parameter coefficient vanish."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-2-written-12",
+   "number": 12,
+   "lessonId": "s1-2-2",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求直線關於 y 軸的對稱直線。\n$y=13x+2$",
+    "en": "Find the reflection of the line in the y-axis.\n$y=13x+2$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y=-13x+2$",
+    "en": "The requested relation or conclusion is shown below.\n$y=-13x+2$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=13(-x)+2=-13x+2$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=13(-x)+2=-13x+2$"
+    },
+    {
+     "zh": "關於 y 軸對稱會反轉 x 座標的正負，保留 y 座標。",
+     "en": "Reflection changes the x-coordinate sign while leaving y unchanged."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x\\mapsto-x$",
+     "en": "Use this intermediate relation.\n$x\\mapsto-x$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-2-written-13",
+   "number": 13,
+   "lessonId": "s1-2-2",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求此直線族共同通過的固定點。\n$(x-14)+\\lambda(y-28)=0$",
+    "en": "Find the fixed point shared by this line family.\n$(x-14)+\\lambda(y-28)=0$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$P=(14,28)$",
+    "en": "The requested relation or conclusion is shown below.\n$P=(14,28)$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=14, y=28$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=14, y=28$"
+    },
+    {
+     "zh": "此點適用於每個實參數。",
+     "en": "The point works for every real parameter."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "常數部分及參數係數須同時為零。",
+     "en": "Both the constant part and parameter coefficient vanish."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "直線的方程",
+    "en": "Equations of a line"
+   },
+   "body": {
+    "zh": "選擇點斜式、兩點式、截距式或一般式，避免漏掉特殊直線。",
+    "en": "Choose point-slope, two-point, intercept or general form without losing exceptional lines."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "一般式：A、B 不同時為零時，Ax+By+C=0 表示直線。\n形式限制：點斜式不包含鉛直線；截距式要求兩截距非零。",
+    "en": "General form: Ax+By+C=0 represents a line when A and B are not both zero.\nForm restrictions: Point-slope form omits vertical lines; intercept form requires nonzero intercepts."
+   }
+  },
+  {
+   "title": {
+    "zh": "一般式",
+    "en": "General form"
+   },
+   "body": {
+    "zh": "A、B 不同時為零時，Ax+By+C=0 表示直線。",
+    "en": "Ax+By+C=0 represents a line when A and B are not both zero."
+   },
+   "steps": [
+    {
+     "zh": "$A(x-x_0)+B(y-y_0)=0$",
+     "en": "$A(x-x_0)+B(y-y_0)=0$"
+    }
+   ],
+   "notes": {
+    "zh": "用參數除方程可能無意中刪去有效直線。",
+    "en": "Dividing an equation by a parameter can silently delete a valid line."
+   }
+  },
+  {
+   "title": {
+    "zh": "形式限制",
+    "en": "Form restrictions"
+   },
+   "body": {
+    "zh": "點斜式不包含鉛直線；截距式要求兩截距非零。",
+    "en": "Point-slope form omits vertical lines; intercept form requires nonzero intercepts."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用參數除方程可能無意中刪去有效直線。",
+    "en": "Dividing an equation by a parameter can silently delete a valid line."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "過 (2,3) 且斜率為 −1 的直線方程？",
+    "en": "Find the line through (2,3) with slope −1."
+   },
+   "steps": [
+    {
+     "zh": "點斜式 y − 3 = −(x − 2)。",
+     "en": "Use point–slope form y − 3 = −(x − 2)."
+    },
+    {
+     "zh": "代入 y = −x + b 得 b = 5。",
+     "en": "Substitute into y = −x + b to obtain b = 5."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n點斜式 y − 3 = −(x − 2)。\n代入 y = −x + b 得 b = 5。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nUse point–slope form y − 3 = −(x − 2).\nSubstitute into y = −x + b to obtain b = 5."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-2-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-2-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-2-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "過 (2,3) 且斜率為 −1 的直線方程？\n同一直線的一般式是 x + y − 5 = 0。",
+    "en": "Find the line through (2,3) with slope −1.\nThe same line has general form x + y − 5 = 0."
+   },
+   "steps": [
+    {
+     "zh": "移項後兩種寫法相同。",
+     "en": "Rearrange either expression to see the equivalence."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n移項後兩種寫法相同。\n用參數除方程可能無意中刪去有效直線。",
+    "en": "True\nRearrange either expression to see the equivalence.\nDividing an equation by a parameter can silently delete a valid line."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 移項後兩種寫法相同。",
+      "en": "Correct. Rearrange either expression to see the equivalence."
+     },
+     {
+      "zh": "再檢查條件。 移項後兩種寫法相同。",
+      "en": "Recheck the conditions. Rearrange either expression to see the equivalence."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-2-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-2-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-2-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-2-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-2-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-2-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-2-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-2-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-2-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Translate the geometric condition into a coordinate equation.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s1-2-2-written-13"
+  }
+ ]
+}

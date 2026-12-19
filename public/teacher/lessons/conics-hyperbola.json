@@ -1,0 +1,1135 @@
+{
+ "id": "conics-hyperbola",
+ "chapter": "s1-3",
+ "kind": "skill",
+ "title": {
+  "zh": "雙曲線：分支與漸近線",
+  "en": "Hyperbola: branches and asymptotes"
+ },
+ "path": "teaching/senior-math/skills/conics-hyperbola/",
+ "count": 15,
+ "summary": {
+  "zh": "分清有符號及絕對焦距差；直線平行漸近線時檢查方程降次。",
+  "en": "Keep signed and absolute focal differences separate; inspect degree loss when a line is parallel to an asymptote."
+ },
+ "parents": [
+  "s1-3-2"
+ ],
+ "questions": [
+  {
+   "id": "skill-conics-hyperbola-example-1",
+   "number": 1,
+   "lessonId": "conics-hyperbola",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求頂點、焦點及漸近線。\n$x^2/9-y^2/16=1$",
+    "en": "Find the vertices, foci and asymptotes.\n$x^2/9-y^2/16=1$"
+   },
+   "answer": {
+    "zh": "頂點(±3,0)、焦點(±5,0)、漸近線y=±4x/3。",
+    "en": "Vertices (±3,0), foci (±5,0), asymptotes y=±4x/3."
+   },
+   "steps": [
+    {
+     "zh": "讀出a=3、b=4、c=5。\n$c^2=9+16=25$",
+     "en": "Read a=3,b=4,c=5.\n$c^2=9+16=25$"
+    },
+    {
+     "zh": "把頂點、焦點置於x軸，再令齊次二次式為零。\n$V=(\\pm3,0),\\ F=(\\pm5,0),\\ y=\\pm4x/3$",
+     "en": "Place the vertices/foci on x and set the homogeneous quadratic to zero.\n$V=(\\pm3,0),\\ F=(\\pm5,0),\\ y=\\pm4x/3$"
+    },
+    {
+     "zh": "漸近線經中心，不是焦點。",
+     "en": "The asymptotes pass through the centre, not a focus."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "正項決定實軸方向。",
+     "en": "The positive term sets the transverse axis."
+    },
+    {
+     "zh": "雙曲線的c²為平方和。",
+     "en": "For a hyperbola, c² is a sum."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "頂點(±3,0)、焦點(±5,0)、漸近線y=±4x/3。",
+     "en": "Vertices (±3,0), foci (±5,0), asymptotes y=±4x/3."
+    },
+    {
+     "zh": "漸近線經中心，不是焦點。",
+     "en": "The asymptotes pass through the centre, not a focus."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-hyperbola-example-2",
+   "number": 2,
+   "lessonId": "conics-hyperbola",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "焦點為(±5,0)，焦距差的絕對值為6，求方程。",
+    "en": "The foci are (±5,0), and the absolute focal-distance difference is 6. Find the equation."
+   },
+   "answer": {
+    "zh": "x²/9−y²/16=1。",
+    "en": "x²/9−y²/16=1."
+   },
+   "steps": [
+    {
+     "zh": "用a=3、c=5。\n$b^2=25-9=16$",
+     "en": "Use a=3,c=5.\n$b^2=25-9=16$"
+    },
+    {
+     "zh": "距離差取絕對值，故保留兩支。\n$x^2/9-y^2/16=1$",
+     "en": "Keep both branches because the difference is absolute.\n$x^2/9-y^2/16=1$"
+    },
+    {
+     "zh": "有符號距離差會只選一支。",
+     "en": "A signed distance difference would select one branch."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "常數為2a。",
+     "en": "The constant is 2a."
+    },
+    {
+     "zh": "還原b²=c²−a²。",
+     "en": "Recover b²=c²−a²."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "x²/9−y²/16=1。",
+     "en": "x²/9−y²/16=1."
+    },
+    {
+     "zh": "有符號距離差會只選一支。",
+     "en": "A signed distance difference would select one branch."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-hyperbola-example-3",
+   "number": 3,
+   "lessonId": "conics-hyperbola",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "直線y=x+1與x²−y²=1只有一個交點。它是切線嗎？證明。",
+    "en": "The line y=x+1 meets x²−y²=1 once. Is it tangent? Justify."
+   },
+   "answer": {
+    "zh": "不是切線；它平行於一條漸近線。",
+    "en": "Not tangent; it is parallel to an asymptote."
+   },
+   "steps": [
+    {
+     "zh": "二次項抵消，只剩一根。\n$x^2-(x+1)^2=1\\Rightarrow x=-1,\\quad y=0$",
+     "en": "The quadratic terms cancel, leaving one root.\n$x^2-(x+1)^2=1\\Rightarrow x=-1,\\quad y=0$"
+    },
+    {
+     "zh": "(−1,0)的切線垂直，而y=x+1並非垂直線。\n$x=-1$",
+     "en": "The tangent at (−1,0) is vertical, whereas y=x+1 is not.\n$x=-1$"
+    },
+    {
+     "zh": "消元方程降為一次時，一個交點不代表相切。",
+     "en": "One intersection does not imply tangency when the substituted equation becomes linear."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "代入後可能降次。",
+     "en": "Substitution may reduce the degree."
+    },
+    {
+     "zh": "比較交點的真正切線斜率。",
+     "en": "Compare the actual tangent slope at the intersection."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "不是切線；它平行於一條漸近線。",
+     "en": "Not tangent; it is parallel to an asymptote."
+    },
+    {
+     "zh": "消元方程降為一次時，一個交點不代表相切。",
+     "en": "One intersection does not imply tangency when the substituted equation becomes linear."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-hyperbola-number-4",
+   "number": 4,
+   "lessonId": "conics-hyperbola",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求中心至焦點距離c。\n$x^2/16-y^2/9=1$",
+    "en": "Find the centre-to-focus distance c.\n$x^2/16-y^2/9=1$"
+   },
+   "answer": {
+    "zh": "c=5。",
+    "en": "c=5."
+   },
+   "steps": [
+    {
+     "zh": "用c²=a²+b²。\n$c^2=16+9=25$",
+     "en": "Use c²=a²+b².\n$c^2=16+9=25$"
+    },
+    {
+     "zh": "轉成距離。\n$c=5$",
+     "en": "Convert to distance.\n$c=5$"
+    },
+    {
+     "zh": "相減會誤用橢圓關係。",
+     "en": "Subtracting would use the ellipse relation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "相加平方參數。",
+     "en": "Add the squared parameters."
+    },
+    {
+     "zh": "取正平方根。",
+     "en": "Take the positive square root."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-hyperbola-number-5",
+   "number": 5,
+   "lessonId": "conics-hyperbola",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求離心率。\n$x^2/9-y^2/16=1$",
+    "en": "Find the eccentricity.\n$x^2/9-y^2/16=1$"
+   },
+   "answer": {
+    "zh": "e=5/3。",
+    "en": "e=5/3."
+   },
+   "steps": [
+    {
+     "zh": "求c/a。\n$e=\\sqrt{9+16}/3$",
+     "en": "Find c/a.\n$e=\\sqrt{9+16}/3$"
+    },
+    {
+     "zh": "化簡。\n$e=5/3$",
+     "en": "Simplify.\n$e=5/3$"
+    },
+    {
+     "zh": "雙曲線e>1，因此3/5不正確。",
+     "en": "A hyperbola has e>1, so 3/5 cannot be correct."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "焦距為5。",
+     "en": "The focus distance is 5."
+    },
+    {
+     "zh": "除以實半軸3。",
+     "en": "Divide by the transverse semiaxis 3."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-hyperbola-written-6",
+   "number": 6,
+   "lessonId": "conics-hyperbola",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求頂點及漸近線。\n$y^2/4-x^2/9=1$",
+    "en": "Find the vertices and asymptotes.\n$y^2/4-x^2/9=1$"
+   },
+   "answer": {
+    "zh": "頂點(0,±2)；漸近線y=±2x/3。",
+    "en": "Vertices (0,±2); asymptotes y=±2x/3."
+   },
+   "steps": [
+    {
+     "zh": "頂點的x=0。\n$V=(0,\\pm2)$",
+     "en": "The vertices have x=0.\n$V=(0,\\pm2)$"
+    },
+    {
+     "zh": "解齊次方程。\n$y^2/4=x^2/9\\Rightarrow y=\\pm2x/3$",
+     "en": "Solve the homogeneous equation.\n$y^2/4=x^2/9\\Rightarrow y=\\pm2x/3$"
+    },
+    {
+     "zh": "不可只因字母改變便任意倒轉斜率比。",
+     "en": "Do not interchange the slope ratio merely because the major letter changes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "正項在垂直方向。",
+     "en": "The positive term is vertical."
+    },
+    {
+     "zh": "求漸近線時令二次差為零。",
+     "en": "Set the quadratic difference to zero for asymptotes."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "頂點(0,±2)；漸近線y=±2x/3。",
+     "en": "Vertices (0,±2); asymptotes y=±2x/3."
+    },
+    {
+     "zh": "不可只因字母改變便任意倒轉斜率比。",
+     "en": "Do not interchange the slope ratio merely because the major letter changes."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-hyperbola-number-7",
+   "number": 7,
+   "lessonId": "conics-hyperbola",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "點(5,y)在x²/9−y²/16=1上，求y²。",
+    "en": "A point (5,y) lies on x²/9−y²/16=1. Find y²."
+   },
+   "answer": {
+    "zh": "y²=256/9。",
+    "en": "y²=256/9."
+   },
+   "steps": [
+    {
+     "zh": "代入x=5。\n$y^2/16=25/9-1=16/9$",
+     "en": "Substitute x=5.\n$y^2/16=25/9-1=16/9$"
+    },
+    {
+     "zh": "乘16。\n$y^2=256/9$",
+     "en": "Multiply by 16.\n$y^2=256/9$"
+    },
+    {
+     "zh": "有兩個y值；兩者均仍在x>0分支。",
+     "en": "There are two y values; neither changes the branch x>0."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把負項移到另一邊。",
+     "en": "Move the negative term to the other side."
+    },
+    {
+     "zh": "保留精確分數。",
+     "en": "Keep exact fractions."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-hyperbola-written-8",
+   "number": 8,
+   "lessonId": "conics-hyperbola",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "描述雙曲線上可取的x坐標。\n$x^2/9-y^2/16=1$",
+    "en": "Describe the possible x-coordinates on the hyperbola.\n$x^2/9-y^2/16=1$"
+   },
+   "answer": {
+    "zh": "(−∞,−3]∪[3,∞)。",
+    "en": "(−∞,−3]∪[3,∞)."
+   },
+   "steps": [
+    {
+     "zh": "整理並限制x²。\n$x^2/9=1+y^2/16\\ge1$",
+     "en": "Rearrange to bound x².\n$x^2/9=1+y^2/16\\ge1$"
+    },
+    {
+     "zh": "所得兩射線中的每個x均給實數y。\n$x\\le-3\\text{ or }x\\ge3$",
+     "en": "Every x in the resulting rays gives real y.\n$x\\le-3\\text{ or }x\\ge3$"
+    },
+    {
+     "zh": "−3≤x≤3描述的是被排除的中央區域。",
+     "en": "Using −3≤x≤3 would describe the excluded central strip."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "y²項非負。",
+     "en": "The y² term is nonnegative."
+    },
+    {
+     "zh": "平方不等式的解須寫成聯集。",
+     "en": "Solve the resulting square inequality as a union."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "(−∞,−3]∪[3,∞)。",
+     "en": "(−∞,−3]∪[3,∞)."
+    },
+    {
+     "zh": "−3≤x≤3描述的是被排除的中央區域。",
+     "en": "Using −3≤x≤3 would describe the excluded central strip."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-hyperbola-written-9",
+   "number": 9,
+   "lessonId": "conics-hyperbola",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "證明y=4x/3上沒有任何有限點位於此雙曲線。\n$x^2/9-y^2/16=1$",
+    "en": "Prove that no finite point of y=4x/3 lies on this hyperbola.\n$x^2/9-y^2/16=1$"
+   },
+   "answer": {
+    "zh": "沒有有限交點。",
+    "en": "There is no finite intersection."
+   },
+   "steps": [
+    {
+     "zh": "兩平方項相等。\n$x^2/9-(4x/3)^2/16=0$",
+     "en": "Both squared terms become equal.\n$x^2/9-(4x/3)^2/16=0$"
+    },
+    {
+     "zh": "方程將要求0=1。",
+     "en": "The equation would require 0=1."
+    },
+    {
+     "zh": "漸近線在無窮遠被趨近，不屬曲線本身。",
+     "en": "An asymptote is approached at infinity; it is not part of the curve."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "精確代入直線。",
+     "en": "Substitute the line exactly."
+    },
+    {
+     "zh": "左邊變為常數。",
+     "en": "The left side becomes a constant."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "沒有有限交點。",
+     "en": "There is no finite intersection."
+    },
+    {
+     "zh": "漸近線在無窮遠被趨近，不屬曲線本身。",
+     "en": "An asymptote is approached at infinity; it is not part of the curve."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-hyperbola-number-10",
+   "number": 10,
+   "lessonId": "conics-hyperbola",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "水平雙曲線a=3，兩漸近線垂直，求b。\n$a>0,\\ b>0$",
+    "en": "A horizontal hyperbola has a=3 and perpendicular asymptotes. Find b.\n$a>0,\\ b>0$"
+   },
+   "answer": {
+    "zh": "b=3。",
+    "en": "b=3."
+   },
+   "steps": [
+    {
+     "zh": "使用垂直斜率條件。\n$-b^2/9=-1$",
+     "en": "Use perpendicular slopes.\n$-b^2/9=-1$"
+    },
+    {
+     "zh": "取正參數。\n$b=3$",
+     "en": "Choose the positive parameter.\n$b=3$"
+    },
+    {
+     "zh": "負根不能代表正半軸參數。",
+     "en": "The negative root does not represent a positive semiaxis parameter."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "斜率為b/a及−b/a。",
+     "en": "The slopes are b/a and −b/a."
+    },
+    {
+     "zh": "斜率乘積為−1。",
+     "en": "Their product is −1."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-hyperbola-written-11",
+   "number": 11,
+   "lessonId": "conics-hyperbola",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "哪一支滿足PF₁−PF₂=6？\n$F_1=(-5,0),F_2=(5,0),\\ x^2/9-y^2/16=1$",
+    "en": "Which branch satisfies PF₁−PF₂=6?\n$F_1=(-5,0),F_2=(5,0),\\ x^2/9-y^2/16=1$"
+   },
+   "answer": {
+    "zh": "右支，x≥3。",
+    "en": "The right branch, x≥3."
+   },
+   "steps": [
+    {
+     "zh": "(3,0)到兩焦點距離為8及2。\n$PF_1-PF_2=6$",
+     "en": "At (3,0), the distances are 8 and 2.\n$PF_1-PF_2=6$"
+    },
+    {
+     "zh": "右支到左焦點較遠。\n$x\\ge3$",
+     "en": "The right branch is farther from the left focus.\n$x\\ge3$"
+    },
+    {
+     "zh": "只有絕對值方程會包含兩支。",
+     "en": "The absolute-value equation alone includes both branches."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查右頂點。",
+     "en": "Test the right vertex."
+    },
+    {
+     "zh": "有符號差在每一支為常數。",
+     "en": "The signed difference is constant on each branch."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "右支，x≥3。",
+     "en": "The right branch, x≥3."
+    },
+    {
+     "zh": "只有絕對值方程會包含兩支。",
+     "en": "The absolute-value equation alone includes both branches."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-hyperbola-written-12",
+   "number": 12,
+   "lessonId": "conics-hyperbola",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "以原點為中心的水平雙曲線，漸近線y=±2x，且過(√2,2)，求方程。",
+    "en": "A centred horizontal hyperbola has asymptotes y=±2x and passes through (√2,2). Find its equation."
+   },
+   "answer": {
+    "zh": "x²−y²/4=1。",
+    "en": "x²−y²/4=1."
+   },
+   "steps": [
+    {
+     "zh": "把b²=4a²代入點的方程。\n$2/a^2-4/(4a^2)=1$",
+     "en": "Insert b²=4a² into the point equation.\n$2/a^2-4/(4a^2)=1$"
+    },
+    {
+     "zh": "還原兩參數。\n$a^2=1,\\ b^2=4$",
+     "en": "Recover both parameters.\n$a^2=1,\\ b^2=4$"
+    },
+    {
+     "zh": "漸近線決定形狀，但不決定大小；還需要一點。",
+     "en": "Asymptotes determine shape but not scale; a point is also needed."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "斜率給b=2a。",
+     "en": "The slopes give b=2a."
+    },
+    {
+     "zh": "已知點決定剩下的大小。",
+     "en": "The point fixes the remaining scale."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "x²−y²/4=1。",
+     "en": "x²−y²/4=1."
+    },
+    {
+     "zh": "漸近線決定形狀，但不決定大小；還需要一點。",
+     "en": "Asymptotes determine shape but not scale; a point is also needed."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-hyperbola-written-13",
+   "number": 13,
+   "lessonId": "conics-hyperbola",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "兩焦點相距10。當距離差絕對值d分別為0、6、10、12時，分類軌跡。\n$F_1=(-5,0),\\ F_2=(5,0)$",
+    "en": "Two foci are 10 units apart. Classify loci with absolute distance difference d for d=0,6,10,12.\n$F_1=(-5,0),\\ F_2=(5,0)$"
+   },
+   "answer": {
+    "zh": "依次為直線、非退化雙曲線、兩外側射線、空集。",
+    "en": "Line; nondegenerate hyperbola; two exterior rays; empty set, respectively."
+   },
+   "steps": [
+    {
+     "zh": "零差給垂直平分線；中間正差給雙曲線。\n$d=0:x=0;\\ d=6:x^2/9-y^2/16=1$",
+     "en": "Zero difference gives the perpendicular bisector; an interior positive difference gives a hyperbola.\n$d=0:x=0;\\ d=6:x^2/9-y^2/16=1$"
+    },
+    {
+     "zh": "最大差出現在焦點外側射線；更大的差不可能。\n$d=10:y=0,|x|\\ge5;\\ d=12:\\varnothing$",
+     "en": "Maximum difference occurs on the exterior focal rays; larger differences are impossible.\n$d=10:y=0,|x|\\ge5;\\ d=12:\\varnothing$"
+    },
+    {
+     "zh": "非退化雙曲線的定義常數須滿足0<d<10。",
+     "en": "The defining constant must satisfy 0<d<10 for a nondegenerate hyperbola."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "反三角不等式給d≤10。",
+     "en": "The reverse triangle inequality bounds d by 10."
+    },
+    {
+     "zh": "幾何分析兩個邊界。",
+     "en": "Analyze both equality boundaries geometrically."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "依次為直線、非退化雙曲線、兩外側射線、空集。",
+     "en": "Line; nondegenerate hyperbola; two exterior rays; empty set, respectively."
+    },
+    {
+     "zh": "非退化雙曲線的定義常數須滿足0<d<10。",
+     "en": "The defining constant must satisfy 0<d<10 for a nondegenerate hyperbola."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-conics-hyperbola-1",
+   "number": 14,
+   "lessonId": "conics-hyperbola",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "對x²/9−y²/16=1，選出c²。\nA. $7$\nB. $25$\nC. $5$\nD. $-7$",
+    "en": "Choose c² for x²/9−y²/16=1.\nA. $7$\nB. $25$\nC. $5$\nD. $-7$"
+   },
+   "answer": {
+    "zh": "B：25。",
+    "en": "B: 25."
+   },
+   "steps": [
+    {
+     "zh": "用雙曲線關係。\n$c^2=9+16$",
+     "en": "Apply the hyperbola relation.\n$c^2=9+16$"
+    },
+    {
+     "zh": "把參數相加。\n$c^2=25$",
+     "en": "Add the parameters.\n$c^2=25$"
+    },
+    {
+     "zh": "橢圓的相減公式不適用。",
+     "en": "The ellipse subtraction formula does not apply."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "焦點在頂點外側。",
+     "en": "A focus lies beyond a vertex."
+    },
+    {
+     "zh": "用a²+b²。",
+     "en": "Use a²+b²."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-conics-hyperbola-2",
+   "number": 15,
+   "lessonId": "conics-hyperbola",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "選出x²/9−y²/16=1的正斜率漸近線。\nA. $y=3x/4$\nB. $y=4x/3$\nC. $y=16x/9$\nD. $y=4x/3+5$",
+    "en": "Choose the positive-slope asymptote of x²/9−y²/16=1.\nA. $y=3x/4$\nB. $y=4x/3$\nC. $y=16x/9$\nD. $y=4x/3+5$"
+   },
+   "answer": {
+    "zh": "B. B。",
+    "en": "B. B."
+   },
+   "steps": [
+    {
+     "zh": "令齊次二次式為零。\n$y^2/16=x^2/9$",
+     "en": "Set the homogeneous quadratic to zero.\n$y^2/16=x^2/9$"
+    },
+    {
+     "zh": "取指定正斜率。\n$y=4x/3$",
+     "en": "Use the required positive slope.\n$y=4x/3$"
+    },
+    {
+     "zh": "漸近線斜率取決於半軸，不是其平方。",
+     "en": "The asymptote slopes depend on semiaxes, not their squares."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "去掉常數項。",
+     "en": "Remove the constant term."
+    },
+    {
+     "zh": "取正平方根分支。",
+     "en": "Take the positive square-root branch."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "雙曲線：分支與漸近線",
+    "en": "Hyperbola: branches and asymptotes"
+   },
+   "body": {
+    "zh": "由焦距差連結c²＝a²＋b²。",
+    "en": "Derive c²=a²+b² from the focal difference."
+   },
+   "steps": [
+    {
+     "zh": "辨認兩種方向的分支、頂點及漸近線。",
+     "en": "Identify branches, vertices and asymptotes in both orientations."
+    },
+    {
+     "zh": "分類焦距差邊界情況及單交點直線。",
+     "en": "Classify focal-difference boundary cases and one-intersection lines."
+    }
+   ],
+   "notes": {
+    "zh": "列表比較絕對差0、介乎0與2c、等於2c及大於2c。\n先代入y＝x＋k，然後才考慮判別式。",
+    "en": "Tabulate absolute difference 0, between 0 and 2c, equal to 2c and greater than 2c.\nSubstitute y=x+k before mentioning any discriminant."
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "焦點在頂點外側。",
+    "en": "A focus lies beyond a vertex."
+   },
+   "questionId": "diagnostic-conics-hyperbola-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "去掉常數項。",
+    "en": "Remove the constant term."
+   },
+   "questionId": "diagnostic-conics-hyperbola-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "預測把漸近線平行移動會有零、一還是兩個交點。",
+    "en": "Predict whether shifting an asymptote parallel to itself produces zero, one or two intersections."
+   },
+   "steps": [
+    {
+     "zh": "非零截距時，精確相消留下線性方程；零截距時留下矛盾。",
+     "en": "Exact cancellation leaves a linear equation for nonzero offset and a contradiction at zero offset."
+    }
+   ],
+   "notes": {
+    "zh": "用頂點判定哪個有符號焦距差為正。",
+    "en": "Use the vertices to decide which signed focal difference is positive."
+   }
+  },
+  {
+   "title": {
+    "zh": "距離差絕對值定兩支，符號選一支",
+    "en": "Difference fixes two branches; sign selects one"
+   },
+   "body": {
+    "zh": "直線可因二次項相消而只與雙曲線交於一點，因此單交點不能單獨證明相切。",
+    "en": "A line may meet a hyperbola once because a quadratic term cancels, so a one-point count alone cannot certify tangency."
+   },
+   "steps": [
+    {
+     "zh": "非退化雙曲線要求0<2a<2c；絕對差給兩支，指定符號則分辨哪一焦點較遠。",
+     "en": "A nondegenerate hyperbola requires 0<2a<2c. An absolute difference gives two branches; assigning a sign distinguishes which focus is farther."
+    },
+    {
+     "zh": "重排方程，比較大坐標的主導部分。\n$y^2=(b^2/a^2)x^2-b^2$",
+     "en": "Rearrange the equation to compare large coordinate magnitudes.\n$y^2=(b^2/a^2)x^2-b^2$"
+    },
+    {
+     "zh": "主導比率趨近±b/a，但直接代入漸近線會得0＝1。\n$x^2/a^2-(bx/a)^2/b^2=0$",
+     "en": "The leading ratio approaches ±b/a, but substituting the asymptote exactly produces 0=1.\n$x^2/a^2-(bx/a)^2/b^2=0$"
+    }
+   ],
+   "notes": {
+    "zh": "焦距差↔有符號分支↔標準方程↔漸近線斜率。",
+    "en": "Focal difference ↔ signed branch ↔ standard equation ↔ asymptote slopes."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$x^2/a^2-y^2/b^2=1,\\quad c^2=a^2+b^2,\\quad y=\\pm(b/a)x$",
+    "en": "$x^2/a^2-y^2/b^2=1,\\quad c^2=a^2+b^2,\\quad y=\\pm(b/a)x$"
+   },
+   "steps": [
+    {
+     "zh": "所示標準方程要求a、b均為正。",
+     "en": "Both a and b must be positive for the displayed standard equation."
+    },
+    {
+     "zh": "代入直線後，須檢查多項式的實際次數。",
+     "en": "Check the actual polynomial degree after line substitution."
+    },
+    {
+     "zh": "直線y＝x＋1只在(−1,0)與x²−y²＝1相交，但該處切線是x＝−1。",
+     "en": "The line y=x+1 meets x²−y²=1 only at (−1,0), but the tangent there is x=−1."
+    }
+   ],
+   "notes": {
+    "zh": "平行線截距趨近零時，唯一交點如何移動？",
+    "en": "How does the unique intersection move as the parallel line offset tends to zero?"
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "兩焦點 (±5,0)，距離差絕對值 6。求 b。",
+    "en": "Foci (±5,0) and absolute distance difference 6. Find b."
+   },
+   "steps": [
+    {
+     "zh": "c = 5，a = 3，故 b = √(25 − 9) = 4。",
+     "en": "With c = 5 and a = 3, b = √(25 − 9) = 4."
+    },
+    {
+     "zh": "畫半邊長 3、斜邊 5 的輔助直角三角形，另一直角邊是 4。",
+     "en": "In the asymptote rectangle use leg 3 and half-diagonal 5. The other leg is 4."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\nc = 5，a = 3，故 b = √(25 − 9) = 4。\n畫半邊長 3、斜邊 5 的輔助直角三角形，另一直角邊是 4。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nWith c = 5 and a = 3, b = √(25 − 9) = 4.\nIn the asymptote rectangle use leg 3 and half-diagonal 5. The other leg is 4."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "正項決定實軸方向。",
+    "en": "The positive term sets the transverse axis."
+   },
+   "questionId": "skill-conics-hyperbola-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "常數為2a。",
+    "en": "The constant is 2a."
+   },
+   "questionId": "skill-conics-hyperbola-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "代入後可能降次。",
+    "en": "Substitution may reduce the degree."
+   },
+   "questionId": "skill-conics-hyperbola-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "兩焦點 (±5,0)，距離差絕對值 6。求 b。\n只保留帶符號的距離差等於 6，兩支都保留。",
+    "en": "Foci (±5,0) and absolute distance difference 6. Find b.\nUsing a signed difference of 6 retains both branches."
+   },
+   "steps": [
+    {
+     "zh": "另一支的距離差為 −6。",
+     "en": "The other branch has difference −6."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n另一支的距離差為 −6。\n雙曲線的c²是和；橢圓的是差。\n漸近線不是非退化雙曲線的一部分。",
+    "en": "False\nThe other branch has difference −6.\nFor a hyperbola c² is a sum, whereas for an ellipse it is a difference.\nAn asymptote is not a component of a nondegenerate hyperbola."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 另一支的距離差為 −6。",
+      "en": "Recheck the conditions. The other branch has difference −6."
+     },
+     {
+      "zh": "答對了。 另一支的距離差為 −6。",
+      "en": "Correct. The other branch has difference −6."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "相加平方參數。",
+    "en": "Add the squared parameters."
+   },
+   "questionId": "skill-conics-hyperbola-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "焦距為5。",
+    "en": "The focus distance is 5."
+   },
+   "questionId": "skill-conics-hyperbola-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "正項在垂直方向。",
+    "en": "The positive term is vertical."
+   },
+   "questionId": "skill-conics-hyperbola-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把負項移到另一邊。",
+    "en": "Move the negative term to the other side."
+   },
+   "questionId": "skill-conics-hyperbola-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "y²項非負。",
+    "en": "The y² term is nonnegative."
+   },
+   "questionId": "skill-conics-hyperbola-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "精確代入直線。",
+    "en": "Substitute the line exactly."
+   },
+   "questionId": "skill-conics-hyperbola-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "斜率為b/a及−b/a。",
+    "en": "The slopes are b/a and −b/a."
+   },
+   "questionId": "skill-conics-hyperbola-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查右頂點。",
+    "en": "Test the right vertex."
+   },
+   "questionId": "skill-conics-hyperbola-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "斜率給b=2a。",
+    "en": "The slopes give b=2a."
+   },
+   "questionId": "skill-conics-hyperbola-written-12"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "解釋截距趨近零時交點為何離開視窗。",
+    "en": "Explain why the intersection escapes the viewing window as the offset approaches zero."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫一條只有一交點但不相切的直線，解釋方程降次。",
+    "en": "Give an equation of a one-intersection non-tangent line and explain the degree loss."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "反三角不等式給d≤10。\n要求分支符號、標準式參數及獨立的相切理由。示例：代入y＝x＋1得−2x−1＝1，故x＝−1；此一次式本身不能推出相切。",
+    "en": "The reverse triangle inequality bounds d by 10.\nRequire branch sign, standard-form parameters and a separate tangency justification. Sample: substituting y=x+1 gives −2x−1=1, so x=−1; this linear equation alone does not imply tangency."
+   },
+   "questionId": "skill-conics-hyperbola-written-13"
+  }
+ ]
+}

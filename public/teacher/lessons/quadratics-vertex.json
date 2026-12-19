@@ -1,0 +1,1205 @@
+{
+ "id": "quadratics-vertex",
+ "chapter": "c1-2",
+ "kind": "skill",
+ "title": {
+  "zh": "頂點式與配方法",
+  "en": "Vertex form and completing the square"
+ },
+ "path": "teaching/senior-math/skills/quadratics-vertex/",
+ "count": 15,
+ "summary": {
+  "zh": "透過平方解釋轉折點、對稱及受限制最值。",
+  "en": "Explain turning points, symmetry and constrained optima through a square."
+ },
+ "parents": [
+  "c1-2-3",
+  "c1-3-2"
+ ],
+ "questions": [
+  {
+   "id": "skill-quadratics-vertex-example-1",
+   "number": 1,
+   "lessonId": "quadratics-vertex",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求最小值及取得位置。\n$f(x)=x^2-6x+5$",
+    "en": "Find the minimum and where it occurs.\n$f(x)=x^2-6x+5$"
+   },
+   "answer": {
+    "zh": "x=3 時最小值為 −4。",
+    "en": "Minimum −4 at x=3."
+   },
+   "steps": [
+    {
+     "zh": "保持等式。\n$f=(x-3)^2-4$",
+     "en": "Preserve equality.\n$f=(x-3)^2-4$"
+    },
+    {
+     "zh": "限制平方並辨認等號。\n$(x-3)^2\\ge0,\\quad x=3\\text{ at equality}$",
+     "en": "Bound the square and identify equality.\n$(x-3)^2\\ge0,\\quad x=3\\text{ at equality}$"
+    },
+    {
+     "zh": "最值及其輸入是答案的不同部分。",
+     "en": "The value and its attaining input are different parts of the answer."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把 x²−6x 配方。",
+     "en": "Complete x²−6x."
+    },
+    {
+     "zh": "加上及減去 9。",
+     "en": "Add and subtract 9."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-vertex-example-2",
+   "number": 2,
+   "lessonId": "quadratics-vertex",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求頂點為 (2,−3)、通過 (0,5) 的二次函數。\n$(h,k)=(2,-3)$",
+    "en": "Find the quadratic with vertex (2,−3) through (0,5).\n$(h,k)=(2,-3)$"
+   },
+   "answer": {
+    "zh": "y=2(x−2)²−3。",
+    "en": "y=2(x−2)²−3."
+   },
+   "steps": [
+    {
+     "zh": "使用頂點式。\n$y=a(x-2)^2-3$",
+     "en": "Use vertex form.\n$y=a(x-2)^2-3$"
+    },
+    {
+     "zh": "用另一點決定伸縮係數。\n$5=4a-3\\Rightarrow a=2$",
+     "en": "Determine the scale from the extra point.\n$5=4a-3\\Rightarrow a=2$"
+    },
+    {
+     "zh": "另一點的 x 坐標不同，故能唯一決定 a。",
+     "en": "The extra point has a different x-coordinate, so it determines a uniquely."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先寫出頂點資料。",
+     "en": "Encode the vertex first."
+    },
+    {
+     "zh": "代入另一點求 a。",
+     "en": "Substitute the other point to find a."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-vertex-example-3",
+   "number": 3,
+   "lessonId": "quadratics-vertex",
+   "chapter": "c1-2",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "長方形四邊共用 20 米圍欄，證明最大面積。\n$P=20$",
+    "en": "A rectangle uses 20 m of fencing on all four sides. Prove its greatest area.\n$P=20$"
+   },
+   "answer": {
+    "zh": "5 米正方形取得 25 平方米。",
+    "en": "25 m², attained by a 5 m square."
+   },
+   "steps": [
+    {
+     "zh": "表示正邊長。\n$x,10-x,\\quad0<x<10$",
+     "en": "Represent positive side lengths.\n$x,10-x,\\quad0<x<10$"
+    },
+    {
+     "zh": "平方給出上界及可行等號情況。\n$A=25-(x-5)^2\\le25,\\quad x=5$",
+     "en": "The square gives a bound with a feasible equality case.\n$A=25-(x-5)^2\\le25,\\quad x=5$"
+    },
+    {
+     "zh": "模型及等號情況都須符合正邊長。",
+     "en": "Both the model and equality case must respect positive side lengths."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用周長消去一條邊。",
+     "en": "Eliminate one side using the perimeter."
+    },
+    {
+     "zh": "把 x(10−x) 配方。",
+     "en": "Write x(10−x) as a square."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-vertex-exercise-1",
+   "number": 4,
+   "lessonId": "quadratics-vertex",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求頂點的 x 坐標。\n$y=2(x+1)^2-5$",
+    "en": "Give the x-coordinate of the vertex.\n$y=2(x+1)^2-5$"
+   },
+   "answer": {
+    "zh": "−1。",
+    "en": "−1."
+   },
+   "steps": [
+    {
+     "zh": "找出平方為零處。\n$x+1=0$",
+     "en": "Locate the vanishing square.\n$x+1=0$"
+    },
+    {
+     "zh": "求解並檢驗高度。\n$x=-1,\\quad y=-5$",
+     "en": "Solve and check the height.\n$x=-1,\\quad y=-5$"
+    },
+    {
+     "zh": "x+1 即 x−(−1)。",
+     "en": "x+1 means x−(−1)."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "令平方為零。",
+     "en": "Set the square to zero."
+    },
+    {
+     "zh": "解 x+1=0。",
+     "en": "Solve x+1=0."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-vertex-exercise-2",
+   "number": 5,
+   "lessonId": "quadratics-vertex",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "改寫成頂點式並指出頂點。\n$y=2x^2+8x+3$",
+    "en": "Rewrite in vertex form and identify the vertex.\n$y=2x^2+8x+3$"
+   },
+   "answer": {
+    "zh": "頂點 (−2,−5)。",
+    "en": "Vertex (−2,−5)."
+   },
+   "steps": [
+    {
+     "zh": "保留外部係數。\n$y=2[(x+2)^2-4]+3$",
+     "en": "Keep the external coefficient.\n$y=2[(x+2)^2-4]+3$"
+    },
+    {
+     "zh": "合併完整補償項。\n$y=2(x+2)^2-5$",
+     "en": "Collect the full compensation.\n$y=2(x+2)^2-5$"
+    },
+    {
+     "zh": "只減 4 而非 8 會改變函數。",
+     "en": "Subtracting only 4 rather than 8 would change the function."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "首兩項提出 2。",
+     "en": "Factor 2 from the first two terms."
+    },
+    {
+     "zh": "括號內加上及減去 4。",
+     "en": "Inside the brackets add and subtract 4."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "保留外部係數。",
+     "en": "Keep the external coefficient."
+    },
+    {
+     "zh": "合併完整補償項。",
+     "en": "Collect the full compensation."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-vertex-exercise-3",
+   "number": 6,
+   "lessonId": "quadratics-vertex",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "二次函數對稱軸 x=4，f(1)=2。求 f(7)。\n$h=4,\\quad f(1)=2$",
+    "en": "A quadratic has axis x=4 and f(1)=2. Find f(7).\n$h=4,\\quad f(1)=2$"
+   },
+   "answer": {
+    "zh": "2。",
+    "en": "2."
+   },
+   "steps": [
+    {
+     "zh": "檢查對稱輸入。\n$(1-4)^2=(7-4)^2$",
+     "en": "Check symmetric inputs.\n$(1-4)^2=(7-4)^2$"
+    },
+    {
+     "zh": "使用輸出相等。\n$f(7)=f(1)=2$",
+     "en": "Use equality of the outputs.\n$f(7)=f(1)=2$"
+    },
+    {
+     "zh": "對稱免去求不必要的係數。",
+     "en": "Symmetry avoids reconstructing unnecessary coefficients."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較到軸的距離。",
+     "en": "Compare distances to the axis."
+    },
+    {
+     "zh": "兩距離均為 3。",
+     "en": "Both distances are 3."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-vertex-exercise-4",
+   "number": 7,
+   "lessonId": "quadratics-vertex",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求全體實數 x 下的最大輸出。\n$f(x)=-3(x-2)^2+12$",
+    "en": "Find the greatest output over all real x.\n$f(x)=-3(x-2)^2+12$"
+   },
+   "answer": {
+    "zh": "12。",
+    "en": "12."
+   },
+   "steps": [
+    {
+     "zh": "限制變量項。\n$-3(x-2)^2\\le0$",
+     "en": "Bound the variable term.\n$-3(x-2)^2\\le0$"
+    },
+    {
+     "zh": "檢查等號能取得。\n$f\\le12,\\quad f(2)=12$",
+     "en": "Check equality is attained.\n$f\\le12,\\quad f(2)=12$"
+    },
+    {
+     "zh": "負係數使此處為最大值。",
+     "en": "The negative coefficient makes this a maximum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "平方非負。",
+     "en": "A square is nonnegative."
+    },
+    {
+     "zh": "乘 −3 反轉次序。",
+     "en": "Multiplication by −3 reverses order."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-vertex-exercise-5",
+   "number": 8,
+   "lessonId": "quadratics-vertex",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "不展開，比較 f(1) 與 f(4)。\n$f(x)=(x-3)^2-4$",
+    "en": "Compare f(1) and f(4) without expansion.\n$f(x)=(x-3)^2-4$"
+   },
+   "answer": {
+    "zh": "f(1)>f(4)。",
+    "en": "f(1)>f(4)."
+   },
+   "steps": [
+    {
+     "zh": "比較到軸的距離。\n$|1-3|=2>|4-3|=1$",
+     "en": "Compare distances to the axis.\n$|1-3|=2>|4-3|=1$"
+    },
+    {
+     "zh": "平方保留非負數的次序。\n$f(1)=0>f(4)=-3$",
+     "en": "Squaring preserves their nonnegative order.\n$f(1)=0>f(4)=-3$"
+    },
+    {
+     "zh": "減去共同常數保留比較結果。",
+     "en": "Subtracting a common constant preserves the comparison."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "哪個輸入較接近 3？",
+     "en": "Which input is closer to 3?"
+    },
+    {
+     "zh": "距離分別為 2 及 1。",
+     "en": "The distances are 2 and 1."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "比較到軸的距離。",
+     "en": "Compare distances to the axis."
+    },
+    {
+     "zh": "平方保留非負數的次序。",
+     "en": "Squaring preserves their nonnegative order."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-vertex-exercise-6",
+   "number": 9,
+   "lessonId": "quadratics-vertex",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "以下為二次函數的數值。還原方程並說明對稱軸。\n$x=(-2,-1,0,1,2),\\quad y=(6,3,2,3,6)$",
+    "en": "These are values of a quadratic. Recover its equation and justify the axis.\n$x=(-2,-1,0,1,2),\\quad y=(6,3,2,3,6)$"
+   },
+   "answer": {
+    "zh": "y=x²+2。",
+    "en": "y=x²+2."
+   },
+   "steps": [
+    {
+     "zh": "寫出所得頂點式。\n$f=ax^2+2$",
+     "en": "Write the resulting vertex form.\n$f=ax^2+2$"
+    },
+    {
+     "zh": "使用及檢驗非中心點。\n$3=a+2\\Rightarrow a=1,\\quad f(2)=6$",
+     "en": "Use and check noncentral points.\n$3=a+2\\Rightarrow a=1,\\quad f(2)=6$"
+    },
+    {
+     "zh": "二次函數的已知條件重要；五值不能決定任意函數。",
+     "en": "The stated quadratic assumption matters; five values do not determine an arbitrary function."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用對稱點對。",
+     "en": "Use the symmetric pairs."
+    },
+    {
+     "zh": "對稱軸為 0，f(0)=2。",
+     "en": "The axis is 0 and f(0)=2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所得頂點式。",
+     "en": "Write the resulting vertex form."
+    },
+    {
+     "zh": "使用及檢驗非中心點。",
+     "en": "Use and check noncentral points."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-vertex-exercise-7",
+   "number": 10,
+   "lessonId": "quadratics-vertex",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "把 y=x² 右移兩單位、上移三單位，寫方程及頂點。\n$y=x^2$",
+    "en": "Move y=x² two units right and three units up. Give the equation and vertex.\n$y=x^2$"
+   },
+   "answer": {
+    "zh": "y=(x−2)²+3；頂點 (2,3)。",
+    "en": "y=(x−2)²+3; vertex (2,3)."
+   },
+   "steps": [
+    {
+     "zh": "分別處理水平及垂直改變。\n$y=(x-2)^2+3$",
+     "en": "Apply horizontal and vertical changes separately.\n$y=(x-2)^2+3$"
+    },
+    {
+     "zh": "找出平方為零處。\n$(h,k)=(2,3)$",
+     "en": "Locate the zero square.\n$(h,k)=(2,3)$"
+    },
+    {
+     "zh": "右移在輸入內使用減法。",
+     "en": "A right shift subtracts inside the input."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "舊輸入零須在新輸入二出現。",
+     "en": "The old input zero must occur at the new input two."
+    },
+    {
+     "zh": "以 x−2 代替 x，再加 3。",
+     "en": "Replace x by x−2, then add 3."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "分別處理水平及垂直改變。",
+     "en": "Apply horizontal and vertical changes separately."
+    },
+    {
+     "zh": "找出平方為零處。",
+     "en": "Locate the zero square."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-vertex-exercise-8",
+   "number": 11,
+   "lessonId": "quadratics-vertex",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "最小值為 5，求正數 k。\n$f=x^2-2kx+9,\\quad k>0$",
+    "en": "The minimum is 5. Find positive k.\n$f=x^2-2kx+9,\\quad k>0$"
+   },
+   "answer": {
+    "zh": "2。",
+    "en": "2."
+   },
+   "steps": [
+    {
+     "zh": "找出依賴參數的最小值。\n$f=(x-k)^2+9-k^2$",
+     "en": "Identify the parameter-dependent minimum.\n$f=(x-k)^2+9-k^2$"
+    },
+    {
+     "zh": "求解並使用 k>0。\n$9-k^2=5\\Rightarrow k=2$",
+     "en": "Solve and apply k>0.\n$9-k^2=5\\Rightarrow k=2$"
+    },
+    {
+     "zh": "符號限制排除另一代數候選值。",
+     "en": "The sign restriction removes the second algebraic candidate."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留 k 配方。",
+     "en": "Complete the square with k intact."
+    },
+    {
+     "zh": "最小值為 9−k²。",
+     "en": "The minimum is 9−k²."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-vertex-exercise-9",
+   "number": 12,
+   "lessonId": "quadratics-vertex",
+   "chapter": "c1-2",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "構造零點 1、5 且最小值 −8 的二次函數，證明唯一性。\n$r_1=1,r_2=5,\\quad\\min f=-8$",
+    "en": "Construct a quadratic with zeros 1 and 5 and minimum −8. Prove uniqueness.\n$r_1=1,r_2=5,\\quad\\min f=-8$"
+   },
+   "answer": {
+    "zh": "唯一為 f=2(x−3)²−8。",
+    "en": "Uniquely f=2(x−3)²−8."
+   },
+   "steps": [
+    {
+     "zh": "所有候選式有此因式式及軸。\n$f=a(x-1)(x-5),\\quad h=3$",
+     "en": "All candidates have this factor form and axis.\n$f=a(x-1)(x-5),\\quad h=3$"
+    },
+    {
+     "zh": "配合最小值；唯一 a 為正。\n$-4a=-8\\Rightarrow f=2(x-3)^2-8$",
+     "en": "Match the minimum; the unique a is positive.\n$-4a=-8\\Rightarrow f=2(x-3)^2-8$"
+    },
+    {
+     "zh": "此題連結截距及最值資料，而非重複單一表示。",
+     "en": "This joins intercept and extremum information instead of repeating a single representation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用根找軸，再找伸縮係數。",
+     "en": "Use roots to find the axis, then the scale."
+    },
+    {
+     "zh": "把中點代入 a(x−1)(x−5)。",
+     "en": "Evaluate a(x−1)(x−5) at the midpoint."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "所有候選式有此因式式及軸。",
+     "en": "All candidates have this factor form and axis."
+    },
+    {
+     "zh": "配合最小值；唯一 a 為正。",
+     "en": "Match the minimum; the unique a is positive."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-vertex-exercise-10",
+   "number": 13,
+   "lessonId": "quadratics-vertex",
+   "chapter": "c1-2",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "成本 C(n) 適用於 1 至 7 的整數包數。說明所有最優包數，以及實數頂點為何不足。\n$C(n)=n^2-9n+30$",
+    "en": "Cost C(n) applies to an integer number of packs, 1≤n≤7. Explain every minimiser and why a real vertex is insufficient.\n$C(n)=n^2-9n+30$"
+   },
+   "answer": {
+    "zh": "4 包或 5 包；最小成本 10。",
+    "en": "4 or 5 packs; minimum cost 10."
+   },
+   "steps": [
+    {
+     "zh": "顯示實數界限。\n$C=(n-4.5)^2+9.75$",
+     "en": "Expose the real bound.\n$C=(n-4.5)^2+9.75$"
+    },
+    {
+     "zh": "使用最小允許距離。\n$C(4)=C(5)=10$",
+     "en": "Use the smallest allowed distance.\n$C(4)=C(5)=10$"
+    },
+    {
+     "zh": "其他允許整數均更遠，故已列出全部最優值。",
+     "en": "Every other allowed integer is farther from 4.5, proving completeness."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "定位實數頂點，再比較允許的鄰近值。",
+     "en": "Locate the real vertex, then compare admissible neighbours."
+    },
+    {
+     "zh": "4、5 與 4.5 等距。",
+     "en": "4 and 5 are equally far from 4.5."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "顯示實數界限。",
+     "en": "Expose the real bound."
+    },
+    {
+     "zh": "使用最小允許距離。",
+     "en": "Use the smallest allowed distance."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-quadratics-vertex-1",
+   "number": 14,
+   "lessonId": "quadratics-vertex",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "哪個是對稱軸？\n$y=(x+3)^2-4$\nA. x=−3\nB. x=3\nC. x=−4\nD. x=4",
+    "en": "Which is the axis?\n$y=(x+3)^2-4$\nA. x=−3\nB. x=3\nC. x=−4\nD. x=4"
+   },
+   "answer": {
+    "zh": "A：x=−3。",
+    "en": "A: x=−3."
+   },
+   "steps": [
+    {
+     "zh": "令底式為零。\n$x+3=0$",
+     "en": "Set the base to zero.\n$x+3=0$"
+    },
+    {
+     "zh": "高度常數不改變軸。\n$x=-3$",
+     "en": "The height constant does not change the axis.\n$x=-3$"
+    },
+    {
+     "zh": "讀坐標，不是直接讀加號。",
+     "en": "Read the coordinate, not the visible plus sign."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出平方為零處。",
+     "en": "Locate the zero square."
+    },
+    {
+     "zh": "解 x+3=0。",
+     "en": "Solve x+3=0."
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "B · 解 x+3=0；坐標為 −3，不是直接讀 +3。",
+     "en": "B · Solve x+3=0; the coordinate is −3, not the visible +3."
+    },
+    {
+     "zh": "C · −4 是頂點高度；對稱軸用 x 坐標。",
+     "en": "C · −4 is the vertex height; an axis is an x-coordinate."
+    },
+    {
+     "zh": "D · 此答把垂直常數當 x 坐標，亦改了其符號。",
+     "en": "D · This uses the vertical constant as an x-coordinate and also changes its sign."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-quadratics-vertex-2",
+   "number": 15,
+   "lessonId": "quadratics-vertex",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "哪句成立？\n$y=-2(x-1)^2+3$\nA. 最小值 3\nB. 最大值 3\nC. 最大值 −2\nD. 沒有最值",
+    "en": "Which statement holds?\n$y=-2(x-1)^2+3$\nA. Minimum 3\nB. Maximum 3\nC. Maximum −2\nD. No extremum"
+   },
+   "answer": {
+    "zh": "B：最大值 3。",
+    "en": "B: maximum 3."
+   },
+   "steps": [
+    {
+     "zh": "限制變動項。\n$-2(x-1)^2\\le0$",
+     "en": "Bound the changing term.\n$-2(x-1)^2\\le0$"
+    },
+    {
+     "zh": "x=1 可取得等號。\n$y\\le3$",
+     "en": "Equality is feasible at x=1.\n$y\\le3$"
+    },
+    {
+     "zh": "開口方向決定最值類型。",
+     "en": "Opening direction decides the type of extremum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查平方係數。",
+     "en": "Check the square coefficient."
+    },
+    {
+     "zh": "負平方項非正。",
+     "en": "A negative square term is nonpositive."
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 負平方係數給上界，故為最大值。",
+     "en": "A · A negative square coefficient gives an upper bound, hence a maximum."
+    },
+    {
+     "zh": "C · −2 控制垂直伸縮及開口；頂點高度為 3。",
+     "en": "C · −2 controls vertical scale and opening; the vertex height is 3."
+    },
+    {
+     "zh": "D · 拋物線向下無界，但有已取得上界 3。",
+     "en": "D · The parabola is unbounded below but has the attained upper bound 3."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "頂點式與配方法",
+    "en": "Vertex form and completing the square"
+   },
+   "body": {
+    "zh": "配方而不改變函數。",
+    "en": "Complete a square without changing the function."
+   },
+   "steps": [
+    {
+     "zh": "區分最值、取得最值的輸入及允許定義域。",
+     "en": "Distinguish the extremum value, attaining input and admissible domain."
+    }
+   ],
+   "notes": {
+    "zh": "保持等式。\n比較允許距離。",
+    "en": "Preserve equality.\nCompare allowed distances."
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "B · 解 x+3=0；坐標為 −3，不是直接讀 +3。\nC · −4 是頂點高度；對稱軸用 x 坐標。\nD · 此答把垂直常數當 x 坐標，亦改了其符號。",
+    "en": "B · Solve x+3=0; the coordinate is −3, not the visible +3.\nC · −4 is the vertex height; an axis is an x-coordinate.\nD · This uses the vertical constant as an x-coordinate and also changes its sign."
+   },
+   "questionId": "diagnostic-quadratics-vertex-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 負平方係數給上界，故為最大值。\nC · −2 控制垂直伸縮及開口；頂點高度為 3。\nD · 拋物線向下無界，但有已取得上界 3。",
+    "en": "A · A negative square coefficient gives an upper bound, hence a maximum.\nC · −2 controls vertical scale and opening; the vertex height is 3.\nD · The parabola is unbounded below but has the attained upper bound 3."
+   },
+   "questionId": "diagnostic-quadratics-vertex-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "a、k 固定時，移動 h 怎樣改變頂點？",
+    "en": "With a,k fixed, how does moving h change the vertex?"
+   },
+   "steps": [
+    {
+     "zh": "比較 h 兩側等距輸入，再反轉 a。",
+     "en": "Compare equal distances around h, then reverse a."
+    }
+   ],
+   "notes": {
+    "zh": "軸符號錯誤時，把兩候選輸入代入平方。\n補償錯誤時，展開所寫頂點式。",
+    "en": "For axis-sign errors, substitute both proposed inputs into the square.\nFor compensation errors, expand the proposed vertex form."
+   }
+  },
+  {
+   "title": {
+    "zh": "把變動部分配成平方",
+    "en": "Make the changing part a square"
+   },
+   "body": {
+    "zh": "展開式不易看出變動部分在哪個輸入為零。",
+    "en": "Expanded form hides the input at which the changing part vanishes."
+   },
+   "steps": [
+    {
+     "zh": "a 的符號決定平方為零時取得最小或最大值。",
+     "en": "The sign of a decides whether a zero square gives a minimum or maximum."
+    },
+    {
+     "zh": "配方前先提出 a。\n$a[x^2+(b/a)x]+c$",
+     "en": "Factor a before completing.\n$a[x^2+(b/a)x]+c$"
+    },
+    {
+     "zh": "加上及減去同一平方。\n$h=-b/(2a),\\quad k=c-b^2/(4a)$",
+     "en": "Add and subtract the same square.\n$h=-b/(2a),\\quad k=c-b^2/(4a)$"
+    }
+   ],
+   "notes": {
+    "zh": "連結展開式、頂點式及圖像對稱軸。",
+    "en": "Match expanded form, vertex form and the axis on a graph."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$ax^2+bx+c=a(x-h)^2+k$",
+    "en": "$ax^2+bx+c=a(x-h)^2+k$"
+   },
+   "steps": [
+    {
+     "zh": "a≠0；實數平方非負。",
+     "en": "a≠0; a real square is nonnegative."
+    },
+    {
+     "zh": "−(x−2)²+1 有最大值而非最小值。",
+     "en": "−(x−2)²+1 has a maximum, not a minimum."
+    }
+   ],
+   "notes": {
+    "zh": "二次項係數為負時改變甚麼？",
+    "en": "What changes if the leading coefficient is negative?"
+   }
+  },
+  {
+   "title": {
+    "zh": "距離及可行性",
+    "en": "Distance and admissibility"
+   },
+   "body": {
+    "zh": "實數頂點可能落在兩個允許整數輸入之間。",
+    "en": "The real vertex may fall between two permissible integer inputs."
+   },
+   "steps": [
+    {
+     "zh": "與 h 等距的輸入給出相同輸出；受限制最值須用允許輸入。",
+     "en": "Equal distances from h give equal outputs; a constrained optimum must use an allowed input."
+    },
+    {
+     "zh": "對稱輸入產生相同平方。\n$a(\\pm d)^2+k=ad^2+k$",
+     "en": "Symmetric inputs produce the same square.\n$a(\\pm d)^2+k=ad^2+k$"
+    },
+    {
+     "zh": "h 非整數時比較鄰近整數。\n$n\\in\\{\\lfloor h\\rfloor,\\lceil h\\rceil\\}$",
+     "en": "Compare the adjacent integers when h is nonintegral.\n$n\\in\\{\\lfloor h\\rfloor,\\lceil h\\rceil\\}$"
+    }
+   ],
+   "notes": {
+    "zh": "使用對稱數表及允許輸入的數線。",
+    "en": "Use a symmetric table and a number line of allowed inputs."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$f(h-d)=f(h+d)$",
+    "en": "$f(h-d)=f(h+d)$"
+   },
+   "steps": [
+    {
+     "zh": "只用可行候選值；a<0 時反轉距離比較。",
+     "en": "Use only admissible candidates; reverse the distance comparison if a<0."
+    },
+    {
+     "zh": "不可分割包裝的實數最優值 4.5 包不是可行購買量。",
+     "en": "A real optimum of 4.5 packs is not an admissible purchase of indivisible packs."
+    }
+   ],
+   "notes": {
+    "zh": "二次項係數為負時改變甚麼？",
+    "en": "What changes if the leading coefficient is negative?"
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 x² − 6x + 5 的頂點。",
+    "en": "Find the vertex of x² − 6x + 5."
+   },
+   "steps": [
+    {
+     "zh": "配方為 (x − 3)² − 4，故為 (3,−4)。",
+     "en": "Complete the square to obtain (x − 3)² − 4 and vertex (3,−4)."
+    },
+    {
+     "zh": "兩根 1、5 的中點是 3，再代回求高度。",
+     "en": "Average the roots 1 and 5, then substitute x = 3."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n配方為 (x − 3)² − 4，故為 (3,−4)。\n兩根 1、5 的中點是 3，再代回求高度。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nComplete the square to obtain (x − 3)² − 4 and vertex (3,−4).\nAverage the roots 1 and 5, then substitute x = 3."
+   }
+  },
+  {
+   "title": {
+    "zh": "頂點在哪裏？",
+    "en": "Locate the vertex"
+   },
+   "body": {
+    "zh": "移動 h。圖像的最低點一定在區間 [−1,1] 內嗎？",
+    "en": "Vary h. Must the lowest point lie in [−1,1]?"
+   },
+   "steps": [
+    {
+     "zh": "頂點是 (h,−1)。只有 h 在區間內才可取到 −1。",
+     "en": "The vertex is (h,−1). The interval allows −1 only if it contains h."
+    },
+    {
+     "zh": "否則選距 h 最近的端點。",
+     "en": "Otherwise choose the endpoint nearest to h."
+    }
+   ],
+   "notes": {
+    "zh": "把區間改為開區間，問最小值是否仍可取得。",
+    "en": "Open the interval. Can the lower bound still be attained?"
+   },
+   "interactive": {
+    "type": "graph"
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把 x²−6x 配方。",
+    "en": "Complete x²−6x."
+   },
+   "questionId": "skill-quadratics-vertex-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先寫出頂點資料。",
+    "en": "Encode the vertex first."
+   },
+   "questionId": "skill-quadratics-vertex-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用周長消去一條邊。",
+    "en": "Eliminate one side using the perimeter."
+   },
+   "questionId": "skill-quadratics-vertex-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 x² − 6x + 5 的頂點。\n整式乘 −1，頂點橫坐標不變。",
+    "en": "Find the vertex of x² − 6x + 5.\nNegating the expression preserves the vertex x-coordinate."
+   },
+   "steps": [
+    {
+     "zh": "關於橫軸反射保留橫坐標。",
+     "en": "Reflection in the horizontal axis preserves x."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n關於橫軸反射保留橫坐標。\nx−h 內的符號與坐標 h 相反。\n提出 a 後配方，補償項亦須乘 a。",
+    "en": "True\nReflection in the horizontal axis preserves x.\nThe sign inside x−h is opposite to the coordinate h.\nCompleting a square after factoring a requires multiplying the compensation by a."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 關於橫軸反射保留橫坐標。",
+      "en": "Correct. Reflection in the horizontal axis preserves x."
+     },
+     {
+      "zh": "再檢查條件。 關於橫軸反射保留橫坐標。",
+      "en": "Recheck the conditions. Reflection in the horizontal axis preserves x."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "令平方為零。",
+    "en": "Set the square to zero."
+   },
+   "questionId": "skill-quadratics-vertex-exercise-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "首兩項提出 2。",
+    "en": "Factor 2 from the first two terms."
+   },
+   "questionId": "skill-quadratics-vertex-exercise-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較到軸的距離。",
+    "en": "Compare distances to the axis."
+   },
+   "questionId": "skill-quadratics-vertex-exercise-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "平方非負。",
+    "en": "A square is nonnegative."
+   },
+   "questionId": "skill-quadratics-vertex-exercise-4"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "哪個輸入較接近 3？",
+    "en": "Which input is closer to 3?"
+   },
+   "questionId": "skill-quadratics-vertex-exercise-5"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用對稱點對。",
+    "en": "Use the symmetric pairs."
+   },
+   "questionId": "skill-quadratics-vertex-exercise-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "舊輸入零須在新輸入二出現。",
+    "en": "The old input zero must occur at the new input two."
+   },
+   "questionId": "skill-quadratics-vertex-exercise-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留 k 配方。",
+    "en": "Complete the square with k intact."
+   },
+   "questionId": "skill-quadratics-vertex-exercise-8"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用根找軸，再找伸縮係數。",
+    "en": "Use roots to find the axis, then the scale."
+   },
+   "questionId": "skill-quadratics-vertex-exercise-9"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "把 h 放在整數之間，製造並列整數最值。",
+    "en": "Place h between integers to create a tied integer optimum."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "f=2(x+2)²−1、整數 x≥0，說明最小值。預期 f(0)=7。",
+    "en": "For f=2(x+2)²−1 and integer x≥0, justify the minimum. Expected f(0)=7."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "定位實數頂點，再比較允許的鄰近值。\n2 分：配方保持等式。\n2 分：說明可行性及並列。",
+    "en": "Locate the real vertex, then compare admissible neighbours.\n2 marks: preserve equality while completing.\n2 marks: justify admissibility and ties."
+   },
+   "questionId": "skill-quadratics-vertex-exercise-10"
+  }
+ ]
+}

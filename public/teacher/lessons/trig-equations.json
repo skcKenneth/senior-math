@@ -1,0 +1,1231 @@
+{
+ "id": "trig-equations",
+ "chapter": "c1-5",
+ "kind": "skill",
+ "title": {
+  "zh": "完整三角方程解集",
+  "en": "Complete trigonometric solution sets"
+ },
+ "path": "teaching/senior-math/skills/trig-equations/",
+ "count": 15,
+ "summary": {
+  "zh": "解變換角、還原所有分支，再與原區間取交集。",
+  "en": "Solve a transformed angle, recover every branch and intersect the original interval."
+ },
+ "parents": [
+  "c1-5-4",
+  "c1-5-5"
+ ],
+ "questions": [
+  {
+   "id": "skill-trig-equations-example-1",
+   "number": 1,
+   "lessonId": "trig-equations",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "在指定度數區間求解。\n$\\sin x=1/2,\\quad0\\le x<360^\\circ$",
+    "en": "Solve in the stated degree interval.\n$\\sin x=1/2,\\quad0\\le x<360^\\circ$"
+   },
+   "answer": {
+    "zh": "30°、150°。",
+    "en": "30°,150°."
+   },
+   "steps": [
+    {
+     "zh": "求參考值。\n$x_1=30^\\circ$",
+     "en": "Find the reference value.\n$x_1=30^\\circ$"
+    },
+    {
+     "zh": "在上半圓反射。\n$x_2=180^\\circ-30^\\circ=150^\\circ$",
+     "en": "Reflect within the upper semicircle.\n$x_2=180^\\circ-30^\\circ=150^\\circ$"
+    },
+    {
+     "zh": "兩值符合區間；再加完整周均不符合。",
+     "en": "Both values meet the interval; no extra full turn fits."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找參考角及第二等高點。",
+     "en": "Find the reference angle and the second equal-height point."
+    },
+    {
+     "zh": "第一及第二象限正弦正。",
+     "en": "Sine is positive in quadrants I and II."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-equations-example-2",
+   "number": 2,
+   "lessonId": "trig-equations",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "完整求解。\n$2\\sin^2x-\\sin x-1=0,\\quad0\\le x<360^\\circ$",
+    "en": "Solve completely.\n$2\\sin^2x-\\sin x-1=0,\\quad0\\le x<360^\\circ$"
+   },
+   "answer": {
+    "zh": "90°、210°、330°。",
+    "en": "90°,210°,330°."
+   },
+   "steps": [
+    {
+     "zh": "求可行正弦值。\n$\\sin x=1\\text{ or }-1/2$",
+     "en": "Obtain admissible sine values.\n$\\sin x=1\\text{ or }-1/2$"
+    },
+    {
+     "zh": "還原所有角分支並去重。\n$x=90^\\circ,210^\\circ,330^\\circ$",
+     "en": "Recover all angle branches and deduplicate.\n$x=90^\\circ,210^\\circ,330^\\circ$"
+    },
+    {
+     "zh": "此周中正弦值 1 只有一點。",
+     "en": "The sine value 1 has a single point in this cycle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "暫把正弦當代數變量。",
+     "en": "Treat sine as a temporary algebraic variable."
+    },
+    {
+     "zh": "分解 (2s+1)(s−1)。",
+     "en": "Factor (2s+1)(s−1)."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-equations-example-3",
+   "number": 3,
+   "lessonId": "trig-equations",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求解並說明除以 cos x 會漏哪些解。\n$\\sin2x=\\cos x,\\quad0\\le x<2\\pi$",
+    "en": "Solve and explain the solutions lost by dividing by cos x.\n$\\sin2x=\\cos x,\\quad0\\le x<2\\pi$"
+   },
+   "answer": {
+    "zh": "π/6、π/2、5π/6、3π/2；除法漏兩餘弦零點。",
+    "en": "π/6, π/2, 5π/6, 3π/2; division loses the two cosine zeros."
+   },
+   "steps": [
+    {
+     "zh": "保留零因式分支。\n$\\cos x(2\\sin x-1)=0$",
+     "en": "Preserve the zero factor branch.\n$\\cos x(2\\sin x-1)=0$"
+    },
+    {
+     "zh": "列兩分支解集。\n$x=\\pi/2,3\\pi/2;\\quad x=\\pi/6,5\\pi/6$",
+     "en": "List both branch sets.\n$x=\\pi/2,3\\pi/2;\\quad x=\\pi/6,5\\pi/6$"
+    },
+    {
+     "zh": "只檢驗除法後方程不能找回已丟棄分支。",
+     "en": "Checking only the divided equation cannot recover a discarded branch."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以乘積式替換 sin 2x。",
+     "en": "Replace sin 2x with its product form."
+    },
+    {
+     "zh": "提出餘弦，不除以它。",
+     "en": "Factor out cosine without dividing by it."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-equations-exercise-1",
+   "number": 4,
+   "lessonId": "trig-equations",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求解。\n$\\cos x=0,\\quad0\\le x<360^\\circ$",
+    "en": "Solve.\n$\\cos x=0,\\quad0\\le x<360^\\circ$"
+   },
+   "answer": {
+    "zh": "90°、270°。",
+    "en": "90°,270°."
+   },
+   "steps": [
+    {
+     "zh": "辨認首個零點。\n$x=90^\\circ$",
+     "en": "Identify the first zero.\n$x=90^\\circ$"
+    },
+    {
+     "zh": "包含相反射線。\n$x=270^\\circ$",
+     "en": "Include the opposite ray.\n$x=270^\\circ$"
+    },
+    {
+     "zh": "餘弦圖每完整周兩次過零。",
+     "en": "The cosine graph crosses zero twice in a full cycle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用單位圓垂直射線。",
+     "en": "Use vertical unit-circle rays."
+    },
+    {
+     "zh": "向上及向下射線的 x 坐標均零。",
+     "en": "Both upward and downward rays have x-coordinate zero."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "辨認首個零點。",
+     "en": "Identify the first zero."
+    },
+    {
+     "zh": "包含相反射線。",
+     "en": "Include the opposite ray."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-equations-exercise-2",
+   "number": 5,
+   "lessonId": "trig-equations",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求解。\n$\\tan x=1,\\quad0\\le x<360^\\circ$",
+    "en": "Solve.\n$\\tan x=1,\\quad0\\le x<360^\\circ$"
+   },
+   "answer": {
+    "zh": "45°、225°。",
+    "en": "45°,225°."
+   },
+   "steps": [
+    {
+     "zh": "求一有效參考解。\n$x=45^\\circ$",
+     "en": "Find one valid reference solution.\n$x=45^\\circ$"
+    },
+    {
+     "zh": "在區間內加一正切週期。\n$x=225^\\circ$",
+     "en": "Add one tangent period within the interval.\n$x=225^\\circ$"
+    },
+    {
+     "zh": "只用 360° 週期會漏一有效正切解。",
+     "en": "Using a 360° period alone would omit a valid tangent solution."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "正切每 180° 重複。",
+     "en": "Tangent repeats after 180°."
+    },
+    {
+     "zh": "由 45° 開始。",
+     "en": "Start at 45°."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "求一有效參考解。",
+     "en": "Find one valid reference solution."
+    },
+    {
+     "zh": "在區間內加一正切週期。",
+     "en": "Add one tangent period within the interval."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-equations-exercise-3",
+   "number": 6,
+   "lessonId": "trig-equations",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "在實數中求解。\n$\\sin x=2$",
+    "en": "Solve over the real numbers.\n$\\sin x=2$"
+   },
+   "answer": {
+    "zh": "無實數解。",
+    "en": "No real solutions."
+   },
+   "steps": [
+    {
+     "zh": "使用單位圓界限。\n$-1\\le\\sin x\\le1$",
+     "en": "Apply the unit-circle bound.\n$-1\\le\\sin x\\le1$"
+    },
+    {
+     "zh": "所求值在界限外。\n$2>1$",
+     "en": "The requested value lies outside it.\n$2>1$"
+    },
+    {
+     "zh": "值域檢查避免無意義的反函數輸入。",
+     "en": "A range check prevents meaningless inverse-function input."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用反函數前檢查值域。",
+     "en": "Check the range before using an inverse function."
+    },
+    {
+     "zh": "正弦介乎 −1 與 1。",
+     "en": "Sine is between −1 and 1."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用單位圓界限。",
+     "en": "Apply the unit-circle bound."
+    },
+    {
+     "zh": "所求值在界限外。",
+     "en": "The requested value lies outside it."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-equations-exercise-4",
+   "number": 7,
+   "lessonId": "trig-equations",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "閉區間內有多少解？\n$\\sin x=0,\\quad-\\pi\\le x\\le\\pi$",
+    "en": "How many solutions are in the closed interval?\n$\\sin x=0,\\quad-\\pi\\le x\\le\\pi$"
+   },
+   "answer": {
+    "zh": "3。",
+    "en": "3."
+   },
+   "steps": [
+    {
+     "zh": "列可行倍數。\n$x=-\\pi,0,\\pi$",
+     "en": "List admissible multiples.\n$x=-\\pi,0,\\pi$"
+    },
+    {
+     "zh": "計相異實輸入。\n$N=3$",
+     "en": "Count distinct real inputs.\n$N=3$"
+    },
+    {
+     "zh": "同終邊端點角為不同實輸入，兩者都在此閉區間。",
+     "en": "Coterminal endpoint angles are different real inputs and both belong to this closed interval."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "零點在 π 整數倍。",
+     "en": "Zeros occur at integer multiples of π."
+    },
+    {
+     "zh": "兩端點包含。",
+     "en": "Both endpoints are included."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-equations-exercise-5",
+   "number": 8,
+   "lessonId": "trig-equations",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "不遺漏週期，求解。\n$\\sin2x=1/2,\\quad0\\le x<360^\\circ$",
+    "en": "Solve without losing cycles.\n$\\sin2x=1/2,\\quad0\\le x<360^\\circ$"
+   },
+   "answer": {
+    "zh": "15°、75°、195°、255°。",
+    "en": "15°,75°,195°,255°."
+   },
+   "steps": [
+    {
+     "zh": "列變換角解。\n$2x=30^\\circ,150^\\circ,390^\\circ,510^\\circ$",
+     "en": "List solutions for the transformed angle.\n$2x=30^\\circ,150^\\circ,390^\\circ,510^\\circ$"
+    },
+    {
+     "zh": "返回原輸入。\n$x=15^\\circ,75^\\circ,195^\\circ,255^\\circ$",
+     "en": "Return to the original input.\n$x=15^\\circ,75^\\circ,195^\\circ,255^\\circ$"
+    },
+    {
+     "zh": "只用變換角一周會把完整解集減半。",
+     "en": "Using only one transformed cycle halves the complete solution set."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "變換角跨 0≤2x<720°。",
+     "en": "The transformed angle spans 0≤2x<720°."
+    },
+    {
+     "zh": "先找四個角，再除以 2。",
+     "en": "Find four angles before dividing by 2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "列變換角解。",
+     "en": "List solutions for the transformed angle."
+    },
+    {
+     "zh": "返回原輸入。",
+     "en": "Return to the original input."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-equations-exercise-6",
+   "number": 9,
+   "lessonId": "trig-equations",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "在原區間內求解。\n$\\cos(x-\\pi/3)=-1/2,\\quad0\\le x<2\\pi$",
+    "en": "Solve in the original interval.\n$\\cos(x-\\pi/3)=-1/2,\\quad0\\le x<2\\pi$"
+   },
+   "answer": {
+    "zh": "π 及 5π/3。",
+    "en": "π and 5π/3."
+   },
+   "steps": [
+    {
+     "zh": "加 π/3 還原輸入。\n$x=\\pi,5\\pi/3$",
+     "en": "Restore the input by adding π/3.\n$x=\\pi,5\\pi/3$"
+    },
+    {
+     "zh": "其他週期複本在區間外。\n$0\\le x<2\\pi$",
+     "en": "Other periodic copies lie outside the interval.\n$0\\le x<2\\pi$"
+    },
+    {
+     "zh": "先還原平移，再檢查原定義域，不假設相角只限一周。",
+     "en": "Shift first, then check the original domain rather than an assumed one-cycle phase interval."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先解平移角，再篩選 x。",
+     "en": "Solve for the shifted angle, then filter x."
+    },
+    {
+     "zh": "用平移角 2π/3 及 4π/3。",
+     "en": "Use shifted angles 2π/3 and 4π/3."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "加 π/3 還原輸入。",
+     "en": "Restore the input by adding π/3."
+    },
+    {
+     "zh": "其他週期複本在區間外。",
+     "en": "Other periodic copies lie outside the interval."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-equations-exercise-7",
+   "number": 10,
+   "lessonId": "trig-equations",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求解並說明此題除以餘弦是否安全。\n$\\sin x=\\cos x,\\quad0\\le x<2\\pi$",
+    "en": "Solve and justify whether division by cosine is safe here.\n$\\sin x=\\cos x,\\quad0\\le x<2\\pi$"
+   },
+   "answer": {
+    "zh": "π/4、5π/4；檢查零情況後可安全相除。",
+    "en": "π/4 and 5π/4; division is safe after the zero-case check."
+   },
+   "steps": [
+    {
+     "zh": "由原方程排除零除數。\n$\\cos x=0\\Rightarrow\\sin x=\\pm1\\ne0$",
+     "en": "Exclude a zero divisor by the equation itself.\n$\\cos x=0\\Rightarrow\\sin x=\\pm1\\ne0$"
+    },
+    {
+     "zh": "安全相除並用正切週期。\n$\\tan x=1\\Rightarrow x=\\pi/4,5\\pi/4$",
+     "en": "Divide safely and use tangent period.\n$\\tan x=1\\Rightarrow x=\\pi/4,5\\pi/4$"
+    },
+    {
+     "zh": "此情況與零除數本身提供有效解的方程不同。",
+     "en": "This contrasts with equations where the zero divisor actually supplies valid solutions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先把餘弦零值輸入代原方程。",
+     "en": "Check cosine-zero inputs against the original equation first."
+    },
+    {
+     "zh": "餘弦零時正弦為 ±1，故沒有此類解。",
+     "en": "At cosine zero, sine is ±1, so no such input solves it."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "由原方程排除零除數。",
+     "en": "Exclude a zero divisor by the equation itself."
+    },
+    {
+     "zh": "安全相除並用正切週期。",
+     "en": "Divide safely and use tangent period."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-equations-exercise-8",
+   "number": 11,
+   "lessonId": "trig-equations",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "學生把方程平方得四候選值。指出須排除哪些及理由。\n$\\sin x=-1/2,\\quad0\\le x<360^\\circ$",
+    "en": "A student squares the equation and obtains four candidates. Identify which must be rejected and why.\n$\\sin x=-1/2,\\quad0\\le x<360^\\circ$"
+   },
+   "answer": {
+    "zh": "排除 30°、150°；保留 210°、330°。",
+    "en": "Reject 30° and 150°; retain 210° and 330°."
+   },
+   "steps": [
+    {
+     "zh": "平方方程允許兩符號。\n$x=30^\\circ,150^\\circ,210^\\circ,330^\\circ$",
+     "en": "The squared equation allows both signs.\n$x=30^\\circ,150^\\circ,210^\\circ,330^\\circ$"
+    },
+    {
+     "zh": "排除正弦為正的候選值。\n$x=210^\\circ,330^\\circ\\text{ remain}$",
+     "en": "Reject the positive-sine candidates.\n$x=210^\\circ,330^\\circ\\text{ remain}$"
+    },
+    {
+     "zh": "不可逆推出之後，用代入檢查有效性。",
+     "en": "Substitution checks validity after an implication that was not reversible."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "平方抹去要求的負號。",
+     "en": "Squaring erases the required negative sign."
+    },
+    {
+     "zh": "把上半圓候選值代回原方程。",
+     "en": "Test the upper-half-circle candidates in the original equation."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "平方方程允許兩符號。",
+     "en": "The squared equation allows both signs."
+    },
+    {
+     "zh": "排除正弦為正的候選值。",
+     "en": "Reject the positive-sine candidates."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-equations-exercise-9",
+   "number": 12,
+   "lessonId": "trig-equations",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "按所有實數 k 分類相異解數，解釋此閉區間中 k=0 的特殊作用。\n$\\sin x=k,\\quad0\\le x\\le2\\pi$",
+    "en": "Classify the number of distinct solutions for every real k. Explain the exceptional role of k=0 in this closed interval.\n$\\sin x=k,\\quad0\\le x\\le2\\pi$"
+   },
+   "answer": {
+    "zh": "所列四情況的解數為 0、1、2、3。",
+    "en": "Counts: 0,1,2,3 under the stated four cases."
+   },
+   "steps": [
+    {
+     "zh": "分類不可能及極端高度。\n$|k|>1:0;\\quad |k|=1:1$",
+     "en": "Classify impossible and extremal levels.\n$|k|>1:0;\\quad |k|=1:1$"
+    },
+    {
+     "zh": "處理普通高度及重複端點高度。\n$0<|k|<1:2;\\quad k=0:3$",
+     "en": "Treat ordinary levels and the duplicated endpoint height.\n$0<|k|<1:2;\\quad k=0:3$"
+    },
+    {
+     "zh": "端點同終邊但為相異實輸入，零高度時兩者均計。",
+     "en": "The endpoints are coterminal but distinct real inputs, so both count at zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "合併正弦值域及端點包含情況。",
+     "en": "Combine the sine range with endpoint inclusion."
+    },
+    {
+     "zh": "內部非極端高度相交兩次；零包含兩端點。",
+     "en": "Interior nonextreme heights cross twice; zero includes both endpoints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "分類不可能及極端高度。",
+     "en": "Classify impossible and extremal levels."
+    },
+    {
+     "zh": "處理普通高度及重複端點高度。",
+     "en": "Treat ordinary levels and the duplicated endpoint height."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-equations-exercise-10",
+   "number": 13,
+   "lessonId": "trig-equations",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "輪上點在時間 t 秒的高度為 H(t) 米。在一周 0≤t≤8，何時嚴格高於 4 米？推導區間並解釋端點。\n$H(t)=3+2\\sin(\\pi t/4)$",
+    "en": "A wheel point has height H(t) metres for time t seconds. During one cycle 0≤t≤8, when is it strictly above 4 m? Derive the interval and interpret its endpoints.\n$H(t)=3+2\\sin(\\pi t/4)$"
+   },
+   "answer": {
+    "zh": "t∈(2/3,10/3) 秒時嚴格高於 4 米。",
+    "en": "Strictly above 4 m for t∈(2/3,10/3) s."
+   },
+   "steps": [
+    {
+     "zh": "表示嚴格相角區間。\n$\\pi/6<\\pi t/4<5\\pi/6$",
+     "en": "Express the strict phase interval.\n$\\pi/6<\\pi t/4<5\\pi/6$"
+    },
+    {
+     "zh": "換回秒並排除等號時刻。\n$2/3<t<10/3$",
+     "en": "Convert back to seconds and exclude equality times.\n$2/3<t<10/3$"
+    },
+    {
+     "zh": "兩端點恰高 4 米，故兩端均不包含。",
+     "en": "At both endpoints the point is exactly 4 m high, so neither endpoint is included."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把高度轉為正弦門檻，追蹤時間至角的比例。",
+     "en": "Translate height into a sine threshold and track the time-to-angle scale."
+    },
+    {
+     "zh": "sin θ>1/2 在 π/6 與 5π/6 之間。",
+     "en": "sin θ>1/2 between π/6 and 5π/6."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "表示嚴格相角區間。",
+     "en": "Express the strict phase interval."
+    },
+    {
+     "zh": "換回秒並排除等號時刻。",
+     "en": "Convert back to seconds and exclude equality times."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-trig-equations-1",
+   "number": 14,
+   "lessonId": "trig-equations",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "選完整解集。\n$\\cos x=1/2,\\quad0\\le x<360^\\circ$\nA. {60°}\nB. {60°、300°}\nC. {60°、120°}\nD. {60°、240°}",
+    "en": "Choose the complete solution set.\n$\\cos x=1/2,\\quad0\\le x<360^\\circ$\nA. {60°}\nB. {60°,300°}\nC. {60°,120°}\nD. {60°,240°}"
+   },
+   "answer": {
+    "zh": "B：{60°、300°}。",
+    "en": "B: {60°,300°}."
+   },
+   "steps": [
+    {
+     "zh": "找參考角。\n$60^\\circ$",
+     "en": "Find the reference angle.\n$60^\\circ$"
+    },
+    {
+     "zh": "關於 x 軸反射。\n$360^\\circ-60^\\circ=300^\\circ$",
+     "en": "Reflect across the x-axis.\n$360^\\circ-60^\\circ=300^\\circ$"
+    },
+    {
+     "zh": "只有反函數主值會漏反射解。",
+     "en": "The inverse principal value alone omits the reflected solution."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用相同水平坐標的兩點。",
+     "en": "Use both points with the same horizontal coordinate."
+    },
+    {
+     "zh": "第一及第四象限餘弦正。",
+     "en": "Cosine is positive in quadrants I and IV."
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 反射角 300° 有相同正餘弦且在區間內。",
+     "en": "A · The reflected angle 300° has the same positive cosine and lies in the interval."
+    },
+    {
+     "zh": "C · 120° 水平坐標負，故餘弦為 −1/2。",
+     "en": "C · 120° has negative horizontal coordinate, so its cosine is −1/2."
+    },
+    {
+     "zh": "D · 加 180° 使餘弦反號；240° 餘弦為 −1/2。",
+     "en": "D · Adding 180° reverses cosine; 240° has cosine −1/2."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-trig-equations-2",
+   "number": 15,
+   "lessonId": "trig-equations",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "0≤x<360° 時，2x 應在哪個區間搜尋？\n$u=2x$\nA. [0,180°)\nB. [0,360°)\nC. [0,720°)\nD. [0,720°]",
+    "en": "When 0≤x<360°, what interval must be searched for 2x?\n$u=2x$\nA. [0,180°)\nB. [0,360°)\nC. [0,720°)\nD. [0,720°]"
+   },
+   "answer": {
+    "zh": "C：[0,720°)。",
+    "en": "C: [0,720°)."
+   },
+   "steps": [
+    {
+     "zh": "變換上下界。\n$0\\le2x<720^\\circ$",
+     "en": "Transform the lower and upper bounds.\n$0\\le2x<720^\\circ$"
+    },
+    {
+     "zh": "上端點仍排除。\n$u\\in[0,720^\\circ)$",
+     "en": "The upper endpoint remains excluded.\n$u\\in[0,720^\\circ)$"
+    },
+    {
+     "zh": "保留 [0,360°) 會漏一相角週期。",
+     "en": "Keeping [0,360°) would miss one phase cycle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩端界限乘正 2。",
+     "en": "Multiply both endpoint bounds by positive 2."
+    },
+    {
+     "zh": "保留端點開閉。",
+     "en": "Keep the endpoint openness."
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · u=2x 使兩界限加倍；相除描述的是 x=u/2。",
+     "en": "A · u=2x doubles both bounds; division would describe x=u/2 instead."
+    },
+    {
+     "zh": "B · 變換輸入跨兩周，保留原上界會漏解。",
+     "en": "B · The transformed input spans two cycles, so keeping the original upper bound misses solutions."
+    },
+    {
+     "zh": "D · 乘正 2 保留嚴格上界；720° 仍排除。",
+     "en": "D · Multiplying by positive 2 preserves the strict upper inequality; 720° remains excluded."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "完整三角方程解集",
+    "en": "Complete trigonometric solution sets"
+   },
+   "body": {
+    "zh": "保留指定區間內所有角分支及週期複本。",
+    "en": "Retain all angle branches and periodic copies in the requested interval."
+   },
+   "steps": [
+    {
+     "zh": "辨認除法遺漏解及平方增根。",
+     "en": "Detect lost solutions from division and extraneous solutions from squaring."
+    }
+   ],
+   "notes": {
+    "zh": "保留因式分支。\n把角區間映回時間。",
+    "en": "Preserve factor branches.\nMap an angle interval back to time."
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 反射角 300° 有相同正餘弦且在區間內。\nC · 120° 水平坐標負，故餘弦為 −1/2。\nD · 加 180° 使餘弦反號；240° 餘弦為 −1/2。",
+    "en": "A · The reflected angle 300° has the same positive cosine and lies in the interval.\nC · 120° has negative horizontal coordinate, so its cosine is −1/2.\nD · Adding 180° reverses cosine; 240° has cosine −1/2."
+   },
+   "questionId": "diagnostic-trig-equations-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · u=2x 使兩界限加倍；相除描述的是 x=u/2。\nB · 變換輸入跨兩周，保留原上界會漏解。\nD · 乘正 2 保留嚴格上界；720° 仍排除。",
+    "en": "A · u=2x doubles both bounds; division would describe x=u/2 instead.\nB · The transformed input spans two cycles, so keeping the original upper bound misses solutions.\nD · Multiplying by positive 2 preserves the strict upper inequality; 720° remains excluded."
+   },
+   "questionId": "diagnostic-trig-equations-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "目標高度、頻率及閉端點改變時，根數如何改變？",
+    "en": "How does the number of roots change with the target height, frequency and closed endpoint?"
+   },
+   "steps": [
+    {
+     "zh": "比較 0°≤x≤360° 的完整根表及圖像交點。",
+     "en": "Compare the displayed complete root list with graph intersections on 0°≤x≤360°."
+    }
+   ],
+   "notes": {
+    "zh": "漏分支時，先畫水平值線再用反三角。\n變換區間錯誤時，把 x 界限及角界限分兩欄。",
+    "en": "For missing branches, draw the horizontal value line before invoking inverse trigonometry.\nFor transformed-interval errors, put x bounds and angle bounds in separate columns."
+   }
+  },
+  {
+   "title": {
+    "zh": "一個值每周可出現多次",
+    "en": "A value can occur more than once per cycle"
+   },
+   "body": {
+    "zh": "計算器反函數值只是一個代表分支。",
+    "en": "An inverse calculator value is one representative branch."
+   },
+   "steps": [
+    {
+     "zh": "參考角提供候選值，不自動給完整解集。",
+     "en": "A reference angle supplies candidates, not automatically the complete solution set."
+    },
+    {
+     "zh": "使用單位圓等高點。\n$\\alpha,\\quad\\pi-\\alpha$",
+     "en": "Use equal-height unit-circle points.\n$\\alpha,\\quad\\pi-\\alpha$"
+    },
+    {
+     "zh": "按函數週期重複，再與指定定義域取交。\n$k\\in\\mathbb Z$",
+     "en": "Repeat by the function period, then intersect the requested domain.\n$k\\in\\mathbb Z$"
+    }
+   ],
+   "notes": {
+    "zh": "使用正弦圖上的水平線及經區間篩選的候選表。",
+    "en": "Use a horizontal line on a sine graph and a list of interval-filtered candidates."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$\\sin x=\\sin\\alpha\\Rightarrow x=\\alpha+2k\\pi\\text{ or }x=\\pi-\\alpha+2k\\pi$",
+    "en": "$\\sin x=\\sin\\alpha\\Rightarrow x=\\alpha+2k\\pi\\text{ or }x=\\pi-\\alpha+2k\\pi$"
+   },
+   "steps": [
+    {
+     "zh": "分支重合時去重；依題意包含或排除端點。",
+     "en": "Deduplicate branches when they coincide; include or exclude interval endpoints as stated."
+    },
+    {
+     "zh": "sin x=1 每周一點，不是兩相異參考角分支。",
+     "en": "sin x=1 has one point per cycle, not two distinct reference-angle branches."
+    }
+   ],
+   "notes": {
+    "zh": "把找到的根全代入，為何仍不能證明沒有漏根？",
+    "en": "Why does substituting all found roots not prove that none were missed?"
+   }
+  },
+  {
+   "title": {
+    "zh": "可逆步驟與分支追蹤",
+    "en": "Reversible steps and branch tracking"
+   },
+   "body": {
+    "zh": "完整性須審查各代數操作，不只最後代入。",
+    "en": "Completeness needs an audit of each algebraic operation, not just final substitution."
+   },
+   "steps": [
+    {
+     "zh": "分解保留零分支；除法可漏根，平方可增假候選值。",
+     "en": "Factoring preserves zero branches; division may lose them and squaring may add false candidates."
+    },
+    {
+     "zh": "用恆等式分解，不除以 cos x。\n$\\cos x=0\\text{ or }\\sin x=1/2$",
+     "en": "Use identities to factor instead of dividing by cos x.\n$\\cos x=0\\text{ or }\\sin x=1/2$"
+    },
+    {
+     "zh": "把平方方程候選值代回原符號條件。\n$\\sin^2x=1/4\\not\\Rightarrow\\sin x=-1/2$",
+     "en": "Check squared-equation candidates in the original sign condition.\n$\\sin^2x=1/4\\not\\Rightarrow\\sin x=-1/2$"
+    }
+   ],
+   "notes": {
+    "zh": "標分支樹，只刪不滿足原方程的候選值。",
+    "en": "Mark a branch tree and cross out only candidates failing the original equation."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$\\sin2x=\\cos x\\Rightarrow\\cos x(2\\sin x-1)=0$",
+    "en": "$\\sin2x=\\cos x\\Rightarrow\\cos x(2\\sin x-1)=0$"
+   },
+   "steps": [
+    {
+     "zh": "必須追蹤角單位及變換角區間。",
+     "en": "Angle units and the transformed-angle interval must both be tracked."
+    },
+    {
+     "zh": "sin 2x=cos x 除以 cos x 會漏 π/2、3π/2。",
+     "en": "Dividing by cos x loses π/2 and 3π/2 in sin 2x=cos x."
+    }
+   ],
+   "notes": {
+    "zh": "把找到的根全代入，為何仍不能證明沒有漏根？",
+    "en": "Why does substituting all found roots not prove that none were missed?"
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "在 [0,2π) 解 sin 2x = 0。",
+    "en": "Solve sin 2x = 0 on [0,2π)."
+   },
+   "steps": [
+    {
+     "zh": "2x = kπ，取 k = 0、1、2、3。",
+     "en": "Use 2x = kπ for k = 0, 1, 2, 3."
+    },
+    {
+     "zh": "分解 2 sin x cos x，保留兩個因子的全部零點。",
+     "en": "Factor as 2 sin x cos x and keep zeros of both factors."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n2x = kπ，取 k = 0、1、2、3。\n分解 2 sin x cos x，保留兩個因子的全部零點。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nUse 2x = kπ for k = 0, 1, 2, 3.\nFactor as 2 sin x cos x and keep zeros of both factors."
+   }
+  },
+  {
+   "title": {
+    "zh": "每隔多久重複？",
+    "en": "How often does it repeat?"
+   },
+   "body": {
+    "zh": "先固定 b = 1，改變振幅。再把 b 改為 2。對比相鄰兩個最高點的橫距。",
+    "en": "With b = 1 vary the amplitude. Then set b = 2. Compare the spacing of consecutive peaks."
+   },
+   "steps": [
+    {
+     "zh": "振幅非零時，橫距由 2π 減至 π。",
+     "en": "With nonzero amplitude, the spacing falls from 2π to π."
+    }
+   ],
+   "notes": {
+    "zh": "比較振幅為零時為何不能用最高點間距。",
+    "en": "Ask why measuring between peaks fails at zero amplitude."
+   },
+   "interactive": {
+    "type": "trig"
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找參考角及第二等高點。",
+    "en": "Find the reference angle and the second equal-height point."
+   },
+   "questionId": "skill-trig-equations-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "暫把正弦當代數變量。",
+    "en": "Treat sine as a temporary algebraic variable."
+   },
+   "questionId": "skill-trig-equations-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以乘積式替換 sin 2x。",
+    "en": "Replace sin 2x with its product form."
+   },
+   "questionId": "skill-trig-equations-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "在 [0,2π) 解 sin 2x = 0。\n直接除以 sin x 不會漏解。",
+    "en": "Solve sin 2x = 0 on [0,2π).\nDividing by sin x loses no solutions."
+   },
+   "steps": [
+    {
+     "zh": "這樣會漏掉 0 和 π。",
+     "en": "That loses 0 and π."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n這樣會漏掉 0 和 π。\n反三角主值不是完整解集。\n把 x 換成 2x 亦改變角區間。",
+    "en": "False\nThat loses 0 and π.\nAn inverse-trig principal value is not the whole solution set.\nChanging x to 2x also changes the angle interval."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 這樣會漏掉 0 和 π。",
+      "en": "Recheck the conditions. That loses 0 and π."
+     },
+     {
+      "zh": "答對了。 這樣會漏掉 0 和 π。",
+      "en": "Correct. That loses 0 and π."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用單位圓垂直射線。",
+    "en": "Use vertical unit-circle rays."
+   },
+   "questionId": "skill-trig-equations-exercise-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "正切每 180° 重複。",
+    "en": "Tangent repeats after 180°."
+   },
+   "questionId": "skill-trig-equations-exercise-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用反函數前檢查值域。",
+    "en": "Check the range before using an inverse function."
+   },
+   "questionId": "skill-trig-equations-exercise-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "零點在 π 整數倍。",
+    "en": "Zeros occur at integer multiples of π."
+   },
+   "questionId": "skill-trig-equations-exercise-4"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "變換角跨 0≤2x<720°。",
+    "en": "The transformed angle spans 0≤2x<720°."
+   },
+   "questionId": "skill-trig-equations-exercise-5"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先解平移角，再篩選 x。",
+    "en": "Solve for the shifted angle, then filter x."
+   },
+   "questionId": "skill-trig-equations-exercise-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先把餘弦零值輸入代原方程。",
+    "en": "Check cosine-zero inputs against the original equation first."
+   },
+   "questionId": "skill-trig-equations-exercise-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "平方抹去要求的負號。",
+    "en": "Squaring erases the required negative sign."
+   },
+   "questionId": "skill-trig-equations-exercise-8"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "合併正弦值域及端點包含情況。",
+    "en": "Combine the sine range with endpoint inclusion."
+   },
+   "questionId": "skill-trig-equations-exercise-9"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "構造兩端點均為根的高度，說明為何兩者都計。",
+    "en": "Create a level with roots at both endpoints, then explain why both count."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "0≤x≤2π 解 cos 2x=1。預期 0、π、2π，包含閉端點。",
+    "en": "Solve cos 2x=1 for 0≤x≤2π. Expected 0,π,2π with closed endpoints."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把高度轉為正弦門檻，追蹤時間至角的比例。\n2 分：分支及定義域完整。\n2 分：檢驗不可逆步驟。",
+    "en": "Translate height into a sine threshold and track the time-to-angle scale.\n2 marks: branch and domain completeness.\n2 marks: validate nonreversible steps."
+   },
+   "questionId": "skill-trig-equations-exercise-10"
+  }
+ ]
+}

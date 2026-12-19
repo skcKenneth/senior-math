@@ -1,0 +1,1219 @@
+{
+ "id": "quadratics-roots",
+ "chapter": "c1-2",
+ "kind": "skill",
+ "title": {
+  "zh": "根及解集完整性",
+  "en": "Roots and completeness of solutions"
+ },
+ "path": "teaching/senior-math/skills/quadratics-roots/",
+ "count": 15,
+ "summary": {
+  "zh": "選擇求根方法，再檢查實數性、位置及原定義域。",
+  "en": "Choose a root method, then check reality, location and the original domain."
+ },
+ "parents": [
+  "c1-2-3",
+  "c1-4-5"
+ ],
+ "questions": [
+  {
+   "id": "skill-quadratics-roots-example-1",
+   "number": 1,
+   "lessonId": "quadratics-roots",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求解並檢驗兩根。\n$x^2-5x+6=0$",
+    "en": "Solve and check both roots.\n$x^2-5x+6=0$"
+   },
+   "answer": {
+    "zh": "x=2 或 3。",
+    "en": "x=2 or 3."
+   },
+   "steps": [
+    {
+     "zh": "分解多項式。\n$(x-2)(x-3)=0$",
+     "en": "Factor the polynomial.\n$(x-2)(x-3)=0$"
+    },
+    {
+     "zh": "用零乘積並代入。\n$x=2,3;\\quad4-10+6=9-15+6=0$",
+     "en": "Apply zero product and substitute.\n$x=2,3;\\quad4-10+6=9-15+6=0$"
+    },
+    {
+     "zh": "兩個因式都須考慮。",
+     "en": "Both factors must be considered."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找積 6、和 −5。",
+     "en": "Seek product 6 and sum −5."
+    },
+    {
+     "zh": "用 −2 及 −3。",
+     "en": "Use −2 and −3."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-roots-example-2",
+   "number": 2,
+   "lessonId": "quadratics-roots",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "不近似求根，計相異實根數。\n$2x^2+4x+5=0$",
+    "en": "Count distinct real roots without approximating them.\n$2x^2+4x+5=0$"
+   },
+   "answer": {
+    "zh": "0。",
+    "en": "0."
+   },
+   "steps": [
+    {
+     "zh": "確認 a≠0 再計算。\n$\\Delta=4^2-4(2)(5)=-24$",
+     "en": "Confirm a≠0 and calculate.\n$\\Delta=4^2-4(2)(5)=-24$"
+    },
+    {
+     "zh": "實數平方不可能為負。\n$N=0$",
+     "en": "A real square cannot be negative.\n$N=0$"
+    },
+    {
+     "zh": "此處只計實根，不計複數根。",
+     "en": "This concerns real roots; complex roots do not count here."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "根數題可用 Δ。",
+     "en": "Use Δ for a count question."
+    },
+    {
+     "zh": "比較 16 與 40。",
+     "en": "Compare 16 with 40."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-roots-example-3",
+   "number": 3,
+   "lessonId": "quadratics-roots",
+   "chapter": "c1-2",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求與 x 軸相切的所有 k 及接觸輸入。\n$y=x^2-2kx+k+2$",
+    "en": "Find every k giving tangency to the x-axis and the contact input.\n$y=x^2-2kx+k+2$"
+   },
+   "answer": {
+    "zh": "k=2、x=2；或 k=−1、x=−1。",
+    "en": "k=2 at x=2, or k=−1 at x=−1."
+   },
+   "steps": [
+    {
+     "zh": "二次項係數始終非零。\n$\\Delta=4(k^2-k-2)=0$",
+     "en": "The leading coefficient is always nonzero.\n$\\Delta=4(k^2-k-2)=0$"
+    },
+    {
+     "zh": "解參數方程並求軸。\n$k=2,-1;\\quad x=k$",
+     "en": "Solve the parameter equation and recover the axis.\n$k=2,-1;\\quad x=k$"
+    },
+    {
+     "zh": "常數項及對稱軸都隨 k 改變。",
+     "en": "Both the constant term and axis change with k."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "相切表示一個重根。",
+     "en": "Tangency means one repeated root."
+    },
+    {
+     "zh": "令 k²−k−2=0。",
+     "en": "Set k²−k−2=0."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-roots-exercise-1",
+   "number": 4,
+   "lessonId": "quadratics-roots",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "計相異實根數。\n$(x-4)^2=0$",
+    "en": "Count distinct real roots.\n$(x-4)^2=0$"
+   },
+   "answer": {
+    "zh": "1。",
+    "en": "1."
+   },
+   "steps": [
+    {
+     "zh": "解底式方程。\n$x=4$",
+     "en": "Solve the base equation.\n$x=4$"
+    },
+    {
+     "zh": "數值，不數因式。\n$N=1$",
+     "en": "Count values, not factors.\n$N=1$"
+    },
+    {
+     "zh": "重數二不代表兩個相異輸入。",
+     "en": "Multiplicity two is not two distinct inputs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "平方為零要求底式為零。",
+     "en": "Zero square forces zero base."
+    },
+    {
+     "zh": "重複因式給出同一值。",
+     "en": "Repeated factors give the same value."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-roots-exercise-2",
+   "number": 5,
+   "lessonId": "quadratics-roots",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "不逐根求解，求根之和。\n$x^2-7x+4=0$",
+    "en": "Find the root sum without finding each root.\n$x^2-7x+4=0$"
+   },
+   "answer": {
+    "zh": "7。",
+    "en": "7."
+   },
+   "steps": [
+    {
+     "zh": "比較係數。\n$-(r+s)=-7$",
+     "en": "Compare coefficients.\n$-(r+s)=-7$"
+    },
+    {
+     "zh": "判別式為正，實根存在。\n$r+s=7,\\quad\\Delta=33$",
+     "en": "Real roots exist since the discriminant is positive.\n$r+s=7,\\quad\\Delta=33$"
+    },
+    {
+     "zh": "個別根為無理數，和仍可簡單。",
+     "en": "The sum can be simple even when each root is irrational."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開 (x−r)(x−s)。",
+     "en": "Expand (x−r)(x−s)."
+    },
+    {
+     "zh": "x 係數為 −(r+s)。",
+     "en": "The x coefficient is −(r+s)."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-roots-exercise-3",
+   "number": 6,
+   "lessonId": "quadratics-roots",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "在實數中求解。\n$x^2=7$",
+    "en": "Solve over the real numbers.\n$x^2=7$"
+   },
+   "answer": {
+    "zh": "x=±√7。",
+    "en": "x=±√7."
+   },
+   "steps": [
+    {
+     "zh": "取兩實分支。\n$x=\\pm\\sqrt7$",
+     "en": "Take both real branches.\n$x=\\pm\\sqrt7$"
+    },
+    {
+     "zh": "平方檢驗兩符號。\n$(\\sqrt7)^2=(-\\sqrt7)^2=7$",
+     "en": "Check both signs by squaring.\n$(\\sqrt7)^2=(-\\sqrt7)^2=7$"
+    },
+    {
+     "zh": "主平方根符號本身為非負。",
+     "en": "The principal square-root symbol alone is nonnegative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "包含兩個符號。",
+     "en": "Include both signs."
+    },
+    {
+     "zh": "兩個帶符號平方根的平方均為 7。",
+     "en": "Both signed square roots square to 7."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "取兩實分支。",
+     "en": "Take both real branches."
+    },
+    {
+     "zh": "平方檢驗兩符號。",
+     "en": "Check both signs by squaring."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-roots-exercise-4",
+   "number": 7,
+   "lessonId": "quadratics-roots",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求正根。\n$2(x-3)(x+1)=0$",
+    "en": "Give the positive root.\n$2(x-3)(x+1)=0$"
+   },
+   "answer": {
+    "zh": "3。",
+    "en": "3."
+   },
+   "steps": [
+    {
+     "zh": "列兩根。\n$x=3,-1$",
+     "en": "List both roots.\n$x=3,-1$"
+    },
+    {
+     "zh": "選正候選值。\n$x=3$",
+     "en": "Select the positive candidate.\n$x=3$"
+    },
+    {
+     "zh": "列完整根集後使用正負限制。",
+     "en": "Apply the sign condition after forming the complete root set."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "因式 2 不為零。",
+     "en": "The factor 2 never vanishes."
+    },
+    {
+     "zh": "解每個一次因式。",
+     "en": "Solve each linear factor."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-roots-exercise-5",
+   "number": 8,
+   "lessonId": "quadratics-roots",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求所有交點。\n$y=x^2,\\quad y=2x+3$",
+    "en": "Find all intersection points.\n$y=x^2,\\quad y=2x+3$"
+   },
+   "answer": {
+    "zh": "(−1,1) 及 (3,9)。",
+    "en": "(−1,1) and (3,9)."
+   },
+   "steps": [
+    {
+     "zh": "求交點輸入。\n$(x-3)(x+1)=0$",
+     "en": "Find the intersection inputs.\n$(x-3)(x+1)=0$"
+    },
+    {
+     "zh": "從任一圖像求輸出。\n$(x,y)=(3,9),(-1,1)$",
+     "en": "Recover the outputs from either graph.\n$(x,y)=(3,9),(-1,1)$"
+    },
+    {
+     "zh": "交點包含輸出及根的輸入。",
+     "en": "An intersection includes the output as well as the root input."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "令高度相等。",
+     "en": "Equate the heights."
+    },
+    {
+     "zh": "解 x²−2x−3=0。",
+     "en": "Solve x²−2x−3=0."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "求交點輸入。",
+     "en": "Find the intersection inputs."
+    },
+    {
+     "zh": "從任一圖像求輸出。",
+     "en": "Recover the outputs from either graph."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-roots-exercise-6",
+   "number": 9,
+   "lessonId": "quadratics-roots",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "一根為 3，求另一根。\n$2x^2-4x-6=0$",
+    "en": "One root is 3. Find the other.\n$2x^2-4x-6=0$"
+   },
+   "answer": {
+    "zh": "−1。",
+    "en": "−1."
+   },
+   "steps": [
+    {
+     "zh": "讀係數比。\n$r+s=-(-4)/2=2$",
+     "en": "Read the coefficient ratio.\n$r+s=-(-4)/2=2$"
+    },
+    {
+     "zh": "相減並驗積。\n$s=-1,\\quad3(-1)=-6/2$",
+     "en": "Subtract and check the product.\n$s=-1,\\quad3(-1)=-6/2$"
+    },
+    {
+     "zh": "係數比不能漏除二次項係數。",
+     "en": "Do not forget the leading coefficient in the ratios."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用和或積。",
+     "en": "Use sum or product."
+    },
+    {
+     "zh": "根之和為 2。",
+     "en": "The root sum is 2."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-roots-exercise-7",
+   "number": 10,
+   "lessonId": "quadratics-roots",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求解，記錄排除值。\n$\\frac{x^2-4}{x-2}=0$",
+    "en": "Solve, recording excluded inputs.\n$\\frac{x^2-4}{x-2}=0$"
+   },
+   "answer": {
+    "zh": "只有 x=−2；排除 x=2。",
+    "en": "Only x=−2; x=2 is excluded."
+   },
+   "steps": [
+    {
+     "zh": "約分保留定義域。\n$x\\ne2,\\quad(x^2-4)/(x-2)=x+2$",
+     "en": "Preserve the domain while cancelling.\n$x\\ne2,\\quad(x^2-4)/(x-2)=x+2$"
+    },
+    {
+     "zh": "求解並驗分母非零。\n$x=-2,\\quad x-2=-4$",
+     "en": "Solve and verify the denominator is nonzero.\n$x=-2,\\quad x-2=-4$"
+    },
+    {
+     "zh": "約去因式的零點從未被允許。",
+     "en": "The cancelled factor zero was never allowed."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先記原分母限制。",
+     "en": "Record the original denominator restriction first."
+    },
+    {
+     "zh": "約分剩 x+2=0，且 x≠2。",
+     "en": "Cancellation leaves x+2=0 with x≠2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "約分保留定義域。",
+     "en": "Preserve the domain while cancelling."
+    },
+    {
+     "zh": "求解並驗分母非零。",
+     "en": "Solve and verify the denominator is nonzero."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-roots-exercise-8",
+   "number": 11,
+   "lessonId": "quadratics-roots",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "長方形邊長 x、x+3，面積 10。求 x。\n$x(x+3)=10,\\quad x>0$",
+    "en": "A rectangle has sides x and x+3, area 10. Find x.\n$x(x+3)=10,\\quad x>0$"
+   },
+   "answer": {
+    "zh": "2 長度單位。",
+    "en": "2 length units."
+   },
+   "steps": [
+    {
+     "zh": "求代數候選值。\n$(x+5)(x-2)=0$",
+     "en": "Find algebraic candidates.\n$(x+5)(x-2)=0$"
+    },
+    {
+     "zh": "排除負邊長。\n$x=2$",
+     "en": "Reject the negative side length.\n$x=2$"
+    },
+    {
+     "zh": "負根在代數上成立，但不符合模型。",
+     "en": "The negative root is algebraically valid but fails the model."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "化成標準二次式。",
+     "en": "Form a quadratic in standard form."
+    },
+    {
+     "zh": "分解 x²+3x−10。",
+     "en": "Factor x²+3x−10."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-roots-exercise-9",
+   "number": 12,
+   "lessonId": "quadratics-roots",
+   "chapter": "c1-2",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求恰有一相異實解的所有 k，包括非二次情況。\n$(k-1)x^2+2x+1=0$",
+    "en": "Find every k giving exactly one distinct real solution, including nonquadratic cases.\n$(k-1)x^2+2x+1=0$"
+   },
+   "answer": {
+    "zh": "k=1 或 2。",
+    "en": "k=1 or 2."
+   },
+   "steps": [
+    {
+     "zh": "一次分支有一解。\n$k=1\\Rightarrow x=-1/2$",
+     "en": "The linear branch has one solution.\n$k=1\\Rightarrow x=-1/2$"
+    },
+    {
+     "zh": "二次分支須重根。\n$k\\ne1,\\quad8-4k=0\\Rightarrow k=2,\\quad x=-1$",
+     "en": "The quadratic branch needs a repeated root.\n$k\\ne1,\\quad8-4k=0\\Rightarrow k=2,\\quad x=-1$"
+    },
+    {
+     "zh": "只用判別式會漏一次分支。",
+     "en": "A discriminant-only answer misses the linear branch."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用 Δ 前先分開 k=1。",
+     "en": "Separate k=1 before applying Δ."
+    },
+    {
+     "zh": "k≠1 時，Δ=8−4k。",
+     "en": "For k≠1, Δ=8−4k."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "一次分支有一解。",
+     "en": "The linear branch has one solution."
+    },
+    {
+     "zh": "二次分支須重根。",
+     "en": "The quadratic branch needs a repeated root."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-roots-exercise-10",
+   "number": 13,
+   "lessonId": "quadratics-roots",
+   "chapter": "c1-2",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "反駁「Δ>0 代表兩正根」，再給兩相異正根的充要條件。\n$x^2+bx+c=0$",
+    "en": "Refute “Δ>0 means two positive roots”, then give necessary and sufficient conditions for two distinct positive roots.\n$x^2+bx+c=0$"
+   },
+   "answer": {
+    "zh": "恰為 Δ>0、b<0、c>0。",
+    "en": "Exactly Δ>0, b<0 and c>0."
+   },
+   "steps": [
+    {
+     "zh": "反例否定原條件。\n$x^2-1=0\\Rightarrow x=\\pm1$",
+     "en": "A counterexample invalidates the proposed condition.\n$x^2-1=0\\Rightarrow x=\\pm1$"
+    },
+    {
+     "zh": "正積使同號，正和使該號為正。\n$b^2-4c>0,\\quad b<0,\\quad c>0$",
+     "en": "Positive product gives the same sign; positive sum makes it positive.\n$b^2-4c>0,\\quad b<0,\\quad c>0$"
+    },
+    {
+     "zh": "正根推出三條件；反之，三條件迫使兩同號實根且和正。",
+     "en": "Positive roots imply all three conditions; conversely these conditions force two same-sign real roots with positive sum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分開實數性及正負。",
+     "en": "Separate realness from signs."
+    },
+    {
+     "zh": "Δ>0 後檢查和 −b 及積 c。",
+     "en": "After Δ>0, inspect the sum −b and product c."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "反例否定原條件。",
+     "en": "A counterexample invalidates the proposed condition."
+    },
+    {
+     "zh": "正積使同號，正和使該號為正。",
+     "en": "Positive product gives the same sign; positive sum makes it positive."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-quadratics-roots-1",
+   "number": 14,
+   "lessonId": "quadratics-roots",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "真正二次方程的 Δ=0 表示甚麼？\n$a\\ne0$\nA. 無實根\nB. 一相異實根\nC. 兩相異實根\nD. 無窮多",
+    "en": "What does Δ=0 mean for a genuine quadratic?\n$a\\ne0$\nA. No real roots\nB. One distinct real root\nC. Two distinct real roots\nD. Infinitely many"
+   },
+   "answer": {
+    "zh": "B：一相異實根。",
+    "en": "B: one distinct real root."
+   },
+   "steps": [
+    {
+     "zh": "令平方底式為零。\n$2ax+b=0$",
+     "en": "Set the squared base to zero.\n$2ax+b=0$"
+    },
+    {
+     "zh": "只有一相異輸入。\n$x=-b/(2a)$",
+     "en": "There is one distinct input.\n$x=-b/(2a)$"
+    },
+    {
+     "zh": "重數不代表第二輸入。",
+     "en": "Repeated multiplicity is not a second input."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用平方方程。",
+     "en": "Use the square equation."
+    },
+    {
+     "zh": "零平方只有一底式值。",
+     "en": "Zero square has one base value."
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · Δ=0 使配方平方在一輸入為零，不是沒有輸入。",
+     "en": "A · Δ=0 makes the completed square zero at one input, not at no input."
+    },
+    {
+     "zh": "C · 兩相同根因式給一相異實值。",
+     "en": "C · Two identical root factors give one distinct real value."
+    },
+    {
+     "zh": "D · a≠0 時方程不是零恆等式；重根仍為一值。",
+     "en": "D · With a≠0, the equation is not the zero identity; a repeated root is still one value."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-quadratics-roots-2",
+   "number": 15,
+   "lessonId": "quadratics-roots",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "選完整解集。\n$x(x-3)=0$\nA. {3}\nB. {0}\nC. {0,3}\nD. {0,−3}",
+    "en": "Choose the complete solution set.\n$x(x-3)=0$\nA. {3}\nB. {0}\nC. {0,3}\nD. {0,−3}"
+   },
+   "answer": {
+    "zh": "C：{0,3}。",
+    "en": "C: {0,3}."
+   },
+   "steps": [
+    {
+     "zh": "處理第一因式。\n$x=0$",
+     "en": "Treat the first factor.\n$x=0$"
+    },
+    {
+     "zh": "處理第二因式。\n$x=3$",
+     "en": "Treat the second factor.\n$x=3$"
+    },
+    {
+     "zh": "未處理零值便除以 x 會漏有效根。",
+     "en": "Division by x without a zero case loses a valid root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "暫勿除以 x。",
+     "en": "Do not divide by x yet."
+    },
+    {
+     "zh": "任一因式可為零。",
+     "en": "Either factor can be zero."
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 除以 x 丟棄 x=0；它滿足原乘積。",
+     "en": "A · Dividing by x discards x=0; it satisfies the original product."
+    },
+    {
+     "zh": "B · 第二因式在 x=3 亦為零，只用首因式不完整。",
+     "en": "B · The second factor also vanishes at x=3, so the first factor alone is incomplete."
+    },
+    {
+     "zh": "D · x−3=0 給 x=3，不是 −3。",
+     "en": "D · x−3=0 gives x=3, not −3."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "根及解集完整性",
+    "en": "Roots and completeness of solutions"
+   },
+   "body": {
+    "zh": "區分根值、相異根數及根的正負。",
+    "en": "Distinguish root values, distinct root count and root signs."
+   },
+   "steps": [
+    {
+     "zh": "使用二次規則前分開參數退化情況。",
+     "en": "Separate degenerate parameter cases before using a quadratic rule."
+    }
+   ],
+   "notes": {
+    "zh": "用平方計實根。\n使用規則前分類。",
+    "en": "Count real roots through a square.\nPartition before using a rule."
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · Δ=0 使配方平方在一輸入為零，不是沒有輸入。\nC · 兩相同根因式給一相異實值。\nD · a≠0 時方程不是零恆等式；重根仍為一值。",
+    "en": "A · Δ=0 makes the completed square zero at one input, not at no input.\nC · Two identical root factors give one distinct real value.\nD · With a≠0, the equation is not the zero identity; a repeated root is still one value."
+   },
+   "questionId": "diagnostic-quadratics-roots-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 除以 x 丟棄 x=0；它滿足原乘積。\nB · 第二因式在 x=3 亦為零，只用首因式不完整。\nD · x−3=0 給 x=3，不是 −3。",
+    "en": "A · Dividing by x discards x=0; it satisfies the original product.\nB · The second factor also vanishes at x=3, so the first factor alone is incomplete.\nD · x−3=0 gives x=3, not −3."
+   },
+   "questionId": "diagnostic-quadratics-roots-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "c 穿越相切高度時，根數怎樣改變？",
+    "en": "As c crosses the tangency level, how does the root count change?"
+   },
+   "steps": [
+    {
+     "zh": "比較交點及 Δ，再令 a=0 檢查退化。",
+     "en": "Compare crossings with Δ and set a=0 to test degeneration."
+    }
+   ],
+   "notes": {
+    "zh": "接受根前列候選值、定義域、代入三欄。",
+    "en": "Use candidate/domain/substitution columns before accepting a root."
+   }
+  },
+  {
+   "title": {
+    "zh": "透過平方數根",
+    "en": "Count through a square"
+   },
+   "body": {
+    "zh": "問根數不一定須求個別根。",
+    "en": "A count question may not require individual roots."
+   },
+   "steps": [
+    {
+     "zh": "真正二次方程的判別式控制相異實根數。",
+     "en": "The discriminant controls distinct real root count for a genuine quadratic."
+    },
+    {
+     "zh": "把方程配成平方。\n$(2ax+b)^2=\\Delta$",
+     "en": "Complete the equation as a square.\n$(2ax+b)^2=\\Delta$"
+    },
+    {
+     "zh": "讀出三種可能。\n$\\Delta>0:2;\\quad\\Delta=0:1;\\quad\\Delta<0:0$",
+     "en": "Read the three possibilities.\n$\\Delta>0:2;\\quad\\Delta=0:1;\\quad\\Delta<0:0$"
+    }
+   ],
+   "notes": {
+    "zh": "連結平方方程與 x 軸交點。",
+    "en": "Connect the square equation with x-axis intersections."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$\\Delta=b^2-4ac$",
+    "en": "$\\Delta=b^2-4ac$"
+   },
+   "steps": [
+    {
+     "zh": "a≠0；計算相異實輸入。",
+     "en": "a≠0; count distinct real inputs."
+    },
+    {
+     "zh": "一次方程可有一根，但二次規則不適用。",
+     "en": "A linear equation can have one root even though the quadratic rule is inapplicable."
+    }
+   ],
+   "notes": {
+    "zh": "Δ>0 可否同時有負的根之積？",
+    "en": "Can Δ>0 coexist with a negative product of roots?"
+   }
+  },
+  {
+   "title": {
+    "zh": "分開候選值與限制",
+    "en": "Keep candidates and restrictions separate"
+   },
+   "body": {
+    "zh": "根數本身不說明根是否正或物理可行。",
+    "en": "Root count alone cannot tell whether roots are positive or physically possible."
+   },
+   "steps": [
+    {
+     "zh": "約分及模型可排除候選值，故須檢驗原定義域。",
+     "en": "Cancellation and modelling can exclude candidates, so test the original domain."
+    },
+    {
+     "zh": "因式式顯示正負及限制。\n$x(x-3)=0$",
+     "en": "Factor forms reveal signs and restrictions.\n$x(x-3)=0$"
+    },
+    {
+     "zh": "除法前保留零值情況。\n$x=0\\text{ or }3$",
+     "en": "Retain the zero case before division.\n$x=0\\text{ or }3$"
+    }
+   ],
+   "notes": {
+    "zh": "用候選表列定義域、代入、接受或排除。",
+    "en": "Use a candidate table: domain, substitution, accepted or rejected."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$r+s=-b/a,\\quad rs=c/a$",
+    "en": "$r+s=-b/a,\\quad rs=c/a$"
+   },
+   "steps": [
+    {
+     "zh": "不可未分類便除以可能為零的式子。",
+     "en": "Never divide by a possibly zero expression without a case split."
+    },
+    {
+     "zh": "Δ>0 不代表兩正根：x²−1 的根為 ±1。",
+     "en": "Δ>0 does not imply two positive roots: x²−1 has roots ±1."
+    }
+   ],
+   "notes": {
+    "zh": "Δ>0 可否同時有負的根之積？",
+    "en": "Can Δ>0 coexist with a negative product of roots?"
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 x² − 5x + 6 = 0 的所有根。",
+    "en": "Find all roots of x² − 5x + 6 = 0."
+   },
+   "steps": [
+    {
+     "zh": "分解成 (x − 2)(x − 3)，根為 2、3。",
+     "en": "Factor as (x − 2)(x − 3) for roots 2 and 3."
+    },
+    {
+     "zh": "配方為 (x − 2.5)² = 0.25，取正負兩支。",
+     "en": "Use (x − 2.5)² = 0.25 and take both signs."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n分解成 (x − 2)(x − 3)，根為 2、3。\n配方為 (x − 2.5)² = 0.25，取正負兩支。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nFactor as (x − 2)(x − 3) for roots 2 and 3.\nUse (x − 2.5)² = 0.25 and take both signs."
+   }
+  },
+  {
+   "title": {
+    "zh": "兩根足夠嗎？",
+    "en": "Do two roots suffice?"
+   },
+   "body": {
+    "zh": "固定兩個相異實根，讓 a 由正轉負。哪一段在橫軸上方？",
+    "en": "Keep two distinct roots fixed. Change a from positive to negative. Where is the graph above the axis?"
+   },
+   "steps": [
+    {
+     "zh": "兩根之間，兩因式異號。兩根以外，兩因式同號。",
+     "en": "The two factors have opposite signs between the roots and like signs outside."
+    },
+    {
+     "zh": "乘上負數後，正負區間對調。a = 0 時恆為零。",
+     "en": "A negative multiplier swaps the signs. At a = 0 the product vanishes everywhere."
+    }
+   ],
+   "notes": {
+    "zh": "先畫符號表，再用圖像檢查。標出嚴格不等式排除的兩個端點。",
+    "en": "Construct a sign chart and check it against the graph. Mark both excluded endpoints for a strict inequality."
+   },
+   "interactive": {
+    "type": "roots"
+   }
+  },
+  {
+   "title": {
+    "zh": "兩根重合",
+    "en": "When roots coincide"
+   },
+   "body": {
+    "zh": "比較 $(x-1)^2\\ge 0$ 與 $(x-1)^2>0$。",
+    "en": "Compare $(x-1)^2\\ge 0$ and $(x-1)^2>0$."
+   },
+   "steps": [
+    {
+     "zh": "平方恆非負，第一式在整條實數線成立。",
+     "en": "A square is nonnegative everywhere, so the first set is the real line."
+    },
+    {
+     "zh": "第二式只排除 1。圖像在該點接觸橫軸，兩側不變號。",
+     "en": "The second excludes only 1. The graph touches the axis without crossing."
+    }
+   ],
+   "notes": {
+    "zh": "變式：平方項前加負號。兩式依次只剩 1 及無解。",
+    "en": "Negate the square. The first set becomes a singleton and the second is empty."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找積 6、和 −5。",
+    "en": "Seek product 6 and sum −5."
+   },
+   "questionId": "skill-quadratics-roots-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "根數題可用 Δ。",
+    "en": "Use Δ for a count question."
+   },
+   "questionId": "skill-quadratics-roots-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "相切表示一個重根。",
+    "en": "Tangency means one repeated root."
+   },
+   "questionId": "skill-quadratics-roots-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 x² − 5x + 6 = 0 的所有根。\n若要求 x > 2，只保留 3。",
+    "en": "Find all roots of x² − 5x + 6 = 0.\nWith x > 2 only 3 remains."
+   },
+   "steps": [
+    {
+     "zh": "嚴格不等式排除 2。",
+     "en": "The strict inequality excludes 2."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n嚴格不等式排除 2。\n重根是一個相異輸入。\n判別式根數規則要求非零二次項係數。",
+    "en": "True\nThe strict inequality excludes 2.\nA repeated root is one distinct input.\nThe discriminant requires a nonzero quadratic coefficient."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 嚴格不等式排除 2。",
+      "en": "Correct. The strict inequality excludes 2."
+     },
+     {
+      "zh": "再檢查條件。 嚴格不等式排除 2。",
+      "en": "Recheck the conditions. The strict inequality excludes 2."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "平方為零要求底式為零。",
+    "en": "Zero square forces zero base."
+   },
+   "questionId": "skill-quadratics-roots-exercise-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開 (x−r)(x−s)。",
+    "en": "Expand (x−r)(x−s)."
+   },
+   "questionId": "skill-quadratics-roots-exercise-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "包含兩個符號。",
+    "en": "Include both signs."
+   },
+   "questionId": "skill-quadratics-roots-exercise-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "因式 2 不為零。",
+    "en": "The factor 2 never vanishes."
+   },
+   "questionId": "skill-quadratics-roots-exercise-4"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "令高度相等。",
+    "en": "Equate the heights."
+   },
+   "questionId": "skill-quadratics-roots-exercise-5"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用和或積。",
+    "en": "Use sum or product."
+   },
+   "questionId": "skill-quadratics-roots-exercise-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先記原分母限制。",
+    "en": "Record the original denominator restriction first."
+   },
+   "questionId": "skill-quadratics-roots-exercise-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "化成標準二次式。",
+    "en": "Form a quadratic in standard form."
+   },
+   "questionId": "skill-quadratics-roots-exercise-8"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用 Δ 前先分開 k=1。",
+    "en": "Separate k=1 before applying Δ."
+   },
+   "questionId": "skill-quadratics-roots-exercise-9"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "選 Δ>0 且兩根均負的係數。",
+    "en": "Choose Δ>0 with both roots negative."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "(m−2)x²+x=0 中令 m=2，不用二次規則說明 x=0。",
+    "en": "Set m=2 in (m−2)x²+x=0 and justify x=0 without a quadratic rule."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分開實數性及正負。\n2 分：完整分支。\n2 分：保留原限制。",
+    "en": "Separate realness from signs.\n2 marks: complete branches.\n2 marks: preserve original restrictions."
+   },
+   "questionId": "skill-quadratics-roots-exercise-10"
+  }
+ ]
+}

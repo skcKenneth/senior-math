@@ -1,0 +1,934 @@
+{
+ "id": "s3-7-2",
+ "chapter": "s3-7",
+ "kind": "lesson",
+ "title": {
+  "zh": "離散型隨機變量及其分佈列",
+  "en": "Discrete random variables and distributions"
+ },
+ "path": "teaching/senior-math/lessons/s3-7-2/",
+ "count": 13,
+ "summary": {
+  "zh": "建立分佈列，從可能值集合計算事件概率。",
+  "en": "Construct a distribution and compute event probabilities from its support."
+ },
+ "questions": [
+  {
+   "id": "s3-7-2-example-1",
+   "number": 1,
+   "lessonId": "s3-7-2",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求缺少的概率 p。\n$X\\in\\{0,2,3\\};\\quad P=(1/4,p,1/2)$",
+    "en": "Find the missing probability p.\n$X\\in\\{0,2,3\\};\\quad P=(1/4,p,1/2)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.25。",
+    "en": "The requested value is 0.25."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$p=1/4$",
+     "en": "Apply the stated relation and retain its conditions.\n$p=1/4$"
+    },
+    {
+     "zh": "概率總和為一決定剩餘概率。",
+     "en": "Normalisation determines the remaining probability."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$1/4+p+1/2=1$",
+     "en": "Use this intermediate relation.\n$1/4+p+1/2=1$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-2-example-2",
+   "number": 2,
+   "lessonId": "s3-7-2",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "P(X=0)=p、P(X=1)=2p、P(X=2)=tp，求 p。\n$t=3$",
+    "en": "Find p when P(X=0)=p, P(X=1)=2p and P(X=2)=tp.\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.166666666667。",
+    "en": "The requested value is 0.166666666667."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$6p=1\\Rightarrow p=1/6$",
+     "en": "Apply the stated relation and retain its conditions.\n$6p=1\\Rightarrow p=1/6$"
+    },
+    {
+     "zh": "須檢查所有結果概率均非負。",
+     "en": "Check all resulting probabilities are nonnegative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$p+2p+tp=1$",
+     "en": "Use this intermediate relation.\n$p+2p+tp=1$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-2-example-3",
+   "number": 3,
+   "lessonId": "s3-7-2",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "擲公平骰子；點數不大於 d 時 X=1，否則 X=0。求 P(X=0)。\n$d=5$",
+    "en": "A fair die is rolled; X=1 for a face at most d, and X=0 otherwise. Find P(X=0).\n$d=5$"
+   },
+   "answer": {
+    "zh": "所求值為 0.166666666667。",
+    "en": "The requested value is 0.166666666667."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X=0)=(6-5)/6=1/6$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X=0)=(6-5)/6=1/6$"
+    },
+    {
+     "zh": "不同骰子點數被合併為一個二元取值。",
+     "en": "Different die faces are grouped into one binary value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "計算嚴格大於 d 的骰子點數。",
+     "en": "Count faces strictly above d."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-2-number-4",
+   "number": 4,
+   "lessonId": "s3-7-2",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求缺少的概率 p。\n$X\\in\\{0,5,6\\};\\quad P=(1/4,p,1/2)$",
+    "en": "Find the missing probability p.\n$X\\in\\{0,5,6\\};\\quad P=(1/4,p,1/2)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.25。",
+    "en": "The requested value is 0.25."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$p=1/4$",
+     "en": "Apply the stated relation and retain its conditions.\n$p=1/4$"
+    },
+    {
+     "zh": "概率總和為一決定剩餘概率。",
+     "en": "Normalisation determines the remaining probability."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$1/4+p+1/2=1$",
+     "en": "Use this intermediate relation.\n$1/4+p+1/2=1$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-2-number-5",
+   "number": 5,
+   "lessonId": "s3-7-2",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 P(X≥t)。\n$t=6;\\quad X\\in\\{0,6,7\\};\\quad P=(1/4,1/4,1/2)$",
+    "en": "Find P(X≥t).\n$t=6;\\quad X\\in\\{0,6,7\\};\\quad P=(1/4,1/4,1/2)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.75。",
+    "en": "The requested value is 0.75."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X\\ge t)=1/4+1/2=3/4$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X\\ge t)=1/4+1/2=3/4$"
+    },
+    {
+     "zh": "先按門檻選取值，再加上其概率。",
+     "en": "The threshold selects values, then their probabilities are added."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "把取值 t、t+1 的概率相加。",
+     "en": "Add probabilities at t and t+1."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-2-number-6",
+   "number": 6,
+   "lessonId": "s3-7-2",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "拋 r 枚獨立公平硬幣，X 為正面數。求 P(X=1)。\n$r=5$",
+    "en": "Toss r independent fair coins; X counts heads. Find P(X=1).\n$r=5$"
+   },
+   "answer": {
+    "zh": "所求值為 0.15625。",
+    "en": "The requested value is 0.15625."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X=1)=5/32$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X=1)=5/32$"
+    },
+    {
+     "zh": "唯一正面每個可能位置，各對應一個符合條件的結果。",
+     "en": "There is one favorable outcome for each possible position of the sole head."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "把只有一個正面的等可能結果合併。",
+     "en": "Group the equally likely outcomes with one head."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-2-written-7",
+   "number": 7,
+   "lessonId": "s3-7-2",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "寫出 Y=2X+1 的分佈列。\n$X=0,8;\\quad P=1/3,2/3$",
+    "en": "Give the distribution of Y=2X+1.\n$X=0,8;\\quad P=1/3,2/3$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$Y=1,17;\\quad P=1/3,2/3$",
+    "en": "The requested relation or conclusion is shown below.\n$Y=1,17;\\quad P=1/3,2/3$"
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$0\\mapsto1,\\quad 8\\mapsto17$",
+     "en": "Apply the stated relation and retain its conditions.\n$0\\mapsto1,\\quad 8\\mapsto17$"
+    },
+    {
+     "zh": "一對一取值變換保留對應概率。",
+     "en": "An injective value transformation keeps the corresponding probabilities."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "把每個可能取值代入 Y=2X+1。",
+     "en": "Map each support value through Y=2X+1."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-2-written-8",
+   "number": 8,
+   "lessonId": "s3-7-2",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "寫出 Y=2X+1 的分佈列。\n$X=0,9;\\quad P=1/3,2/3$",
+    "en": "Give the distribution of Y=2X+1.\n$X=0,9;\\quad P=1/3,2/3$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$Y=1,19;\\quad P=1/3,2/3$",
+    "en": "The requested relation or conclusion is shown below.\n$Y=1,19;\\quad P=1/3,2/3$"
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$0\\mapsto1,\\quad 9\\mapsto19$",
+     "en": "Apply the stated relation and retain its conditions.\n$0\\mapsto1,\\quad 9\\mapsto19$"
+    },
+    {
+     "zh": "一對一取值變換保留對應概率。",
+     "en": "An injective value transformation keeps the corresponding probabilities."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "把每個可能取值代入 Y=2X+1。",
+     "en": "Map each support value through Y=2X+1."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-2-number-9",
+   "number": 9,
+   "lessonId": "s3-7-2",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "P(X=0)=p、P(X=1)=2p、P(X=2)=tp，求 p。\n$t=10$",
+    "en": "Find p when P(X=0)=p, P(X=1)=2p and P(X=2)=tp.\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求值為 0.0769230769231。",
+    "en": "The requested value is 0.0769230769231."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$13p=1\\Rightarrow p=1/13$",
+     "en": "Apply the stated relation and retain its conditions.\n$13p=1\\Rightarrow p=1/13$"
+    },
+    {
+     "zh": "須檢查所有結果概率均非負。",
+     "en": "Check all resulting probabilities are nonnegative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$p+2p+tp=1$",
+     "en": "Use this intermediate relation.\n$p+2p+tp=1$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-2-written-10",
+   "number": 10,
+   "lessonId": "s3-7-2",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "這些數字可構成概率分佈嗎？說明。\n$X=0,11,12;\\quad P=0.6,0.5,-0.1$",
+    "en": "Can these numbers be a probability distribution? Explain.\n$X=0,11,12;\\quad P=0.6,0.5,-0.1$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{invalid}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{invalid}$"
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$0.6+0.5-0.1=1$",
+     "en": "Apply the stated relation and retain its conditions.\n$0.6+0.5-0.1=1$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X=t+1)=-0.1<0$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X=t+1)=-0.1<0$"
+    },
+    {
+     "zh": "總和為一並不足夠。",
+     "en": "A sum of one alone is insufficient."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "除了總和，亦須檢查非負性。",
+     "en": "Check nonnegativity as well as the total."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-2-number-11",
+   "number": 11,
+   "lessonId": "s3-7-2",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "擲公平骰子；點數不大於 d 時 X=1，否則 X=0。求 P(X=0)。\n$d=1$",
+    "en": "A fair die is rolled; X=1 for a face at most d, and X=0 otherwise. Find P(X=0).\n$d=1$"
+   },
+   "answer": {
+    "zh": "所求值為 0.833333333333。",
+    "en": "The requested value is 0.833333333333."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X=0)=(6-1)/6=5/6$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X=0)=(6-1)/6=5/6$"
+    },
+    {
+     "zh": "不同骰子點數被合併為一個二元取值。",
+     "en": "Different die faces are grouped into one binary value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "計算嚴格大於 d 的骰子點數。",
+     "en": "Count faces strictly above d."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-2-written-12",
+   "number": 12,
+   "lessonId": "s3-7-2",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "這些數字可構成概率分佈嗎？說明。\n$X=0,13,14;\\quad P=0.6,0.5,-0.1$",
+    "en": "Can these numbers be a probability distribution? Explain.\n$X=0,13,14;\\quad P=0.6,0.5,-0.1$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{invalid}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{invalid}$"
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$0.6+0.5-0.1=1$",
+     "en": "Apply the stated relation and retain its conditions.\n$0.6+0.5-0.1=1$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X=t+1)=-0.1<0$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X=t+1)=-0.1<0$"
+    },
+    {
+     "zh": "總和為一並不足夠。",
+     "en": "A sum of one alone is insufficient."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "除了總和，亦須檢查非負性。",
+     "en": "Check nonnegativity as well as the total."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-2-number-13",
+   "number": 13,
+   "lessonId": "s3-7-2",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "擲公平骰子；點數不大於 d 時 X=1，否則 X=0。求 P(X=0)。\n$d=3$",
+    "en": "A fair die is rolled; X=1 for a face at most d, and X=0 otherwise. Find P(X=0).\n$d=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X=0)=(6-3)/6=3/6$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X=0)=(6-3)/6=3/6$"
+    },
+    {
+     "zh": "不同骰子點數被合併為一個二元取值。",
+     "en": "Different die faces are grouped into one binary value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "計算嚴格大於 d 的骰子點數。",
+     "en": "Count faces strictly above d."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "離散型隨機變量及其分佈列",
+    "en": "Discrete random variables and distributions"
+   },
+   "body": {
+    "zh": "建立分佈列，從可能值集合計算事件概率。",
+    "en": "Construct a distribution and compute event probabilities from its support."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：建立分佈列，從可能值集合計算事件概率。\n適用條件：每個概率均在 [0,1]；取值及事件不能重複計數。",
+    "en": "Defining relation: Construct a distribution and compute event probabilities from its support.\nConditions: Every probability lies in [0,1]; values and events must not be double-counted."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "建立分佈列，從可能值集合計算事件概率。",
+    "en": "Construct a distribution and compute event probabilities from its support."
+   },
+   "steps": [
+    {
+     "zh": "$\\sum_xP(X=x)=1$",
+     "en": "$\\sum_xP(X=x)=1$"
+    }
+   ],
+   "notes": {
+    "zh": "隨機變量取值與其概率不能互換。",
+    "en": "A random variable value and its probability are not interchangeable."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "每個概率均在 [0,1]；取值及事件不能重複計數。",
+    "en": "Every probability lies in [0,1]; values and events must not be double-counted."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "隨機變量取值與其概率不能互換。",
+    "en": "A random variable value and its probability are not interchangeable."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "X 取 0、1、2，前兩個概率為 0.2、0.5。求 P(X = 2)。",
+    "en": "X takes 0, 1, 2 with first two probabilities 0.2, 0.5. Find P(X = 2)."
+   },
+   "steps": [
+    {
+     "zh": "由總和 1，得 1 − 0.2 − 0.5 = 0.3。",
+     "en": "Normalisation gives 1 − 0.2 − 0.5 = 0.3."
+    },
+    {
+     "zh": "事件 X ≤ 1 的補集為 X = 2，故取 1 − 0.7。",
+     "en": "Take the complement of X ≤ 1, giving 1 − 0.7."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n由總和 1，得 1 − 0.2 − 0.5 = 0.3。\n事件 X ≤ 1 的補集為 X = 2，故取 1 − 0.7。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nNormalisation gives 1 − 0.2 − 0.5 = 0.3.\nTake the complement of X ≤ 1, giving 1 − 0.7."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-2-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-2-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-2-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "X 取 0、1、2，前兩個概率為 0.2、0.5。求 P(X = 2)。\n概率 0.2、0.9、−0.1 總和也是 1，所以可作分佈。",
+    "en": "X takes 0, 1, 2 with first two probabilities 0.2, 0.5. Find P(X = 2).\nProbabilities 0.2, 0.9 and −0.1 sum to 1, so they define a distribution."
+   },
+   "steps": [
+    {
+     "zh": "每一項也必須非負。",
+     "en": "Each probability must also be nonnegative."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n每一項也必須非負。\n隨機變量取值與其概率不能互換。",
+    "en": "False\nEach probability must also be nonnegative.\nA random variable value and its probability are not interchangeable."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 每一項也必須非負。",
+      "en": "Recheck the conditions. Each probability must also be nonnegative."
+     },
+     {
+      "zh": "答對了。 每一項也必須非負。",
+      "en": "Correct. Each probability must also be nonnegative."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-2-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-2-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-2-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-2-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-2-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-2-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-2-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-2-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-2-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "List the possible values and probabilities before computing moments.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s3-7-2-number-13"
+  }
+ ]
+}

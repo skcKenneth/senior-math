@@ -1,0 +1,870 @@
+{
+ "id": "s3-6-2",
+ "chapter": "s3-6",
+ "kind": "lesson",
+ "title": {
+  "zh": "排列與組合",
+  "en": "Permutations and combinations"
+ },
+ "path": "teaching/senior-math/lessons/s3-6-2/",
+ "count": 13,
+ "summary": {
+  "zh": "區分有序選取、無序集合及排列中的對稱性。",
+  "en": "Distinguish ordered selections, unordered sets and symmetry in arrangements."
+ },
+ "questions": [
+  {
+   "id": "s3-6-2-example-1",
+   "number": 1,
+   "lessonId": "s3-6-2",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "從 m 個不同的人中選主席及秘書。求分配數。\n$m=7$",
+    "en": "Choose a president and secretary from m distinct people. Count assignments.\n$m=7$"
+   },
+   "answer": {
+    "zh": "所求值為 42。",
+    "en": "The requested value is 42."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=7(7-1)=42$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=7(7-1)=42$"
+    },
+    {
+     "zh": "兩個職位不同，因此次序重要。",
+     "en": "The two offices are different, so order matters."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P_m^2=m(m-1)$",
+     "en": "Use this intermediate relation.\n$P_m^2=m(m-1)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-2-example-2",
+   "number": 2,
+   "lessonId": "s3-6-2",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "從 m 人選三人委員會，須包含指定的一人。共有多少選法？\n$m=8$",
+    "en": "From m people, form a 3-person committee that includes a specified person.\n$m=8$"
+   },
+   "answer": {
+    "zh": "所求值為 21。",
+    "en": "The requested value is 21."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=C_{7}^2=21$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=C_{7}^2=21$"
+    },
+    {
+     "zh": "只須從其餘人中選另外兩位成員。",
+     "en": "Select only the remaining two members from the other people."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C_{m-1}^2$",
+     "en": "Use this intermediate relation.\n$C_{m-1}^2$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-2-example-3",
+   "number": 3,
+   "lessonId": "s3-6-2",
+   "chapter": "s3-6",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "m 個不同的人排成一列，A、B 必須相鄰。共有多少排法？\n$m=9$",
+    "en": "Arrange m distinct people in a line with A and B adjacent.\n$m=9$"
+   },
+   "answer": {
+    "zh": "所求值為 80640。",
+    "en": "The requested value is 80640."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=2(m-1)!=80640$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=2(m-1)!=80640$"
+    },
+    {
+     "zh": "把區塊內 AB、BA 的兩種次序乘入。",
+     "en": "Multiply by two for AB and BA inside the block."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "把 A、B 視為一個區塊。",
+     "en": "Treat A,B as one block."
+    }
+   ]
+  },
+  {
+   "id": "s3-6-2-number-4",
+   "number": 4,
+   "lessonId": "s3-6-2",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "從 m 個不同的人中選主席及秘書。求分配數。\n$m=10$",
+    "en": "Choose a president and secretary from m distinct people. Count assignments.\n$m=10$"
+   },
+   "answer": {
+    "zh": "所求值為 90。",
+    "en": "The requested value is 90."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=10(10-1)=90$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=10(10-1)=90$"
+    },
+    {
+     "zh": "兩個職位不同，因此次序重要。",
+     "en": "The two offices are different, so order matters."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P_m^2=m(m-1)$",
+     "en": "Use this intermediate relation.\n$P_m^2=m(m-1)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-2-number-5",
+   "number": 5,
+   "lessonId": "s3-6-2",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "從 m 人中選沒有次序的三人委員會。\n$m=11$",
+    "en": "Choose an unordered committee of 3 from m people.\n$m=11$"
+   },
+   "answer": {
+    "zh": "所求值為 165。",
+    "en": "The requested value is 165."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=11(10)(9)/6=165$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=11(10)(9)/6=165$"
+    },
+    {
+     "zh": "每個委員會曾被計為六種次序。",
+     "en": "Each committee was counted in six possible orders."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C_m^3=P_m^3/3!$",
+     "en": "Use this intermediate relation.\n$C_m^3=P_m^3/3!$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-2-number-6",
+   "number": 6,
+   "lessonId": "s3-6-2",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "m 個不同的人圍圓桌而坐，旋轉視為相同，鏡射視為不同。共有多少坐法？\n$m=12$",
+    "en": "Arrange m distinct people in a circle, considering rotations identical but reflections different.\n$m=12$"
+   },
+   "answer": {
+    "zh": "所求值為 39916800。",
+    "en": "The requested value is 39916800."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=39916800$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=39916800$"
+    },
+    {
+     "zh": "固定一人以消除旋轉重複。",
+     "en": "Fix one person to remove rotational duplicates."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$N=(m-1)!$",
+     "en": "Use this intermediate relation.\n$N=(m-1)!$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-2-number-7",
+   "number": 7,
+   "lessonId": "s3-6-2",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求含 r 個相同 A、兩個相同 B 及一個 C 的不同排列數。\n$r=2$",
+    "en": "Count arrangements containing r identical As, two identical Bs and one C.\n$r=2$"
+   },
+   "answer": {
+    "zh": "所求值為 30。",
+    "en": "The requested value is 30."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=5!/(2!2!)=30$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=5!/(2!2!)=30$"
+    },
+    {
+     "zh": "每組相同字母內部交換不會產生新排列。",
+     "en": "Permutations of each identical-letter group do not create new arrangements."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$(r+3)!/(r!2!)$",
+     "en": "Use this intermediate relation.\n$(r+3)!/(r!2!)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-2-number-8",
+   "number": 8,
+   "lessonId": "s3-6-2",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求含 r 個相同 A、兩個相同 B 及一個 C 的不同排列數。\n$r=3$",
+    "en": "Count arrangements containing r identical As, two identical Bs and one C.\n$r=3$"
+   },
+   "answer": {
+    "zh": "所求值為 60。",
+    "en": "The requested value is 60."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=6!/(3!2!)=60$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=6!/(3!2!)=60$"
+    },
+    {
+     "zh": "每組相同字母內部交換不會產生新排列。",
+     "en": "Permutations of each identical-letter group do not create new arrangements."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$(r+3)!/(r!2!)$",
+     "en": "Use this intermediate relation.\n$(r+3)!/(r!2!)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-2-number-9",
+   "number": 9,
+   "lessonId": "s3-6-2",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "從 m 人選三人委員會，須包含指定的一人。共有多少選法？\n$m=15$",
+    "en": "From m people, form a 3-person committee that includes a specified person.\n$m=15$"
+   },
+   "answer": {
+    "zh": "所求值為 91。",
+    "en": "The requested value is 91."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=C_{14}^2=91$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=C_{14}^2=91$"
+    },
+    {
+     "zh": "只須從其餘人中選另外兩位成員。",
+     "en": "Select only the remaining two members from the other people."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C_{m-1}^2$",
+     "en": "Use this intermediate relation.\n$C_{m-1}^2$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-2-number-10",
+   "number": 10,
+   "lessonId": "s3-6-2",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "把 t 個相同球放入3個有標籤的盒，可有空盒。共有多少分法？\n$t=11$",
+    "en": "Place t identical balls in 3 labeled boxes; empty boxes are allowed. Count distributions.\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求值為 78。",
+    "en": "The requested value is 78."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=C_{13}^2=78$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=C_{13}^2=78$"
+    },
+    {
+     "zh": "隔板法計算整數分配；有標籤的盒仍須區分。",
+     "en": "Stars and bars count integer allocations; labeled boxes remain distinct."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x_1+x_2+x_3=t,\\quad x_i\\ge0$",
+     "en": "Use this intermediate relation.\n$x_1+x_2+x_3=t,\\quad x_i\\ge0$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-2-number-11",
+   "number": 11,
+   "lessonId": "s3-6-2",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "m 個不同的人排成一列，A、B 必須相鄰。共有多少排法？\n$m=6$",
+    "en": "Arrange m distinct people in a line with A and B adjacent.\n$m=6$"
+   },
+   "answer": {
+    "zh": "所求值為 240。",
+    "en": "The requested value is 240."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=2(m-1)!=240$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=2(m-1)!=240$"
+    },
+    {
+     "zh": "把區塊內 AB、BA 的兩種次序乘入。",
+     "en": "Multiply by two for AB and BA inside the block."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "把 A、B 視為一個區塊。",
+     "en": "Treat A,B as one block."
+    }
+   ]
+  },
+  {
+   "id": "s3-6-2-number-12",
+   "number": 12,
+   "lessonId": "s3-6-2",
+   "chapter": "s3-6",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "把 t 個相同球放入3個有標籤的盒，可有空盒。共有多少分法？\n$t=13$",
+    "en": "Place t identical balls in 3 labeled boxes; empty boxes are allowed. Count distributions.\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求值為 105。",
+    "en": "The requested value is 105."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=C_{15}^2=105$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=C_{15}^2=105$"
+    },
+    {
+     "zh": "隔板法計算整數分配；有標籤的盒仍須區分。",
+     "en": "Stars and bars count integer allocations; labeled boxes remain distinct."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x_1+x_2+x_3=t,\\quad x_i\\ge0$",
+     "en": "Use this intermediate relation.\n$x_1+x_2+x_3=t,\\quad x_i\\ge0$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-2-number-13",
+   "number": 13,
+   "lessonId": "s3-6-2",
+   "chapter": "s3-6",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "m 個不同的人排成一列，A、B 必須相鄰。共有多少排法？\n$m=8$",
+    "en": "Arrange m distinct people in a line with A and B adjacent.\n$m=8$"
+   },
+   "answer": {
+    "zh": "所求值為 10080。",
+    "en": "The requested value is 10080."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=2(m-1)!=10080$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=2(m-1)!=10080$"
+    },
+    {
+     "zh": "把區塊內 AB、BA 的兩種次序乘入。",
+     "en": "Multiply by two for AB and BA inside the block."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "把 A、B 視為一個區塊。",
+     "en": "Treat A,B as one block."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "排列與組合",
+    "en": "Permutations and combinations"
+   },
+   "body": {
+    "zh": "區分有序選取、無序集合及排列中的對稱性。",
+    "en": "Distinguish ordered selections, unordered sets and symmetry in arrangements."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：區分有序選取、無序集合及排列中的對稱性。\n適用條件：人數及項數為非負整數；須判斷標籤、次序及旋轉是否構成不同結果。",
+    "en": "Defining relation: Distinguish ordered selections, unordered sets and symmetry in arrangements.\nConditions: Counts use nonnegative integer sizes; decide whether labels, order and rotations distinguish outcomes."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "區分有序選取、無序集合及排列中的對稱性。",
+    "en": "Distinguish ordered selections, unordered sets and symmetry in arrangements."
+   },
+   "steps": [
+    {
+     "zh": "$P_n^r=n!/(n-r)!;\\quad C_n^r=n!/[r!(n-r)!]$",
+     "en": "$P_n^r=n!/(n-r)!;\\quad C_n^r=n!/[r!(n-r)!]$"
+    }
+   ],
+   "notes": {
+    "zh": "只有每個選取集合均被計為 r! 種次序時，才可除以 r!。",
+    "en": "Dividing by r! is valid only when every selected set has exactly r! counted orders."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "人數及項數為非負整數；須判斷標籤、次序及旋轉是否構成不同結果。",
+    "en": "Counts use nonnegative integer sizes; decide whether labels, order and rotations distinguish outcomes."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只有每個選取集合均被計為 r! 種次序時，才可除以 r!。",
+    "en": "Dividing by r! is valid only when every selected set has exactly r! counted orders."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "從 5 人中選 2 人代表，沒有職位之分。",
+    "en": "Choose two equal-status representatives from five people."
+   },
+   "steps": [
+    {
+     "zh": "首人有 5 選擇，次人有 4，除以 2 得 10。",
+     "en": "Count 5 × 4 orders, then halve to get 10."
+    },
+    {
+     "zh": "按編號較小者分類，計 4 + 3 + 2 + 1。",
+     "en": "Group by smaller index to get 4 + 3 + 2 + 1."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n首人有 5 選擇，次人有 4，除以 2 得 10。\n按編號較小者分類，計 4 + 3 + 2 + 1。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nCount 5 × 4 orders, then halve to get 10.\nGroup by smaller index to get 4 + 3 + 2 + 1."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-2-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-2-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-2-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "從 5 人中選 2 人代表，沒有職位之分。\n改選正副代表，選法加倍。",
+    "en": "Choose two equal-status representatives from five people.\nAssigning distinct lead and deputy roles doubles the count."
+   },
+   "steps": [
+    {
+     "zh": "每對可交換兩個職位。",
+     "en": "Each pair can fill the roles in two orders."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n每對可交換兩個職位。\n只有每個選取集合均被計為 r! 種次序時，才可除以 r!。",
+    "en": "True\nEach pair can fill the roles in two orders.\nDividing by r! is valid only when every selected set has exactly r! counted orders."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 每對可交換兩個職位。",
+      "en": "Correct. Each pair can fill the roles in two orders."
+     },
+     {
+      "zh": "再檢查條件。 每對可交換兩個職位。",
+      "en": "Recheck the conditions. Each pair can fill the roles in two orders."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-2-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-2-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-2-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-2-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-2-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-2-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-2-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-2-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-2-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s3-6-2-number-13"
+  }
+ ]
+}

@@ -1,0 +1,1125 @@
+{
+ "id": "conics-parabola",
+ "chapter": "s1-3",
+ "kind": "skill",
+ "title": {
+  "zh": "拋物線：焦點與準線",
+  "en": "Parabola: focus and directrix"
+ },
+ "path": "teaching/senior-math/skills/conics-parabola/",
+ "count": 15,
+ "summary": {
+  "zh": "由等距推導拋物線，追蹤平移後方向，並用定義處理距離最值。",
+  "en": "Derive a parabola from equal distances, track orientation under translation and use the definition in a distance optimization."
+ },
+ "parents": [
+  "s1-3-3"
+ ],
+ "questions": [
+  {
+   "id": "skill-conics-parabola-example-1",
+   "number": 1,
+   "lessonId": "conics-parabola",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求頂點、焦點及準線。\n$y^2=12x$",
+    "en": "Find the vertex, focus and directrix.\n$y^2=12x$"
+   },
+   "answer": {
+    "zh": "頂點(0,0)、焦點(3,0)、準線x=−3。",
+    "en": "Vertex (0,0), focus (3,0), directrix x=−3."
+   },
+   "steps": [
+    {
+     "zh": "讀出4a=12。\n$a=3$",
+     "en": "Read 4a=12.\n$a=3$"
+    },
+    {
+     "zh": "把焦點置於開口軸上。\n$V=(0,0),\\ F=(3,0),\\ d:x=-3$",
+     "en": "Place the focus on the opening axis.\n$V=(0,0),\\ F=(3,0),\\ d:x=-3$"
+    },
+    {
+     "zh": "係數12是焦距的四倍。",
+     "en": "The coefficient 12 is four times the focal distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "與y²=4ax比較。",
+     "en": "Compare with y²=4ax."
+    },
+    {
+     "zh": "焦點及準線與頂點等距。",
+     "en": "The focus and directrix are equally far from the vertex."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "頂點(0,0)、焦點(3,0)、準線x=−3。",
+     "en": "Vertex (0,0), focus (3,0), directrix x=−3."
+    },
+    {
+     "zh": "係數12是焦距的四倍。",
+     "en": "The coefficient 12 is four times the focal distance."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-parabola-example-2",
+   "number": 2,
+   "lessonId": "conics-parabola",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "推導到焦點(2,0)與準線x=−2等距的軌跡。",
+    "en": "Derive the locus equidistant from focus (2,0) and directrix x=−2."
+   },
+   "answer": {
+    "zh": "y²=8x。",
+    "en": "y²=8x."
+   },
+   "steps": [
+    {
+     "zh": "令距離平方相等。\n$(x-2)^2+y^2=(x+2)^2$",
+     "en": "Equate squared distances.\n$(x-2)^2+y^2=(x+2)^2$"
+    },
+    {
+     "zh": "約去相同項，並檢查x≥0由方程推出。\n$y^2=8x$",
+     "en": "Cancel matching terms and check x≥0 follows.\n$y^2=8x$"
+    },
+    {
+     "zh": "不解釋非負性便使用有符號x+2，可能隱藏無效距離解釋。",
+     "en": "Using signed x+2 without explaining nonnegativity can hide an invalid distance interpretation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "到直線距離為|x+2|。",
+     "en": "Distance to the line is |x+2|."
+    },
+    {
+     "zh": "平方前兩距離均非負。",
+     "en": "Both distances are nonnegative before squaring."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "y²=8x。",
+     "en": "y²=8x."
+    },
+    {
+     "zh": "不解釋非負性便使用有符號x+2，可能隱藏無效距離解釋。",
+     "en": "Using signed x+2 without explaining nonnegativity can hide an invalid distance interpretation."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-parabola-example-3",
+   "number": 3,
+   "lessonId": "conics-parabola",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求y²=8x上最接近焦點的點及距離。",
+    "en": "Find the point on y²=8x closest to the focus and its distance."
+   },
+   "answer": {
+    "zh": "頂點(0,0)處距離為2。",
+    "en": "Distance 2 at the vertex (0,0)."
+   },
+   "steps": [
+    {
+     "zh": "焦點(2,0)、準線x=−2。\n$PF=x+2$",
+     "en": "The focus is (2,0) and the directrix x=−2.\n$PF=x+2$"
+    },
+    {
+     "zh": "把拋物線上的x最小化。\n$x=0,\\quad y=0,\\ PF=2$",
+     "en": "Minimize x on the parabola.\n$x=0,\\quad y=0,\\ PF=2$"
+    },
+    {
+     "zh": "焦點不在拋物線上。",
+     "en": "The focus is not on the parabola."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "焦距等於到準線距離。",
+     "en": "Focal distance equals distance to the directrix."
+    },
+    {
+     "zh": "曲線要求x≥0。",
+     "en": "The curve forces x≥0."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-parabola-number-4",
+   "number": 4,
+   "lessonId": "conics-parabola",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求焦點的y坐標。\n$x^2=20y$",
+    "en": "Find the focus y-coordinate.\n$x^2=20y$"
+   },
+   "answer": {
+    "zh": "焦點y坐標5。",
+    "en": "Focus y-coordinate 5."
+   },
+   "steps": [
+    {
+     "zh": "把係數轉成焦距。\n$a=20/4=5$",
+     "en": "Convert the coefficient to focal distance.\n$a=20/4=5$"
+    },
+    {
+     "zh": "焦點位於開口方向。\n$F=(0,5)$",
+     "en": "The focus lies in the opening direction.\n$F=(0,5)$"
+    },
+    {
+     "zh": "交換x、y亦須交換焦點坐標。",
+     "en": "Interchanging x and y also interchanges the focus coordinate."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "對稱軸垂直。",
+     "en": "The axis is vertical."
+    },
+    {
+     "zh": "讀出4a=20。",
+     "en": "Read 4a=20."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-parabola-written-5",
+   "number": 5,
+   "lessonId": "conics-parabola",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求焦點及準線。\n$y^2=-8x$",
+    "en": "Find the focus and directrix.\n$y^2=-8x$"
+   },
+   "answer": {
+    "zh": "焦點(−2,0)、準線x=2。",
+    "en": "Focus (−2,0), directrix x=2."
+   },
+   "steps": [
+    {
+     "zh": "讀出a=−2。\n$4a=-8$",
+     "en": "Read a=−2.\n$4a=-8$"
+    },
+    {
+     "zh": "拋物線向左開口。\n$F=(-2,0),\\ d:x=2$",
+     "en": "The parabola opens left.\n$F=(-2,0),\\ d:x=2$"
+    },
+    {
+     "zh": "開口係數為負仍有效，並非空軌跡。",
+     "en": "A negative opening coefficient is valid, not an empty locus."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "參數a為負。",
+     "en": "The parameter a is negative."
+    },
+    {
+     "zh": "定位焦點時保留符號。",
+     "en": "Keep its sign when locating the focus."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "焦點(−2,0)、準線x=2。",
+     "en": "Focus (−2,0), directrix x=2."
+    },
+    {
+     "zh": "開口係數為負仍有效，並非空軌跡。",
+     "en": "A negative opening coefficient is valid, not an empty locus."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-parabola-number-6",
+   "number": 6,
+   "lessonId": "conics-parabola",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "點(x,4)在y²=8x上，求x。",
+    "en": "For a point (x,4) on y²=8x, find x."
+   },
+   "answer": {
+    "zh": "x=2。",
+    "en": "x=2."
+   },
+   "steps": [
+    {
+     "zh": "把y=4平方。\n$16=8x$",
+     "en": "Square y=4.\n$16=8x$"
+    },
+    {
+     "zh": "解一次方程。\n$x=2$",
+     "en": "Solve the linear equation.\n$x=2$"
+    },
+    {
+     "zh": "直接用y=4而非y²會得錯誤結果。",
+     "en": "Using y=4 directly instead of y² gives the wrong result."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "代入y坐標。",
+     "en": "Substitute the y-coordinate."
+    },
+    {
+     "zh": "把其平方除以8。",
+     "en": "Divide its square by 8."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-parabola-number-7",
+   "number": 7,
+   "lessonId": "conics-parabola",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求過焦點且垂直對稱軸的弦長。\n$y^2=8x$",
+    "en": "Find the length of the chord through the focus perpendicular to the axis.\n$y^2=8x$"
+   },
+   "answer": {
+    "zh": "弦長8。",
+    "en": "Chord length 8."
+   },
+   "steps": [
+    {
+     "zh": "代入x=2。\n$y^2=16\\Rightarrow y=\\pm4$",
+     "en": "Substitute x=2.\n$y^2=16\\Rightarrow y=\\pm4$"
+    },
+    {
+     "zh": "把端點坐標相減。\n$L=4-(-4)=8$",
+     "en": "Subtract the endpoint coordinates.\n$L=4-(-4)=8$"
+    },
+    {
+     "zh": "單一縱坐標4只是弦的一半。",
+     "en": "A single ordinate 4 is half the chord."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "焦點的x=2。",
+     "en": "The focus is at x=2."
+    },
+    {
+     "zh": "求兩個y坐標。",
+     "en": "Find both y-coordinates."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-parabola-written-8",
+   "number": 8,
+   "lessonId": "conics-parabola",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求頂點、焦點、準線及開口方向。\n$(y-1)^2=8(x+2)$",
+    "en": "Find the vertex, focus, directrix and opening direction.\n$(y-1)^2=8(x+2)$"
+   },
+   "answer": {
+    "zh": "頂點(−2,1)、焦點(0,1)、準線x=−4；向右開口。",
+    "en": "Vertex (−2,1), focus (0,1), directrix x=−4; opens right."
+   },
+   "steps": [
+    {
+     "zh": "平移坐標中a=2。\n$V=(-2,1),\\ F=V+(2,0)=(0,1)$",
+     "en": "In shifted coordinates a=2.\n$V=(-2,1),\\ F=V+(2,0)=(0,1)$"
+    },
+    {
+     "zh": "準線在頂點左方兩單位。\n$d:x=-4$",
+     "en": "The directrix is two units left of the vertex.\n$d:x=-4$"
+    },
+    {
+     "zh": "不能只把方程係數的x坐標平移便求焦點。",
+     "en": "The focus is not obtained by shifting only the x-coordinate of the equation coefficient."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用平移坐標X=x+2、Y=y−1。",
+     "en": "Use shifted coordinates X=x+2,Y=y−1."
+    },
+    {
+     "zh": "同時把焦點及準線平移回去。",
+     "en": "Translate focus and directrix back together."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "頂點(−2,1)、焦點(0,1)、準線x=−4；向右開口。",
+     "en": "Vertex (−2,1), focus (0,1), directrix x=−4; opens right."
+    },
+    {
+     "zh": "不能只把方程係數的x坐標平移便求焦點。",
+     "en": "The focus is not obtained by shifting only the x-coordinate of the equation coefficient."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-parabola-written-9",
+   "number": 9,
+   "lessonId": "conics-parabola",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "解釋y²=8x的頂點為何不是對稱中心。\n$P=(2,4)$",
+    "en": "Explain why the vertex of y²=8x is not a centre of symmetry.\n$P=(2,4)$"
+   },
+   "answer": {
+    "zh": "原點是頂點，不是對稱中心。",
+    "en": "The origin is a vertex, not a symmetry centre."
+   },
+   "steps": [
+    {
+     "zh": "像點為(−2,−4)。\n$(-4)^2=16\\ne8(-2)$",
+     "en": "The image is (−2,−4).\n$(-4)^2=16\\ne8(-2)$"
+    },
+    {
+     "zh": "對稱中心須令每點旋轉後仍在曲線上。",
+     "en": "A centre would preserve every point under that rotation."
+    },
+    {
+     "zh": "關於x軸反射，與半周旋轉是不同對稱。",
+     "en": "Reflection across the x-axis is a different symmetry from a half-turn."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把所示點繞原點旋轉180°。",
+     "en": "Rotate the displayed point by 180° about the origin."
+    },
+    {
+     "zh": "把像點代入方程。",
+     "en": "Test the image in the equation."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "原點是頂點，不是對稱中心。",
+     "en": "The origin is a vertex, not a symmetry centre."
+    },
+    {
+     "zh": "關於x軸反射，與半周旋轉是不同對稱。",
+     "en": "Reflection across the x-axis is a different symmetry from a half-turn."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-parabola-number-10",
+   "number": 10,
+   "lessonId": "conics-parabola",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "y²=8x上一點的x=6，求它到焦點的距離。",
+    "en": "A point on y²=8x has x=6. Find its distance to the focus."
+   },
+   "answer": {
+    "zh": "距離8。",
+    "en": "Distance 8."
+   },
+   "steps": [
+    {
+     "zh": "計算到準線的水平距離。\n$PF=|6-(-2)|$",
+     "en": "Compute the horizontal distance to the directrix.\n$PF=|6-(-2)|$"
+    },
+    {
+     "zh": "兩個y值共用此距離。\n$PF=8$",
+     "en": "The two choices of y share this distance.\n$PF=8$"
+    },
+    {
+     "zh": "不必選擇y的符號。",
+     "en": "There is no need to select a sign of y."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用焦點準線定義。",
+     "en": "Use the focus-directrix definition."
+    },
+    {
+     "zh": "準線為x=−2。",
+     "en": "The directrix is x=−2."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-parabola-written-11",
+   "number": 11,
+   "lessonId": "conics-parabola",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "a=0時，分類y²=4ax並解釋焦點準線解釋的問題。",
+    "en": "Classify the equation y²=4ax when a=0 and explain the failed focal interpretation."
+   },
+   "answer": {
+    "zh": "退化圓錐曲線x軸；不是非退化拋物線。",
+    "en": "The x-axis as a degenerate conic; not a nondegenerate parabola."
+   },
+   "steps": [
+    {
+     "zh": "方程成為重直線。\n$y^2=0\\Rightarrow y=0$",
+     "en": "The equation becomes a repeated line.\n$y^2=0\\Rightarrow y=0$"
+    },
+    {
+     "zh": "非退化拋物線要求焦點不在準線上；a＝0時焦點卻在準線上。",
+     "en": "A nondegenerate parabola requires its focus to lie off the directrix; at a=0 the focus lies on it."
+    },
+    {
+     "zh": "除以a前，須先處理係數零。",
+     "en": "A zero coefficient must be treated before dividing by a."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "明確代入參數零。",
+     "en": "Set the parameter to zero explicitly."
+    },
+    {
+     "zh": "焦點會落在準線上。",
+     "en": "The focus would lie on the directrix."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "退化圓錐曲線x軸；不是非退化拋物線。",
+     "en": "The x-axis as a degenerate conic; not a nondegenerate parabola."
+    },
+    {
+     "zh": "除以a前，須先處理係數零。",
+     "en": "A zero coefficient must be treated before dividing by a."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-parabola-written-12",
+   "number": 12,
+   "lessonId": "conics-parabola",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "拋物線焦點(1,3)、準線y=−1，推導其方程及頂點。",
+    "en": "A parabola has focus (1,3) and directrix y=−1. Derive its equation and vertex."
+   },
+   "answer": {
+    "zh": "頂點(1,1)；(x−1)²=8(y−1)。",
+    "en": "Vertex (1,1); (x−1)²=8(y−1)."
+   },
+   "steps": [
+    {
+     "zh": "頂點(1,1)，a=2且向上。\n$(x-1)^2=8(y-1)$",
+     "en": "The vertex is (1,1), with a=2 upward.\n$(x-1)^2=8(y-1)$"
+    },
+    {
+     "zh": "用距離平方直接核對。\n$(x-1)^2+(y-3)^2=(y+1)^2$",
+     "en": "Verify directly by squared distances.\n$(x-1)^2+(y-3)^2=(y+1)^2$"
+    },
+    {
+     "zh": "焦點至準線的間距是2a，不是a。",
+     "en": "The focus-to-directrix gap is 2a, not a."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "對稱軸過焦點並垂直準線。",
+     "en": "The axis is perpendicular to the directrix through the focus."
+    },
+    {
+     "zh": "頂點平分焦點至準線的垂直距離。",
+     "en": "The vertex bisects the perpendicular focus-directrix gap."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "頂點(1,1)；(x−1)²=8(y−1)。",
+     "en": "Vertex (1,1); (x−1)²=8(y−1)."
+    },
+    {
+     "zh": "焦點至準線的間距是2a，不是a。",
+     "en": "The focus-to-directrix gap is 2a, not a."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-parabola-written-13",
+   "number": 13,
+   "lessonId": "conics-parabola",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "P在y²=8x上，F=(2,0)、Q=(8,0)。求PF+PQ最小值，列出全部取等條件。",
+    "en": "P lies on y²=8x. Minimize PF+PQ, where F=(2,0) and Q=(8,0). State all equality conditions."
+   },
+   "answer": {
+    "zh": "最小10，只在頂點取得。",
+    "en": "Minimum 10, attained only at the vertex."
+   },
+   "steps": [
+    {
+     "zh": "x≥0時，x+2+|x−8|≥10。\n$PF+PQ\\ge x+2+|x-8|\\ge10$",
+     "en": "For x≥0, x+2+|x−8|≥10.\n$PF+PQ\\ge x+2+|x-8|\\ge10$"
+    },
+    {
+     "zh": "距離下界取等須y=0；拋物線再要求x=0。\n$P=(0,0),\\ PF+PQ=2+8=10$",
+     "en": "Equality in the distance bound requires y=0; the parabola then forces x=0.\n$P=(0,0),\\ PF+PQ=2+8=10$"
+    },
+    {
+     "zh": "標量下界在0≤x≤8恆定，但曲線上並非每個此類x都取等。",
+     "en": "The scalar bound is flat for 0≤x≤8, but not every such x is an equality point on the curve."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把PF換成x+2。",
+     "en": "Replace PF by x+2."
+    },
+    {
+     "zh": "用PQ≥|x−8|，再檢查曲線上的等號。",
+     "en": "Use PQ≥|x−8|, but check equality on the curve."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最小10，只在頂點取得。",
+     "en": "Minimum 10, attained only at the vertex."
+    },
+    {
+     "zh": "標量下界在0≤x≤8恆定，但曲線上並非每個此類x都取等。",
+     "en": "The scalar bound is flat for 0≤x≤8, but not every such x is an equality point on the curve."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-conics-parabola-1",
+   "number": 14,
+   "lessonId": "conics-parabola",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "選出y²=8x的焦點。\nA. $(8,0)$\nB. $(4,0)$\nC. $(2,0)$\nD. $(0,2)$",
+    "en": "Choose the focus of y²=8x.\nA. $(8,0)$\nB. $(4,0)$\nC. $(2,0)$\nD. $(0,2)$"
+   },
+   "answer": {
+    "zh": "C. C。",
+    "en": "C. C."
+   },
+   "steps": [
+    {
+     "zh": "讀出a=8/4。\n$a=2$",
+     "en": "Read a=8/4.\n$a=2$"
+    },
+    {
+     "zh": "把a放在x軸。\n$F=(2,0)$",
+     "en": "Put a on the x-axis.\n$F=(2,0)$"
+    },
+    {
+     "zh": "須說明使用哪種標準形式約定。",
+     "en": "State which standard-form convention is being used."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "與y²=4ax比較。",
+     "en": "Compare with y²=4ax."
+    },
+    {
+     "zh": "軸為水平。",
+     "en": "The axis is horizontal."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-conics-parabola-2",
+   "number": 15,
+   "lessonId": "conics-parabola",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "選出(y−2)²=4(x+3)的頂點。\nA. $(3,2)$\nB. $(-3,2)$\nC. $(-2,3)$\nD. $(-3,-2)$",
+    "en": "Choose the vertex of (y−2)²=4(x+3).\nA. $(3,2)$\nB. $(-3,2)$\nC. $(-2,3)$\nD. $(-3,-2)$"
+   },
+   "answer": {
+    "zh": "B：(−3,2)。",
+    "en": "B: (−3,2)."
+   },
+   "steps": [
+    {
+     "zh": "y=2時平方為零。\n$y=2$",
+     "en": "The square is zero at y=2.\n$y=2$"
+    },
+    {
+     "zh": "x=−3時右邊為零。\n$x=-3$",
+     "en": "The right side is zero at x=−3.\n$x=-3$"
+    },
+    {
+     "zh": "頂點通常不是焦點。",
+     "en": "A vertex is not generally the focus."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "令兩個平移坐標為零。",
+     "en": "Set both shifted coordinates to zero."
+    },
+    {
+     "zh": "解x+3=0及y−2=0。",
+     "en": "Solve x+3=0 and y−2=0."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "拋物線：焦點與準線",
+    "en": "Parabola: focus and directrix"
+   },
+   "body": {
+    "zh": "互換y²＝4ax與焦點、準線。",
+    "en": "Convert between y²=4ax and its focus/directrix."
+   },
+   "steps": [
+    {
+     "zh": "推導平移方程時保留點到直線的絕對距離。",
+     "en": "Retain the absolute distance to a line when deriving a translated equation."
+    },
+    {
+     "zh": "檢查焦距不等式的等號可達性。",
+     "en": "Check attainability in a focal-distance inequality."
+    }
+   ],
+   "notes": {
+    "zh": "在同一圖標頂點、焦點、準線及焦弦。\n距離最值題另用一行檢查等號。",
+    "en": "Label vertex, focus, directrix and focal chord on the same diagram.\nKeep a separate line for the equality case in the distance optimization."
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "與y²=4ax比較。",
+    "en": "Compare with y²=4ax."
+   },
+   "questionId": "diagnostic-conics-parabola-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "令兩個平移坐標為零。",
+    "en": "Set both shifted coordinates to zero."
+   },
+   "questionId": "diagnostic-conics-parabola-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "預測a變號時曲線在頂點哪一側。",
+    "en": "Predict which side contains the curve when a changes sign."
+   },
+   "steps": [
+    {
+     "zh": "模型在同一取樣點計算焦距及準線距離；a＝0時顯示退化直線。",
+     "en": "The model computes focus distance and directrix distance at the same sampled point; a=0 is displayed as a degenerate line."
+    }
+   ],
+   "notes": {
+    "zh": "展開平方前，先比較頂點到焦點及到準線的距離。",
+    "en": "Compare the vertex-to-focus distance and the vertex-to-directrix distance before expanding squares."
+   }
+  },
+  {
+   "title": {
+    "zh": "等距產生二次關係",
+    "en": "Equal distances produce the quadratic relation"
+   },
+   "body": {
+    "zh": "曲線上利用定義，往往可把根式距離換成簡單線性量。",
+    "en": "The defining distance often replaces a square root with a simple linear quantity on the curve."
+   },
+   "steps": [
+    {
+     "zh": "與(a,0)及x＝−a等距的點，在a≠0時滿足y²＝4ax；a的符號決定開口方向。",
+     "en": "The locus of points equidistant from (a,0) and x=−a satisfies y²=4ax when a≠0. The sign of a controls orientation."
+    },
+    {
+     "zh": "把兩個非負距離平方。\n$(x-a)^2+y^2=(x+a)^2$",
+     "en": "Square two nonnegative distances.\n$(x-a)^2+y^2=(x+a)^2$"
+    },
+    {
+     "zh": "相消x²及a²，保留4ax的符號。\n$y^2=4ax$",
+     "en": "Cancel x² and a², retaining the sign in 4ax.\n$y^2=4ax$"
+    }
+   ],
+   "notes": {
+    "zh": "焦點準線圖↔等距方程↔平移標準式。",
+    "en": "Focus/directrix diagram ↔ equality of distances ↔ translated standard equation."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$\\sqrt{(x-a)^2+y^2}=|x+a|\\quad\\Longrightarrow\\quad y^2=4ax$",
+    "en": "$\\sqrt{(x-a)^2+y^2}=|x+a|\\quad\\Longrightarrow\\quad y^2=4ax$"
+   },
+   "steps": [
+    {
+     "zh": "非退化拋物線的焦參數非零。",
+     "en": "A nondegenerate parabola has a nonzero focal parameter."
+    },
+    {
+     "zh": "頂點不是半周旋轉的對稱中心。",
+     "en": "A vertex is not a center of half-turn symmetry."
+    },
+    {
+     "zh": "對y²＝8x，(2,4)在曲線上，但繞頂點半周旋轉後的(−2,−4)不在曲線上。",
+     "en": "For y²=8x, (2,4) lies on the curve but its half-turn about the vertex, (−2,−4), does not."
+    }
+   ],
+   "notes": {
+    "zh": "a＝0時剩甚麼集合？為何排除於非退化定義？",
+    "en": "What set remains when a=0, and why is it excluded from the nondegenerate definition?"
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "焦點 (0,1)，準線 y = −1，求拋物線方程。",
+    "en": "Focus (0,1) and directrix y = −1. Find the parabola."
+   },
+   "steps": [
+    {
+     "zh": "列 x² + (y − 1)² = (y + 1)²，化成 x² = 4y。",
+     "en": "Expand x² + (y − 1)² = (y + 1)² for x² = 4y."
+    },
+    {
+     "zh": "頂點在原點，向上開口，焦距參數 p = 1，套 x² = 4py。",
+     "en": "Use vertex (0,0), upward opening and p = 1 in x² = 4py."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n列 x² + (y − 1)² = (y + 1)²，化成 x² = 4y。\n頂點在原點，向上開口，焦距參數 p = 1，套 x² = 4py。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nExpand x² + (y − 1)² = (y + 1)² for x² = 4y.\nUse vertex (0,0), upward opening and p = 1 in x² = 4py."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "與y²=4ax比較。",
+    "en": "Compare with y²=4ax."
+   },
+   "questionId": "skill-conics-parabola-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "到直線距離為|x+2|。",
+    "en": "Distance to the line is |x+2|."
+   },
+   "questionId": "skill-conics-parabola-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "焦距等於到準線距離。",
+    "en": "Focal distance equals distance to the directrix."
+   },
+   "questionId": "skill-conics-parabola-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "焦點 (0,1)，準線 y = −1，求拋物線方程。\n點 (2,1) 在拋物線上。",
+    "en": "Focus (0,1) and directrix y = −1. Find the parabola.\nThe point (2,1) lies on the curve."
+   },
+   "steps": [
+    {
+     "zh": "兩個距離都等於 2。",
+     "en": "Both distances equal 2."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n兩個距離都等於 2。\nx的係數是4a，不是焦點坐標a。\n不等式下界須滿足等號條件，才是最小值。",
+    "en": "True\nBoth distances equal 2.\nThe coefficient of x is 4a, not the focus coordinate a.\nAn inequality bound is a minimum only after its equality conditions are met."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 兩個距離都等於 2。",
+      "en": "Correct. Both distances equal 2."
+     },
+     {
+      "zh": "再檢查條件。 兩個距離都等於 2。",
+      "en": "Recheck the conditions. Both distances equal 2."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "對稱軸垂直。",
+    "en": "The axis is vertical."
+   },
+   "questionId": "skill-conics-parabola-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "參數a為負。",
+    "en": "The parameter a is negative."
+   },
+   "questionId": "skill-conics-parabola-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "代入y坐標。",
+    "en": "Substitute the y-coordinate."
+   },
+   "questionId": "skill-conics-parabola-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "焦點的x=2。",
+    "en": "The focus is at x=2."
+   },
+   "questionId": "skill-conics-parabola-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用平移坐標X=x+2、Y=y−1。",
+    "en": "Use shifted coordinates X=x+2,Y=y−1."
+   },
+   "questionId": "skill-conics-parabola-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把所示點繞原點旋轉180°。",
+    "en": "Rotate the displayed point by 180° about the origin."
+   },
+   "questionId": "skill-conics-parabola-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用焦點準線定義。",
+    "en": "Use the focus-directrix definition."
+   },
+   "questionId": "skill-conics-parabola-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "明確代入參數零。",
+    "en": "Set the parameter to zero explicitly."
+   },
+   "questionId": "skill-conics-parabola-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "對稱軸過焦點並垂直準線。",
+    "en": "The axis is perpendicular to the directrix through the focus."
+   },
+   "questionId": "skill-conics-parabola-written-12"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "固定a而平移頂點，解釋哪些距離不變。",
+    "en": "Translate the vertex while keeping a fixed and explain which distances remain unchanged."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "對y²＝−8x，寫出含正負號的焦點及準線。",
+    "en": "For y²=−8x, state both focus and directrix with their signs."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把PF換成x+2。\n評核參數理解、合法平方及等號可達性。示例：y²＝8x上PF＝x＋2；所求下界只在頂點達到。",
+    "en": "Replace PF by x+2.\nCredit parameter interpretation, valid squaring and attained equality. Sample: on y²=8x, PF=x+2; the proposed bound is reached at the vertex and nowhere else."
+   },
+   "questionId": "skill-conics-parabola-written-13"
+  }
+ ]
+}

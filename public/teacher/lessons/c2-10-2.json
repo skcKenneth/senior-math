@@ -1,0 +1,944 @@
+{
+ "id": "c2-10-2",
+ "chapter": "c2-10",
+ "kind": "lesson",
+ "title": {
+  "zh": "事件的相互獨立性",
+  "en": "Independence of events"
+ },
+ "path": "teaching/senior-math/lessons/c2-10-2/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握事件的相互獨立性。",
+  "en": "Build understanding of independence of events through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c2-10-2-example-1",
+   "number": 1,
+   "lessonId": "c2-10-2",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "獨立 A、B 的概率為1/2、1/(k+2)。求交集概率。\n$k=2$",
+    "en": "Independent A,B have probabilities 1/2 and 1/(k+2). Find P(A∩B).\n$k=2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.125。",
+    "en": "The requested value is 0.125."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$P(A\\cap B)=1/2\\cdot1/4=1/8$",
+     "en": "$P(A\\cap B)=1/2\\cdot1/4=1/8$"
+    },
+    {
+     "zh": "相乘由獨立假設支持。",
+     "en": "The multiplication is supported by the independence assumption."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "獨立事件概率相乘。",
+     "en": "Independent event probabilities multiply."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-2-example-2",
+   "number": 2,
+   "lessonId": "c2-10-2",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "兩獨立零件各以k/(k+1)概率工作，串聯系統須兩者均工作。求成功概率。\n$k=2$",
+    "en": "Two independent components each work with probability k/(k+1). A series system needs both. Find success probability.\n$k=2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.44444444。",
+    "en": "The requested value is 0.44444444."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$P=(k/(k+1))^2=4/9$",
+     "en": "$P=(k/(k+1))^2=4/9$"
+    },
+    {
+     "zh": "「至少一個」描述的是另一種系統。",
+     "en": "“At least one” would describe a different system."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "串聯成功是交集事件。",
+     "en": "Series success is an intersection."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-2-example-3",
+   "number": 3,
+   "lessonId": "c2-10-2",
+   "chapter": "c2-10",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "各零件失敗概率1/(k+1)，但共同斷電會同時影響兩者。可無額外證據使用獨立串聯公式嗎？\n$k=2$",
+    "en": "The probability of each component failing is 1/(k+1), but common power failures can affect both. Can the independent-series formula be used without further evidence?\n$k=2$"
+   },
+   "answer": {
+    "zh": "不能；共同原因可能造成相依。",
+    "en": "No; a shared cause may create dependence."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$P(A\\cap B)\\ne P(A)P(B)\\text{ in general}$",
+     "en": "$P(A\\cap B)\\ne P(A)P(B)\\text{ in general}$"
+    },
+    {
+     "zh": "數值邊際比率不能證明獨立。",
+     "en": "A numerical marginal rate does not establish independence."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "檢查共同原因，不只看邊際概率。",
+     "en": "Inspect shared causes, not just marginal probabilities."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-2-number-4",
+   "number": 4,
+   "lessonId": "c2-10-2",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "獨立 A、B 的概率為1/2、1/(k+2)。求交集概率。\n$k=3$",
+    "en": "Independent A,B have probabilities 1/2 and 1/(k+2). Find P(A∩B).\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.1。",
+    "en": "The requested value is 0.1."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$P(A\\cap B)=1/2\\cdot1/5=1/10$",
+     "en": "$P(A\\cap B)=1/2\\cdot1/5=1/10$"
+    },
+    {
+     "zh": "相乘由獨立假設支持。",
+     "en": "The multiplication is supported by the independence assumption."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "獨立事件概率相乘。",
+     "en": "Independent event probabilities multiply."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-2-number-5",
+   "number": 5,
+   "lessonId": "c2-10-2",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "兩獨立零件各以k/(k+1)概率工作，串聯系統須兩者均工作。求成功概率。\n$k=3$",
+    "en": "Two independent components each work with probability k/(k+1). A series system needs both. Find success probability.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5625。",
+    "en": "The requested value is 0.5625."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$P=(k/(k+1))^2=9/16$",
+     "en": "$P=(k/(k+1))^2=9/16$"
+    },
+    {
+     "zh": "「至少一個」描述的是另一種系統。",
+     "en": "“At least one” would describe a different system."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "串聯成功是交集事件。",
+     "en": "Series success is an intersection."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-2-number-6",
+   "number": 6,
+   "lessonId": "c2-10-2",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "兩獨立零件各以1/(k+1)概率失敗；並聯系統至少一個工作便成功。求成功概率。\n$k=3$",
+    "en": "Two independent components each fail with probability 1/(k+1). A parallel system works if at least one works. Find success probability.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.9375。",
+    "en": "The requested value is 0.9375."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$P=1-P(\\text{both fail})=1-1/16$",
+     "en": "$P=1-P(\\text{both fail})=1-1/16$"
+    },
+    {
+     "zh": "失敗事件亦須有獨立性。",
+     "en": "Independence must hold for the failure events too."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "用兩者都失敗的補事件。",
+     "en": "Use the complement of both failing."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-2-written-7",
+   "number": 7,
+   "lessonId": "c2-10-2",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "A、B 獨立且 P(B)>0。比較 P(A|B) 與 P(A)。\n$P(B)=1/4$",
+    "en": "A,B are independent and P(B)>0. Compare P(A|B) with P(A).\n$P(B)=1/4$"
+   },
+   "answer": {
+    "zh": "兩者相等。",
+    "en": "They are equal."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$P(A|B)=P(A\\cap B)/P(B)=P(A)$",
+     "en": "$P(A|B)=P(A\\cap B)/P(B)=P(A)$"
+    },
+    {
+     "zh": "此模型中，已知B不改變A的概率。",
+     "en": "Conditioning on B does not change A’s probability in this model."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "使用獨立性的乘法定義。",
+     "en": "Use the product definition of independence."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-2-written-8",
+   "number": 8,
+   "lessonId": "c2-10-2",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "A、B 互斥，概率均為1/(k+2)。它們獨立嗎？\n$k=3$",
+    "en": "A and B are disjoint with P(A)=P(B)=1/(k+2). Are they independent?\n$k=3$"
+   },
+   "answer": {
+    "zh": "否，交集的概率為零，但兩事件的概率乘積為正。",
+    "en": "No, their intersection probability is zero but the product of their probabilities is positive."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$0=P(A\\cap B)\\ne P(A)P(B)=1/(k+2)^2$",
+     "en": "$0=P(A\\cap B)\\ne P(A)P(B)=1/(k+2)^2$"
+    },
+    {
+     "zh": "正概率互斥事件並不獨立。",
+     "en": "Positive-probability disjoint events are dependent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "比較交集的概率與兩事件的概率乘積。",
+     "en": "Compare the intersection probability with the product of probabilities."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-2-written-9",
+   "number": 9,
+   "lessonId": "c2-10-2",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "袋有k紅1藍，不放回抽兩次。兩次抽紅事件獨立嗎？\n$k=3$",
+    "en": "A bag has k red and 1 blue; draw twice without replacement. Are the two red-draw events independent?\n$k=3$"
+   },
+   "answer": {
+    "zh": "否；P(第二次紅|第一次紅)=(k−1)/k，不同於k/(k+1)。",
+    "en": "No; P(second red|first red)=(k−1)/k differs from k/(k+1)."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$(k-1)/k\\ne k/(k+1)$",
+     "en": "$(k-1)/k\\ne k/(k+1)$"
+    },
+    {
+     "zh": "不放回時，首抽改變第二次分佈。",
+     "en": "Without replacement, the first draw changes the second distribution."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "首個結果後更新袋內組成。",
+     "en": "Update the bag after the first outcome."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-2-written-10",
+   "number": 10,
+   "lessonId": "c2-10-2",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "各零件失敗概率1/(k+1)，但共同斷電會同時影響兩者。可無額外證據使用獨立串聯公式嗎？\n$k=3$",
+    "en": "The probability of each component failing is 1/(k+1), but common power failures can affect both. Can the independent-series formula be used without further evidence?\n$k=3$"
+   },
+   "answer": {
+    "zh": "不能；共同原因可能造成相依。",
+    "en": "No; a shared cause may create dependence."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$P(A\\cap B)\\ne P(A)P(B)\\text{ in general}$",
+     "en": "$P(A\\cap B)\\ne P(A)P(B)\\text{ in general}$"
+    },
+    {
+     "zh": "數值邊際比率不能證明獨立。",
+     "en": "A numerical marginal rate does not establish independence."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "檢查共同原因，不只看邊際概率。",
+     "en": "Inspect shared causes, not just marginal probabilities."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-2-number-11",
+   "number": 11,
+   "lessonId": "c2-10-2",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "獨立 A、B 的概率為1/2、1/(k+2)。求交集概率。\n$k=4$",
+    "en": "Independent A,B have probabilities 1/2 and 1/(k+2). Find P(A∩B).\n$k=4$"
+   },
+   "answer": {
+    "zh": "所求值為 0.08333333。",
+    "en": "The requested value is 0.08333333."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$P(A\\cap B)=1/2\\cdot1/6=1/12$",
+     "en": "$P(A\\cap B)=1/2\\cdot1/6=1/12$"
+    },
+    {
+     "zh": "相乘由獨立假設支持。",
+     "en": "The multiplication is supported by the independence assumption."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "獨立事件概率相乘。",
+     "en": "Independent event probabilities multiply."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-2-number-12",
+   "number": 12,
+   "lessonId": "c2-10-2",
+   "chapter": "c2-10",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "兩獨立零件各以k/(k+1)概率工作，串聯系統須兩者均工作。求成功概率。\n$k=4$",
+    "en": "Two independent components each work with probability k/(k+1). A series system needs both. Find success probability.\n$k=4$"
+   },
+   "answer": {
+    "zh": "所求值為 0.64。",
+    "en": "The requested value is 0.64."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$P=(k/(k+1))^2=16/25$",
+     "en": "$P=(k/(k+1))^2=16/25$"
+    },
+    {
+     "zh": "「至少一個」描述的是另一種系統。",
+     "en": "“At least one” would describe a different system."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "串聯成功是交集事件。",
+     "en": "Series success is an intersection."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-2-number-13",
+   "number": 13,
+   "lessonId": "c2-10-2",
+   "chapter": "c2-10",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "兩獨立零件各以1/(k+1)概率失敗；並聯系統至少一個工作便成功。求成功概率。\n$k=4$",
+    "en": "Two independent components each fail with probability 1/(k+1). A parallel system works if at least one works. Find success probability.\n$k=4$"
+   },
+   "answer": {
+    "zh": "所求值為 0.96。",
+    "en": "The requested value is 0.96."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$P=1-P(\\text{both fail})=1-1/25$",
+     "en": "$P=1-P(\\text{both fail})=1-1/25$"
+    },
+    {
+     "zh": "失敗事件亦須有獨立性。",
+     "en": "Independence must hold for the failure events too."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "用兩者都失敗的補事件。",
+     "en": "Use the complement of both failing."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "事件的相互獨立性",
+    "en": "Independence of events"
+   },
+   "body": {
+    "zh": "運用事件的相互獨立性，作有理據的結論。",
+    "en": "Use independence of events to state a justified conclusion."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "運用事件的相互獨立性，作有理據的結論。\n獨立性：獨立事件滿足乘法規則。\n模型檢查：共同原因及不放回抽樣可能造成相依。",
+    "en": "Use independence of events to state a justified conclusion.\nIndependence: Independent events satisfy the product rule.\nModel check: Shared causes and sampling without replacement can create dependence."
+   }
+  },
+  {
+   "title": {
+    "zh": "獨立性",
+    "en": "Independence"
+   },
+   "body": {
+    "zh": "獨立事件滿足乘法規則。",
+    "en": "Independent events satisfy the product rule."
+   },
+   "steps": [
+    {
+     "zh": "$P(A\\cap B)=P(A)P(B)$",
+     "en": "$P(A\\cap B)=P(A)P(B)$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：獨立事件滿足乘法規則。",
+    "en": "Expected reasoning: Independent events satisfy the product rule."
+   }
+  },
+  {
+   "title": {
+    "zh": "模型檢查",
+    "en": "Model check"
+   },
+   "body": {
+    "zh": "共同原因及不放回抽樣可能造成相依。",
+    "en": "Shared causes and sampling without replacement can create dependence."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：獨立事件滿足乘法規則。",
+    "en": "Expected reasoning: Independent events satisfy the product rule."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "獨立擲公平硬幣兩次。第一次是正面和第二次是正面是否獨立？",
+    "en": "Toss a fair coin independently twice. Are heads on the first and second toss independent?"
+   },
+   "steps": [
+    {
+     "zh": "同時發生概率 1/4 = (1/2)(1/2)。",
+     "en": "The joint probability 1/4 equals (1/2)(1/2)."
+    },
+    {
+     "zh": "已知第一擲為正面，第二擲仍有一半機會為正面。",
+     "en": "Given a first head, the chance of a second head remains one half."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n同時發生概率 1/4 = (1/2)(1/2)。\n已知第一擲為正面，第二擲仍有一半機會為正面。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe joint probability 1/4 equals (1/2)(1/2).\nGiven a first head, the chance of a second head remains one half."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。",
+    "en": "Use independence only when justified and keep it distinct from disjointness."
+   },
+   "questionId": "c2-10-2-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。",
+    "en": "Use independence only when justified and keep it distinct from disjointness."
+   },
+   "questionId": "c2-10-2-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。",
+    "en": "Use independence only when justified and keep it distinct from disjointness."
+   },
+   "questionId": "c2-10-2-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "獨立擲公平硬幣兩次。第一次是正面和第二次是正面是否獨立？\n這兩事件也互斥。",
+    "en": "Toss a fair coin independently twice. Are heads on the first and second toss independent?\nThe two events are also disjoint."
+   },
+   "steps": [
+    {
+     "zh": "兩次正面可同時出現。",
+     "en": "Two heads can occur together."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n兩次正面可同時出現。\n已知邊際概率不能確立獨立。",
+    "en": "False\nTwo heads can occur together.\nKnown marginal probabilities do not establish independence."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 兩次正面可同時出現。",
+      "en": "Recheck the conditions. Two heads can occur together."
+     },
+     {
+      "zh": "答對了。 兩次正面可同時出現。",
+      "en": "Correct. Two heads can occur together."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。",
+    "en": "Use independence only when justified and keep it distinct from disjointness."
+   },
+   "questionId": "c2-10-2-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。",
+    "en": "Use independence only when justified and keep it distinct from disjointness."
+   },
+   "questionId": "c2-10-2-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。",
+    "en": "Use independence only when justified and keep it distinct from disjointness."
+   },
+   "questionId": "c2-10-2-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。",
+    "en": "Use independence only when justified and keep it distinct from disjointness."
+   },
+   "questionId": "c2-10-2-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。",
+    "en": "Use independence only when justified and keep it distinct from disjointness."
+   },
+   "questionId": "c2-10-2-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。",
+    "en": "Use independence only when justified and keep it distinct from disjointness."
+   },
+   "questionId": "c2-10-2-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。",
+    "en": "Use independence only when justified and keep it distinct from disjointness."
+   },
+   "questionId": "c2-10-2-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。",
+    "en": "Use independence only when justified and keep it distinct from disjointness."
+   },
+   "questionId": "c2-10-2-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。",
+    "en": "Use independence only when justified and keep it distinct from disjointness."
+   },
+   "questionId": "c2-10-2-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Use independence only when justified and keep it distinct from disjointness.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c2-10-2-number-13"
+  }
+ ]
+}

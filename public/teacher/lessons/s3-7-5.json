@@ -1,0 +1,912 @@
+{
+ "id": "s3-7-5",
+ "chapter": "s3-7",
+ "kind": "lesson",
+ "title": {
+  "zh": "正態分佈",
+  "en": "Normal distribution"
+ },
+ "path": "teaching/senior-math/lessons/s3-7-5/",
+ "count": 13,
+ "summary": {
+  "zh": "把正態變量標準化，解釋所提供的表概率及對稱性。",
+  "en": "Standardise a normal variable and interpret supplied table probabilities and symmetry."
+ },
+ "questions": [
+  {
+   "id": "s3-7-5-example-1",
+   "number": 1,
+   "lessonId": "s3-7-5",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "X~N(t,4)。求標準差。\n$t=2$",
+    "en": "X~N(t,4). Find its standard deviation.\n$t=2$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\sigma=\\sqrt4=2$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\sigma=\\sqrt4=2$"
+    },
+    {
+     "zh": "方差4的平方根為2。",
+     "en": "The variance 4 has square root 2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\sigma=\\sqrt{\\sigma^2}$",
+     "en": "Use this intermediate relation.\n$\\sigma=\\sqrt{\\sigma^2}$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-5-example-2",
+   "number": 2,
+   "lessonId": "s3-7-5",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "X~N(t,9)，Φ(2)=0.9772。求 P(X>t+6)。\n$t=3$",
+    "en": "X~N(t,9), Φ(2)=0.9772. Find P(X>t+6).\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.0228。",
+    "en": "The requested value is 0.0228."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X>\\mu+2\\sigma)=1-\\Phi(2)=0.0228$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X>\\mu+2\\sigma)=1-\\Phi(2)=0.0228$"
+    },
+    {
+     "zh": "所求事件為右尾，不是左側累積概率。",
+     "en": "The requested event is a right tail, not a left cumulative probability."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$z=6/3=2$",
+     "en": "Use this intermediate relation.\n$z=6/3=2$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-5-example-3",
+   "number": 3,
+   "lessonId": "s3-7-5",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "A~N(t,4)、B~N(t+10,9)。比較 P(A≤t+2) 及 P(B≤t+13)。\n$t=4$",
+    "en": "Models A~N(t,4), B~N(t+10,9). Compare P(A≤t+2) and P(B≤t+13).\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$P(A\\le\\mu_A+\\sigma_A)=P(B\\le\\mu_B+\\sigma_B)$",
+    "en": "The requested relation or conclusion is shown below.\n$P(A\\le\\mu_A+\\sigma_A)=P(B\\le\\mu_B+\\sigma_B)$"
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$z_A=2/2=1,\\quad z_B=3/3=1$",
+     "en": "Apply the stated relation and retain its conditions.\n$z_A=2/2=1,\\quad z_B=3/3=1$"
+    },
+    {
+     "zh": "即使平均數及尺度不同，相同 z 值仍給出相同概率。",
+     "en": "Equal z-scores give equal probabilities despite different units and scales."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "把每個界限分別標準化。",
+     "en": "Standardise each bound."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-5-number-4",
+   "number": 4,
+   "lessonId": "s3-7-5",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "X~N(t,4)。求標準差。\n$t=5$",
+    "en": "X~N(t,4). Find its standard deviation.\n$t=5$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\sigma=\\sqrt4=2$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\sigma=\\sqrt4=2$"
+    },
+    {
+     "zh": "方差4的平方根為2。",
+     "en": "The variance 4 has square root 2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\sigma=\\sqrt{\\sigma^2}$",
+     "en": "Use this intermediate relation.\n$\\sigma=\\sqrt{\\sigma^2}$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-5-number-5",
+   "number": 5,
+   "lessonId": "s3-7-5",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "在 X~N(t,4) 下，把 x=t+4 標準化，求 z。\n$t=6$",
+    "en": "Standardise x=t+4 under X~N(t,4). Find z.\n$t=6$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$z=(10-6)/2=2$",
+     "en": "Apply the stated relation and retain its conditions.\n$z=(10-6)/2=2$"
+    },
+    {
+     "zh": "除以標準差，不是方差。",
+     "en": "Divide by standard deviation, not variance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$z=(x-\\mu)/\\sigma$",
+     "en": "Use this intermediate relation.\n$z=(x-\\mu)/\\sigma$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-5-number-6",
+   "number": 6,
+   "lessonId": "s3-7-5",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "X~N(t,4)，Φ(1)=0.8413。求 P(X≤t+2)。\n$t=7$",
+    "en": "X~N(t,4), Φ(1)=0.8413. Find P(X≤t+2).\n$t=7$"
+   },
+   "answer": {
+    "zh": "所求值為 0.8413。",
+    "en": "The requested value is 0.8413."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X\\le\\mu+\\sigma)=\\Phi(1)=0.8413$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X\\le\\mu+\\sigma)=\\Phi(1)=0.8413$"
+    },
+    {
+     "zh": "所求上界在平均數以上一個標準差。",
+     "en": "The requested bound is one standard deviation above the mean."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$(t+2-t)/2=1$",
+     "en": "Use this intermediate relation.\n$(t+2-t)/2=1$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-5-number-7",
+   "number": 7,
+   "lessonId": "s3-7-5",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "X~N(t,4)，Φ(1)=0.8413。求 P(t−2≤X≤t+2)。\n$t=8$",
+    "en": "X~N(t,4), Φ(1)=0.8413. Find P(t−2≤X≤t+2).\n$t=8$"
+   },
+   "answer": {
+    "zh": "所求值為 0.6826。",
+    "en": "The requested value is 0.6826."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(-1\\le Z\\le1)=2\\Phi(1)-1=0.6826$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(-1\\le Z\\le1)=2\\Phi(1)-1=0.6826$"
+    },
+    {
+     "zh": "須減去左尾，不是把兩個累積概率相加。",
+     "en": "Subtract the lower tail rather than adding two cumulative probabilities."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\Phi(-1)=1-\\Phi(1)$",
+     "en": "Use this intermediate relation.\n$\\Phi(-1)=1-\\Phi(1)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-5-number-8",
+   "number": 8,
+   "lessonId": "s3-7-5",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "X~N(t,4)，Φ(1)=0.8413。求 P(t−2≤X≤t+2)。\n$t=9$",
+    "en": "X~N(t,4), Φ(1)=0.8413. Find P(t−2≤X≤t+2).\n$t=9$"
+   },
+   "answer": {
+    "zh": "所求值為 0.6826。",
+    "en": "The requested value is 0.6826."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(-1\\le Z\\le1)=2\\Phi(1)-1=0.6826$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(-1\\le Z\\le1)=2\\Phi(1)-1=0.6826$"
+    },
+    {
+     "zh": "須減去左尾，不是把兩個累積概率相加。",
+     "en": "Subtract the lower tail rather than adding two cumulative probabilities."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\Phi(-1)=1-\\Phi(1)$",
+     "en": "Use this intermediate relation.\n$\\Phi(-1)=1-\\Phi(1)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-5-number-9",
+   "number": 9,
+   "lessonId": "s3-7-5",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "X~N(t,9)，Φ(2)=0.9772。求 P(X>t+6)。\n$t=10$",
+    "en": "X~N(t,9), Φ(2)=0.9772. Find P(X>t+6).\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求值為 0.0228。",
+    "en": "The requested value is 0.0228."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X>\\mu+2\\sigma)=1-\\Phi(2)=0.0228$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X>\\mu+2\\sigma)=1-\\Phi(2)=0.0228$"
+    },
+    {
+     "zh": "所求事件為右尾，不是左側累積概率。",
+     "en": "The requested event is a right tail, not a left cumulative probability."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$z=6/3=2$",
+     "en": "Use this intermediate relation.\n$z=6/3=2$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-5-number-10",
+   "number": 10,
+   "lessonId": "s3-7-5",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "X~N(t,4)。求 P(X=t)。\n$t=11$",
+    "en": "X~N(t,4). Find P(X=t).\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X=\\mu)=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X=\\mu)=0$"
+    },
+    {
+     "zh": "平均數處密度最大，但單點概率仍為零。",
+     "en": "The density is largest at the mean, but point probability is still zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "連續分佈的單點概率為零。",
+     "en": "A continuous distribution assigns zero mass to a point."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-5-written-11",
+   "number": 11,
+   "lessonId": "s3-7-5",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "A~N(t,4)、B~N(t+10,9)。比較 P(A≤t+2) 及 P(B≤t+13)。\n$t=12$",
+    "en": "Models A~N(t,4), B~N(t+10,9). Compare P(A≤t+2) and P(B≤t+13).\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$P(A\\le\\mu_A+\\sigma_A)=P(B\\le\\mu_B+\\sigma_B)$",
+    "en": "The requested relation or conclusion is shown below.\n$P(A\\le\\mu_A+\\sigma_A)=P(B\\le\\mu_B+\\sigma_B)$"
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$z_A=2/2=1,\\quad z_B=3/3=1$",
+     "en": "Apply the stated relation and retain its conditions.\n$z_A=2/2=1,\\quad z_B=3/3=1$"
+    },
+    {
+     "zh": "即使平均數及尺度不同，相同 z 值仍給出相同概率。",
+     "en": "Equal z-scores give equal probabilities despite different units and scales."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "把每個界限分別標準化。",
+     "en": "Standardise each bound."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-5-number-12",
+   "number": 12,
+   "lessonId": "s3-7-5",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "X~N(t,4)。求 P(X=t)。\n$t=13$",
+    "en": "X~N(t,4). Find P(X=t).\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X=\\mu)=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X=\\mu)=0$"
+    },
+    {
+     "zh": "平均數處密度最大，但單點概率仍為零。",
+     "en": "The density is largest at the mean, but point probability is still zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "連續分佈的單點概率為零。",
+     "en": "A continuous distribution assigns zero mass to a point."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-5-written-13",
+   "number": 13,
+   "lessonId": "s3-7-5",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "A~N(t,4)、B~N(t+10,9)。比較 P(A≤t+2) 及 P(B≤t+13)。\n$t=14$",
+    "en": "Models A~N(t,4), B~N(t+10,9). Compare P(A≤t+2) and P(B≤t+13).\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$P(A\\le\\mu_A+\\sigma_A)=P(B\\le\\mu_B+\\sigma_B)$",
+    "en": "The requested relation or conclusion is shown below.\n$P(A\\le\\mu_A+\\sigma_A)=P(B\\le\\mu_B+\\sigma_B)$"
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$z_A=2/2=1,\\quad z_B=3/3=1$",
+     "en": "Apply the stated relation and retain its conditions.\n$z_A=2/2=1,\\quad z_B=3/3=1$"
+    },
+    {
+     "zh": "即使平均數及尺度不同，相同 z 值仍給出相同概率。",
+     "en": "Equal z-scores give equal probabilities despite different units and scales."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "把每個界限分別標準化。",
+     "en": "Standardise each bound."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "正態分佈",
+    "en": "Normal distribution"
+   },
+   "body": {
+    "zh": "把正態變量標準化，解釋所提供的表概率及對稱性。",
+    "en": "Standardise a normal variable and interpret supplied table probabilities and symmetry."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：把正態變量標準化，解釋所提供的表概率及對稱性。\n適用條件：σ>0；各題提供所需概率表值。連續變量在單點的概率為零。",
+    "en": "Defining relation: Standardise a normal variable and interpret supplied table probabilities and symmetry.\nConditions: σ>0; probability table values are supplied in each task. A continuous variable has zero probability at a single point."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "把正態變量標準化，解釋所提供的表概率及對稱性。",
+    "en": "Standardise a normal variable and interpret supplied table probabilities and symmetry."
+   },
+   "steps": [
+    {
+     "zh": "$Z=(X-\\mu)/\\sigma$",
+     "en": "$Z=(X-\\mu)/\\sigma$"
+    }
+   ],
+   "notes": {
+    "zh": "N(μ,σ²) 第二參數為方差，不是標準差。",
+    "en": "The second parameter in N(μ,σ²) is variance, not standard deviation."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "σ>0；各題提供所需概率表值。連續變量在單點的概率為零。",
+    "en": "σ>0; probability table values are supplied in each task. A continuous variable has zero probability at a single point."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "N(μ,σ²) 第二參數為方差，不是標準差。",
+    "en": "The second parameter in N(μ,σ²) is variance, not standard deviation."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "X 的正態分佈平均 10、標準差 2。求 X < 10 的概率。",
+    "en": "Normal X has mean 10 and standard deviation 2. Find P(X < 10)."
+   },
+   "steps": [
+    {
+     "zh": "密度關於 10 對稱，左半面積為 1/2。",
+     "en": "The density is symmetric about 10. The left area is 1/2."
+    },
+    {
+     "zh": "標準化得 P(Z < 0) = 1/2。",
+     "en": "Standardise to obtain P(Z < 0) = 1/2."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n密度關於 10 對稱，左半面積為 1/2。\n標準化得 P(Z < 0) = 1/2。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe density is symmetric about 10. The left area is 1/2.\nStandardise to obtain P(Z < 0) = 1/2."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-5-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-5-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-5-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "X 的正態分佈平均 10、標準差 2。求 X < 10 的概率。\n改為 X ≤ 10，概率相同。",
+    "en": "Normal X has mean 10 and standard deviation 2. Find P(X < 10).\nUsing X ≤ 10 gives the same probability."
+   },
+   "steps": [
+    {
+     "zh": "連續分佈的單點概率為零。",
+     "en": "A single point has zero probability in this continuous distribution."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n連續分佈的單點概率為零。\nN(μ,σ²) 第二參數為方差，不是標準差。",
+    "en": "True\nA single point has zero probability in this continuous distribution.\nThe second parameter in N(μ,σ²) is variance, not standard deviation."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 連續分佈的單點概率為零。",
+      "en": "Correct. A single point has zero probability in this continuous distribution."
+     },
+     {
+      "zh": "再檢查條件。 連續分佈的單點概率為零。",
+      "en": "Recheck the conditions. A single point has zero probability in this continuous distribution."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-5-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-5-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-5-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-5-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-5-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-5-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-5-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-5-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-5-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Express the event with a conditional probability or a disjoint partition.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s3-7-5-written-13"
+  }
+ ]
+}

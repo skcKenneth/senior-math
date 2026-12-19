@@ -1,0 +1,1129 @@
+{
+ "id": "vectors-proof-triangles",
+ "chapter": "c2-6",
+ "kind": "skill",
+ "title": {
+  "zh": "三角形的向量證明",
+  "en": "Vector proofs in triangles"
+ },
+ "path": "teaching/senior-math/skills/vectors-proof-triangles/",
+ "count": 15,
+ "summary": {
+  "zh": "把幾何假設轉為向量方程，清楚列出條件地證明中點、重心及垂心性質。",
+  "en": "Turn geometric hypotheses into vector equations; prove midpoint, centroid and orthocenter properties with their assumptions visible."
+ },
+ "parents": [
+  "c2-6-4"
+ ],
+ "questions": [
+  {
+   "id": "skill-vectors-proof-triangles-example-1",
+   "number": 1,
+   "lessonId": "vectors-proof-triangles",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "非退化三角形中D、E為AB、AC中點，證明有向向量DE=BC/2。\n$AB=u,\\ AC=v$",
+    "en": "D,E are midpoints of AB,AC in a nondegenerate triangle. Prove DE=BC/2 as directed vectors.\n$AB=u,\\ AC=v$"
+   },
+   "answer": {
+    "zh": "DE平行BC，長度為BC一半。",
+    "en": "DE is parallel to BC and has half its length."
+   },
+   "steps": [
+    {
+     "zh": "中點位置為邊向量一半。\n$AD=u/2,\\ AE=v/2$",
+     "en": "Midpoint positions halve the side vectors.\n$AD=u/2,\\ AE=v/2$"
+    },
+    {
+     "zh": "相減並辨認BC。\n$DE=(v-u)/2=BC/2$",
+     "en": "Subtract and identify BC.\n$DE=(v-u)/2=BC/2$"
+    },
+    {
+     "zh": "相減次序決定有向符號。",
+     "en": "The subtraction order determines the directed sign."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把A設為原點。",
+     "en": "Place A at the origin."
+    },
+    {
+     "zh": "用E減D。",
+     "en": "Subtract D from E."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "DE平行BC，長度為BC一半。",
+     "en": "DE is parallel to BC and has half its length."
+    },
+    {
+     "zh": "相減次序決定有向符號。",
+     "en": "The subtraction order determines the directed sign."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-proof-triangles-example-2",
+   "number": 2,
+   "lessonId": "vectors-proof-triangles",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "推導角A對邊的餘弦定理。\n$AB=u,\\ AC=v,\\ |u|=c,\\ |v|=b,\\ |BC|=a$",
+    "en": "Derive the cosine rule for the side opposite angle A.\n$AB=u,\\ AC=v,\\ |u|=c,\\ |v|=b,\\ |BC|=a$"
+   },
+   "answer": {
+    "zh": "a²=b²+c²−2bc cos A。",
+    "en": "a²=b²+c²−2bc cos A."
+   },
+   "steps": [
+    {
+     "zh": "用數量積展開。\n$a^2=|v-u|^2=b^2+c^2-2u\\cdot v$",
+     "en": "Use the dot-product expansion.\n$a^2=|v-u|^2=b^2+c^2-2u\\cdot v$"
+    },
+    {
+     "zh": "代入夾角關係。\n$u\\cdot v=bc\\cos A$",
+     "en": "Insert the included-angle relation.\n$u\\cdot v=bc\\cos A$"
+    },
+    {
+     "zh": "所用角必須是兩個已知邊向量的夾角。",
+     "en": "The angle must be between the two given side vectors."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "BC=v−u。",
+     "en": "BC=v−u."
+    },
+    {
+     "zh": "展開其模平方。",
+     "en": "Expand its squared norm."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "a²=b²+c²−2bc cos A。",
+     "en": "a²=b²+c²−2bc cos A."
+    },
+    {
+     "zh": "所用角必須是兩個已知邊向量的夾角。",
+     "en": "The angle must be between the two given side vectors."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-proof-triangles-example-3",
+   "number": 3,
+   "lessonId": "vectors-proof-triangles",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "由邊長推導中線AM長度的平方。\n$M=(B+C)/2,\\ AB=c,\\ AC=b,\\ BC=a$",
+    "en": "Derive the squared length of the median AM from side lengths.\n$M=(B+C)/2,\\ AB=c,\\ AC=b,\\ BC=a$"
+   },
+   "answer": {
+    "zh": "AM²=(2b²+2c²−a²)/4。",
+    "en": "AM²=(2b²+2c²−a²)/4."
+   },
+   "steps": [
+    {
+     "zh": "取A為原點，設u＝AB、v＝AC，再合併和與差的模平方恆等式。\n$|u+v|^2=2b^2+2c^2-a^2$",
+     "en": "Set A as origin, u=AB and v=AC; combine the sum and difference norm identities.\n$|u+v|^2=2b^2+2c^2-a^2$"
+    },
+    {
+     "zh": "中線向量為和向量一半。\n$AM^2=(2b^2+2c^2-a^2)/4$",
+     "en": "Scale the median vector by one half.\n$AM^2=(2b^2+2c^2-a^2)/4$"
+    },
+    {
+     "zh": "向量減半，模平方便除以四。",
+     "en": "Halving a vector divides its squared norm by four."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用AM=(u+v)/2。",
+     "en": "Use AM=(u+v)/2."
+    },
+    {
+     "zh": "用|u−v|²消去u·v。",
+     "en": "Eliminate u·v using |u−v|²."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "AM²=(2b²+2c²−a²)/4。",
+     "en": "AM²=(2b²+2c²−a²)/4."
+    },
+    {
+     "zh": "向量減半，模平方便除以四。",
+     "en": "Halving a vector divides its squared norm by four."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-proof-triangles-number-4",
+   "number": 4,
+   "lessonId": "vectors-proof-triangles",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求三角形ABC的面積。\n$A=(0,0),B=(6,0),C=(2,4)$",
+    "en": "Find the area of triangle ABC.\n$A=(0,0),B=(6,0),C=(2,4)$"
+   },
+   "answer": {
+    "zh": "面積12。",
+    "en": "Area 12."
+   },
+   "steps": [
+    {
+     "zh": "辨識底及高。\n$b=6,\\ h=4$",
+     "en": "Identify base and height.\n$b=6,\\ h=4$"
+    },
+    {
+     "zh": "取長方形面積一半。\n$S=6\\cdot4/2=12$",
+     "en": "Take half the rectangle area.\n$S=6\\cdot4/2=12$"
+    },
+    {
+     "zh": "AC不是垂直高。",
+     "en": "AC is not the perpendicular height."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以水平AB為底。",
+     "en": "Use AB as horizontal base."
+    },
+    {
+     "zh": "垂直高為y坐標。",
+     "en": "Perpendicular height is the y-coordinate."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-proof-triangles-number-5",
+   "number": 5,
+   "lessonId": "vectors-proof-triangles",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "兩邊為3、5，夾角60°，求對邊長的平方。",
+    "en": "Two sides are 3 and 5 with included angle 60°. Find the square of the opposite side."
+   },
+   "answer": {
+    "zh": "邊長平方為19。",
+    "en": "The squared side length is 19."
+   },
+   "steps": [
+    {
+     "zh": "代入夾角。\n$a^2=3^2+5^2-2(3)(5)\\cos60^\\circ$",
+     "en": "Insert the included angle.\n$a^2=3^2+5^2-2(3)(5)\\cos60^\\circ$"
+    },
+    {
+     "zh": "計算。\n$a^2=34-15=19$",
+     "en": "Evaluate.\n$a^2=34-15=19$"
+    },
+    {
+     "zh": "所求為平方，不是√19。",
+     "en": "The question asks for the square, not √19."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用餘弦定理。",
+     "en": "Use the cosine rule."
+    },
+    {
+     "zh": "cos60°=1/2。",
+     "en": "cos60°=1/2."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-proof-triangles-number-6",
+   "number": 6,
+   "lessonId": "vectors-proof-triangles",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "中線AM長9，G為重心，求AG。",
+    "en": "The median AM has length 9 and G is the centroid. Find AG."
+   },
+   "answer": {
+    "zh": "AG=6。",
+    "en": "AG=6."
+   },
+   "steps": [
+    {
+     "zh": "用重心在AM上的位置。\n$AG=\\frac23 AM$",
+     "en": "Use the centroid position along AM.\n$AG=\\frac23 AM$"
+    },
+    {
+     "zh": "代入中線長。\n$AG=6$",
+     "en": "Substitute the median length.\n$AG=6$"
+    },
+    {
+     "zh": "較短的三分之一是GM，不是AG。",
+     "en": "The shorter third is GM, not AG."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "頂點至重心佔三分之二。",
+     "en": "The vertex-to-centroid portion is two-thirds."
+    },
+    {
+     "zh": "把比例作用於整條中線。",
+     "en": "Apply the ratio to the whole median."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-proof-triangles-written-7",
+   "number": 7,
+   "lessonId": "vectors-proof-triangles",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "判斷A角是否直角。\n$A=(1,1),B=(3,2),C=(0,3)$",
+    "en": "Decide whether the angle at A is right.\n$A=(1,1),B=(3,2),C=(0,3)$"
+   },
+   "answer": {
+    "zh": "是，∠A=90°。",
+    "en": "Yes, ∠A=90°."
+   },
+   "steps": [
+    {
+     "zh": "求邊向量。\n$AB=(2,1),\\ AC=(-1,2)$",
+     "en": "Compute the side vectors.\n$AB=(2,1),\\ AC=(-1,2)$"
+    },
+    {
+     "zh": "兩者非零且正交。\n$AB\\cdot AC=-2+2=0$",
+     "en": "Both are nonzero and orthogonal.\n$AB\\cdot AC=-2+2=0$"
+    },
+    {
+     "zh": "把AC換成BC會檢驗另一個角。",
+     "en": "Using BC instead of AC would test a different angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把兩向量都由A出發。",
+     "en": "Form both vectors from A."
+    },
+    {
+     "zh": "檢查數量積。",
+     "en": "Test their dot product."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "是，∠A=90°。",
+     "en": "Yes, ∠A=90°."
+    },
+    {
+     "zh": "把AC換成BC會檢驗另一個角。",
+     "en": "Using BC instead of AC would test a different angle."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-proof-triangles-written-8",
+   "number": 8,
+   "lessonId": "vectors-proof-triangles",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "證明G=(A+B+C)/3位於非退化三角形的每條中線上。\n$M=(B+C)/2$",
+    "en": "Prove that G=(A+B+C)/3 lies on each median of a nondegenerate triangle.\n$M=(B+C)/2$"
+   },
+   "answer": {
+    "zh": "三中線交於G，並由頂點起按2:1分割。",
+    "en": "The medians concur at G and are divided 2:1 from their vertices."
+   },
+   "steps": [
+    {
+     "zh": "改寫由A起的位移。\n$G-A=\\frac23(M-A)$",
+     "en": "Rewrite the displacement from A.\n$G-A=\\frac23(M-A)$"
+    },
+    {
+     "zh": "B、C亦有同樣方程。\n$G-B=\\frac23((A+C)/2-B)$",
+     "en": "The same equation holds at B and C.\n$G-B=\\frac23((A+C)/2-B)$"
+    },
+    {
+     "zh": "因此三條中線均包含G。",
+     "en": "Thus all three medians contain G."
+    },
+    {
+     "zh": "只證明一條中線並不足以證明共點。",
+     "en": "Showing one median alone does not prove concurrency."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以M−A表示G−A。",
+     "en": "Express G−A using M−A."
+    },
+    {
+     "zh": "循環交換頂點重複推理。",
+     "en": "Repeat with the vertices cyclically."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "三中線交於G，並由頂點起按2:1分割。",
+     "en": "The medians concur at G and are divided 2:1 from their vertices."
+    },
+    {
+     "zh": "只證明一條中線並不足以證明共點。",
+     "en": "Showing one median alone does not prove concurrency."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-proof-triangles-number-9",
+   "number": 9,
+   "lessonId": "vectors-proof-triangles",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求以u、v為相鄰邊向量的三角形正面積。\n$u=(1,3),\\ v=(4,2)$",
+    "en": "Find the positive area of the triangle whose side vectors are u,v.\n$u=(1,3),\\ v=(4,2)$"
+   },
+   "answer": {
+    "zh": "面積5。",
+    "en": "Area 5."
+   },
+   "steps": [
+    {
+     "zh": "計算行列式。\n$\\det(u,v)=2-12=-10$",
+     "en": "Calculate the determinant.\n$\\det(u,v)=2-12=-10$"
+    },
+    {
+     "zh": "把有向平行四邊形面積轉成三角形面積。\n$S=|-10|/2=5$",
+     "en": "Convert signed parallelogram area to triangle area.\n$S=|-10|/2=5$"
+    },
+    {
+     "zh": "負方向不代表實際面積為負。",
+     "en": "Negative orientation is not negative physical area."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "行列式給有向平行四邊形面積。",
+     "en": "A determinant gives signed parallelogram area."
+    },
+    {
+     "zh": "取絕對值再除二。",
+     "en": "Take absolute value and halve."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-proof-triangles-written-10",
+   "number": 10,
+   "lessonId": "vectors-proof-triangles",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "以相鄰邊向量證明菱形對角線互相垂直。\n$AB=u,\\ AD=v,\\ |u|=|v|$",
+    "en": "Prove the diagonals of a rhombus are perpendicular using its adjacent side vectors.\n$AB=u,\\ AD=v,\\ |u|=|v|$"
+   },
+   "answer": {
+    "zh": "對角線互相垂直。",
+    "en": "The diagonals are perpendicular."
+   },
+   "steps": [
+    {
+     "zh": "交叉乘積抵消。\n$(u+v)\\cdot(v-u)=|v|^2-|u|^2=0$",
+     "en": "The mixed products cancel.\n$(u+v)\\cdot(v-u)=|v|^2-|u|^2=0$"
+    },
+    {
+     "zh": "非退化菱形的兩對角線均非零。",
+     "en": "A nondegenerate rhombus has two nonzero diagonals."
+    },
+    {
+     "zh": "只有對邊平行只得平行四邊形，其對角線不一定垂直。",
+     "en": "Parallel sides alone give a parallelogram, whose diagonals need not be perpendicular."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "對角線方向為u+v及v−u。",
+     "en": "The diagonals have directions u+v and v−u."
+    },
+    {
+     "zh": "展開後使用等邊條件。",
+     "en": "Use equal side lengths after expanding."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "對角線互相垂直。",
+     "en": "The diagonals are perpendicular."
+    },
+    {
+     "zh": "只有對邊平行只得平行四邊形，其對角線不一定垂直。",
+     "en": "Parallel sides alone give a parallelogram, whose diagonals need not be perpendicular."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-proof-triangles-number-11",
+   "number": 11,
+   "lessonId": "vectors-proof-triangles",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "三角形AB=5、AC=5、BC=6，求A出發的中線長。",
+    "en": "A triangle has AB=5, AC=5 and BC=6. Find the median from A."
+   },
+   "answer": {
+    "zh": "AM=4。",
+    "en": "AM=4."
+   },
+   "steps": [
+    {
+     "zh": "底邊一半為3。\n$AM^2=5^2-3^2$",
+     "en": "Half the base is 3.\n$AM^2=5^2-3^2$"
+    },
+    {
+     "zh": "取正長度。\n$AM=4$",
+     "en": "Take the positive length.\n$AM=4$"
+    },
+    {
+     "zh": "中線公式與等腰直角三角形方法一致。",
+     "en": "The median formula and the isosceles right-triangle method agree."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "等腰三角形的底邊中線垂直平分底邊。",
+     "en": "The isosceles median bisects the base perpendicularly."
+    },
+    {
+     "zh": "用斜邊為5的直角三角形。",
+     "en": "Use a right triangle with hypotenuse 5."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-proof-triangles-written-12",
+   "number": 12,
+   "lessonId": "vectors-proof-triangles",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "非退化平行四邊形的對角線垂直，證明它是菱形。\n$AB=u,\\ AD=v$",
+    "en": "A nondegenerate parallelogram has perpendicular diagonals. Prove it is a rhombus.\n$AB=u,\\ AD=v$"
+   },
+   "answer": {
+    "zh": "四邊相等，因此是菱形。",
+    "en": "All four sides are equal, so it is a rhombus."
+   },
+   "steps": [
+    {
+     "zh": "把垂直化為代數。\n$0=(u+v)\\cdot(v-u)=|v|^2-|u|^2$",
+     "en": "Translate perpendicularity into algebra.\n$0=(u+v)\\cdot(v-u)=|v|^2-|u|^2$"
+    },
+    {
+     "zh": "正邊長相等；對邊本來已相等。\n$|u|=|v|$",
+     "en": "Positive lengths are equal; opposite sides already match.\n$|u|=|v|$"
+    },
+    {
+     "zh": "逆命題須有平行四邊形假設；任意對角線垂直的四邊形不足夠。",
+     "en": "The converse needs the parallelogram assumption; arbitrary perpendicular-diagonal quadrilaterals are insufficient."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "由題目給出的對角線垂直開始。",
+     "en": "Start from the conclusion supplied as a hypothesis."
+    },
+    {
+     "zh": "還原邊長平方相等。",
+     "en": "Recover equality of squared side lengths."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "四邊相等，因此是菱形。",
+     "en": "All four sides are equal, so it is a rhombus."
+    },
+    {
+     "zh": "逆命題須有平行四邊形假設；任意對角線垂直的四邊形不足夠。",
+     "en": "The converse needs the parallelogram assumption; arbitrary perpendicular-diagonal quadrilaterals are insufficient."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-proof-triangles-written-13",
+   "number": 13,
+   "lessonId": "vectors-proof-triangles",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求三角形ABC的垂心，並核對三條高的條件。\n$A=(0,0),B=(6,0),C=(2,4)$",
+    "en": "Find the orthocenter of triangle ABC, and verify all three altitude conditions.\n$A=(0,0),B=(6,0),C=(2,4)$"
+   },
+   "answer": {
+    "zh": "H=(2,2)；CH⊥AB、AH⊥BC、BH⊥AC。",
+    "en": "H=(2,2); CH⊥AB, AH⊥BC and BH⊥AC."
+   },
+   "steps": [
+    {
+     "zh": "AB為水平，故CH垂直AB要求H＝(2,h)；再令AH垂直BC。\n$(2,h)\\cdot(-4,4)=0\\Rightarrow h=2$",
+     "en": "AB is horizontal, so CH⊥AB requires H=(2,h); now impose AH⊥BC.\n$(2,h)\\cdot(-4,4)=0\\Rightarrow h=2$"
+    },
+    {
+     "zh": "檢查剩下的一條高。\n$BH=(-4,2),\\ AC=(2,4),\\ BH\\cdot AC=0$",
+     "en": "Check the remaining altitude.\n$BH=(-4,2),\\ AC=(2,4),\\ BH\\cdot AC=0$"
+    },
+    {
+     "zh": "高垂直對邊，不是鄰邊。",
+     "en": "An altitude is perpendicular to the opposite side, not an adjacent side."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "C出發的高為垂直線。",
+     "en": "The altitude from C is vertical."
+    },
+    {
+     "zh": "用數量積表示A出發的高。",
+     "en": "Use a dot product for the altitude from A."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "H=(2,2)；CH⊥AB、AH⊥BC、BH⊥AC。",
+     "en": "H=(2,2); CH⊥AB, AH⊥BC and BH⊥AC."
+    },
+    {
+     "zh": "高垂直對邊，不是鄰邊。",
+     "en": "An altitude is perpendicular to the opposite side, not an adjacent side."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-vectors-proof-triangles-1",
+   "number": 14,
+   "lessonId": "vectors-proof-triangles",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "D、E為AB、AC中點，選出有向DE。\n$AB=u,\\ AC=v$\nA. $(v-u)/2$\nB. $(u+v)/2$\nC. $v-u$\nD. $(u-v)/2$",
+    "en": "D,E are midpoints of AB,AC. Choose directed DE.\n$AB=u,\\ AC=v$\nA. $(v-u)/2$\nB. $(u+v)/2$\nC. $v-u$\nD. $(u-v)/2$"
+   },
+   "answer": {
+    "zh": "A. A。",
+    "en": "A. A."
+   },
+   "steps": [
+    {
+     "zh": "中點位置相減。\n$DE=v/2-u/2$",
+     "en": "Subtract midpoint positions.\n$DE=v/2-u/2$"
+    },
+    {
+     "zh": "提出一半。\n$DE=(v-u)/2$",
+     "en": "Factor one half.\n$DE=(v-u)/2$"
+    },
+    {
+     "zh": "沒有端點次序，圖像不能決定有向符號。",
+     "en": "A diagram does not determine a directed sign without an endpoint order."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "D位置為u/2。",
+     "en": "D has position u/2."
+    },
+    {
+     "zh": "E−D給所求方向。",
+     "en": "E−D gives the required direction."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-vectors-proof-triangles-2",
+   "number": 15,
+   "lessonId": "vectors-proof-triangles",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "邊長3及4夾直角，選出對邊長。\nA. $7$\nB. $1$\nC. $5$\nD. $25$",
+    "en": "Sides 3 and 4 enclose a right angle. Choose the opposite side length.\nA. $7$\nB. $1$\nC. $5$\nD. $25$"
+   },
+   "answer": {
+    "zh": "C：5。",
+    "en": "C: 5."
+   },
+   "steps": [
+    {
+     "zh": "餘弦為零，代入餘弦定理。\n$a^2=9+16=25$",
+     "en": "Use the cosine rule with cosine zero.\n$a^2=9+16=25$"
+    },
+    {
+     "zh": "取正平方根。\n$a=5$",
+     "en": "Take the positive square root.\n$a=5$"
+    },
+    {
+     "zh": "公式先處理平方，再換回邊長。",
+     "en": "The law concerns squares before converting back to a side length."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "數量積為零。",
+     "en": "The dot product vanishes."
+    },
+    {
+     "zh": "先用邊長平方。",
+     "en": "Use squared lengths first."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "三角形的向量證明",
+    "en": "Vector proofs in triangles"
+   },
+   "body": {
+    "zh": "選擇方便原點而不改變幾何命題。",
+    "en": "Choose a convenient origin without changing a geometric claim."
+   },
+   "steps": [
+    {
+     "zh": "由模平方推導中線公式。",
+     "en": "Derive a median identity from a squared norm."
+    },
+    {
+     "zh": "分清定理、逆命題及不退化條件。",
+     "en": "Separate a theorem, its converse and nondegeneracy conditions."
+    }
+   ],
+   "notes": {
+    "zh": "按已知、向量翻譯、恆等式、結論四行排列。\n求垂心時，逐條寫高線數量積方程，並驗證第三條。",
+    "en": "Arrange givens, vector translation, identity and conclusion in four lines.\nFor the orthocenter, write one dot-product equation for each altitude and verify the third."
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "D位置為u/2。",
+    "en": "D has position u/2."
+   },
+   "questionId": "diagnostic-vectors-proof-triangles-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "數量積為零。",
+    "en": "The dot product vanishes."
+   },
+   "questionId": "diagnostic-vectors-proof-triangles-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "預測第三頂點越過底邊時，中線是否仍相交。",
+    "en": "Predict whether the medians still meet as the third vertex crosses the baseline."
+   },
+   "steps": [
+    {
+     "zh": "共線時仿射重心恆等式仍成立，但三角形面積變零。",
+     "en": "The affine centroid identity remains true at collinearity, but triangle area becomes zero."
+    }
+   ],
+   "notes": {
+    "zh": "先做中點相減E−D，再引入長度公式。",
+    "en": "Start with the midpoint subtraction E−D before introducing a length formula."
+   }
+  },
+  {
+   "title": {
+    "zh": "原點把三角形化成兩個向量",
+    "en": "An origin turns a triangle into two vectors"
+   },
+   "body": {
+    "zh": "證明須解釋所有符合假設的三角形為何成立，不只是驗證一幅圖。",
+    "en": "A proof should explain why every triangle with the assumptions works, rather than verify one drawing."
+   },
+   "steps": [
+    {
+     "zh": "取A為原點，寫B＝u、C＝v；中點成為平均、邊長成為模、垂直成為數量積零。",
+     "en": "Set A as origin and write B=u,C=v. Midpoints become averages, side lengths become norms and perpendicularity becomes a zero dot product."
+    },
+    {
+     "zh": "對中點D＝u/2、E＝v/2，相減其位置。\n$DE=(v-u)/2=BC/2$",
+     "en": "For midpoints D=u/2 and E=v/2, subtract their positions.\n$DE=(v-u)/2=BC/2$"
+    },
+    {
+     "zh": "展開中線模，利用對邊消去數量積。\n$4AM^2=2|u|^2+2|v|^2-|u-v|^2$",
+     "en": "Expand a median norm and eliminate the dot product using the opposite side.\n$4AM^2=2|u|^2+2|v|^2-|u-v|^2$"
+    }
+   ],
+   "notes": {
+    "zh": "三角形圖→兩位置向量→純量恆等式→幾何結論。",
+    "en": "Triangle sketch → two position vectors → scalar identity → geometric conclusion."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$M=(u+v)/2,\\quad G=(u+v)/3$",
+    "en": "$M=(u+v)/2,\\quad G=(u+v)/3$"
+   },
+   "steps": [
+    {
+     "zh": "三角形要求頂點不共線。",
+     "en": "A triangle needs noncollinear vertices."
+    },
+    {
+     "zh": "此處菱形逆命題假設平行四邊形不退化。",
+     "en": "A rhombus converse here assumes a nondegenerate parallelogram."
+    },
+    {
+     "zh": "任意四邊形的對角線垂直，不足以推出四邊等長。",
+     "en": "Perpendicular diagonals in an arbitrary quadrilateral do not force all four sides equal."
+    }
+   ],
+   "notes": {
+    "zh": "共線點仍可計算重心公式嗎？公式會令三角形變不退化嗎？",
+    "en": "Can the centroid formula still be evaluated for collinear points, and does it create a nondegenerate triangle?"
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "在非退化三角形 ABC 中，D、E 分別是 AB、AC 的中點。證明 DE 平行 BC。",
+    "en": "In a nondegenerate triangle ABC, D and E are the midpoints of AB and AC. Prove DE parallel to BC."
+   },
+   "steps": [
+    {
+     "zh": "以 A 為原點，E − D = (C − B)/2。",
+     "en": "Set A as origin. Then E − D = (C − B)/2."
+    },
+    {
+     "zh": "以 A 為中心作比例 1/2 的縮放，BC 映成 DE。",
+     "en": "Dilate by 1/2 about A to map BC to DE."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n以 A 為原點，E − D = (C − B)/2。\n以 A 為中心作比例 1/2 的縮放，BC 映成 DE。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nSet A as origin. Then E − D = (C − B)/2.\nDilate by 1/2 about A to map BC to DE."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把A設為原點。",
+    "en": "Place A at the origin."
+   },
+   "questionId": "skill-vectors-proof-triangles-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "BC=v−u。",
+    "en": "BC=v−u."
+   },
+   "questionId": "skill-vectors-proof-triangles-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用AM=(u+v)/2。",
+    "en": "Use AM=(u+v)/2."
+   },
+   "questionId": "skill-vectors-proof-triangles-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "在非退化三角形 ABC 中，D、E 分別是 AB、AC 的中點。證明 DE 平行 BC。\nD、E 改為同一比例的三等分點，仍然平行。",
+    "en": "In a nondegenerate triangle ABC, D and E are the midpoints of AB and AC. Prove DE parallel to BC.\nUsing the same one-third fraction on both sides preserves parallelism."
+   },
+   "steps": [
+    {
+     "zh": "兩條邊同乘相同非零比例。",
+     "en": "Both sides scale by the same nonzero factor."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n兩條邊同乘相同非零比例。\n數值例子可支持猜想，不能證明所有三角形。\n逆命題須有自己的假設及論證。",
+    "en": "True\nBoth sides scale by the same nonzero factor.\nA numerical example supports a conjecture but is not a proof for every triangle.\nA converse needs its own hypotheses and argument."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 兩條邊同乘相同非零比例。",
+      "en": "Correct. Both sides scale by the same nonzero factor."
+     },
+     {
+      "zh": "再檢查條件。 兩條邊同乘相同非零比例。",
+      "en": "Recheck the conditions. Both sides scale by the same nonzero factor."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以水平AB為底。",
+    "en": "Use AB as horizontal base."
+   },
+   "questionId": "skill-vectors-proof-triangles-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用餘弦定理。",
+    "en": "Use the cosine rule."
+   },
+   "questionId": "skill-vectors-proof-triangles-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "頂點至重心佔三分之二。",
+    "en": "The vertex-to-centroid portion is two-thirds."
+   },
+   "questionId": "skill-vectors-proof-triangles-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把兩向量都由A出發。",
+    "en": "Form both vectors from A."
+   },
+   "questionId": "skill-vectors-proof-triangles-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以M−A表示G−A。",
+    "en": "Express G−A using M−A."
+   },
+   "questionId": "skill-vectors-proof-triangles-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "行列式給有向平行四邊形面積。",
+    "en": "A determinant gives signed parallelogram area."
+   },
+   "questionId": "skill-vectors-proof-triangles-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "對角線方向為u+v及v−u。",
+    "en": "The diagonals have directions u+v and v−u."
+   },
+   "questionId": "skill-vectors-proof-triangles-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "等腰三角形的底邊中線垂直平分底邊。",
+    "en": "The isosceles median bisects the base perpendicularly."
+   },
+   "questionId": "skill-vectors-proof-triangles-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "由題目給出的對角線垂直開始。",
+    "en": "Start from the conclusion supplied as a hypothesis."
+   },
+   "questionId": "skill-vectors-proof-triangles-written-12"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "選擇退化設定，解釋哪些代數恆等式保留、哪些三角形敘述失去通常意義。",
+    "en": "Choose a degenerate setting and explain which algebraic identities survive and which triangle statements lose their usual meaning."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "補出「對角線垂直推出菱形」缺少的假設。",
+    "en": "Write the missing hypothesis in “perpendicular diagonals imply a rhombus”."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "C出發的高為垂直線。\n評核原點選擇、有向向量及回到幾何結論。示例：(u＋v)·(u−v)＝|u|²−|v|²，故平行四邊形對角線垂直推出鄰邊等長。",
+    "en": "The altitude from C is vertical.\nLook for a justified origin, correct directed vectors and a return to the geometric claim. Sample: (u+v)·(u−v)=|u|²−|v|², so perpendicular diagonals force equal adjacent sides in a parallelogram."
+   },
+   "questionId": "skill-vectors-proof-triangles-written-13"
+  }
+ ]
+}

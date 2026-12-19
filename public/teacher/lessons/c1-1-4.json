@@ -1,0 +1,1061 @@
+{
+ "id": "c1-1-4",
+ "chapter": "c1-1",
+ "kind": "lesson",
+ "title": {
+  "zh": "充分條件與必要條件",
+  "en": "Sufficient and necessary conditions"
+ },
+ "path": "teaching/senior-math/lessons/c1-1-4/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握充分條件與必要條件。",
+  "en": "Build understanding of sufficient and necessary conditions through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-1-4-example-1",
+   "number": 1,
+   "lessonId": "c1-1-4",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "判斷 p 是 q 的甚麼條件。\n$p:x>4;\\ q:x>2$",
+    "en": "Classify p as a condition for q.\n$p:x>4;\\ q:x>2$"
+   },
+   "answer": {
+    "zh": "充分不必要。",
+    "en": "Sufficient but not necessary."
+   },
+   "steps": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "$p\\Rightarrow q;\\quad x=3:q\\land\\neg p$",
+     "en": "$p\\Rightarrow q;\\quad x=3:q\\land\\neg p$"
+    },
+    {
+     "zh": "所列反例否定逆向推出。",
+     "en": "The reverse implication fails at the stated counterexample."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "較強下界推出較弱下界。",
+     "en": "A stronger lower bound implies a weaker one."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-4-example-2",
+   "number": 2,
+   "lessonId": "c1-1-4",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "在實數範圍判斷 p 是 q 的甚麼條件。\n$p:x=2;\\ q:x^2=4$",
+    "en": "Classify p as a condition for q over the reals.\n$p:x=2;\\ q:x^2=4$"
+   },
+   "answer": {
+    "zh": "充分不必要。",
+    "en": "Sufficient but not necessary."
+   },
+   "steps": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "$x^2=4\\iff x=\\pm2$",
+     "en": "$x^2=4\\iff x=\\pm2$"
+    },
+    {
+     "zh": "平方會失去正負號的區分。",
+     "en": "Squaring loses the distinction between opposite signs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "試 x=-2。",
+     "en": "Test x=-2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-4-example-3",
+   "number": 3,
+   "lessonId": "c1-1-4",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "反駁：乘積為正，兩因數必為正。\n$ab>0$",
+    "en": "Disprove: a positive product forces both factors to be positive.\n$ab>0$"
+   },
+   "answer": {
+    "zh": "取 a=-2、b=-3。",
+    "en": "Choose a=-2, b=-3."
+   },
+   "steps": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "$(-2)(-3)=6>0$",
+     "en": "$(-2)(-3)=6>0$"
+    },
+    {
+     "zh": "一個合適反例已能推翻全稱敘述。",
+     "en": "A single admissible counterexample disproves the universal claim."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "兩個負因數的乘積為正。",
+     "en": "Two negative factors give a positive product."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-4-written-4",
+   "number": 4,
+   "lessonId": "c1-1-4",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "判斷 p 是 q 的甚麼條件。\n$p:x>5;\\ q:x>3$",
+    "en": "Classify p as a condition for q.\n$p:x>5;\\ q:x>3$"
+   },
+   "answer": {
+    "zh": "充分不必要。",
+    "en": "Sufficient but not necessary."
+   },
+   "steps": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "$p\\Rightarrow q;\\quad x=4:q\\land\\neg p$",
+     "en": "$p\\Rightarrow q;\\quad x=4:q\\land\\neg p$"
+    },
+    {
+     "zh": "所列反例否定逆向推出。",
+     "en": "The reverse implication fails at the stated counterexample."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "較強下界推出較弱下界。",
+     "en": "A stronger lower bound implies a weaker one."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-4-written-5",
+   "number": 5,
+   "lessonId": "c1-1-4",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "在實數範圍判斷 p 是 q 的甚麼條件。\n$p:x=3;\\ q:x^2=9$",
+    "en": "Classify p as a condition for q over the reals.\n$p:x=3;\\ q:x^2=9$"
+   },
+   "answer": {
+    "zh": "充分不必要。",
+    "en": "Sufficient but not necessary."
+   },
+   "steps": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "$x^2=9\\iff x=\\pm3$",
+     "en": "$x^2=9\\iff x=\\pm3$"
+    },
+    {
+     "zh": "平方會失去正負號的區分。",
+     "en": "Squaring loses the distinction between opposite signs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "試 x=-3。",
+     "en": "Test x=-3."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-4-written-6",
+   "number": 6,
+   "lessonId": "c1-1-4",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "給出乘積為零的充要條件。\n$ab=0$",
+    "en": "Give a necessary and sufficient condition for the product to vanish.\n$ab=0$"
+   },
+   "answer": {
+    "zh": "至少一個因數為零。",
+    "en": "At least one factor is zero."
+   },
+   "steps": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "$ab=0\\iff(a=0)\\lor(b=0)$",
+     "en": "$ab=0\\iff(a=0)\\lor(b=0)$"
+    },
+    {
+     "zh": "包含式的「或」允許兩因數皆零。",
+     "en": "The inclusive “or” allows both factors to be zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "分開 a=0 與 a≠0。",
+     "en": "Separate a=0 from a≠0."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-4-written-7",
+   "number": 7,
+   "lessonId": "c1-1-4",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "修正此推出敘述。\n$xy=xz\\Rightarrow y=z$",
+    "en": "Repair this proposed implication.\n$xy=xz\\Rightarrow y=z$"
+   },
+   "answer": {
+    "zh": "x≠0 時成立；缺少此條件可能失敗。",
+    "en": "It holds if x≠0; without this condition it can fail."
+   },
+   "steps": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "$x(y-z)=0\\Rightarrow x=0\\text{ or }y=z$",
+     "en": "$x(y-z)=0\\Rightarrow x=0\\text{ or }y=z$"
+    },
+    {
+     "zh": "約去因數要求該因數非零。",
+     "en": "Cancellation requires a nonzero factor."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "試 x=0 而 y、z 不同。",
+     "en": "Try x=0 with y and z different."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-4-written-8",
+   "number": 8,
+   "lessonId": "c1-1-4",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "以「至少兩邊相等」定義等腰，判斷等邊是等腰的甚麼條件。",
+    "en": "Using “at least two equal sides” for isosceles, classify equilateral as a condition for isosceles."
+   },
+   "answer": {
+    "zh": "充分不必要。",
+    "en": "Sufficient but not necessary."
+   },
+   "steps": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "$a=b=c\\Rightarrow a=b;\\quad (a,b,c)=(2,2,3)$",
+     "en": "$a=b=c\\Rightarrow a=b;\\quad (a,b,c)=(2,2,3)$"
+    },
+    {
+     "zh": "所選邊長符合三角形不等式。",
+     "en": "The chosen side lengths satisfy the triangle inequality."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "找底邊與腰不同長的等腰三角形。",
+     "en": "Find an isosceles triangle whose base differs from its legs."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-4-written-9",
+   "number": 9,
+   "lessonId": "c1-1-4",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "判斷 p 與 q 的關係。\n$p:x^2<9;\\ q:-3<x<3$",
+    "en": "Classify the relation between p and q.\n$p:x^2<9;\\ q:-3<x<3$"
+   },
+   "answer": {
+    "zh": "等價，互為充要條件。",
+    "en": "Equivalent; each is necessary and sufficient for the other."
+   },
+   "steps": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "$x^2<9\\iff |x|<3\\iff -3<x<3$",
+     "en": "$x^2<9\\iff |x|<3\\iff -3<x<3$"
+    },
+    {
+     "zh": "界限為正，可用平方根比較。",
+     "en": "The bound is positive, which permits taking square roots."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "把絕對值視為距零的距離。",
+     "en": "Interpret absolute value as distance from zero."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-4-written-10",
+   "number": 10,
+   "lessonId": "c1-1-4",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "x>0，判斷 p 是 q 的甚麼條件。\n$p:x>4;\\quad q:1/x<1/4$",
+    "en": "For x>0, classify p as a condition for q.\n$p:x>4;\\quad q:1/x<1/4$"
+   },
+   "answer": {
+    "zh": "充要條件。",
+    "en": "Necessary and sufficient."
+   },
+   "steps": [
+    {
+     "zh": "用倒數函數在正數上遞減的性質。",
+     "en": "Use the decreasing reciprocal function on positive inputs."
+    },
+    {
+     "zh": "$x>4\\iff1/x<1/4\\quad(x>0)$",
+     "en": "$x>4\\iff1/x<1/4\\quad(x>0)$"
+    },
+    {
+     "zh": "正數定義域使兩方向均有效。",
+     "en": "The positive-domain condition makes both directions valid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用倒數函數在正數上遞減的性質。",
+     "en": "Use the decreasing reciprocal function on positive inputs."
+    },
+    {
+     "zh": "乘以正數 4x。",
+     "en": "Multiply by 4x, which is positive."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-4-written-11",
+   "number": 11,
+   "lessonId": "c1-1-4",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "判斷 p 是 q 的甚麼條件。\n$p:x>6;\\ q:x>4$",
+    "en": "Classify p as a condition for q.\n$p:x>6;\\ q:x>4$"
+   },
+   "answer": {
+    "zh": "充分不必要。",
+    "en": "Sufficient but not necessary."
+   },
+   "steps": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "$p\\Rightarrow q;\\quad x=5:q\\land\\neg p$",
+     "en": "$p\\Rightarrow q;\\quad x=5:q\\land\\neg p$"
+    },
+    {
+     "zh": "所列反例否定逆向推出。",
+     "en": "The reverse implication fails at the stated counterexample."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "較強下界推出較弱下界。",
+     "en": "A stronger lower bound implies a weaker one."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-4-written-12",
+   "number": 12,
+   "lessonId": "c1-1-4",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "在實數範圍判斷 p 是 q 的甚麼條件。\n$p:x=4;\\ q:x^2=16$",
+    "en": "Classify p as a condition for q over the reals.\n$p:x=4;\\ q:x^2=16$"
+   },
+   "answer": {
+    "zh": "充分不必要。",
+    "en": "Sufficient but not necessary."
+   },
+   "steps": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "$x^2=16\\iff x=\\pm4$",
+     "en": "$x^2=16\\iff x=\\pm4$"
+    },
+    {
+     "zh": "平方會失去正負號的區分。",
+     "en": "Squaring loses the distinction between opposite signs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "試 x=-4。",
+     "en": "Test x=-4."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-4-written-13",
+   "number": 13,
+   "lessonId": "c1-1-4",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "判斷「是整數」是「是有理數」的甚麼條件。\n$x\\in\\mathbb Z;\\quad x\\in\\mathbb Q$",
+    "en": "Classify being an integer as a condition for being rational.\n$x\\in\\mathbb Z;\\quad x\\in\\mathbb Q$"
+   },
+   "answer": {
+    "zh": "充分不必要。",
+    "en": "Sufficient but not necessary."
+   },
+   "steps": [
+    {
+     "zh": "使用有理數定義。",
+     "en": "Use the definition of a rational number."
+    },
+    {
+     "zh": "$n=n/1\\in\\mathbb Q;\\quad1/2\\in\\mathbb Q\\setminus\\mathbb Z$",
+     "en": "$n=n/1\\in\\mathbb Q;\\quad1/2\\in\\mathbb Q\\setminus\\mathbb Z$"
+    },
+    {
+     "zh": "數集真包含決定推出方向。",
+     "en": "The strict inclusion of number sets determines the implication directions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用有理數定義。",
+     "en": "Use the definition of a rational number."
+    },
+    {
+     "zh": "找非整數的有理數。",
+     "en": "Find a rational number that is not an integer."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "充分條件與必要條件",
+    "en": "Sufficient and necessary conditions"
+   },
+   "body": {
+    "zh": "在明確條件下運用充分條件與必要條件。",
+    "en": "Apply sufficient and necessary conditions with explicit conditions."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "在明確條件下運用充分條件與必要條件。\n推出：若 p 推出 q，p 是 q 的充分條件，q 是 p 的必要條件。\n等價：充要條件要求兩方向均成立。",
+    "en": "Apply sufficient and necessary conditions with explicit conditions.\nImplication: If p implies q, p is sufficient for q and q is necessary for p.\nEquivalence: Both directions are required for a necessary and sufficient condition."
+   }
+  },
+  {
+   "title": {
+    "zh": "推出",
+    "en": "Implication"
+   },
+   "body": {
+    "zh": "若 p 推出 q，p 是 q 的充分條件，q 是 p 的必要條件。",
+    "en": "If p implies q, p is sufficient for q and q is necessary for p."
+   },
+   "steps": [
+    {
+     "zh": "$p\\Rightarrow q$",
+     "en": "$p\\Rightarrow q$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：若 p 推出 q，p 是 q 的充分條件，q 是 p 的必要條件。",
+    "en": "Expected reasoning: If p implies q, p is sufficient for q and q is necessary for p."
+   }
+  },
+  {
+   "title": {
+    "zh": "等價",
+    "en": "Equivalence"
+   },
+   "body": {
+    "zh": "充要條件要求兩方向均成立。",
+    "en": "Both directions are required for a necessary and sufficient condition."
+   },
+   "steps": [
+    {
+     "zh": "$p\\iff q$",
+     "en": "$p\\iff q$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：若 p 推出 q，p 是 q 的充分條件，q 是 p 的必要條件。",
+    "en": "Expected reasoning: If p implies q, p is sufficient for q and q is necessary for p."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "「整數 n 是 4 的倍數」是「n 為偶數」的甚麼條件？",
+    "en": "What kind of condition for n to be even is divisibility by 4?"
+   },
+   "steps": [
+    {
+     "zh": "若 n = 4k，則 n = 2(2k)，所以條件充分。",
+     "en": "If n = 4k, then n = 2(2k), proving sufficiency."
+    },
+    {
+     "zh": "4 的倍數集合嚴格包含於偶數集合，例如 6 不在前者。",
+     "en": "Multiples of 4 form a proper subset of the even numbers. The number 6 separates the sets."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n若 n = 4k，則 n = 2(2k)，所以條件充分。\n4 的倍數集合嚴格包含於偶數集合，例如 6 不在前者。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nIf n = 4k, then n = 2(2k), proving sufficiency.\nMultiples of 4 form a proper subset of the even numbers. The number 6 separates the sets."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查兩個方向，失敗時找出反例。",
+    "en": "Test both directions and seek a counterexample when a direction fails."
+   },
+   "questionId": "c1-1-4-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查兩個方向，失敗時找出反例。",
+    "en": "Test both directions and seek a counterexample when a direction fails."
+   },
+   "questionId": "c1-1-4-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查兩個方向，失敗時找出反例。",
+    "en": "Test both directions and seek a counterexample when a direction fails."
+   },
+   "questionId": "c1-1-4-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "「整數 n 是 4 的倍數」是「n 為偶數」的甚麼條件？\n若 n 不是偶數，則 n 不是 4 的倍數。",
+    "en": "What kind of condition for n to be even is divisibility by 4?\nAn odd n cannot be a multiple of 4."
+   },
+   "steps": [
+    {
+     "zh": "這是原命題等價的逆否命題。",
+     "en": "This is the equivalent contrapositive."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n這是原命題等價的逆否命題。\n逆命題不會自動成立。",
+    "en": "True\nThis is the equivalent contrapositive.\nA converse is not automatic."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 這是原命題等價的逆否命題。",
+      "en": "Correct. This is the equivalent contrapositive."
+     },
+     {
+      "zh": "再檢查條件。 這是原命題等價的逆否命題。",
+      "en": "Recheck the conditions. This is the equivalent contrapositive."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查兩個方向，失敗時找出反例。",
+    "en": "Test both directions and seek a counterexample when a direction fails."
+   },
+   "questionId": "c1-1-4-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查兩個方向，失敗時找出反例。",
+    "en": "Test both directions and seek a counterexample when a direction fails."
+   },
+   "questionId": "c1-1-4-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查兩個方向，失敗時找出反例。",
+    "en": "Test both directions and seek a counterexample when a direction fails."
+   },
+   "questionId": "c1-1-4-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查兩個方向，失敗時找出反例。",
+    "en": "Test both directions and seek a counterexample when a direction fails."
+   },
+   "questionId": "c1-1-4-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查兩個方向，失敗時找出反例。",
+    "en": "Test both directions and seek a counterexample when a direction fails."
+   },
+   "questionId": "c1-1-4-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查兩個方向，失敗時找出反例。",
+    "en": "Test both directions and seek a counterexample when a direction fails."
+   },
+   "questionId": "c1-1-4-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用倒數函數在正數上遞減的性質。",
+    "en": "Use the decreasing reciprocal function on positive inputs."
+   },
+   "questionId": "c1-1-4-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查兩個方向，失敗時找出反例。",
+    "en": "Test both directions and seek a counterexample when a direction fails."
+   },
+   "questionId": "c1-1-4-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查兩個方向，失敗時找出反例。",
+    "en": "Test both directions and seek a counterexample when a direction fails."
+   },
+   "questionId": "c1-1-4-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用有理數定義。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Use the definition of a rational number.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-1-4-written-13"
+  }
+ ]
+}

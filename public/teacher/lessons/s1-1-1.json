@@ -1,0 +1,923 @@
+{
+ "id": "s1-1-1",
+ "chapter": "s1-1",
+ "kind": "lesson",
+ "title": {
+  "zh": "空間向量及其運算",
+  "en": "Space vectors and their operations"
+ },
+ "path": "teaching/senior-math/lessons/s1-1-1/",
+ "count": 13,
+ "summary": {
+  "zh": "對空間向量作加法、數乘及內積，區分純量與向量結果。",
+  "en": "Add, scale and multiply space vectors; distinguish scalar and vector results."
+ },
+ "questions": [
+  {
+   "id": "s1-1-1-example-1",
+   "number": 1,
+   "lessonId": "s1-1-1",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求 a+b 的第一分量。\n$a=(2,2,-1),\\quad b=(3,-2,4)$",
+    "en": "Find the first component of a+b.\n$a=(2,2,-1),\\quad b=(3,-2,4)$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(a+b)=(5,0,3)$",
+     "en": "Apply the stated relation and retain its conditions.\n$(a+b)=(5,0,3)$"
+    },
+    {
+     "zh": "其他分量相消不影響第一分量。",
+     "en": "Cancellation of other components does not affect the first component."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "使用此中間關係式。\n$(a+b)_1=a_1+b_1$",
+     "en": "Use this intermediate relation.\n$(a+b)_1=a_1+b_1$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-1-example-2",
+   "number": 2,
+   "lessonId": "s1-1-1",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求 a 與 b 夾角的 cos θ。\n$a=(3,0,0),\\quad b=(3,3,0)$",
+    "en": "Find cos θ between a and b.\n$a=(3,0,0),\\quad b=(3,3,0)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.707106781187。",
+    "en": "The requested value is 0.707106781187."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a\\cdot b=9,\\quad |a|=3,\\quad |b|=3\\sqrt2$",
+     "en": "Apply the stated relation and retain its conditions.\n$a\\cdot b=9,\\quad |a|=3,\\quad |b|=3\\sqrt2$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\cos\\theta=1/\\sqrt2$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\cos\\theta=1/\\sqrt2$"
+    },
+    {
+     "zh": "共同的正比例因子會在角度公式中約去。",
+     "en": "A common positive scale cancels in the angle formula."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\cos\\theta=(a\\cdot b)/(|a||b|)$",
+     "en": "Use this intermediate relation.\n$\\cos\\theta=(a\\cdot b)/(|a||b|)$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-1-example-3",
+   "number": 3,
+   "lessonId": "s1-1-1",
+   "chapter": "s1-1",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "三條互相垂直的邊長為 t、3、4。求體對角線長度平方。\n$t=4$",
+    "en": "Three mutually perpendicular edges have lengths t,3,4. Find the squared space diagonal.\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求值為 41。",
+    "en": "The requested value is 41."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$u\\cdot v=u\\cdot w=v\\cdot w=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$u\\cdot v=u\\cdot w=v\\cdot w=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d^2=4^2+3^2+4^2=41$",
+     "en": "Apply the stated relation and retain its conditions.\n$d^2=4^2+3^2+4^2=41$"
+    },
+    {
+     "zh": "互相垂直使所有交叉項為零。",
+     "en": "Orthogonality removes all cross terms."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$|u+v+w|^2=|u|^2+|v|^2+|w|^2$",
+     "en": "Use this intermediate relation.\n$|u+v+w|^2=|u|^2+|v|^2+|w|^2$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-1-number-4",
+   "number": 4,
+   "lessonId": "s1-1-1",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 a+b 的第一分量。\n$a=(5,2,-1),\\quad b=(3,-2,4)$",
+    "en": "Find the first component of a+b.\n$a=(5,2,-1),\\quad b=(3,-2,4)$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(a+b)=(8,0,3)$",
+     "en": "Apply the stated relation and retain its conditions.\n$(a+b)=(8,0,3)$"
+    },
+    {
+     "zh": "其他分量相消不影響第一分量。",
+     "en": "Cancellation of other components does not affect the first component."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "使用此中間關係式。\n$(a+b)_1=a_1+b_1$",
+     "en": "Use this intermediate relation.\n$(a+b)_1=a_1+b_1$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-1-number-5",
+   "number": 5,
+   "lessonId": "s1-1-1",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 2a−3b 的第三分量。\n$a=(1,6,-2),\\quad b=(2,0,6)$",
+    "en": "Find the third component of 2a−3b.\n$a=(1,6,-2),\\quad b=(2,0,6)$"
+   },
+   "answer": {
+    "zh": "所求值為 -22。",
+    "en": "The requested value is -22."
+   },
+   "steps": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2(-2)-3(6)=-22$",
+     "en": "Apply the stated relation and retain its conditions.\n$2(-2)-3(6)=-22$"
+    },
+    {
+     "zh": "先對整個向量數乘，再相減。",
+     "en": "Scale each entire vector before subtracting."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "使用此中間關係式。\n$(2a-3b)_3=2a_3-3b_3$",
+     "en": "Use this intermediate relation.\n$(2a-3b)_3=2a_3-3b_3$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-1-number-6",
+   "number": 6,
+   "lessonId": "s1-1-1",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 a 的長度平方。\n$a=(7,2,3)$",
+    "en": "Find the squared length of a.\n$a=(7,2,3)$"
+   },
+   "answer": {
+    "zh": "所求值為 62。",
+    "en": "The requested value is 62."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$|a|^2=7^2+2^2+3^2=62$",
+     "en": "Apply the stated relation and retain its conditions.\n$|a|^2=7^2+2^2+3^2=62$"
+    },
+    {
+     "zh": "長度平方等於各分量平方之和。",
+     "en": "Length squared is the sum of component squares."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$|a|^2=a\\cdot a$",
+     "en": "Use this intermediate relation.\n$|a|^2=a\\cdot a$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-1-number-7",
+   "number": 7,
+   "lessonId": "s1-1-1",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "計算 a·b。\n$a=(8,1,2),\\quad b=(2,-3,1)$",
+    "en": "Calculate a·b.\n$a=(8,1,2),\\quad b=(2,-3,1)$"
+   },
+   "answer": {
+    "zh": "所求值為 15。",
+    "en": "The requested value is 15."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a\\cdot b=2(8)-3+2=15$",
+     "en": "Apply the stated relation and retain its conditions.\n$a\\cdot b=2(8)-3+2=15$"
+    },
+    {
+     "zh": "內積是帶正負號的純量，不是向量。",
+     "en": "A dot product is a signed scalar, not a vector."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a\\cdot b=a_1b_1+a_2b_2+a_3b_3$",
+     "en": "Use this intermediate relation.\n$a\\cdot b=a_1b_1+a_2b_2+a_3b_3$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-1-number-8",
+   "number": 8,
+   "lessonId": "s1-1-1",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "計算 a·b。\n$a=(9,1,2),\\quad b=(2,-3,1)$",
+    "en": "Calculate a·b.\n$a=(9,1,2),\\quad b=(2,-3,1)$"
+   },
+   "answer": {
+    "zh": "所求值為 17。",
+    "en": "The requested value is 17."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a\\cdot b=2(9)-3+2=17$",
+     "en": "Apply the stated relation and retain its conditions.\n$a\\cdot b=2(9)-3+2=17$"
+    },
+    {
+     "zh": "內積是帶正負號的純量，不是向量。",
+     "en": "A dot product is a signed scalar, not a vector."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a\\cdot b=a_1b_1+a_2b_2+a_3b_3$",
+     "en": "Use this intermediate relation.\n$a\\cdot b=a_1b_1+a_2b_2+a_3b_3$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-1-number-9",
+   "number": 9,
+   "lessonId": "s1-1-1",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 a 與 b 夾角的 cos θ。\n$a=(10,0,0),\\quad b=(10,10,0)$",
+    "en": "Find cos θ between a and b.\n$a=(10,0,0),\\quad b=(10,10,0)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.707106781187。",
+    "en": "The requested value is 0.707106781187."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a\\cdot b=100,\\quad |a|=10,\\quad |b|=10\\sqrt2$",
+     "en": "Apply the stated relation and retain its conditions.\n$a\\cdot b=100,\\quad |a|=10,\\quad |b|=10\\sqrt2$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\cos\\theta=1/\\sqrt2$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\cos\\theta=1/\\sqrt2$"
+    },
+    {
+     "zh": "共同的正比例因子會在角度公式中約去。",
+     "en": "A common positive scale cancels in the angle formula."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\cos\\theta=(a\\cdot b)/(|a||b|)$",
+     "en": "Use this intermediate relation.\n$\\cos\\theta=(a\\cdot b)/(|a||b|)$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-1-written-10",
+   "number": 10,
+   "lessonId": "s1-1-1",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "a 與 b 是否平行？說明理由。\n$a=(1,2,11),\\quad b=(2,4,22)$",
+    "en": "Are a and b parallel? Justify your answer.\n$a=(1,2,11),\\quad b=(2,4,22)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$b=2a$",
+    "en": "The requested relation or conclusion is shown below.\n$b=2a$"
+   },
+   "steps": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(2,4,22)=2(1,2,11)$",
+     "en": "Apply the stated relation and retain its conditions.\n$(2,4,22)=2(1,2,11)$"
+    },
+    {
+     "zh": "所有分量均有相同的數乘因子。",
+     "en": "All components have the same scalar multiplier."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "使用此中間關係式。\n$b=\\lambda a$",
+     "en": "Use this intermediate relation.\n$b=\\lambda a$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-1-1-number-11",
+   "number": 11,
+   "lessonId": "s1-1-1",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "三條互相垂直的邊長為 t、3、4。求體對角線長度平方。\n$t=12$",
+    "en": "Three mutually perpendicular edges have lengths t,3,4. Find the squared space diagonal.\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求值為 169。",
+    "en": "The requested value is 169."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$u\\cdot v=u\\cdot w=v\\cdot w=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$u\\cdot v=u\\cdot w=v\\cdot w=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d^2=12^2+3^2+4^2=169$",
+     "en": "Apply the stated relation and retain its conditions.\n$d^2=12^2+3^2+4^2=169$"
+    },
+    {
+     "zh": "互相垂直使所有交叉項為零。",
+     "en": "Orthogonality removes all cross terms."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$|u+v+w|^2=|u|^2+|v|^2+|w|^2$",
+     "en": "Use this intermediate relation.\n$|u+v+w|^2=|u|^2+|v|^2+|w|^2$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-1-written-12",
+   "number": 12,
+   "lessonId": "s1-1-1",
+   "chapter": "s1-1",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "a 與 b 是否平行？說明理由。\n$a=(1,2,13),\\quad b=(2,4,26)$",
+    "en": "Are a and b parallel? Justify your answer.\n$a=(1,2,13),\\quad b=(2,4,26)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$b=2a$",
+    "en": "The requested relation or conclusion is shown below.\n$b=2a$"
+   },
+   "steps": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(2,4,26)=2(1,2,13)$",
+     "en": "Apply the stated relation and retain its conditions.\n$(2,4,26)=2(1,2,13)$"
+    },
+    {
+     "zh": "所有分量均有相同的數乘因子。",
+     "en": "All components have the same scalar multiplier."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "使用此中間關係式。\n$b=\\lambda a$",
+     "en": "Use this intermediate relation.\n$b=\\lambda a$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-1-1-number-13",
+   "number": 13,
+   "lessonId": "s1-1-1",
+   "chapter": "s1-1",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "三條互相垂直的邊長為 t、3、4。求體對角線長度平方。\n$t=14$",
+    "en": "Three mutually perpendicular edges have lengths t,3,4. Find the squared space diagonal.\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求值為 221。",
+    "en": "The requested value is 221."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$u\\cdot v=u\\cdot w=v\\cdot w=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$u\\cdot v=u\\cdot w=v\\cdot w=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d^2=14^2+3^2+4^2=221$",
+     "en": "Apply the stated relation and retain its conditions.\n$d^2=14^2+3^2+4^2=221$"
+    },
+    {
+     "zh": "互相垂直使所有交叉項為零。",
+     "en": "Orthogonality removes all cross terms."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$|u+v+w|^2=|u|^2+|v|^2+|w|^2$",
+     "en": "Use this intermediate relation.\n$|u+v+w|^2=|u|^2+|v|^2+|w|^2$"
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "空間向量及其運算",
+    "en": "Space vectors and their operations"
+   },
+   "body": {
+    "zh": "對空間向量作加法、數乘及內積，區分純量與向量結果。",
+    "en": "Add, scale and multiply space vectors; distinguish scalar and vector results."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "運算：加法及數乘逐一作用於各分量。\n角度條件：角度公式須用兩個非零向量；內積的結果為純量。",
+    "en": "Operations: Addition and scaling act component by component.\nAngle conditions: The angle formula requires two nonzero vectors; a dot product is a scalar."
+   }
+  },
+  {
+   "title": {
+    "zh": "運算",
+    "en": "Operations"
+   },
+   "body": {
+    "zh": "加法及數乘逐一作用於各分量。",
+    "en": "Addition and scaling act component by component."
+   },
+   "steps": [
+    {
+     "zh": "$a+b=(a_1+b_1,a_2+b_2,a_3+b_3)$",
+     "en": "$a+b=(a_1+b_1,a_2+b_2,a_3+b_3)$"
+    }
+   ],
+   "notes": {
+    "zh": "內積為零只有在兩向量非零時才能表示方向垂直。",
+    "en": "A zero dot product indicates perpendicular directions only when both vectors are nonzero."
+   }
+  },
+  {
+   "title": {
+    "zh": "角度條件",
+    "en": "Angle conditions"
+   },
+   "body": {
+    "zh": "角度公式須用兩個非零向量；內積的結果為純量。",
+    "en": "The angle formula requires two nonzero vectors; a dot product is a scalar."
+   },
+   "steps": [
+    {
+     "zh": "$\\cos\\theta=\\frac{a\\cdot b}{|a||b|}$",
+     "en": "$\\cos\\theta=\\frac{a\\cdot b}{|a||b|}$"
+    }
+   ],
+   "notes": {
+    "zh": "內積為零只有在兩向量非零時才能表示方向垂直。",
+    "en": "A zero dot product indicates perpendicular directions only when both vectors are nonzero."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "a = (1,2,−1)，b = (2,−1,0)。夾角是多少？",
+    "en": "Find the angle between a = (1,2,−1) and b = (2,−1,0)."
+   },
+   "steps": [
+    {
+     "zh": "數量積為 0，兩向量非零，夾角為 90°。",
+     "en": "The dot product vanishes and both vectors are nonzero, giving 90°."
+    },
+    {
+     "zh": "和向量 (3,1,−1) 的模平方是 11 = 6 + 5，符合勾股逆定理。",
+     "en": "The squared norm of the sum is 11 = 6 + 5. Use the converse of Pythagoras."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n數量積為 0，兩向量非零，夾角為 90°。\n和向量 (3,1,−1) 的模平方是 11 = 6 + 5，符合勾股逆定理。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe dot product vanishes and both vectors are nonzero, giving 90°.\nThe squared norm of the sum is 11 = 6 + 5. Use the converse of Pythagoras."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量分量及分配律。",
+    "en": "Use vector components and the distributive laws."
+   },
+   "questionId": "s1-1-1-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-1-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-1-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "a = (1,2,−1)，b = (2,−1,0)。夾角是多少？\n若 a 改為零向量，夾角仍為 90°。",
+    "en": "Find the angle between a = (1,2,−1) and b = (2,−1,0).\nReplacing a by zero still gives 90°."
+   },
+   "steps": [
+    {
+     "zh": "零向量沒有確定方向。",
+     "en": "The zero vector has no direction."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n零向量沒有確定方向。\n內積為零只有在兩向量非零時才能表示方向垂直。",
+    "en": "False\nThe zero vector has no direction.\nA zero dot product indicates perpendicular directions only when both vectors are nonzero."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 零向量沒有確定方向。",
+      "en": "Recheck the conditions. The zero vector has no direction."
+     },
+     {
+      "zh": "答對了。 零向量沒有確定方向。",
+      "en": "Correct. The zero vector has no direction."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量分量及分配律。",
+    "en": "Use vector components and the distributive laws."
+   },
+   "questionId": "s1-1-1-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量分量及分配律。",
+    "en": "Use vector components and the distributive laws."
+   },
+   "questionId": "s1-1-1-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-1-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-1-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-1-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-1-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量分量及分配律。",
+    "en": "Use vector components and the distributive laws."
+   },
+   "questionId": "s1-1-1-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-1-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量分量及分配律。",
+    "en": "Use vector components and the distributive laws."
+   },
+   "questionId": "s1-1-1-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Use the dot product to connect coordinates with length or angle.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s1-1-1-number-13"
+  }
+ ]
+}

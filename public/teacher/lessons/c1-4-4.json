@@ -1,0 +1,1064 @@
+{
+ "id": "c1-4-4",
+ "chapter": "c1-4",
+ "kind": "lesson",
+ "title": {
+  "zh": "對數函數",
+  "en": "Logarithmic functions"
+ },
+ "path": "teaching/senior-math/lessons/c1-4-4/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握對數函數。",
+  "en": "Build understanding of logarithmic functions through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-4-4-example-1",
+   "number": 1,
+   "lessonId": "c1-4-4",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "0<x<y，比較兩值。\n$f(t)=\\log_2t$",
+    "en": "Compare the values when 0<x<y.\n$f(t)=\\log_2t$"
+   },
+   "answer": {
+    "zh": "f(x)<f(y)。",
+    "en": "f(x)<f(y)."
+   },
+   "steps": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "$2>1;\\quad x<y\\Rightarrow\\log_2x<\\log_2y$",
+     "en": "$2>1;\\quad x<y\\Rightarrow\\log_2x<\\log_2y$"
+    },
+    {
+     "zh": "兩個輸入均須為正。",
+     "en": "Both inputs must be positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "底數大於一時對數函數遞增。",
+     "en": "A base greater than one gives an increasing logarithm."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-4-example-2",
+   "number": 2,
+   "lessonId": "c1-4-4",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求定義域及垂直漸近線。\n$y=\\log_2(x-2)$",
+    "en": "Find the domain and vertical asymptote.\n$y=\\log_2(x-2)$"
+   },
+   "answer": {
+    "zh": "定義域 x>2；漸近線 x=2。",
+    "en": "Domain x>2; asymptote x=2."
+   },
+   "steps": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "$x-2>0;\\quad x\\to2^{+}\\Rightarrow y\\to-\\infty$",
+     "en": "$x-2>0;\\quad x\\to2^{+}\\Rightarrow y\\to-\\infty$"
+    },
+    {
+     "zh": "邊界直線不是圖像的一部分。",
+     "en": "The boundary line is not part of the graph."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "找真數從正側逼近零的位置。",
+     "en": "Locate where the argument approaches zero from above."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-4-example-3",
+   "number": 3,
+   "lessonId": "c1-4-4",
+   "chapter": "c1-4",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "解釋 y=log₂x 與 y=2ˣ 為何關於 y=x 對稱。\n$y=\\log_2x\\iff x=2^y$",
+    "en": "Explain why the graphs y=log₂x and y=2ˣ are reflections in y=x.\n$y=\\log_2x\\iff x=2^y$"
+   },
+   "answer": {
+    "zh": "取反函數會交換輸入輸出坐標。",
+    "en": "The input-output coordinates are exchanged by inversion."
+   },
+   "steps": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "$(a,b)\\mapsto(b,a)$",
+     "en": "$(a,b)\\mapsto(b,a)$"
+    },
+    {
+     "zh": "兩軸與定義域被交換，並非簡單平移。",
+     "en": "The axes and domains are exchanged, not simply translated."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "把同一關係的點用兩種方式表示。",
+     "en": "Use the same point written in both relations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-4-written-4",
+   "number": 4,
+   "lessonId": "c1-4-4",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "0<x<y，比較兩值。\n$f(t)=\\log_3t$",
+    "en": "Compare the values when 0<x<y.\n$f(t)=\\log_3t$"
+   },
+   "answer": {
+    "zh": "f(x)<f(y)。",
+    "en": "f(x)<f(y)."
+   },
+   "steps": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "$3>1;\\quad x<y\\Rightarrow\\log_3x<\\log_3y$",
+     "en": "$3>1;\\quad x<y\\Rightarrow\\log_3x<\\log_3y$"
+    },
+    {
+     "zh": "兩個輸入均須為正。",
+     "en": "Both inputs must be positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "底數大於一時對數函數遞增。",
+     "en": "A base greater than one gives an increasing logarithm."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-4-written-5",
+   "number": 5,
+   "lessonId": "c1-4-4",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求定義域及垂直漸近線。\n$y=\\log_2(x-3)$",
+    "en": "Find the domain and vertical asymptote.\n$y=\\log_2(x-3)$"
+   },
+   "answer": {
+    "zh": "定義域 x>3；漸近線 x=3。",
+    "en": "Domain x>3; asymptote x=3."
+   },
+   "steps": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "$x-3>0;\\quad x\\to3^{+}\\Rightarrow y\\to-\\infty$",
+     "en": "$x-3>0;\\quad x\\to3^{+}\\Rightarrow y\\to-\\infty$"
+    },
+    {
+     "zh": "邊界直線不是圖像的一部分。",
+     "en": "The boundary line is not part of the graph."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "找真數從正側逼近零的位置。",
+     "en": "Locate where the argument approaches zero from above."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-4-written-6",
+   "number": 6,
+   "lessonId": "c1-4-4",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求反函數及其定義域。\n$y=\\log_3x$",
+    "en": "Find the inverse function and its domain.\n$y=\\log_3x$"
+   },
+   "answer": {
+    "zh": "反函數 y=3^x，定義域為所有實數。",
+    "en": "Inverse: y=3^x for all real x."
+   },
+   "steps": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "$x=3^y\\Rightarrow f^{-1}(x)=3^x$",
+     "en": "$x=3^y\\Rightarrow f^{-1}(x)=3^x$"
+    },
+    {
+     "zh": "原對數函數的值域成為反函數定義域。",
+     "en": "The original logarithm range becomes the inverse domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "解出原輸入後交換輸入輸出。",
+     "en": "Swap input and output after solving for the original input."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-4-written-7",
+   "number": 7,
+   "lessonId": "c1-4-4",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "解不等式。\n$\\log_{1/2}(x-3)>1$",
+    "en": "Solve the inequality.\n$\\log_{1/2}(x-3)>1$"
+   },
+   "answer": {
+    "zh": "3<x<3+1/2。",
+    "en": "3<x<3+1/2."
+   },
+   "steps": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "$0<x-3<1/2$",
+     "en": "$0<x-3<1/2$"
+    },
+    {
+     "zh": "真數為正提供下界。",
+     "en": "The argument positivity supplies the lower bound."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "對數遞減，因此比較反向。",
+     "en": "The logarithm decreases, so the comparison reverses."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-4-number-8",
+   "number": 8,
+   "lessonId": "c1-4-4",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 x 軸截距。\n$y=\\log_2(x-3)$",
+    "en": "Find the x-intercept.\n$y=\\log_2(x-3)$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "$0=\\log_2(x-3)\\Rightarrow x-3=1\\Rightarrow x=4$",
+     "en": "$0=\\log_2(x-3)\\Rightarrow x-3=1\\Rightarrow x=4$"
+    },
+    {
+     "zh": "截距必須在定義域內。",
+     "en": "The intercept must lie inside the domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "對數為零當且僅當真數為一。",
+     "en": "A logarithm is zero exactly when its argument is one."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-4-written-9",
+   "number": 9,
+   "lessonId": "c1-4-4",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求 m，使式子對每個 x∈[0,1] 均有定義。\n$\\log_2(x+m)$",
+    "en": "Find all m for which the expression is defined for every x in [0,1].\n$\\log_2(x+m)$"
+   },
+   "answer": {
+    "zh": "m>0。",
+    "en": "m>0."
+   },
+   "steps": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "$\\min_{0\\le x\\le1}(x+m)=m>0$",
+     "en": "$\\min_{0\\le x\\le1}(x+m)=m>0$"
+    },
+    {
+     "zh": "只查內部 x 可能漏掉禁止端點。",
+     "en": "Checking only an interior x can miss a forbidden endpoint."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "檢查最小可能真數。",
+     "en": "Check the smallest possible argument."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-4-written-10",
+   "number": 10,
+   "lessonId": "c1-4-4",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "寫出兩對數互為倒數的條件，並證明。\n$\\log_a x\\cdot\\log_x a=1$",
+    "en": "State the conditions under which these logarithms are reciprocals, then prove it.\n$\\log_a x\\cdot\\log_x a=1$"
+   },
+   "answer": {
+    "zh": "a>0、a≠1、x>0、x≠1。",
+    "en": "a>0, a≠1, x>0, x≠1."
+   },
+   "steps": [
+    {
+     "zh": "使用同一對數底數。",
+     "en": "Use one common logarithm base."
+    },
+    {
+     "zh": "$\\frac{\\ln x}{\\ln a}\\frac{\\ln a}{\\ln x}=1$",
+     "en": "$\\frac{\\ln x}{\\ln a}\\frac{\\ln a}{\\ln x}=1$"
+    },
+    {
+     "zh": "x=1 可作 logₐx 的真數，但不能作 logₓa 的底數。",
+     "en": "x=1 is allowed as an argument of logₐx but not as the base of logₓa."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用同一對數底數。",
+     "en": "Use one common logarithm base."
+    },
+    {
+     "zh": "兩分母均須非零。",
+     "en": "Both denominators must be nonzero."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-4-written-11",
+   "number": 11,
+   "lessonId": "c1-4-4",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "0<x<y，比較兩值。\n$f(t)=\\log_4t$",
+    "en": "Compare the values when 0<x<y.\n$f(t)=\\log_4t$"
+   },
+   "answer": {
+    "zh": "f(x)<f(y)。",
+    "en": "f(x)<f(y)."
+   },
+   "steps": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "$4>1;\\quad x<y\\Rightarrow\\log_4x<\\log_4y$",
+     "en": "$4>1;\\quad x<y\\Rightarrow\\log_4x<\\log_4y$"
+    },
+    {
+     "zh": "兩個輸入均須為正。",
+     "en": "Both inputs must be positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "底數大於一時對數函數遞增。",
+     "en": "A base greater than one gives an increasing logarithm."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-4-written-12",
+   "number": 12,
+   "lessonId": "c1-4-4",
+   "chapter": "c1-4",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求定義域及垂直漸近線。\n$y=\\log_2(x-4)$",
+    "en": "Find the domain and vertical asymptote.\n$y=\\log_2(x-4)$"
+   },
+   "answer": {
+    "zh": "定義域 x>4；漸近線 x=4。",
+    "en": "Domain x>4; asymptote x=4."
+   },
+   "steps": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "$x-4>0;\\quad x\\to4^{+}\\Rightarrow y\\to-\\infty$",
+     "en": "$x-4>0;\\quad x\\to4^{+}\\Rightarrow y\\to-\\infty$"
+    },
+    {
+     "zh": "邊界直線不是圖像的一部分。",
+     "en": "The boundary line is not part of the graph."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "找真數從正側逼近零的位置。",
+     "en": "Locate where the argument approaches zero from above."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-4-written-13",
+   "number": 13,
+   "lessonId": "c1-4-4",
+   "chapter": "c1-4",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求反函數及其定義域。\n$y=\\log_4x$",
+    "en": "Find the inverse function and its domain.\n$y=\\log_4x$"
+   },
+   "answer": {
+    "zh": "反函數 y=4^x，定義域為所有實數。",
+    "en": "Inverse: y=4^x for all real x."
+   },
+   "steps": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "$x=4^y\\Rightarrow f^{-1}(x)=4^x$",
+     "en": "$x=4^y\\Rightarrow f^{-1}(x)=4^x$"
+    },
+    {
+     "zh": "原對數函數的值域成為反函數定義域。",
+     "en": "The original logarithm range becomes the inverse domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保真數為正，再運用對數單調性。",
+     "en": "Use logarithmic monotonicity after enforcing a positive argument."
+    },
+    {
+     "zh": "解出原輸入後交換輸入輸出。",
+     "en": "Swap input and output after solving for the original input."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "對數函數",
+    "en": "Logarithmic functions"
+   },
+   "body": {
+    "zh": "解讀及運用對數函數，並檢查定義域。",
+    "en": "Interpret and use logarithmic functions with domain checks."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "解讀及運用對數函數，並檢查定義域。\n定義域與反函數：對數輸入為正，輸出遍及實數。\n單調性：底數決定比較保持或倒轉次序。",
+    "en": "Interpret and use logarithmic functions with domain checks.\nDomain and inverse: Logarithmic input is positive; output ranges over the reals.\nMonotonicity: The base decides whether comparisons preserve or reverse order."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義域與反函數",
+    "en": "Domain and inverse"
+   },
+   "body": {
+    "zh": "對數輸入為正，輸出遍及實數。",
+    "en": "Logarithmic input is positive; output ranges over the reals."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：對數輸入為正，輸出遍及實數。",
+    "en": "Expected reasoning: Logarithmic input is positive; output ranges over the reals."
+   }
+  },
+  {
+   "title": {
+    "zh": "單調性",
+    "en": "Monotonicity"
+   },
+   "body": {
+    "zh": "底數決定比較保持或倒轉次序。",
+    "en": "The base decides whether comparisons preserve or reverse order."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：對數輸入為正，輸出遍及實數。",
+    "en": "Expected reasoning: Logarithmic input is positive; output ranges over the reals."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "解 $\\log_{1/2} x>2$。",
+    "en": "Solve $\\log_{1/2} x>2$."
+   },
+   "steps": [
+    {
+     "zh": "底小於 1，故 0 < x < 1/4。",
+     "en": "The base lies below 1, so 0 < x < 1/4."
+    },
+    {
+     "zh": "改寫成 −log₂x > 2，得 log₂x < −2。",
+     "en": "Rewrite as −log₂x > 2, hence log₂x < −2."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n底小於 1，故 0 < x < 1/4。\n改寫成 −log₂x > 2，得 log₂x < −2。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe base lies below 1, so 0 < x < 1/4.\nRewrite as −log₂x > 2, hence log₂x < −2."
+   }
+  },
+  {
+   "title": {
+    "zh": "同一高度",
+    "en": "Same height"
+   },
+   "body": {
+    "zh": "選取一點。附近是否還有另一個輸入，給出同一個函數值？",
+    "en": "Choose a point. Is there another nearby input with the same function value?"
+   },
+   "steps": [
+    {
+     "zh": "沿水平方向檢查其他交點，再以代數核對。",
+     "en": "Look along the horizontal line for other intersections. Verify algebraically."
+    }
+   ],
+   "notes": {
+    "zh": "比較局部與整個定義域。有限視窗不足以證明單調性。",
+    "en": "Compare local and global behaviour. A finite plot alone cannot prove monotonicity."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "ln(x)/ln(0.5)",
+    "params": [],
+    "probe": true,
+    "x": 1
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保真數為正，再運用對數單調性。",
+    "en": "Use logarithmic monotonicity after enforcing a positive argument."
+   },
+   "questionId": "c1-4-4-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保真數為正，再運用對數單調性。",
+    "en": "Use logarithmic monotonicity after enforcing a positive argument."
+   },
+   "questionId": "c1-4-4-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保真數為正，再運用對數單調性。",
+    "en": "Use logarithmic monotonicity after enforcing a positive argument."
+   },
+   "questionId": "c1-4-4-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "解 $\\log_{1/2} x>2$。\nx = 0 是可取端點。",
+    "en": "Solve $\\log_{1/2} x>2$.\nZero is an admissible endpoint."
+   },
+   "steps": [
+    {
+     "zh": "零不屬於對數函數的定義域。",
+     "en": "Zero is outside the logarithm’s domain."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n零不屬於對數函數的定義域。\n解不等式時不可忘記真數為正。",
+    "en": "False\nZero is outside the logarithm’s domain.\nNever forget argument positivity when solving inequalities."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 零不屬於對數函數的定義域。",
+      "en": "Recheck the conditions. Zero is outside the logarithm’s domain."
+     },
+     {
+      "zh": "答對了。 零不屬於對數函數的定義域。",
+      "en": "Correct. Zero is outside the logarithm’s domain."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保真數為正，再運用對數單調性。",
+    "en": "Use logarithmic monotonicity after enforcing a positive argument."
+   },
+   "questionId": "c1-4-4-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保真數為正，再運用對數單調性。",
+    "en": "Use logarithmic monotonicity after enforcing a positive argument."
+   },
+   "questionId": "c1-4-4-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保真數為正，再運用對數單調性。",
+    "en": "Use logarithmic monotonicity after enforcing a positive argument."
+   },
+   "questionId": "c1-4-4-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保真數為正，再運用對數單調性。",
+    "en": "Use logarithmic monotonicity after enforcing a positive argument."
+   },
+   "questionId": "c1-4-4-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保真數為正，再運用對數單調性。",
+    "en": "Use logarithmic monotonicity after enforcing a positive argument."
+   },
+   "questionId": "c1-4-4-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保真數為正，再運用對數單調性。",
+    "en": "Use logarithmic monotonicity after enforcing a positive argument."
+   },
+   "questionId": "c1-4-4-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用同一對數底數。",
+    "en": "Use one common logarithm base."
+   },
+   "questionId": "c1-4-4-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保真數為正，再運用對數單調性。",
+    "en": "Use logarithmic monotonicity after enforcing a positive argument."
+   },
+   "questionId": "c1-4-4-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保真數為正，再運用對數單調性。",
+    "en": "Use logarithmic monotonicity after enforcing a positive argument."
+   },
+   "questionId": "c1-4-4-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保真數為正，再運用對數單調性。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Use logarithmic monotonicity after enforcing a positive argument.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-4-4-written-13"
+  }
+ ]
+}

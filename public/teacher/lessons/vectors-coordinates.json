@@ -1,0 +1,1135 @@
+{
+ "id": "vectors-coordinates",
+ "chapter": "c2-6",
+ "kind": "skill",
+ "title": {
+  "zh": "坐標、基底與分點",
+  "en": "Coordinates, bases and division"
+ },
+ "path": "teaching/senior-math/skills/vectors-coordinates/",
+ "count": 15,
+ "summary": {
+  "zh": "把箭頭化為坐標、還原未知端點，檢查基底能否唯一決定坐標。",
+  "en": "Convert arrows to coordinates, recover unknown endpoints and test when a basis actually determines coordinates."
+ },
+ "parents": [
+  "c2-6-3"
+ ],
+ "questions": [
+  {
+   "id": "skill-vectors-coordinates-example-1",
+   "number": 1,
+   "lessonId": "vectors-coordinates",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求向量AB，並解釋其符號。\n$A=(-1,2),\\ B=(3,-4)$",
+    "en": "Find the vector AB and explain its signs.\n$A=(-1,2),\\ B=(3,-4)$"
+   },
+   "answer": {
+    "zh": "AB=(4,−6)。",
+    "en": "AB=(4,−6)."
+   },
+   "steps": [
+    {
+     "zh": "逐分量相減。\n$AB=(3-(-1),-4-2)=(4,-6)$",
+     "en": "Subtract component by component.\n$AB=(3-(-1),-4-2)=(4,-6)$"
+    },
+    {
+     "zh": "即向右四、向下六。",
+     "en": "This moves right four and down six."
+    },
+    {
+     "zh": "A−B求得的是BA。",
+     "en": "A−B would give BA instead."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "減去起點坐標。",
+     "en": "Subtract the starting coordinates."
+    },
+    {
+     "zh": "向下位移的y分量為負。",
+     "en": "A downward displacement has negative y."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "AB=(4,−6)。",
+     "en": "AB=(4,−6)."
+    },
+    {
+     "zh": "A−B求得的是BA。",
+     "en": "A−B would give BA instead."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-coordinates-example-2",
+   "number": 2,
+   "lessonId": "vectors-coordinates",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "把v寫成ae₁+be₂。\n$e_1=(1,1),\\ e_2=(1,-1),\\ v=(6,2)$",
+    "en": "Express v as ae₁+be₂.\n$e_1=(1,1),\\ e_2=(1,-1),\\ v=(6,2)$"
+   },
+   "answer": {
+    "zh": "v=4e₁+2e₂。",
+    "en": "v=4e₁+2e₂."
+   },
+   "steps": [
+    {
+     "zh": "基底給出兩條聯立方程。\n$a+b=6,\\ a-b=2$",
+     "en": "The basis gives two simultaneous equations.\n$a+b=6,\\ a-b=2$"
+    },
+    {
+     "zh": "求解並代回檢查。\n$a=4,\\ b=2;\\ 4(1,1)+2(1,-1)=(6,2)$",
+     "en": "Solve and substitute back.\n$a=4,\\ b=2;\\ 4(1,1)+2(1,-1)=(6,2)$"
+    },
+    {
+     "zh": "基底係數不一定等於直角坐標。",
+     "en": "Basis coefficients need not equal Cartesian coordinates."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "令兩坐標分別相等。",
+     "en": "Equate the two coordinates."
+    },
+    {
+     "zh": "把方程相加及相減。",
+     "en": "Add and subtract the equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "v=4e₁+2e₂。",
+     "en": "v=4e₁+2e₂."
+    },
+    {
+     "zh": "基底係數不一定等於直角坐標。",
+     "en": "Basis coefficients need not equal Cartesian coordinates."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-coordinates-example-3",
+   "number": 3,
+   "lessonId": "vectors-coordinates",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "證明A、B、C共線，並指出C相對AB的位置。\n$A=(0,0),B=(2,3),C=(4,6)$",
+    "en": "Prove A,B,C are collinear and locate C relative to AB.\n$A=(0,0),B=(2,3),C=(4,6)$"
+   },
+   "answer": {
+    "zh": "三點共線；B為AC中點。",
+    "en": "Collinear; B is the midpoint of AC."
+   },
+   "steps": [
+    {
+     "zh": "位移成比例。\n$AC=(4,6)=2AB$",
+     "en": "The displacements are proportional.\n$AC=(4,6)=2AB$"
+    },
+    {
+     "zh": "因2>1，C在射線AB上且越過B。",
+     "en": "Since 2>1, C lies on the ray AB beyond B."
+    },
+    {
+     "zh": "通過A的位移向量平行可推出共線；只有等長則不可。",
+     "en": "Parallel displacement vectors through A imply collinearity; equal lengths alone do not."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較AC與AB。",
+     "en": "Compare AC with AB."
+    },
+    {
+     "zh": "倍數大於一，表示C在B之外。",
+     "en": "A factor greater than one places C beyond B."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "三點共線；B為AC中點。",
+     "en": "Collinear; B is the midpoint of AC."
+    },
+    {
+     "zh": "通過A的位移向量平行可推出共線；只有等長則不可。",
+     "en": "Parallel displacement vectors through A imply collinearity; equal lengths alone do not."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-coordinates-number-4",
+   "number": 4,
+   "lessonId": "vectors-coordinates",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求中點的x坐標。\n$A=(-2,4),\\ B=(6,-2)$",
+    "en": "Find the midpoint x-coordinate.\n$A=(-2,4),\\ B=(6,-2)$"
+   },
+   "answer": {
+    "zh": "x=2。",
+    "en": "x=2."
+   },
+   "steps": [
+    {
+     "zh": "使用中點公式。\n$M=(A+B)/2$",
+     "en": "Use the midpoint formula.\n$M=(A+B)/2$"
+    },
+    {
+     "zh": "求第一坐標。\n$M_x=(-2+6)/2=2$",
+     "en": "Evaluate the first coordinate.\n$M_x=(-2+6)/2=2$"
+    },
+    {
+     "zh": "不可把x坐標與y坐標取平均。",
+     "en": "Do not average an x-coordinate with a y-coordinate."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "取x坐標平均。",
+     "en": "Average the x coordinates."
+    },
+    {
+     "zh": "中點代表權重相等。",
+     "en": "Midpoint means equal weights."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-coordinates-written-5",
+   "number": 5,
+   "lessonId": "vectors-coordinates",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "由A及AB求B。\n$A=(3,-1),\\ AB=(-5,4)$",
+    "en": "Find B from A and AB.\n$A=(3,-1),\\ AB=(-5,4)$"
+   },
+   "answer": {
+    "zh": "B=(−2,3)。",
+    "en": "B=(−2,3)."
+   },
+   "steps": [
+    {
+     "zh": "加上位移。\n$B=(3,-1)+(-5,4)=(-2,3)$",
+     "en": "Add the displacement.\n$B=(3,-1)+(-5,4)=(-2,3)$"
+    },
+    {
+     "zh": "還原已知箭頭。\n$B-A=(-5,4)$",
+     "en": "Recover the given arrow.\n$B-A=(-5,4)$"
+    },
+    {
+     "zh": "除非A是原點，否則AB不是B的位置。",
+     "en": "AB is not itself the position of B unless A is the origin."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "終點等於起點加位移。",
+     "en": "Endpoint equals start plus displacement."
+    },
+    {
+     "zh": "再減A作檢查。",
+     "en": "Check by subtracting A again."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "B=(−2,3)。",
+     "en": "B=(−2,3)."
+    },
+    {
+     "zh": "除非A是原點，否則AB不是B的位置。",
+     "en": "AB is not itself the position of B unless A is the origin."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-coordinates-number-6",
+   "number": 6,
+   "lessonId": "vectors-coordinates",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求AB距離。\n$A=(1,1),\\ B=(4,5)$",
+    "en": "Find the distance AB.\n$A=(1,1),\\ B=(4,5)$"
+   },
+   "answer": {
+    "zh": "AB=5。",
+    "en": "AB=5."
+   },
+   "steps": [
+    {
+     "zh": "端點相減。\n$B-A=(3,4)$",
+     "en": "Subtract the endpoints.\n$B-A=(3,4)$"
+    },
+    {
+     "zh": "用歐氏模。\n$AB=\\sqrt{9+16}=5$",
+     "en": "Use the Euclidean norm.\n$AB=\\sqrt{9+16}=5$"
+    },
+    {
+     "zh": "交換相減次序不改變距離。",
+     "en": "Distance is unchanged if the subtraction order is reversed."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先形成位移。",
+     "en": "Form the displacement first."
+    },
+    {
+     "zh": "再求長度。",
+     "en": "Then take its length."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-coordinates-number-7",
+   "number": 7,
+   "lessonId": "vectors-coordinates",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求k，使u與v平行。\n$u=(2,3),\\ v=(4,k)$",
+    "en": "Find k so that u and v are parallel.\n$u=(2,3),\\ v=(4,k)$"
+   },
+   "answer": {
+    "zh": "k=6。",
+    "en": "k=6."
+   },
+   "steps": [
+    {
+     "zh": "非零第一分量決定倍數。\n$v=2u$",
+     "en": "The multiplier is fixed by the nonzero first component.\n$v=2u$"
+    },
+    {
+     "zh": "第二分量加倍。\n$k=2\\cdot3=6$",
+     "en": "Double the second component.\n$k=2\\cdot3=6$"
+    },
+    {
+     "zh": "只匹配一個坐標並不足夠。",
+     "en": "Matching only one coordinate is insufficient."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "x分量加倍。",
+     "en": "The x component has doubled."
+    },
+    {
+     "zh": "兩分量須用相同倍數。",
+     "en": "Both components need the same multiplier."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-coordinates-written-8",
+   "number": 8,
+   "lessonId": "vectors-coordinates",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "P內分AB，AP:PB=2:1，求P。\n$A=(0,0),\\ B=(9,6)$",
+    "en": "P lies inside AB with AP:PB=2:1. Find P.\n$A=(0,0),\\ B=(9,6)$"
+   },
+   "answer": {
+    "zh": "P=(6,4)。",
+    "en": "P=(6,4)."
+   },
+   "steps": [
+    {
+     "zh": "使用仿射內分。\n$P=A+\\frac23(B-A)$",
+     "en": "Use affine interpolation.\n$P=A+\\frac23(B-A)$"
+    },
+    {
+     "zh": "計算並比較線段長度。\n$P=(6,4),\\ AP=2PB$",
+     "en": "Evaluate and compare segment lengths.\n$P=(6,4),\\ AP=2PB$"
+    },
+    {
+     "zh": "使用三分之一會倒轉比例。",
+     "en": "Using one-third would reverse the ratio."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "P由A出發走到三分之二處。",
+     "en": "P is two-thirds of the way from A."
+    },
+    {
+     "zh": "較接近P的端點有較大權重。",
+     "en": "The endpoint nearer P has the larger weight."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "P=(6,4)。",
+     "en": "P=(6,4)."
+    },
+    {
+     "zh": "使用三分之一會倒轉比例。",
+     "en": "Using one-third would reverse the ratio."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-coordinates-written-9",
+   "number": 9,
+   "lessonId": "vectors-coordinates",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "ae₁+be₂=v能否唯一決定a、b？描述所有解。\n$e_1=(1,2),\\ e_2=(2,4),\\ v=(3,6)$",
+    "en": "Does ae₁+be₂=v determine a,b uniquely? Describe all solutions.\n$e_1=(1,2),\\ e_2=(2,4),\\ v=(3,6)$"
+   },
+   "answer": {
+    "zh": "有無限多種表示。",
+    "en": "Infinitely many representations."
+   },
+   "steps": [
+    {
+     "zh": "化簡相依方程組。\n$a+2b=3$",
+     "en": "Reduce the dependent system.\n$a+2b=3$"
+    },
+    {
+     "zh": "仍有一個自由參數。\n$(a,b)=(3-2t,t),\\ t\\in\\mathbb R$",
+     "en": "One parameter remains free.\n$(a,b)=(3-2t,t),\\ t\\in\\mathbb R$"
+    },
+    {
+     "zh": "兩向量線性獨立時才構成平面基底。",
+     "en": "Two vectors form a plane basis only when independent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "第二向量是第一向量的兩倍。",
+     "en": "The second vector is twice the first."
+    },
+    {
+     "zh": "兩坐標方程只給一個條件。",
+     "en": "Both coordinate equations give one condition."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "有無限多種表示。",
+     "en": "Infinitely many representations."
+    },
+    {
+     "zh": "兩向量線性獨立時才構成平面基底。",
+     "en": "Two vectors form a plane basis only when independent."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-coordinates-number-10",
+   "number": 10,
+   "lessonId": "vectors-coordinates",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求重心的y坐標。\n$A=(0,0),B=(6,0),C=(0,9)$",
+    "en": "Find the y-coordinate of the centroid.\n$A=(0,0),B=(6,0),C=(0,9)$"
+   },
+   "answer": {
+    "zh": "Gᵧ=3。",
+    "en": "Gᵧ=3."
+   },
+   "steps": [
+    {
+     "zh": "使用重心位置向量關係。\n$G=(A+B+C)/3$",
+     "en": "Use the position-vector centroid relation.\n$G=(A+B+C)/3$"
+    },
+    {
+     "zh": "計算垂直坐標。\n$G_y=(0+0+9)/3=3$",
+     "en": "Evaluate its vertical coordinate.\n$G_y=(0+0+9)/3=3$"
+    },
+    {
+     "zh": "重心通常不是外接矩形中心。",
+     "en": "The centroid is not generally the bounding-box centre."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "三頂點權重相等。",
+     "en": "The three vertices have equal weights."
+    },
+    {
+     "zh": "只取y坐標平均。",
+     "en": "Average the y coordinates only."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-coordinates-written-11",
+   "number": 11,
+   "lessonId": "vectors-coordinates",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "對哪些實數k，兩向量可作平面基底？\n$e_1=(1,2),\\ e_2=(k,4)$",
+    "en": "For which real k do these vectors form a plane basis?\n$e_1=(1,2),\\ e_2=(k,4)$"
+   },
+   "answer": {
+    "zh": "所有實數k，但k≠2。",
+    "en": "All real k except 2."
+   },
+   "steps": [
+    {
+     "zh": "行列式檢驗獨立性。\n$\\det(e_1,e_2)=4-2k$",
+     "en": "The determinant measures independence.\n$\\det(e_1,e_2)=4-2k$"
+    },
+    {
+     "zh": "只排除使其為零的值。\n$k\\ne2$",
+     "en": "Exclude precisely its zero.\n$k\\ne2$"
+    },
+    {
+     "zh": "各向量非零，仍可能相依。",
+     "en": "Nonzero individual vectors can still be dependent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "基底排除平行向量。",
+     "en": "A basis excludes parallel vectors."
+    },
+    {
+     "zh": "檢查二階行列式。",
+     "en": "Test the two-by-two determinant."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "所有實數k，但k≠2。",
+     "en": "All real k except 2."
+    },
+    {
+     "zh": "各向量非零，仍可能相依。",
+     "en": "Nonzero individual vectors can still be dependent."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-coordinates-written-12",
+   "number": 12,
+   "lessonId": "vectors-coordinates",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "已知三角形A、B及重心G如下。還原C，並驗證三角形非退化。\n$A=(0,1),B=(4,0),G=(2,3)$",
+    "en": "A triangle has A,B and centroid G as shown. Recover C and verify that the triangle is nondegenerate.\n$A=(0,1),B=(4,0),G=(2,3)$"
+   },
+   "answer": {
+    "zh": "C=(2,8)；面積15，故三角形非退化。",
+    "en": "C=(2,8); area 15, so the triangle is nondegenerate."
+   },
+   "steps": [
+    {
+     "zh": "由重心方程求未知頂點。\n$C=3G-A-B=(2,8)$",
+     "en": "Solve the centroid equation for the unknown vertex.\n$C=3G-A-B=(2,8)$"
+    },
+    {
+     "zh": "檢查面積行列式。\n$\\det((4,-1),(2,7))=30\\ne0$",
+     "en": "Check the area determinant.\n$\\det((4,-1),(2,7))=30\\ne0$"
+    },
+    {
+     "zh": "重心條件仍須配合有效三角形。",
+     "en": "The centroid condition alone must still be checked against a valid triangle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先撤銷平均，再減去頂點。",
+     "en": "Undo averaging before subtracting vertices."
+    },
+    {
+     "zh": "檢查AB及AC是否平行。",
+     "en": "Test whether AB and AC are parallel."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "C=(2,8)；面積15，故三角形非退化。",
+     "en": "C=(2,8); area 15, so the triangle is nondegenerate."
+    },
+    {
+     "zh": "重心條件仍須配合有效三角形。",
+     "en": "The centroid condition alone must still be checked against a valid triangle."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-coordinates-written-13",
+   "number": 13,
+   "lessonId": "vectors-coordinates",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "A為平行四邊形原點，邊向量為u、v。求P位置，判斷是否在內部。\n$u=(4,2),v=(-1,3),\\ AP=\\frac14u+\\frac23v$",
+    "en": "A is the origin of a parallelogram with edge vectors u,v. Locate P and decide whether it is inside.\n$u=(4,2),v=(-1,3),\\ AP=\\frac14u+\\frac23v$"
+   },
+   "answer": {
+    "zh": "P=(1/3,5/2)，嚴格位於內部。",
+    "en": "P=(1/3,5/2), strictly inside."
+   },
+   "steps": [
+    {
+     "zh": "計算仿射坐標。\n$P=(1,1/2)+(-2/3,2)=(1/3,5/2)$",
+     "en": "Evaluate the affine coordinates.\n$P=(1,1/2)+(-2/3,2)=(1/3,5/2)$"
+    },
+    {
+     "zh": "檢查獨立性及兩係數。\n$\\det(u,v)=14\\ne0;\\ 0<1/4,2/3<1$",
+     "en": "Check independence and both coefficients.\n$\\det(u,v)=14\\ne0;\\ 0<1/4,2/3<1$"
+    },
+    {
+     "zh": "平行四邊形內部的兩係數之和不必等於一。",
+     "en": "The sum of the two coefficients need not equal one for a parallelogram interior."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "合併兩個數乘邊向量。",
+     "en": "Combine the two scaled edge vectors."
+    },
+    {
+     "zh": "獨立邊向量下，內部係數嚴格介乎0與1。",
+     "en": "For independent edges, interior coefficients lie strictly between 0 and 1."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "P=(1/3,5/2)，嚴格位於內部。",
+     "en": "P=(1/3,5/2), strictly inside."
+    },
+    {
+     "zh": "平行四邊形內部的兩係數之和不必等於一。",
+     "en": "The sum of the two coefficients need not equal one for a parallelogram interior."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-vectors-coordinates-1",
+   "number": 14,
+   "lessonId": "vectors-coordinates",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "A=(2,−1)、B=(−1,3)，選出AB。\nA. $(-3,4)$\nB. $(3,-4)$\nC. $(1,2)$\nD. $(-3,2)$",
+    "en": "For A=(2,−1), B=(−1,3), choose AB.\nA. $(-3,4)$\nB. $(3,-4)$\nC. $(1,2)$\nD. $(-3,2)$"
+   },
+   "answer": {
+    "zh": "A：(−3,4)。",
+    "en": "A: (−3,4)."
+   },
+   "steps": [
+    {
+     "zh": "水平位移為−1−2。\n$AB_x=-3$",
+     "en": "Horizontal displacement is −1−2.\n$AB_x=-3$"
+    },
+    {
+     "zh": "垂直位移為3−(−1)。\n$AB_y=4$",
+     "en": "Vertical displacement is 3−(−1).\n$AB_y=4$"
+    },
+    {
+     "zh": "兩坐標均須用終點減起點。",
+     "en": "Both coordinates follow the same end-minus-start order."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用B−A。",
+     "en": "Use B−A."
+    },
+    {
+     "zh": "小心減去−1。",
+     "en": "Subtract −1 carefully."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-vectors-coordinates-2",
+   "number": 15,
+   "lessonId": "vectors-coordinates",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "A=(0,0)、B=(9,0)，P內分且AP:PB=2:1。選出Pₓ。\nA. $3$\nB. $6$\nC. $4.5$\nD. $18$",
+    "en": "A=(0,0), B=(9,0), AP:PB=2:1 internally. Choose Pₓ.\nA. $3$\nB. $6$\nC. $4.5$\nD. $18$"
+   },
+   "answer": {
+    "zh": "B：6。",
+    "en": "B: 6."
+   },
+   "steps": [
+    {
+     "zh": "每份長三。\n$9/(2+1)=3$",
+     "en": "One part is length three.\n$9/(2+1)=3$"
+    },
+    {
+     "zh": "由A起取兩份。\n$P_x=2\\cdot3=6$",
+     "en": "Take two parts from A.\n$P_x=2\\cdot3=6$"
+    },
+    {
+     "zh": "比例比較兩段，不是其中一段與全長。",
+     "en": "The ratio compares two pieces, not a piece with the whole."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "共有三等份。",
+     "en": "There are three equal parts."
+    },
+    {
+     "zh": "AP佔其中兩份。",
+     "en": "AP occupies two of them."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "坐標、基底與分點",
+    "en": "Coordinates, bases and division"
+   },
+   "body": {
+    "zh": "按正確次序相減端點。",
+    "en": "Subtract endpoints in the correct order."
+   },
+   "steps": [
+    {
+     "zh": "用仿射權重求中點、分點及重心。",
+     "en": "Use affine weights for a midpoint, division point and centroid."
+    },
+    {
+     "zh": "分辨獨立基底與平行生成向量。",
+     "en": "Distinguish an independent basis from parallel generating vectors."
+    }
+   ],
+   "notes": {
+    "zh": "代入分點公式前，先在數線標A、P、B。\n並排展示獨立及相依基底方程，比較行列式。",
+    "en": "Mark A, P, B on a number line before substituting into the division formula.\nPut the independent and dependent basis systems side by side and compare determinants."
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用B−A。",
+    "en": "Use B−A."
+   },
+   "questionId": "diagnostic-vectors-coordinates-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "共有三等份。",
+    "en": "There are three equal parts."
+   },
+   "questionId": "diagnostic-vectors-coordinates-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "預測移動分點何時在AB內。",
+    "en": "Predict when the moving weighted point lies inside AB."
+   },
+   "steps": [
+    {
+     "zh": "P＝A＋t(B−A)同時適用內分及外分，只是t的範圍不同。",
+     "en": "P=A+t(B−A) works for internal and external division; only the interval for t changes."
+    }
+   ],
+   "notes": {
+    "zh": "先用A＝0、B＝9定位2:1內分，再處理兩個坐標。",
+    "en": "Use A=0 and B=9 to locate a 2:1 internal division before doing two coordinates."
+   }
+  },
+  {
+   "title": {
+    "zh": "坐標需要原點及獨立方向",
+    "en": "Coordinates require an origin and independent directions"
+   },
+   "body": {
+    "zh": "由重心還原頂點是逆問題，須先理解權重才計算。",
+    "en": "Recovering a missing vertex from a centroid is an inverse problem, so the weights must be interpreted before arithmetic."
+   },
+   "steps": [
+    {
+     "zh": "向量是終點減起點；權重和為一的仿射組合不受原點平移影響。兩個平行方向不能唯一表示平面坐標。",
+     "en": "An arrow is endpoint minus start. Affine weights whose sum is one describe a point independently of a translated origin. Two parallel directions cannot give unique plane coordinates."
+    },
+    {
+     "zh": "從A走AB的t倍便得到分點。\n$P=A+t(B-A)$",
+     "en": "Point division follows from moving a fraction t of AB from A.\n$P=A+t(B-A)$"
+    },
+    {
+     "zh": "獨立列向量令係數解唯一。\n$ae_1+be_2=v$",
+     "en": "Independent columns give a unique solution for the coefficients.\n$ae_1+be_2=v$"
+    }
+   ],
+   "notes": {
+    "zh": "端點圖↔位移方程↔兩條聯立純量方程。",
+    "en": "Endpoint diagram ↔ displacement equation ↔ two simultaneous scalar equations."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$P=(1-t)A+tB,\\quad\\det(e_1,e_2)\\ne0$",
+    "en": "$P=(1-t)A+tB,\\quad\\det(e_1,e_2)\\ne0$"
+   },
+   "steps": [
+    {
+     "zh": "內分要求0<t<1。",
+     "en": "Internal division requires 0<t<1."
+    },
+    {
+     "zh": "平面基底的行列式須非零。",
+     "en": "A two-dimensional basis has nonzero determinant."
+    },
+    {
+     "zh": "(1,2)、(2,4)只能生成一直線；(3,6)有無限多組係數。",
+     "en": "The pair (1,2),(2,4) spans only a line; (3,6) has infinitely many coefficient pairs."
+    }
+   ],
+   "notes": {
+    "zh": "把所有頂點平移同一向量，重心如何移動？",
+    "en": "Translate every vertex by the same vector. How does the centroid move?"
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "A(−2,1)、B(4,7) 的中點？",
+    "en": "Find the midpoint of A(−2,1) and B(4,7)."
+   },
+   "steps": [
+    {
+     "zh": "坐標平均得 (1,4)。",
+     "en": "Average coordinates to get (1,4)."
+    },
+    {
+     "zh": "從 A 加半個 AB，即加 (3,3)。",
+     "en": "Add half the displacement, (3,3), to A."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n坐標平均得 (1,4)。\n從 A 加半個 AB，即加 (3,3)。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nAverage coordinates to get (1,4).\nAdd half the displacement, (3,3), to A."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "減去起點坐標。",
+    "en": "Subtract the starting coordinates."
+   },
+   "questionId": "skill-vectors-coordinates-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "令兩坐標分別相等。",
+    "en": "Equate the two coordinates."
+   },
+   "questionId": "skill-vectors-coordinates-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較AC與AB。",
+    "en": "Compare AC with AB."
+   },
+   "questionId": "skill-vectors-coordinates-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "A(−2,1)、B(4,7) 的中點？\n平移兩端點同一向量，中點也平移同一向量。",
+    "en": "Find the midpoint of A(−2,1) and B(4,7).\nTranslating both endpoints translates the midpoint by the same vector."
+   },
+   "steps": [
+    {
+     "zh": "兩個相同增量的平均仍是該增量。",
+     "en": "The average of two identical changes is the same change."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n兩個相同增量的平均仍是該增量。\nAP:PB＝2:1，P在由A出發的三分之二處，不是三分之一。\n用相依向量求坐標，可能無限多解或無解。",
+    "en": "True\nThe average of two identical changes is the same change.\nAP:PB=2:1 places P two thirds of the way from A, not one third.\nSolving coordinates in a dependent pair may give infinitely many or no solutions."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 兩個相同增量的平均仍是該增量。",
+      "en": "Correct. The average of two identical changes is the same change."
+     },
+     {
+      "zh": "再檢查條件。 兩個相同增量的平均仍是該增量。",
+      "en": "Recheck the conditions. The average of two identical changes is the same change."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "取x坐標平均。",
+    "en": "Average the x coordinates."
+   },
+   "questionId": "skill-vectors-coordinates-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "終點等於起點加位移。",
+    "en": "Endpoint equals start plus displacement."
+   },
+   "questionId": "skill-vectors-coordinates-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先形成位移。",
+    "en": "Form the displacement first."
+   },
+   "questionId": "skill-vectors-coordinates-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "x分量加倍。",
+    "en": "The x component has doubled."
+   },
+   "questionId": "skill-vectors-coordinates-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "P由A出發走到三分之二處。",
+    "en": "P is two-thirds of the way from A."
+   },
+   "questionId": "skill-vectors-coordinates-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "第二向量是第一向量的兩倍。",
+    "en": "The second vector is twice the first."
+   },
+   "questionId": "skill-vectors-coordinates-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "三頂點權重相等。",
+    "en": "The three vertices have equal weights."
+   },
+   "questionId": "skill-vectors-coordinates-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "基底排除平行向量。",
+    "en": "A basis excludes parallel vectors."
+   },
+   "questionId": "skill-vectors-coordinates-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先撤銷平均，再減去頂點。",
+    "en": "Undo averaging before subtracting vertices."
+   },
+   "questionId": "skill-vectors-coordinates-written-12"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "找出令AP為PB兩倍的外分權重，並與內分解區別。",
+    "en": "Find a weight giving AP twice PB externally, then distinguish it from the internal solution."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "給一對相依向量及一個它們無法表示的向量。",
+    "en": "Give a dependent pair and a vector that it cannot represent."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "合併兩個數乘邊向量。\n要求端點次序、正確仿射權重及使用基底時的唯一性檢查。示例：G＝(A＋B＋C)/3，故C＝3G−A−B。",
+    "en": "Combine the two scaled edge vectors.\nRequire the endpoint order, correct affine weights and a uniqueness check where a basis is used. Sample: G=(A+B+C)/3 implies C=3G−A−B."
+   },
+   "questionId": "skill-vectors-coordinates-written-13"
+  }
+ ]
+}

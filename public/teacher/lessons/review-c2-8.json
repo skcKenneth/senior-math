@@ -1,0 +1,1222 @@
+{
+ "id": "review-c2-8",
+ "chapter": "c2-8",
+ "kind": "lesson",
+ "title": {
+  "zh": "立體幾何初步：綜合評估",
+  "en": "Introduction to solid geometry: mixed assessment"
+ },
+ "path": "teaching/senior-math/lessons/review-c2-8/",
+ "count": 15,
+ "summary": {
+  "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+  "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+ },
+ "questions": [
+  {
+   "id": "review-c2-8-number-1",
+   "number": 1,
+   "lessonId": "review-c2-8",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "10 棱柱有多少個頂點？",
+    "en": "How many vertices does an 10-gonal prism have?"
+   },
+   "answer": {
+    "zh": "所求值為 20。",
+    "en": "The requested value is 20."
+   },
+   "steps": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "$V=2n=2(10)=20$",
+     "en": "$V=2n=2(10)=20$"
+    },
+    {
+     "zh": "對應底面頂點互異，並以側棱連接。",
+     "en": "Corresponding base vertices are distinct and joined by lateral edges."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "每個底面提供 n 個頂點。",
+     "en": "Each base contributes n vertices."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-8-number-2",
+   "number": 2,
+   "lessonId": "review-c2-8",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "由折半的圖上深度求實際深度。\n$d'=8$",
+    "en": "Recover the actual depth from its half-scale drawn length.\n$d'=8$"
+   },
+   "answer": {
+    "zh": "所求值為 16。",
+    "en": "The requested value is 16."
+   },
+   "steps": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "$d=2d'=16$",
+     "en": "$d=2d'=16$"
+    },
+    {
+     "zh": "不應對完整比例的軸作同樣復原。",
+     "en": "The same recovery is not applied to axes drawn at full scale."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "逆轉二分之一比例。",
+     "en": "Undo the one-half scale factor."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-8-number-3",
+   "number": 3,
+   "lessonId": "review-c2-8",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "球半徑 r，體積寫成 cπ，求 c。\n$r=7$",
+    "en": "A sphere has radius r. Write its volume as cπ and find c.\n$r=7$"
+   },
+   "answer": {
+    "zh": "所求值為 457.33333333。",
+    "en": "The requested value is 457.33333333."
+   },
+   "steps": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "$V=\\frac43\\pi r^3=\\frac{1372}3\\pi$",
+     "en": "$V=\\frac43\\pi r^3=\\frac{1372}3\\pi$"
+    },
+    {
+     "zh": "若已知直徑，須先除二再代入。",
+     "en": "Diameter must be halved before substitution if it is the given measurement."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "使用半徑的三次方。",
+     "en": "Use the cube of the radius."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-8-written-4",
+   "number": 4,
+   "lessonId": "review-c2-8",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：兩個不同平面共有兩個不同點，交集是甚麼？ 乙：相似立體由小至大的長度比例為 3，求表面積比。",
+    "en": "Solve both parts and justify the conditions used. Part A: State the intersection of two distinct planes known to share two distinct points. Part B: Similar solids have linear scale factor 3 from small to large. Find the surface-area ratio."
+   },
+   "answer": {
+    "zh": "甲：經過兩點的整條直線。 乙：所求值為 9。",
+    "en": "A: The entire line through those two points. B: The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "$A,B\\in\\alpha\\cap\\beta,\\ A\\ne B\\Rightarrow AB\\subseteq\\alpha\\cap\\beta$",
+     "en": "$A,B\\in\\alpha\\cap\\beta,\\ A\\ne B\\Rightarrow AB\\subseteq\\alpha\\cap\\beta$"
+    },
+    {
+     "zh": "不同相交平面的交集為直線，不是有限線段。",
+     "en": "Distinct intersecting planes meet in a line, not a finite segment."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "$S_{\\text{large}}/S_{\\text{small}}=3^2=9$",
+     "en": "$S_{\\text{large}}/S_{\\text{small}}=3^2=9$"
+    },
+    {
+     "zh": "體積比則為 27。",
+     "en": "The volume ratio would instead be 27."
+    },
+    {
+     "zh": "不同相交平面的交集為直線，不是有限線段。 體積比則為 27。",
+     "en": "Distinct intersecting planes meet in a line, not a finite segment. The volume ratio would instead be 27."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "A: Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "乙：選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "B: Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-8-written-5",
+   "number": 5,
+   "lessonId": "review-c2-8",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：用一個平面內的直線，寫出兩不同平面平行的充分判準。 乙：兩條不同平行直線共屬多少個平面？說明。",
+    "en": "Solve both parts and justify the conditions used. Part A: State a sufficient criterion for two distinct planes to be parallel using lines in one plane. Part B: How many planes contain two distinct parallel lines? Explain."
+   },
+   "answer": {
+    "zh": "甲：一平面內兩條相交直線，均平行另一平面。 乙：所求值為 1。",
+    "en": "A: Two intersecting lines in one plane must each be parallel to the other plane. B: The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "$l,m\\subseteq\\alpha,\\ l\\cap m\\ne\\varnothing,\\ l\\parallel\\beta,\\ m\\parallel\\beta\\Rightarrow\\alpha\\parallel\\beta$",
+     "en": "$l,m\\subseteq\\alpha,\\ l\\cap m\\ne\\varnothing,\\ l\\parallel\\beta,\\ m\\parallel\\beta\\Rightarrow\\alpha\\parallel\\beta$"
+    },
+    {
+     "zh": "兩個獨立方向才可限制平面方向。",
+     "en": "Two independent directions constrain the plane orientation."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "$l\\parallel m,\\ l\\ne m\\Rightarrow\\exists!\\alpha:l,m\\subseteq\\alpha$",
+     "en": "$l\\parallel m,\\ l\\ne m\\Rightarrow\\exists!\\alpha:l,m\\subseteq\\alpha$"
+    },
+    {
+     "zh": "所取三點不共線，因而決定唯一平面。",
+     "en": "The three selected points are noncollinear and determine a unique plane."
+    },
+    {
+     "zh": "兩個獨立方向才可限制平面方向。 所取三點不共線，因而決定唯一平面。",
+     "en": "Two independent directions constrain the plane orientation. The three selected points are noncollinear and determine a unique plane."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "A: Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "乙：使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "B: Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-8-number-6",
+   "number": 6,
+   "lessonId": "review-c2-8",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：求坐標平面 x=0 及 y=0 的二面角。 乙：直線 l 在平面 α 外，且平行 α 內的 m。寫出結論並說明。\n$\\begin{gathered}\\text{B: }l\\not\\subseteq\\alpha,\\quad m\\subseteq\\alpha,\\quad l\\parallel m\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Find the dihedral angle between the coordinate planes x=0 and y=0. Part B: A line l is outside plane α and parallel to a line m in α. State and justify the conclusion.\n$\\begin{gathered}\\text{B: }l\\not\\subseteq\\alpha,\\quad m\\subseteq\\alpha,\\quad l\\parallel m\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：所求值為 90。 乙：l 平行於 α。",
+    "en": "A: The requested value is 90. B: l is parallel to α."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "用相交方向檢驗垂直，再找相應射影或截面。",
+     "en": "Use perpendicularity tests with intersecting directions, then identify the relevant projection or section."
+    },
+    {
+     "zh": "$\\mathbf n_1=(1,0,0),\\quad\\mathbf n_2=(0,1,0),\\quad\\mathbf n_1\\cdot\\mathbf n_2=0$",
+     "en": "$\\mathbf n_1=(1,0,0),\\quad\\mathbf n_2=(0,1,0),\\quad\\mathbf n_1\\cdot\\mathbf n_2=0$"
+    },
+    {
+     "zh": "截面給出兩條互相垂直的坐標軸。",
+     "en": "The section gives two perpendicular coordinate axes."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "$l\\parallel m\\subseteq\\alpha,\\ l\\not\\subseteq\\alpha\\Rightarrow l\\parallel\\alpha$",
+     "en": "$l\\parallel m\\subseteq\\alpha,\\ l\\not\\subseteq\\alpha\\Rightarrow l\\parallel\\alpha$"
+    },
+    {
+     "zh": "沒有線在面外條件，l 可能包含於 α。",
+     "en": "Without the outside-plane condition, l could be contained in α."
+    },
+    {
+     "zh": "截面給出兩條互相垂直的坐標軸。 沒有線在面外條件，l 可能包含於 α。",
+     "en": "The section gives two perpendicular coordinate axes. Without the outside-plane condition, l could be contained in α."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：用相交方向檢驗垂直，再找相應射影或截面。",
+     "en": "A: Use perpendicularity tests with intersecting directions, then identify the relevant projection or section."
+    },
+    {
+     "zh": "乙：使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "B: Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-8-number-7",
+   "number": 7,
+   "lessonId": "review-c2-8",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：平面平行棱錐底面，並在頂點與底面中間截取，求截面與底面面積比。 乙：求 P 到平面的距離。\n$\\begin{gathered}\\text{B: }P=(8,2,11),\\quad\\alpha:z=0\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: A plane parallel to a pyramid base cuts halfway between apex and base. Find the ratio of the small cross-section area to the base area. Part B: Find the distance from P to the plane.\n$\\begin{gathered}\\text{B: }P=(8,2,11),\\quad\\alpha:z=0\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：所求值為 0.25。 乙：所求值為 11。",
+    "en": "A: The requested value is 0.25. B: The requested value is 11."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "$\\lambda=1/2;\\quad S_{\\text{section}}/S_{\\text{base}}=\\lambda^2=1/4$",
+     "en": "$\\lambda=1/2;\\quad S_{\\text{section}}/S_{\\text{base}}=\\lambda^2=1/4$"
+    },
+    {
+     "zh": "面積比為長度比的平方。",
+     "en": "Area ratios are squares of linear ratios."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "用相交方向檢驗垂直，再找相應射影或截面。",
+     "en": "Use perpendicularity tests with intersecting directions, then identify the relevant projection or section."
+    },
+    {
+     "zh": "$H=(8,2,0),\\quad PH=11$",
+     "en": "$H=(8,2,0),\\quad PH=11$"
+    },
+    {
+     "zh": "點面距離為垂直長度，不是距原點距離。",
+     "en": "Distance to a plane is the perpendicular length, not distance to the origin."
+    },
+    {
+     "zh": "面積比為長度比的平方。 點面距離為垂直長度，不是距原點距離。",
+     "en": "Area ratios are squares of linear ratios. Distance to a plane is the perpendicular length, not distance to the origin."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：辨識立體的定義面、截面及生成要素。",
+     "en": "A: Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "乙：用相交方向檢驗垂直，再找相應射影或截面。",
+     "en": "B: Use perpendicularity tests with intersecting directions, then identify the relevant projection or section."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-8-number-8",
+   "number": 8,
+   "lessonId": "review-c2-8",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "垂直棱實長 10，垂直比例為一，求圖上長度。",
+    "en": "A vertical edge has actual length 10 and vertical scale one. Find its drawn length."
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "$h'=1\\cdot10=10$",
+     "en": "$h'=1\\cdot10=10$"
+    },
+    {
+     "zh": "深度折半只適用於指定退後方向。",
+     "en": "The half-depth rule applies only to the specified receding direction."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "讀取垂直軸所用比例。",
+     "en": "Read the scale assigned to the vertical axis."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-8-number-9",
+   "number": 9,
+   "lessonId": "review-c2-8",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：相似立體由小至大的長度比例為 3，求表面積比。 乙：在 45°、深度折半的斜二測畫法中，原深度為 d，求圖上長度。\n$\\begin{gathered}\\text{B: }d=18\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Similar solids have linear scale factor 3 from small to large. Find the surface-area ratio. Part B: In the 45° half-depth oblique convention, an original depth is d. Find its drawn length.\n$\\begin{gathered}\\text{B: }d=18\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：所求值為 9。 乙：所求值為 9。",
+    "en": "A: The requested value is 9. B: The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "$S_{\\text{large}}/S_{\\text{small}}=3^2=9$",
+     "en": "$S_{\\text{large}}/S_{\\text{small}}=3^2=9$"
+    },
+    {
+     "zh": "體積比則為 27。",
+     "en": "The volume ratio would instead be 27."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "$d'=18/2=9$",
+     "en": "$d'=18/2=9$"
+    },
+    {
+     "zh": "這是畫法約定，不是立體本身改變。",
+     "en": "This is a drawing convention, not a change in the solid."
+    },
+    {
+     "zh": "體積比則為 27。 這是畫法約定，不是立體本身改變。",
+     "en": "The volume ratio would instead be 27. This is a drawing convention, not a change in the solid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "A: Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "乙：區分真實空間物件與所用斜二測畫法。",
+     "en": "B: Distinguish the actual spatial object from the stated oblique drawing convention."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-8-number-10",
+   "number": 10,
+   "lessonId": "review-c2-8",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：兩條不同平行直線共屬多少個平面？說明。 乙：圓錐半徑 r、高 h，體積寫成 cπ，求 c。\n$\\begin{gathered}\\text{B: }r=9,\\quad h=3\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: How many planes contain two distinct parallel lines? Explain. Part B: A cone has radius r and height h. Write its volume as cπ and find c.\n$\\begin{gathered}\\text{B: }r=9,\\quad h=3\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：所求值為 1。 乙：所求值為 81。",
+    "en": "A: The requested value is 1. B: The requested value is 81."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "$l\\parallel m,\\ l\\ne m\\Rightarrow\\exists!\\alpha:l,m\\subseteq\\alpha$",
+     "en": "$l\\parallel m,\\ l\\ne m\\Rightarrow\\exists!\\alpha:l,m\\subseteq\\alpha$"
+    },
+    {
+     "zh": "所取三點不共線，因而決定唯一平面。",
+     "en": "The three selected points are noncollinear and determine a unique plane."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "$V=\\frac13\\pi r^2h=81\\pi$",
+     "en": "$V=\\frac13\\pi r^2h=81\\pi$"
+    },
+    {
+     "zh": "不可漏去三分之一係數。",
+     "en": "Do not omit the factor one third."
+    },
+    {
+     "zh": "所取三點不共線，因而決定唯一平面。 不可漏去三分之一係數。",
+     "en": "The three selected points are noncollinear and determine a unique plane. Do not omit the factor one third."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "A: Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "乙：選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "B: Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-8-written-11",
+   "number": 11,
+   "lessonId": "review-c2-8",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：直線 l 在平面 α 外，且平行 α 內的 m。寫出結論並說明。 乙：10 棱柱有多少個頂點？\n$\\begin{gathered}\\text{A: }l\\not\\subseteq\\alpha,\\quad m\\subseteq\\alpha,\\quad l\\parallel m\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: A line l is outside plane α and parallel to a line m in α. State and justify the conclusion. Part B: How many vertices does an 10-gonal prism have?\n$\\begin{gathered}\\text{A: }l\\not\\subseteq\\alpha,\\quad m\\subseteq\\alpha,\\quad l\\parallel m\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：l 平行於 α。 乙：所求值為 20。",
+    "en": "A: l is parallel to α. B: The requested value is 20."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "$l\\parallel m\\subseteq\\alpha,\\ l\\not\\subseteq\\alpha\\Rightarrow l\\parallel\\alpha$",
+     "en": "$l\\parallel m\\subseteq\\alpha,\\ l\\not\\subseteq\\alpha\\Rightarrow l\\parallel\\alpha$"
+    },
+    {
+     "zh": "沒有線在面外條件，l 可能包含於 α。",
+     "en": "Without the outside-plane condition, l could be contained in α."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "$V=2n=2(10)=20$",
+     "en": "$V=2n=2(10)=20$"
+    },
+    {
+     "zh": "對應底面頂點互異，並以側棱連接。",
+     "en": "Corresponding base vertices are distinct and joined by lateral edges."
+    },
+    {
+     "zh": "沒有線在面外條件，l 可能包含於 α。 對應底面頂點互異，並以側棱連接。",
+     "en": "Without the outside-plane condition, l could be contained in α. Corresponding base vertices are distinct and joined by lateral edges."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "A: Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "乙：辨識立體的定義面、截面及生成要素。",
+     "en": "B: Identify the defining faces, cross-sections and generating elements of the solid."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-8-number-12",
+   "number": 12,
+   "lessonId": "review-c2-8",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 P 到平面的距離。\n$P=(8,2,11),\\quad\\alpha:z=0$",
+    "en": "Find the distance from P to the plane.\n$P=(8,2,11),\\quad\\alpha:z=0$"
+   },
+   "answer": {
+    "zh": "所求值為 11。",
+    "en": "The requested value is 11."
+   },
+   "steps": [
+    {
+     "zh": "用相交方向檢驗垂直，再找相應射影或截面。",
+     "en": "Use perpendicularity tests with intersecting directions, then identify the relevant projection or section."
+    },
+    {
+     "zh": "$H=(8,2,0),\\quad PH=11$",
+     "en": "$H=(8,2,0),\\quad PH=11$"
+    },
+    {
+     "zh": "點面距離為垂直長度，不是距原點距離。",
+     "en": "Distance to a plane is the perpendicular length, not distance to the origin."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用相交方向檢驗垂直，再找相應射影或截面。",
+     "en": "Use perpendicularity tests with intersecting directions, then identify the relevant projection or section."
+    },
+    {
+     "zh": "作與 z 軸平行的垂線。",
+     "en": "Drop a perpendicular parallel to the z-axis."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-8-written-13",
+   "number": 13,
+   "lessonId": "review-c2-8",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "列出 12 棱柱的 V、E、F，驗證歐拉關係。",
+    "en": "Verify Euler’s relation for an 12-gonal prism by giving V,E,F."
+   },
+   "answer": {
+    "zh": "V=24、E=36、F=14；V−E+F=2。",
+    "en": "V=24, E=36, F=14; V−E+F=2."
+   },
+   "steps": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "$2n-3n+(n+2)=2\\quad(n=12)$",
+     "en": "$2n-3n+(n+2)=2\\quad(n=12)$"
+    },
+    {
+     "zh": "此驗證適用此凸多面體族，並非所有多面體的通用證明。",
+     "en": "This verifies the relation for this convex polyhedron family; it is not a proof for every polyhedron."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "數出兩個底面及 n 個側面。",
+     "en": "Count two bases and n lateral faces."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-8-number-14",
+   "number": 14,
+   "lessonId": "review-c2-8",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "在 45°、深度折半的斜二測畫法中，原深度為 d，求圖上長度。\n$d=18$",
+    "en": "In the 45° half-depth oblique convention, an original depth is d. Find its drawn length.\n$d=18$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "$d'=18/2=9$",
+     "en": "$d'=18/2=9$"
+    },
+    {
+     "zh": "這是畫法約定，不是立體本身改變。",
+     "en": "This is a drawing convention, not a change in the solid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "退後軸的比例為二分之一。",
+     "en": "The receding-axis scale is one half."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-8-number-15",
+   "number": 15,
+   "lessonId": "review-c2-8",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "圓錐半徑 r、高 h，體積寫成 cπ，求 c。\n$r=9,\\quad h=3$",
+    "en": "A cone has radius r and height h. Write its volume as cπ and find c.\n$r=9,\\quad h=3$"
+   },
+   "answer": {
+    "zh": "所求值為 81。",
+    "en": "The requested value is 81."
+   },
+   "steps": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "$V=\\frac13\\pi r^2h=81\\pi$",
+     "en": "$V=\\frac13\\pi r^2h=81\\pi$"
+    },
+    {
+     "zh": "不可漏去三分之一係數。",
+     "en": "Do not omit the factor one third."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "圓錐體積為相同底高圓柱的三分之一。",
+     "en": "A cone occupies one third of the corresponding cylinder volume."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "立體幾何初步：綜合評估",
+    "en": "Introduction to solid geometry: mixed assessment"
+   },
+   "body": {
+    "zh": "不依賴題目排列提示，綜合運用本章知識。",
+    "en": "Connect the chapter skills without relying on the order of the exercises."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較成立的方法，並標示各自條件。",
+    "en": "Compare valid methods and annotate their conditions."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "正方體邊長 2，空間對角線長多少？",
+    "en": "Find the space diagonal of a cube of side 2."
+   },
+   "steps": [
+    {
+     "zh": "先算面對角線 2√2，再用勾股得 2√3。",
+     "en": "Find the face diagonal 2√2, then use Pythagoras for 2√3."
+    },
+    {
+     "zh": "從 (0,0,0) 到 (2,2,2)，距離平方為 12。",
+     "en": "Use the squared distance 12 from (0,0,0) to (2,2,2)."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n先算面對角線 2√2，再用勾股得 2√3。\n從 (0,0,0) 到 (2,2,2)，距離平方為 12。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nFind the face diagonal 2√2, then use Pythagoras for 2√3.\nUse the squared distance 12 from (0,0,0) to (2,2,2)."
+   }
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "正方體邊長 2，空間對角線長多少？\n邊長加倍，空間對角線長也加倍。",
+    "en": "Find the space diagonal of a cube of side 2.\nDoubling the side doubles the space diagonal."
+   },
+   "steps": [
+    {
+     "zh": "兩者比值固定為 √3。",
+     "en": "Their ratio remains √3."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n兩者比值固定為 √3。",
+    "en": "True\nTheir ratio remains √3."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 兩者比值固定為 √3。",
+      "en": "Correct. Their ratio remains √3."
+     },
+     {
+      "zh": "再檢查條件。 兩者比值固定為 √3。",
+      "en": "Recheck the conditions. Their ratio remains √3."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 1",
+    "en": "Foundation · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識立體的定義面、截面及生成要素。",
+    "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+   },
+   "questionId": "review-c2-8-number-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 2",
+    "en": "Foundation · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分真實空間物件與所用斜二測畫法。",
+    "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+   },
+   "questionId": "review-c2-8-number-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 3",
+    "en": "Foundation · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+    "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+   },
+   "questionId": "review-c2-8-number-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：使用精確的相交條件；單靠圖像不能證明空間關係。",
+    "en": "A: Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+   },
+   "questionId": "review-c2-8-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：使用平行判定時，保留全部相交及線在面外條件。",
+    "en": "A: Apply a parallelism criterion with all its incidence and outside-plane conditions."
+   },
+   "questionId": "review-c2-8-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：用相交方向檢驗垂直，再找相應射影或截面。",
+    "en": "A: Use perpendicularity tests with intersecting directions, then identify the relevant projection or section."
+   },
+   "questionId": "review-c2-8-number-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 7",
+    "en": "Practice · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：辨識立體的定義面、截面及生成要素。",
+    "en": "A: Identify the defining faces, cross-sections and generating elements of the solid."
+   },
+   "questionId": "review-c2-8-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分真實空間物件與所用斜二測畫法。",
+    "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+   },
+   "questionId": "review-c2-8-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：選對表面積或體積公式，保持單位及相似次方一致。",
+    "en": "A: Choose the correct surface or volume formula and keep units and similarity powers consistent."
+   },
+   "questionId": "review-c2-8-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：使用精確的相交條件；單靠圖像不能證明空間關係。",
+    "en": "A: Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+   },
+   "questionId": "review-c2-8-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：使用平行判定時，保留全部相交及線在面外條件。",
+    "en": "A: Apply a parallelism criterion with all its incidence and outside-plane conditions."
+   },
+   "questionId": "review-c2-8-written-11"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 12",
+    "en": "Practice · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用相交方向檢驗垂直，再找相應射影或截面。",
+    "en": "Use perpendicularity tests with intersecting directions, then identify the relevant projection or section."
+   },
+   "questionId": "review-c2-8-number-12"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 13",
+    "en": "Transfer · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識立體的定義面、截面及生成要素。",
+    "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+   },
+   "questionId": "review-c2-8-written-13"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 14",
+    "en": "Transfer · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分真實空間物件與所用斜二測畫法。",
+    "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+   },
+   "questionId": "review-c2-8-number-14"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 15",
+    "en": "Exit check · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選對表面積或體積公式，保持單位及相似次方一致。\n分別檢核方法、條件、推理與結果解釋。",
+    "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent.\nCheck the method, conditions, reasoning and interpretation separately."
+   },
+   "questionId": "review-c2-8-number-15"
+  }
+ ]
+}

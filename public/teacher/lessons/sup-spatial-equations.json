@@ -1,0 +1,982 @@
+{
+ "id": "sup-spatial-equations",
+ "chapter": "supplement",
+ "kind": "lesson",
+ "title": {
+  "zh": "空間直線、平面、球及外積",
+  "en": "Spatial lines, planes, spheres and cross products"
+ },
+ "path": "teaching/senior-math/lessons/sup-spatial-equations/",
+ "count": 13,
+ "summary": {
+  "zh": "建立空間方程，運用法向量、外積及方向檢驗。",
+  "en": "Construct spatial equations and use normals, cross products and direction tests."
+ },
+ "questions": [
+  {
+   "id": "sup-spatial-equations-example-1",
+   "number": 1,
+   "lessonId": "sup-spatial-equations",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求通過 (t,0,0)、法向量 (1,2,3) 的平面。\n$t=2$",
+    "en": "Find the plane through (t,0,0) with normal (1,2,3).\n$t=2$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x+2y+3z=2$",
+    "en": "The requested relation or conclusion is shown below.\n$x+2y+3z=2$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(x-2)+2y+3z=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$(x-2)+2y+3z=0$"
+    },
+    {
+     "zh": "點決定常數，法向量決定係數。",
+     "en": "The point fixes the constant and the normal fixes the coefficients."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$n·(X−P)=0$",
+     "en": "Use this intermediate relation.\n$n·(X−P)=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-spatial-equations-example-2",
+   "number": 2,
+   "lessonId": "sup-spatial-equations",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "計算 u×v。\n$u=(3,0,0),\\quad v=(0,2,0)$",
+    "en": "Calculate u×v.\n$u=(3,0,0),\\quad v=(0,2,0)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$u\\times v=(0,0,6)$",
+    "en": "The requested relation or conclusion is shown below.\n$u\\times v=(0,0,6)$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$u\\times v=(0,0,6)$",
+     "en": "Apply the stated relation and retain its conditions.\n$u\\times v=(0,0,6)$"
+    },
+    {
+     "zh": "交換次序會改變外積正負號。",
+     "en": "Reversing the order changes the cross product sign."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用帶方向的行列式公式。",
+     "en": "Use the oriented determinant formula."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-spatial-equations-example-3",
+   "number": 3,
+   "lessonId": "sup-spatial-equations",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "分類兩條空間直線的位置關係。\n$\\ell_1=(s,0,0),\\quad\\ell_2=(0,u,4)$",
+    "en": "Classify the two spatial lines.\n$\\ell_1=(s,0,0),\\quad\\ell_2=(0,u,4)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{skew lines}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{skew lines}$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$s=0,\\ u=0,\\ 0=4\\text{ impossible}$",
+     "en": "Apply the stated relation and retain its conditions.\n$s=0,\\ u=0,\\ 0=4\\text{ impossible}$"
+    },
+    {
+     "zh": "方向不平行，但不同 z 層使它們不能相交。",
+     "en": "Their directions are not parallel but their z-levels prevent intersection."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "令全部三個座標分別相等。",
+     "en": "Equate all three coordinates."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-spatial-equations-written-4",
+   "number": 4,
+   "lessonId": "sup-spatial-equations",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求通過 (t,0,0)、法向量 (1,2,3) 的平面。\n$t=5$",
+    "en": "Find the plane through (t,0,0) with normal (1,2,3).\n$t=5$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x+2y+3z=5$",
+    "en": "The requested relation or conclusion is shown below.\n$x+2y+3z=5$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(x-5)+2y+3z=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$(x-5)+2y+3z=0$"
+    },
+    {
+     "zh": "點決定常數，法向量決定係數。",
+     "en": "The point fixes the constant and the normal fixes the coefficients."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$n·(X−P)=0$",
+     "en": "Use this intermediate relation.\n$n·(X−P)=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-spatial-equations-number-5",
+   "number": 5,
+   "lessonId": "sup-spatial-equations",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求球的半徑。\n$(x-1)^2+(y+2)^2+(z-6)^2=9$",
+    "en": "Find the sphere radius.\n$(x-1)^2+(y+2)^2+(z-6)^2=9$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r=3$",
+     "en": "Apply the stated relation and retain its conditions.\n$r=3$"
+    },
+    {
+     "zh": "球使用三個座標位移平方。",
+     "en": "A sphere uses three squared coordinate displacements."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$r²=9$",
+     "en": "Use this intermediate relation.\n$r²=9$"
+    }
+   ]
+  },
+  {
+   "id": "sup-spatial-equations-written-6",
+   "number": 6,
+   "lessonId": "sup-spatial-equations",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求通過 P 且方向為 u 的直線。\n$P=(1,2,7),\\quad u=(2,-1,3)$",
+    "en": "Find the line through P with direction u.\n$P=(1,2,7),\\quad u=(2,-1,3)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$(x,y,z)=(1,2,7)+s(2,-1,3)$",
+    "en": "The requested relation or conclusion is shown below.\n$(x,y,z)=(1,2,7)+s(2,-1,3)$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=1+2s,\\ y=2-s,\\ z=7+3s$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=1+2s,\\ y=2-s,\\ z=7+3s$"
+    },
+    {
+     "zh": "同一參數同時控制全部座標。",
+     "en": "One parameter controls all coordinates simultaneously."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$X=P+su$",
+     "en": "Use this intermediate relation.\n$X=P+su$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-spatial-equations-number-7",
+   "number": 7,
+   "lessonId": "sup-spatial-equations",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "直線 X=(0,0,t)+s(1,0,−1) 與 z=0 相交。求 s。\n$t=8$",
+    "en": "The line X=(0,0,t)+s(1,0,−1) meets z=0. Find s.\n$t=8$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$s=8$",
+     "en": "Apply the stated relation and retain its conditions.\n$s=8$"
+    },
+    {
+     "zh": "須把所得參數代入每個座標才得到交點。",
+     "en": "Substitute the resulting parameter into every coordinate to obtain the intersection."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$z=t−s=0$",
+     "en": "Use this intermediate relation.\n$z=t−s=0$"
+    }
+   ]
+  },
+  {
+   "id": "sup-spatial-equations-number-8",
+   "number": 8,
+   "lessonId": "sup-spatial-equations",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "直線 X=(0,0,t)+s(1,0,−1) 與 z=0 相交。求 s。\n$t=9$",
+    "en": "The line X=(0,0,t)+s(1,0,−1) meets z=0. Find s.\n$t=9$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$s=9$",
+     "en": "Apply the stated relation and retain its conditions.\n$s=9$"
+    },
+    {
+     "zh": "須把所得參數代入每個座標才得到交點。",
+     "en": "Substitute the resulting parameter into every coordinate to obtain the intersection."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$z=t−s=0$",
+     "en": "Use this intermediate relation.\n$z=t−s=0$"
+    }
+   ]
+  },
+  {
+   "id": "sup-spatial-equations-written-9",
+   "number": 9,
+   "lessonId": "sup-spatial-equations",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "計算 u×v。\n$u=(10,0,0),\\quad v=(0,2,0)$",
+    "en": "Calculate u×v.\n$u=(10,0,0),\\quad v=(0,2,0)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$u\\times v=(0,0,20)$",
+    "en": "The requested relation or conclusion is shown below.\n$u\\times v=(0,0,20)$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$u\\times v=(0,0,20)$",
+     "en": "Apply the stated relation and retain its conditions.\n$u\\times v=(0,0,20)$"
+    },
+    {
+     "zh": "交換次序會改變外積正負號。",
+     "en": "Reversing the order changes the cross product sign."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用帶方向的行列式公式。",
+     "en": "Use the oriented determinant formula."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-spatial-equations-number-10",
+   "number": 10,
+   "lessonId": "sup-spatial-equations",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 u、v 張成的平行四邊形面積。\n$u=(11,0,0),\\quad v=(0,2,0)$",
+    "en": "Find the parallelogram area spanned by u,v.\n$u=(11,0,0),\\quad v=(0,2,0)$"
+   },
+   "answer": {
+    "zh": "所求值為 22。",
+    "en": "The requested value is 22."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A=|(0,0,22)|=22$",
+     "en": "Apply the stated relation and retain its conditions.\n$A=|(0,0,22)|=22$"
+    },
+    {
+     "zh": "取長度消去方向，給出非負面積。",
+     "en": "Magnitude removes orientation and gives nonnegative area."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "面積＝|u×v|。",
+     "en": "Area=|u×v|"
+    }
+   ]
+  },
+  {
+   "id": "sup-spatial-equations-written-11",
+   "number": 11,
+   "lessonId": "sup-spatial-equations",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "分類兩條空間直線的位置關係。\n$\\ell_1=(s,0,0),\\quad\\ell_2=(0,u,12)$",
+    "en": "Classify the two spatial lines.\n$\\ell_1=(s,0,0),\\quad\\ell_2=(0,u,12)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{skew lines}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{skew lines}$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$s=0,\\ u=0,\\ 0=12\\text{ impossible}$",
+     "en": "Apply the stated relation and retain its conditions.\n$s=0,\\ u=0,\\ 0=12\\text{ impossible}$"
+    },
+    {
+     "zh": "方向不平行，但不同 z 層使它們不能相交。",
+     "en": "Their directions are not parallel but their z-levels prevent intersection."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "令全部三個座標分別相等。",
+     "en": "Equate all three coordinates."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-spatial-equations-number-12",
+   "number": 12,
+   "lessonId": "sup-spatial-equations",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求 u、v 張成的平行四邊形面積。\n$u=(13,0,0),\\quad v=(0,2,0)$",
+    "en": "Find the parallelogram area spanned by u,v.\n$u=(13,0,0),\\quad v=(0,2,0)$"
+   },
+   "answer": {
+    "zh": "所求值為 26。",
+    "en": "The requested value is 26."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A=|(0,0,26)|=26$",
+     "en": "Apply the stated relation and retain its conditions.\n$A=|(0,0,26)|=26$"
+    },
+    {
+     "zh": "取長度消去方向，給出非負面積。",
+     "en": "Magnitude removes orientation and gives nonnegative area."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "面積＝|u×v|。",
+     "en": "Area=|u×v|"
+    }
+   ]
+  },
+  {
+   "id": "sup-spatial-equations-written-13",
+   "number": 13,
+   "lessonId": "sup-spatial-equations",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "分類兩條空間直線的位置關係。\n$\\ell_1=(s,0,0),\\quad\\ell_2=(0,u,14)$",
+    "en": "Classify the two spatial lines.\n$\\ell_1=(s,0,0),\\quad\\ell_2=(0,u,14)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{skew lines}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{skew lines}$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$s=0,\\ u=0,\\ 0=14\\text{ impossible}$",
+     "en": "Apply the stated relation and retain its conditions.\n$s=0,\\ u=0,\\ 0=14\\text{ impossible}$"
+    },
+    {
+     "zh": "方向不平行，但不同 z 層使它們不能相交。",
+     "en": "Their directions are not parallel but their z-levels prevent intersection."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "令全部三個座標分別相等。",
+     "en": "Equate all three coordinates."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "空間直線、平面、球及外積",
+    "en": "Spatial lines, planes, spheres and cross products"
+   },
+   "body": {
+    "zh": "建立空間方程，運用法向量、外積及方向檢驗。",
+    "en": "Construct spatial equations and use normals, cross products and direction tests."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "模型或定義：建立空間方程，運用法向量、外積及方向檢驗。\n適用條件：方向及法向量須非零；方向平行不能證明兩條空間直線重合。",
+    "en": "Model or definition: Construct spatial equations and use normals, cross products and direction tests.\nConditions: Directions and normals must be nonzero; parallel directions do not prove that two spatial lines coincide."
+   }
+  },
+  {
+   "title": {
+    "zh": "模型或定義",
+    "en": "Model or definition"
+   },
+   "body": {
+    "zh": "建立空間方程，運用法向量、外積及方向檢驗。",
+    "en": "Construct spatial equations and use normals, cross products and direction tests."
+   },
+   "steps": [
+    {
+     "zh": "$\\ell:P+su;\\quad\\Pi:n\\cdot(X-P)=0$",
+     "en": "$\\ell:P+su;\\quad\\Pi:n\\cdot(X-P)=0$"
+    }
+   ],
+   "notes": {
+    "zh": "不平行的空間直線可能異面而不相交。",
+    "en": "Nonparallel spatial lines can be skew instead of intersecting."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "方向及法向量須非零；方向平行不能證明兩條空間直線重合。",
+    "en": "Directions and normals must be nonzero; parallel directions do not prove that two spatial lines coincide."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "不平行的空間直線可能異面而不相交。",
+    "en": "Nonparallel spatial lines can be skew instead of intersecting."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求過 (1,0,0)、(0,1,0)、(0,0,1) 的平面。",
+    "en": "Find the plane through (1,0,0), (0,1,0), (0,0,1)."
+   },
+   "steps": [
+    {
+     "zh": "截距均為 1，得 x + y + z = 1。",
+     "en": "All intercepts equal 1, giving x + y + z = 1."
+    },
+    {
+     "zh": "兩條邊的方向 (−1,1,0)、(−1,0,1) 外積為 (1,1,1)。",
+     "en": "Cross (−1,1,0) and (−1,0,1) to get normal (1,1,1)."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n截距均為 1，得 x + y + z = 1。\n兩條邊的方向 (−1,1,0)、(−1,0,1) 外積為 (1,1,1)。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nAll intercepts equal 1, giving x + y + z = 1.\nCross (−1,1,0) and (−1,0,1) to get normal (1,1,1)."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-spatial-equations-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-spatial-equations-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-spatial-equations-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求過 (1,0,0)、(0,1,0)、(0,0,1) 的平面。\n交換外積次序會得到另一平面。",
+    "en": "Find the plane through (1,0,0), (0,1,0), (0,0,1).\nReversing the cross product changes the plane."
+   },
+   "steps": [
+    {
+     "zh": "法向量反向，平面不變。",
+     "en": "The normal reverses but describes the same plane."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n法向量反向，平面不變。\n不平行的空間直線可能異面而不相交。",
+    "en": "False\nThe normal reverses but describes the same plane.\nNonparallel spatial lines can be skew instead of intersecting."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 法向量反向，平面不變。",
+      "en": "Recheck the conditions. The normal reverses but describes the same plane."
+     },
+     {
+      "zh": "答對了。 法向量反向，平面不變。",
+      "en": "Correct. The normal reverses but describes the same plane."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-spatial-equations-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-spatial-equations-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-spatial-equations-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-spatial-equations-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-spatial-equations-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-spatial-equations-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-spatial-equations-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-spatial-equations-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-spatial-equations-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "sup-spatial-equations-written-13"
+  }
+ ]
+}

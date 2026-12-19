@@ -1,0 +1,944 @@
+{
+ "id": "c1-5-5",
+ "chapter": "c1-5",
+ "kind": "lesson",
+ "title": {
+  "zh": "三角恆等變換",
+  "en": "Trigonometric identities and transformations"
+ },
+ "path": "teaching/senior-math/lessons/c1-5-5/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握三角恆等變換。",
+  "en": "Build understanding of trigonometric identities and transformations through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-5-5-example-1",
+   "number": 1,
+   "lessonId": "c1-5-5",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "α 為銳角，求 sin 2α。\n$\\sin\\alpha=3/5$",
+    "en": "Given an acute angle, find sin 2α.\n$\\sin\\alpha=3/5$"
+   },
+   "answer": {
+    "zh": "所求值為 0.96。",
+    "en": "The requested value is 0.96."
+   },
+   "steps": [
+    {
+     "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "$\\cos\\alpha=4/5;\\quad\\sin2\\alpha=2(3/5)(4/5)=24/25$",
+     "en": "$\\cos\\alpha=4/5;\\quad\\sin2\\alpha=2(3/5)(4/5)=24/25$"
+    },
+    {
+     "zh": "銳角條件決定正負號。",
+     "en": "The acute-angle condition selects the sign."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "先確定正的餘弦。",
+     "en": "First determine the positive cosine."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-5-example-2",
+   "number": 2,
+   "lessonId": "c1-5-5",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "由所給正弦求 cos 2α。\n$\\sin\\alpha=5/13$",
+    "en": "Find cos 2α using the given sine.\n$\\sin\\alpha=5/13$"
+   },
+   "answer": {
+    "zh": "所求值為 0.70414201。",
+    "en": "The requested value is 0.70414201."
+   },
+   "steps": [
+    {
+     "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "$\\cos2\\alpha=1-2\\sin^2\\alpha=1-50/169=119/169$",
+     "en": "$\\cos2\\alpha=1-2\\sin^2\\alpha=1-50/169=119/169$"
+    },
+    {
+     "zh": "此恆等式不須知道餘弦正負。",
+     "en": "No sign of cosine is needed for this identity."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "用只含正弦的倍角形式。",
+     "en": "Use the double-angle form containing only sine."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-5-example-3",
+   "number": 3,
+   "lessonId": "c1-5-5",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "證明恆等式並指出定義域限制。\n$\\frac{1-\\cos2x}{\\sin2x}=\\tan x$",
+    "en": "Prove the identity and state its domain restriction.\n$\\frac{1-\\cos2x}{\\sin2x}=\\tan x$"
+   },
+   "answer": {
+    "zh": "在 sin 2x≠0 處成立。",
+    "en": "It holds where sin 2x≠0."
+   },
+   "steps": [
+    {
+     "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "$\\frac{2\\sin^2x}{2\\sin x\\cos x}=\\frac{\\sin x}{\\cos x}$",
+     "en": "$\\frac{2\\sin^2x}{2\\sin x\\cos x}=\\frac{\\sin x}{\\cos x}$"
+    },
+    {
+     "zh": "約分須保留原分式的不允許值。",
+     "en": "Cancellation must preserve the exclusions of the original fraction."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "同時用兩個倍角公式。",
+     "en": "Apply both double-angle identities."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-5-number-4",
+   "number": 4,
+   "lessonId": "c1-5-5",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "α 為銳角且 sin α=5/13，求 sin 2α。\n$\\sin\\alpha=5/13$",
+    "en": "For an acute α with sin α=5/13, find sin 2α.\n$\\sin\\alpha=5/13$"
+   },
+   "answer": {
+    "zh": "所求值為 0.71005917。",
+    "en": "The requested value is 0.71005917."
+   },
+   "steps": [
+    {
+     "zh": "由象限決定餘弦。",
+     "en": "Determine cosine using the quadrant."
+    },
+    {
+     "zh": "$\\cos\\alpha=12/13;\\quad\\sin2\\alpha=2(5/13)(12/13)=120/169$",
+     "en": "$\\cos\\alpha=12/13;\\quad\\sin2\\alpha=2(5/13)(12/13)=120/169$"
+    },
+    {
+     "zh": "銳角的正弦餘弦均正。",
+     "en": "Both sine and cosine are positive for an acute angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "由象限決定餘弦。",
+     "en": "Determine cosine using the quadrant."
+    },
+    {
+     "zh": "使用 5–12–13 比例。",
+     "en": "Use the 5–12–13 ratio."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-5-number-5",
+   "number": 5,
+   "lessonId": "c1-5-5",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "cos α=3/5，求 cos 2α。\n$\\cos\\alpha=3/5$",
+    "en": "Given cos α=3/5, find cos 2α.\n$\\cos\\alpha=3/5$"
+   },
+   "answer": {
+    "zh": "所求值為 -0.28。",
+    "en": "The requested value is -0.28."
+   },
+   "steps": [
+    {
+     "zh": "選只含餘弦的倍角式。",
+     "en": "Choose the double-angle form involving cosine alone."
+    },
+    {
+     "zh": "$\\cos2\\alpha=2\\cos^2\\alpha-1=18/25-1=-7/25$",
+     "en": "$\\cos2\\alpha=2\\cos^2\\alpha-1=18/25-1=-7/25$"
+    },
+    {
+     "zh": "答案不必與 cos α 同號。",
+     "en": "The answer need not have the same sign as cos α."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選只含餘弦的倍角式。",
+     "en": "Choose the double-angle form involving cosine alone."
+    },
+    {
+     "zh": "先平方已知餘弦再乘二。",
+     "en": "Square the given cosine before doubling."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-5-written-6",
+   "number": 6,
+   "lessonId": "c1-5-5",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "精確求 sin 75°。\n$\\sin(45^{\\circ}+30^{\\circ})$",
+    "en": "Evaluate sin 75° exactly.\n$\\sin(45^{\\circ}+30^{\\circ})$"
+   },
+   "answer": {
+    "zh": "(√6+√2)/4。",
+    "en": "(√6+√2)/4."
+   },
+   "steps": [
+    {
+     "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "$\\sin75^{\\circ}=\\frac{\\sqrt2}2\\frac{\\sqrt3}2+\\frac{\\sqrt2}2\\frac12=\\frac{\\sqrt6+\\sqrt2}4$",
+     "en": "$\\sin75^{\\circ}=\\frac{\\sqrt2}2\\frac{\\sqrt3}2+\\frac{\\sqrt2}2\\frac12=\\frac{\\sqrt6+\\sqrt2}4$"
+    },
+    {
+     "zh": "和角正弦不等於正弦之和。",
+     "en": "Sine of a sum is not the sum of the sines."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "把 75° 拆成兩個特殊角。",
+     "en": "Split 75° into two standard angles."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-5-number-7",
+   "number": 7,
+   "lessonId": "c1-5-5",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "已知兩個正切值，求 tan(α+β)。\n$\\tan\\alpha=1,\\quad\\tan\\beta=3$",
+    "en": "Find tan(α+β), assuming both tangents have the stated values.\n$\\tan\\alpha=1,\\quad\\tan\\beta=3$"
+   },
+   "answer": {
+    "zh": "所求值為 -2。",
+    "en": "The requested value is -2."
+   },
+   "steps": [
+    {
+     "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "$\\tan(\\alpha+\\beta)=\\frac{1+3}{1-3}$",
+     "en": "$\\tan(\\alpha+\\beta)=\\frac{1+3}{1-3}$"
+    },
+    {
+     "zh": "分母 1−3 不為零。",
+     "en": "The denominator 1−3 is nonzero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "分子用和，分母用一減乘積。",
+     "en": "Use numerator sum and denominator one minus product."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-5-written-8",
+   "number": 8,
+   "lessonId": "c1-5-5",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "已知 π<α<3π/2 且 cos α=−3/5，求 sin(α/2) 的正負及值。\n$\\pi<\\alpha<3\\pi/2,\\quad\\cos\\alpha=-3/5;\\quad\\sin^2(\\alpha/2)=(1-\\cos\\alpha)/2$",
+    "en": "For π<α<3π/2 and cos α=−3/5, determine the sign and value of sin(α/2).\n$\\pi<\\alpha<3\\pi/2,\\quad\\cos\\alpha=-3/5;\\quad\\sin^2(\\alpha/2)=(1-\\cos\\alpha)/2$"
+   },
+   "answer": {
+    "zh": "為正，等於 2/√5。",
+    "en": "Positive, equal to 2/√5."
+   },
+   "steps": [
+    {
+     "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "$\\pi/2<\\alpha/2<3\\pi/4;\\quad\\sin(\\alpha/2)=\\sqrt{4/5}$",
+     "en": "$\\pi/2<\\alpha/2<3\\pi/4;\\quad\\sin(\\alpha/2)=\\sqrt{4/5}$"
+    },
+    {
+     "zh": "指定區間而非單看終邊象限，才可確定半角正負；α 加上 2π 會令半角正弦變號。",
+     "en": "The interval, not merely the terminal-ray quadrant, fixes the half-angle sign; adding 2π to α reverses that sign."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "選平方根正負前先定位半角。",
+     "en": "Locate the half-angle before choosing a square-root sign."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-5-number-9",
+   "number": 9,
+   "lessonId": "c1-5-5",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求合成正弦波的振幅。\n$y=9\\sin x+12\\cos x$",
+    "en": "Find the amplitude of the combined sinusoid.\n$y=9\\sin x+12\\cos x$"
+   },
+   "answer": {
+    "zh": "所求值為 15。",
+    "en": "The requested value is 15."
+   },
+   "steps": [
+    {
+     "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "$A=\\sqrt{(9)^2+(12)^2}=15$",
+     "en": "$A=\\sqrt{(9)^2+(12)^2}=15$"
+    },
+    {
+     "zh": "振幅是係數對的歐氏長度。",
+     "en": "Amplitude is the Euclidean length of the coefficient pair."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "把兩係數視為互相垂直的分量。",
+     "en": "Represent the coefficients as perpendicular components."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-5-written-10",
+   "number": 10,
+   "lessonId": "c1-5-5",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "證明恆等式，並保留原本不允許的輸入。\n$\\frac{\\sin^2x}{1-\\cos x}=1+\\cos x$",
+    "en": "Prove the identity and preserve its original excluded inputs.\n$\\frac{\\sin^2x}{1-\\cos x}=1+\\cos x$"
+   },
+   "answer": {
+    "zh": "在 cos x≠1 處成立。",
+    "en": "Valid where cos x≠1."
+   },
+   "steps": [
+    {
+     "zh": "分解平方差。",
+     "en": "Factor a difference of squares."
+    },
+    {
+     "zh": "$\\sin^2x=1-\\cos^2x=(1-\\cos x)(1+\\cos x)$",
+     "en": "$\\sin^2x=1-\\cos^2x=(1-\\cos x)(1+\\cos x)$"
+    },
+    {
+     "zh": "化簡後右式的定義域比原左式較大。",
+     "en": "The simplified right side exists at more inputs than the original left side."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分解平方差。",
+     "en": "Factor a difference of squares."
+    },
+    {
+     "zh": "只在 1−cos x 非零時約去。",
+     "en": "Cancel only where 1−cos x is nonzero."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-5-number-11",
+   "number": 11,
+   "lessonId": "c1-5-5",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "α、β 均銳角，由所給值求 sin(α−β)。\n$\\sin\\alpha=3/5,\\quad\\cos\\alpha=4/5,\\quad\\sin\\beta=5/13,\\quad\\cos\\beta=12/13$",
+    "en": "For acute α and β, find sin(α−β) from the given values.\n$\\sin\\alpha=3/5,\\quad\\cos\\alpha=4/5,\\quad\\sin\\beta=5/13,\\quad\\cos\\beta=12/13$"
+   },
+   "answer": {
+    "zh": "所求值為 0.24615385。",
+    "en": "The requested value is 0.24615385."
+   },
+   "steps": [
+    {
+     "zh": "按差角公式配對正弦餘弦。",
+     "en": "Match the sine-cosine pairs in the subtraction formula."
+    },
+    {
+     "zh": "$\\sin(\\alpha-\\beta)=3/5\\cdot12/13-4/5\\cdot5/13=16/65$",
+     "en": "$\\sin(\\alpha-\\beta)=3/5\\cdot12/13-4/5\\cdot5/13=16/65$"
+    },
+    {
+     "zh": "負號在兩乘積之間。",
+     "en": "The minus sign belongs between the products."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按差角公式配對正弦餘弦。",
+     "en": "Match the sine-cosine pairs in the subtraction formula."
+    },
+    {
+     "zh": "兩乘積為 36/65 及 20/65。",
+     "en": "The two products are 36/65 and 20/65."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-5-number-12",
+   "number": 12,
+   "lessonId": "c1-5-5",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "tan α=2，求 tan 2α。\n$\\tan\\alpha=2$",
+    "en": "Given tan α=2, find tan 2α.\n$\\tan\\alpha=2$"
+   },
+   "answer": {
+    "zh": "所求值為 -1.33333333。",
+    "en": "The requested value is -1.33333333."
+   },
+   "steps": [
+    {
+     "zh": "用正切倍角恆等式。",
+     "en": "Use the tangent double-angle identity."
+    },
+    {
+     "zh": "$\\tan2\\alpha=\\frac{2\\tan\\alpha}{1-\\tan^2\\alpha}=4/(1-4)=-4/3$",
+     "en": "$\\tan2\\alpha=\\frac{2\\tan\\alpha}{1-\\tan^2\\alpha}=4/(1-4)=-4/3$"
+    },
+    {
+     "zh": "分母為負，決定結果符號。",
+     "en": "The denominator is negative, determining the sign."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用正切倍角恆等式。",
+     "en": "Use the tangent double-angle identity."
+    },
+    {
+     "zh": "檢查 1−tan²α 非零。",
+     "en": "Check that 1−tan²α is nonzero."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-5-written-13",
+   "number": 13,
+   "lessonId": "c1-5-5",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "推導 cos x cos y 的積化和差公式。\n$\\cos x\\cos y$",
+    "en": "Derive the product-to-sum identity for cos x cos y.\n$\\cos x\\cos y$"
+   },
+   "answer": {
+    "zh": "[cos(x−y)+cos(x+y)]/2。",
+    "en": "[cos(x−y)+cos(x+y)]/2."
+   },
+   "steps": [
+    {
+     "zh": "把兩個餘弦和差角公式相加。",
+     "en": "Add the two cosine addition formulas."
+    },
+    {
+     "zh": "$\\cos(x-y)+\\cos(x+y)=2\\cos x\\cos y$",
+     "en": "$\\cos(x-y)+\\cos(x+y)=2\\cos x\\cos y$"
+    },
+    {
+     "zh": "不須除以三角式，因此對所有實數 x、y 成立。",
+     "en": "No division by a trigonometric expression is needed, so the identity holds for all real x,y."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把兩個餘弦和差角公式相加。",
+     "en": "Add the two cosine addition formulas."
+    },
+    {
+     "zh": "正弦乘積項互相抵消。",
+     "en": "The sine-product terms cancel."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "三角恆等變換",
+    "en": "Trigonometric identities and transformations"
+   },
+   "body": {
+    "zh": "運用三角恆等變換，並明示角量單位及定義域。",
+    "en": "Use trigonometric identities and transformations with explicit angle units and domains."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "運用三角恆等變換，並明示角量單位及定義域。\n和角：和角公式須配對正弦與餘弦的乘積。\n等價形式：選與已知資料相符的倍角或半角形式。",
+    "en": "Use trigonometric identities and transformations with explicit angle units and domains.\nAngle sums: Use paired sine and cosine products in the addition identities.\nEquivalent forms: Choose a double-angle or half-angle form matching the given data."
+   }
+  },
+  {
+   "title": {
+    "zh": "和角",
+    "en": "Angle sums"
+   },
+   "body": {
+    "zh": "和角公式須配對正弦與餘弦的乘積。",
+    "en": "Use paired sine and cosine products in the addition identities."
+   },
+   "steps": [
+    {
+     "zh": "$\\sin(a+b)=\\sin a\\cos b+\\cos a\\sin b$",
+     "en": "$\\sin(a+b)=\\sin a\\cos b+\\cos a\\sin b$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：和角公式須配對正弦與餘弦的乘積。",
+    "en": "Expected reasoning: Use paired sine and cosine products in the addition identities."
+   }
+  },
+  {
+   "title": {
+    "zh": "等價形式",
+    "en": "Equivalent forms"
+   },
+   "body": {
+    "zh": "選與已知資料相符的倍角或半角形式。",
+    "en": "Choose a double-angle or half-angle form matching the given data."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：和角公式須配對正弦與餘弦的乘積。",
+    "en": "Expected reasoning: Use paired sine and cosine products in the addition identities."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 sin 75° 的精確值。",
+    "en": "Find the exact value of sin 75°."
+   },
+   "steps": [
+    {
+     "zh": "展開 sin(45° + 30°)，得 $(\\sqrt6+\\sqrt2)/4$。",
+     "en": "Expand sin(45° + 30°) to get $(\\sqrt6+\\sqrt2)/4$."
+    },
+    {
+     "zh": "改求 cos 15°，用 cos(45° − 30°) 得同一結果。",
+     "en": "Use cos 15° instead. Expand cos(45° − 30°) to get the same result."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n展開 sin(45° + 30°)，得 $(\\sqrt6+\\sqrt2)/4$。\n改求 cos 15°，用 cos(45° − 30°) 得同一結果。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nExpand sin(45° + 30°) to get $(\\sqrt6+\\sqrt2)/4$.\nUse cos 15° instead. Expand cos(45° − 30°) to get the same result."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+    "en": "Select an identity that matches the structure, retain signs and check denominators."
+   },
+   "questionId": "c1-5-5-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+    "en": "Select an identity that matches the structure, retain signs and check denominators."
+   },
+   "questionId": "c1-5-5-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+    "en": "Select an identity that matches the structure, retain signs and check denominators."
+   },
+   "questionId": "c1-5-5-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 sin 75° 的精確值。\nsin 75° 等於 sin 45° + sin 30°。",
+    "en": "Find the exact value of sin 75°.\nsin 75° equals sin 45° + sin 30°."
+   },
+   "steps": [
+    {
+     "zh": "右邊大於 1，超出正弦值域。",
+     "en": "The sum exceeds 1, outside the range of sine."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n右邊大於 1，超出正弦值域。\n約去因數不能恢復原本禁止的輸入。",
+    "en": "False\nThe sum exceeds 1, outside the range of sine.\nCancelled factors cannot restore originally forbidden inputs."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 右邊大於 1，超出正弦值域。",
+      "en": "Recheck the conditions. The sum exceeds 1, outside the range of sine."
+     },
+     {
+      "zh": "答對了。 右邊大於 1，超出正弦值域。",
+      "en": "Correct. The sum exceeds 1, outside the range of sine."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "由象限決定餘弦。",
+    "en": "Determine cosine using the quadrant."
+   },
+   "questionId": "c1-5-5-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選只含餘弦的倍角式。",
+    "en": "Choose the double-angle form involving cosine alone."
+   },
+   "questionId": "c1-5-5-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+    "en": "Select an identity that matches the structure, retain signs and check denominators."
+   },
+   "questionId": "c1-5-5-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+    "en": "Select an identity that matches the structure, retain signs and check denominators."
+   },
+   "questionId": "c1-5-5-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+    "en": "Select an identity that matches the structure, retain signs and check denominators."
+   },
+   "questionId": "c1-5-5-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+    "en": "Select an identity that matches the structure, retain signs and check denominators."
+   },
+   "questionId": "c1-5-5-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分解平方差。",
+    "en": "Factor a difference of squares."
+   },
+   "questionId": "c1-5-5-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按差角公式配對正弦餘弦。",
+    "en": "Match the sine-cosine pairs in the subtraction formula."
+   },
+   "questionId": "c1-5-5-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用正切倍角恆等式。",
+    "en": "Use the tangent double-angle identity."
+   },
+   "questionId": "c1-5-5-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把兩個餘弦和差角公式相加。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Add the two cosine addition formulas.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-5-5-written-13"
+  }
+ ]
+}

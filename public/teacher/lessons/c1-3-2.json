@@ -1,0 +1,1036 @@
+{
+ "id": "c1-3-2",
+ "chapter": "c1-3",
+ "kind": "lesson",
+ "title": {
+  "zh": "函數的基本性質",
+  "en": "Basic properties of functions"
+ },
+ "path": "teaching/senior-math/lessons/c1-3-2/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握函數的基本性質。",
+  "en": "Build understanding of basic properties of functions through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-3-2-example-1",
+   "number": 1,
+   "lessonId": "c1-3-2",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "說明在實數上的單調性並證明。\n$f(x)=-2x+2$",
+    "en": "State the monotonicity on the real line and justify it.\n$f(x)=-2x+2$"
+   },
+   "answer": {
+    "zh": "嚴格遞減。",
+    "en": "Strictly decreasing."
+   },
+   "steps": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "$x_1<x_2\\Rightarrow f(x_2)-f(x_1)=-2(x_2-x_1)<0$",
+     "en": "$x_1<x_2\\Rightarrow f(x_2)-f(x_1)=-2(x_2-x_1)<0$"
+    },
+    {
+     "zh": "定義比較按大小排列的輸入所對應輸出。",
+     "en": "The definition compares the outputs at ordered inputs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "斜率為負。",
+     "en": "The slope is negative."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-2-example-2",
+   "number": 2,
+   "lessonId": "c1-3-2",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "判斷在實數上的奇偶性。\n$f(x)=x^3+2x$",
+    "en": "Classify parity on the real line.\n$f(x)=x^3+2x$"
+   },
+   "answer": {
+    "zh": "奇函數。",
+    "en": "Odd."
+   },
+   "steps": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "$f(-x)=-x^3-2x=-f(x)$",
+     "en": "$f(-x)=-x^3-2x=-f(x)$"
+    },
+    {
+     "zh": "定義域關於零對稱。",
+     "en": "The domain is symmetric about zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "把每個 x 改為 −x。",
+     "en": "Replace every x by −x."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-2-example-3",
+   "number": 3,
+   "lessonId": "c1-3-2",
+   "chapter": "c1-3",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "函數在所列定義域是偶函數嗎？說明。\n$f(x)=x^2;\\quad x\\in[0,2]$",
+    "en": "Is the function even on its stated domain? Explain.\n$f(x)=x^2;\\quad x\\in[0,2]$"
+   },
+   "answer": {
+    "zh": "不是：定義域並不關於零對稱。",
+    "en": "No: the domain is not symmetric about zero."
+   },
+   "steps": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "$1\\in[0,2],\\quad -1\\notin[0,2]$",
+     "en": "$1\\in[0,2],\\quad -1\\notin[0,2]$"
+    },
+    {
+     "zh": "單靠代數式不能決定奇偶性。",
+     "en": "The algebraic expression alone does not determine parity."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "奇偶性要求 x 與 −x 均在定義域。",
+     "en": "A parity claim requires both x and −x in the domain."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-2-written-4",
+   "number": 4,
+   "lessonId": "c1-3-2",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "說明在實數上的單調性並證明。\n$f(x)=-3x+2$",
+    "en": "State the monotonicity on the real line and justify it.\n$f(x)=-3x+2$"
+   },
+   "answer": {
+    "zh": "嚴格遞減。",
+    "en": "Strictly decreasing."
+   },
+   "steps": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "$x_1<x_2\\Rightarrow f(x_2)-f(x_1)=-3(x_2-x_1)<0$",
+     "en": "$x_1<x_2\\Rightarrow f(x_2)-f(x_1)=-3(x_2-x_1)<0$"
+    },
+    {
+     "zh": "定義比較按大小排列的輸入所對應輸出。",
+     "en": "The definition compares the outputs at ordered inputs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "斜率為負。",
+     "en": "The slope is negative."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-2-written-5",
+   "number": 5,
+   "lessonId": "c1-3-2",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "判斷在實數上的奇偶性。\n$f(x)=x^3+3x$",
+    "en": "Classify parity on the real line.\n$f(x)=x^3+3x$"
+   },
+   "answer": {
+    "zh": "奇函數。",
+    "en": "Odd."
+   },
+   "steps": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "$f(-x)=-x^3-3x=-f(x)$",
+     "en": "$f(-x)=-x^3-3x=-f(x)$"
+    },
+    {
+     "zh": "定義域關於零對稱。",
+     "en": "The domain is symmetric about zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "把每個 x 改為 −x。",
+     "en": "Replace every x by −x."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-2-number-6",
+   "number": 6,
+   "lessonId": "c1-3-2",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "偶函數有以下函數值，求反射位置的值。\n$f(3)=8;\\quad f(-3)$",
+    "en": "An even function has the stated value. Find the reflected value.\n$f(3)=8;\\quad f(-3)$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "$f(-3)=f(3)=8$",
+     "en": "$f(-3)=f(3)=8$"
+    },
+    {
+     "zh": "偶對稱把圖像沿縱軸反射。",
+     "en": "Even symmetry reflects the graph across the vertical axis."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "使用 f(−x)=f(x)。",
+     "en": "Use f(−x)=f(x)."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-2-number-7",
+   "number": 7,
+   "lessonId": "c1-3-2",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求指定區間的最小值。\n$f(x)=(x-3)^2+2;\\quad x\\in[4,6]$",
+    "en": "Find the minimum on the stated interval.\n$f(x)=(x-3)^2+2;\\quad x\\in[4,6]$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "$x-3\\in[1,3];\\quad f(x)\\ge1^2+2=3$",
+     "en": "$x-3\\in[1,3];\\quad f(x)\\ge1^2+2=3$"
+    },
+    {
+     "zh": "不可把無限制的頂點值當成有限範圍的最小值。",
+     "en": "The unrestricted vertex value cannot be used as the constrained minimum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "頂點不在此區間內。",
+     "en": "The vertex lies outside this interval."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-2-written-8",
+   "number": 8,
+   "lessonId": "c1-3-2",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "加上一個常數如何影響單調性？請證明。\n$g(x)=f(x)+3$",
+    "en": "How does adding a constant affect monotonicity? Prove your answer.\n$g(x)=f(x)+3$"
+   },
+   "answer": {
+    "zh": "保持遞增或遞減性。",
+    "en": "It preserves increasing or decreasing behaviour."
+   },
+   "steps": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "$g(x_2)-g(x_1)=f(x_2)-f(x_1)$",
+     "en": "$g(x_2)-g(x_1)=f(x_2)-f(x_1)$"
+    },
+    {
+     "zh": "常數在每個輸出差中均被約去。",
+     "en": "The constant cancels from every output difference."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "以相減比較兩個輸出。",
+     "en": "Compare two outputs by subtraction."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-2-written-9",
+   "number": 9,
+   "lessonId": "c1-3-2",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "非零常數函數可以是奇函數嗎？說明。\n$f(x)=3,\\quad x\\in\\mathbb R$",
+    "en": "Can a nonzero constant function be odd? Explain.\n$f(x)=3,\\quad x\\in\\mathbb R$"
+   },
+   "answer": {
+    "zh": "不能；它是偶函數而非奇函數。",
+    "en": "No; it is even but not odd."
+   },
+   "steps": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "$f(-x)=3=f(x)\\ne-f(x)$",
+     "en": "$f(-x)=3=f(x)\\ne-f(x)$"
+    },
+    {
+     "zh": "對稱定義域上，只有零常數函數同時奇與偶。",
+     "en": "Only the zero constant function is both even and odd on a symmetric domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "奇性要求 c=−c。",
+     "en": "Oddness would require c=−c."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-2-written-10",
+   "number": 10,
+   "lessonId": "c1-3-2",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "f(x)=1/x 在自然定義域是奇函數嗎？說明定義域條件。\n$f(x)=1/x,\\quad x\\ne0$",
+    "en": "Is f(x)=1/x odd on its natural domain? Justify the domain condition.\n$f(x)=1/x,\\quad x\\ne0$"
+   },
+   "answer": {
+    "zh": "是。",
+    "en": "Yes."
+   },
+   "steps": [
+    {
+     "zh": "同時檢查定義域對稱及代數恆等式。",
+     "en": "Check both symmetry of the domain and the algebraic identity."
+    },
+    {
+     "zh": "$f(-x)=1/(-x)=-f(x);\\quad x\\ne0\\Rightarrow -x\\ne0$",
+     "en": "$f(-x)=1/(-x)=-f(x);\\quad x\\ne0\\Rightarrow -x\\ne0$"
+    },
+    {
+     "zh": "挖去零的實數域仍關於零對稱。",
+     "en": "The punctured real line remains symmetric about zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "同時檢查定義域對稱及代數恆等式。",
+     "en": "Check both symmetry of the domain and the algebraic identity."
+    },
+    {
+     "zh": "奇函數不一定須在零有定義。",
+     "en": "An odd function need not be defined at zero."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-2-written-11",
+   "number": 11,
+   "lessonId": "c1-3-2",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "說明在實數上的單調性並證明。\n$f(x)=-4x+2$",
+    "en": "State the monotonicity on the real line and justify it.\n$f(x)=-4x+2$"
+   },
+   "answer": {
+    "zh": "嚴格遞減。",
+    "en": "Strictly decreasing."
+   },
+   "steps": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "$x_1<x_2\\Rightarrow f(x_2)-f(x_1)=-4(x_2-x_1)<0$",
+     "en": "$x_1<x_2\\Rightarrow f(x_2)-f(x_1)=-4(x_2-x_1)<0$"
+    },
+    {
+     "zh": "定義比較按大小排列的輸入所對應輸出。",
+     "en": "The definition compares the outputs at ordered inputs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "斜率為負。",
+     "en": "The slope is negative."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-2-written-12",
+   "number": 12,
+   "lessonId": "c1-3-2",
+   "chapter": "c1-3",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "判斷在實數上的奇偶性。\n$f(x)=x^3+4x$",
+    "en": "Classify parity on the real line.\n$f(x)=x^3+4x$"
+   },
+   "answer": {
+    "zh": "奇函數。",
+    "en": "Odd."
+   },
+   "steps": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "$f(-x)=-x^3-4x=-f(x)$",
+     "en": "$f(-x)=-x^3-4x=-f(x)$"
+    },
+    {
+     "zh": "定義域關於零對稱。",
+     "en": "The domain is symmetric about zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "把每個 x 改為 −x。",
+     "en": "Replace every x by −x."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-2-number-13",
+   "number": 13,
+   "lessonId": "c1-3-2",
+   "chapter": "c1-3",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "偶函數有以下函數值，求反射位置的值。\n$f(4)=9;\\quad f(-4)$",
+    "en": "An even function has the stated value. Find the reflected value.\n$f(4)=9;\\quad f(-4)$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "$f(-4)=f(4)=9$",
+     "en": "$f(-4)=f(4)=9$"
+    },
+    {
+     "zh": "偶對稱把圖像沿縱軸反射。",
+     "en": "Even symmetry reflects the graph across the vertical axis."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "使用 f(−x)=f(x)。",
+     "en": "Use f(−x)=f(x)."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "函數的基本性質",
+    "en": "Basic properties of functions"
+   },
+   "body": {
+    "zh": "解讀及運用函數的基本性質，並檢查定義域。",
+    "en": "Interpret and use basic properties of functions with domain checks."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "解讀及運用函數的基本性質，並檢查定義域。\n單調性：比較定義域內任意一對有序輸入的輸出。\n奇偶性：檢查 f(−x)=±f(x) 前，定義域須對稱。",
+    "en": "Interpret and use basic properties of functions with domain checks.\nMonotonicity: Compare outputs at any ordered pair of domain inputs.\nParity: The domain must be symmetric before testing f(−x)=±f(x)."
+   }
+  },
+  {
+   "title": {
+    "zh": "單調性",
+    "en": "Monotonicity"
+   },
+   "body": {
+    "zh": "比較定義域內任意一對有序輸入的輸出。",
+    "en": "Compare outputs at any ordered pair of domain inputs."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：比較定義域內任意一對有序輸入的輸出。",
+    "en": "Expected reasoning: Compare outputs at any ordered pair of domain inputs."
+   }
+  },
+  {
+   "title": {
+    "zh": "奇偶性",
+    "en": "Parity"
+   },
+   "body": {
+    "zh": "檢查 f(−x)=±f(x) 前，定義域須對稱。",
+    "en": "The domain must be symmetric before testing f(−x)=±f(x)."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：比較定義域內任意一對有序輸入的輸出。",
+    "en": "Expected reasoning: Compare outputs at any ordered pair of domain inputs."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "證明 x² 在 [0,∞) 嚴格遞增。",
+    "en": "Show x² is strictly increasing on [0,∞)."
+   },
+   "steps": [
+    {
+     "zh": "若 0 ≤ u < v，則 $v^2-u^2=(v-u)(v+u)>0$。",
+     "en": "For 0 ≤ u < v, $v^2-u^2=(v-u)(v+u)>0$."
+    },
+    {
+     "zh": "邊長由 u 增至 v，正方形新增的面積為正。",
+     "en": "A square with side v adds positive area to the square of side u."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n若 0 ≤ u < v，則 $v^2-u^2=(v-u)(v+u)>0$。\n邊長由 u 增至 v，正方形新增的面積為正。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nFor 0 ≤ u < v, $v^2-u^2=(v-u)(v+u)>0$.\nA square with side v adds positive area to the square of side u."
+   }
+  },
+  {
+   "title": {
+    "zh": "同一高度",
+    "en": "Same height"
+   },
+   "body": {
+    "zh": "選取一點。附近是否還有另一個輸入，給出同一個函數值？",
+    "en": "Choose a point. Is there another nearby input with the same function value?"
+   },
+   "steps": [
+    {
+     "zh": "沿水平方向檢查其他交點，再以代數核對。",
+     "en": "Look along the horizontal line for other intersections. Verify algebraically."
+    }
+   ],
+   "notes": {
+    "zh": "比較局部與整個定義域。有限視窗不足以證明單調性。",
+    "en": "Compare local and global behaviour. A finite plot alone cannot prove monotonicity."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "x^2",
+    "params": [],
+    "probe": true,
+    "x": -1
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用性質的定義，並保持定義域清楚。",
+    "en": "Use the definition of the property and keep the domain in view."
+   },
+   "questionId": "c1-3-2-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用性質的定義，並保持定義域清楚。",
+    "en": "Use the definition of the property and keep the domain in view."
+   },
+   "questionId": "c1-3-2-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用性質的定義，並保持定義域清楚。",
+    "en": "Use the definition of the property and keep the domain in view."
+   },
+   "questionId": "c1-3-2-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "證明 x² 在 [0,∞) 嚴格遞增。\n同樣的結論適用於所有實數。",
+    "en": "Show x² is strictly increasing on [0,∞).\nThe same conclusion holds on all real numbers."
+   },
+   "steps": [
+    {
+     "zh": "−2 < −1 但 4 > 1。",
+     "en": "−2 < −1 but 4 > 1."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n−2 < −1 但 4 > 1。\n區間外頂點不能給出該區間的最小值。",
+    "en": "False\n−2 < −1 but 4 > 1.\nA vertex outside the allowed interval cannot give its minimum."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 −2 < −1 但 4 > 1。",
+      "en": "Recheck the conditions. −2 < −1 but 4 > 1."
+     },
+     {
+      "zh": "答對了。 −2 < −1 但 4 > 1。",
+      "en": "Correct. −2 < −1 but 4 > 1."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用性質的定義，並保持定義域清楚。",
+    "en": "Use the definition of the property and keep the domain in view."
+   },
+   "questionId": "c1-3-2-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用性質的定義，並保持定義域清楚。",
+    "en": "Use the definition of the property and keep the domain in view."
+   },
+   "questionId": "c1-3-2-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用性質的定義，並保持定義域清楚。",
+    "en": "Use the definition of the property and keep the domain in view."
+   },
+   "questionId": "c1-3-2-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用性質的定義，並保持定義域清楚。",
+    "en": "Use the definition of the property and keep the domain in view."
+   },
+   "questionId": "c1-3-2-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用性質的定義，並保持定義域清楚。",
+    "en": "Use the definition of the property and keep the domain in view."
+   },
+   "questionId": "c1-3-2-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用性質的定義，並保持定義域清楚。",
+    "en": "Use the definition of the property and keep the domain in view."
+   },
+   "questionId": "c1-3-2-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "同時檢查定義域對稱及代數恆等式。",
+    "en": "Check both symmetry of the domain and the algebraic identity."
+   },
+   "questionId": "c1-3-2-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用性質的定義，並保持定義域清楚。",
+    "en": "Use the definition of the property and keep the domain in view."
+   },
+   "questionId": "c1-3-2-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用性質的定義，並保持定義域清楚。",
+    "en": "Use the definition of the property and keep the domain in view."
+   },
+   "questionId": "c1-3-2-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用性質的定義，並保持定義域清楚。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Use the definition of the property and keep the domain in view.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-3-2-number-13"
+  }
+ ]
+}

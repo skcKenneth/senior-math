@@ -1,0 +1,965 @@
+{
+ "id": "s1-1-4",
+ "chapter": "s1-1",
+ "kind": "lesson",
+ "title": {
+  "zh": "空間向量的應用",
+  "en": "Applications of space vectors"
+ },
+ "path": "teaching/senior-math/lessons/s1-1-4/",
+ "count": 13,
+ "summary": {
+  "zh": "用方向及法向量建立角度、距離及空間位置關係。",
+  "en": "Use direction and normal vectors to establish angles, distances and spatial relations."
+ },
+ "questions": [
+  {
+   "id": "s1-1-4-example-1",
+   "number": 1,
+   "lessonId": "s1-1-4",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求兩直線銳角的餘弦。\n$u=(1,0,0), v=(1,2,0)$",
+    "en": "Find the cosine of the acute angle between the lines.\n$u=(1,0,0), v=(1,2,0)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.4472135955。",
+    "en": "The requested value is 0.4472135955."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\cos\\theta=1/\\sqrt{5}$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\cos\\theta=1/\\sqrt{5}$"
+    },
+    {
+     "zh": "內積取絕對值給出銳角。",
+     "en": "The absolute dot product selects the acute line angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$cosθ=|u·v|/(|u||v|)$",
+     "en": "Use this intermediate relation.\n$cosθ=|u·v|/(|u||v|)$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-4-example-2",
+   "number": 2,
+   "lessonId": "s1-1-4",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求 P 到平面的距離。\n$P=(3,0,0),\\quad \\Pi:3x+4y=0$",
+    "en": "Find the distance from P to the plane.\n$P=(3,0,0),\\quad \\Pi:3x+4y=0$"
+   },
+   "answer": {
+    "zh": "所求值為 1.8。",
+    "en": "The requested value is 1.8."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d=3(3)/\\sqrt{3^2+4^2}=1.8$",
+     "en": "Apply the stated relation and retain its conditions.\n$d=3(3)/\\sqrt{3^2+4^2}=1.8$"
+    },
+    {
+     "zh": "須除以法向量長度，直接代入的值不是距離。",
+     "en": "Normalize the plane normal; raw substitution is not a distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$d=|3x_P+4y_P|/5$",
+     "en": "Use this intermediate relation.\n$d=|3x_P+4y_P|/5$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-4-example-3",
+   "number": 3,
+   "lessonId": "s1-1-4",
+   "chapter": "s1-1",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求通過 P 且法向量為 n 的平面。\n$P=(1,2,4),\\quad n=(2,-1,3)$",
+    "en": "Find the plane through P with normal n.\n$P=(1,2,4),\\quad n=(2,-1,3)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$2x-y+3z=12$",
+    "en": "The requested relation or conclusion is shown below.\n$2x-y+3z=12$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2(x-1)-(y-2)+3(z-4)=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$2(x-1)-(y-2)+3(z-4)=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2x-y+3z=12$",
+     "en": "Apply the stated relation and retain its conditions.\n$2x-y+3z=12$"
+    },
+    {
+     "zh": "常數由通過的點決定；各係數構成法向量。",
+     "en": "The constant depends on the point; the coefficients specify the normal."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$n\\cdot(X-P)=0$",
+     "en": "Use this intermediate relation.\n$n\\cdot(X-P)=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-1-4-number-4",
+   "number": 4,
+   "lessonId": "s1-1-4",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求兩直線銳角的餘弦。\n$u=(1,0,0), v=(1,5,0)$",
+    "en": "Find the cosine of the acute angle between the lines.\n$u=(1,0,0), v=(1,5,0)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.196116135138。",
+    "en": "The requested value is 0.196116135138."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\cos\\theta=1/\\sqrt{26}$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\cos\\theta=1/\\sqrt{26}$"
+    },
+    {
+     "zh": "內積取絕對值給出銳角。",
+     "en": "The absolute dot product selects the acute line angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$cosθ=|u·v|/(|u||v|)$",
+     "en": "Use this intermediate relation.\n$cosθ=|u·v|/(|u||v|)$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-4-number-5",
+   "number": 5,
+   "lessonId": "s1-1-4",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求直線與平面夾角 α 的 sin α。\n$u=(1,0,1),\\quad \\Pi:z=0$",
+    "en": "Find sin α for the angle of the line with the plane.\n$u=(1,0,1),\\quad \\Pi:z=0$"
+   },
+   "answer": {
+    "zh": "所求值為 0.707106781187。",
+    "en": "The requested value is 0.707106781187."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n=(0,0,1)$",
+     "en": "Apply the stated relation and retain its conditions.\n$n=(0,0,1)$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\sin\\alpha=1/\\sqrt2$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\sin\\alpha=1/\\sqrt2$"
+    },
+    {
+     "zh": "平面法向量所成角互餘，因此直線與平面夾角使用正弦。",
+     "en": "Use sine for the line-plane angle because the normal angle is its complement."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\sin\\alpha=|u\\cdot n|/(|u||n|)$",
+     "en": "Use this intermediate relation.\n$\\sin\\alpha=|u\\cdot n|/(|u||n|)$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-4-number-6",
+   "number": 6,
+   "lessonId": "s1-1-4",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求兩平面銳角的餘弦。\n$n_1=(1,1,0),\\quad n_2=(0,1,1)$",
+    "en": "Find the cosine of the acute angle between the planes.\n$n_1=(1,1,0),\\quad n_2=(0,1,1)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n_1\\cdot n_2=1$",
+     "en": "Apply the stated relation and retain its conditions.\n$n_1\\cdot n_2=1$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\cos\\theta=1/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\cos\\theta=1/2$"
+    },
+    {
+     "zh": "法向量夾角決定兩平面的銳角。",
+     "en": "The angle between normals determines the acute plane angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\cos\\theta=|n_1\\cdot n_2|/(|n_1||n_2|)$",
+     "en": "Use this intermediate relation.\n$\\cos\\theta=|n_1\\cdot n_2|/(|n_1||n_2|)$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-4-number-7",
+   "number": 7,
+   "lessonId": "s1-1-4",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 P 到平面的距離。\n$P=(0,0,8),\\quad \\Pi:z=2$",
+    "en": "Find the distance from P to the plane.\n$P=(0,0,8),\\quad \\Pi:z=2$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d=|8-2|=6$",
+     "en": "Apply the stated relation and retain its conditions.\n$d=|8-2|=6$"
+    },
+    {
+     "zh": "法向位移給出最短距離。",
+     "en": "The normal displacement gives the shortest distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$d=|z_P-2|$",
+     "en": "Use this intermediate relation.\n$d=|z_P-2|$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-4-number-8",
+   "number": 8,
+   "lessonId": "s1-1-4",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 P 到平面的距離。\n$P=(0,0,9),\\quad \\Pi:z=2$",
+    "en": "Find the distance from P to the plane.\n$P=(0,0,9),\\quad \\Pi:z=2$"
+   },
+   "answer": {
+    "zh": "所求值為 7。",
+    "en": "The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d=|9-2|=7$",
+     "en": "Apply the stated relation and retain its conditions.\n$d=|9-2|=7$"
+    },
+    {
+     "zh": "法向位移給出最短距離。",
+     "en": "The normal displacement gives the shortest distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$d=|z_P-2|$",
+     "en": "Use this intermediate relation.\n$d=|z_P-2|$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-4-number-9",
+   "number": 9,
+   "lessonId": "s1-1-4",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 P 到平面的距離。\n$P=(10,0,0),\\quad \\Pi:3x+4y=0$",
+    "en": "Find the distance from P to the plane.\n$P=(10,0,0),\\quad \\Pi:3x+4y=0$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d=3(10)/\\sqrt{3^2+4^2}=6$",
+     "en": "Apply the stated relation and retain its conditions.\n$d=3(10)/\\sqrt{3^2+4^2}=6$"
+    },
+    {
+     "zh": "須除以法向量長度，直接代入的值不是距離。",
+     "en": "Normalize the plane normal; raw substitution is not a distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$d=|3x_P+4y_P|/5$",
+     "en": "Use this intermediate relation.\n$d=|3x_P+4y_P|/5$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-4-written-10",
+   "number": 10,
+   "lessonId": "s1-1-4",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "整條直線是否位於此平面？\n$X=(0,0,11)+s(1,-1,0), \\Pi:x+y+z=11$",
+    "en": "Does the entire line lie in the plane?\n$X=(0,0,11)+s(1,-1,0), \\Pi:x+y+z=11$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\ell\\subset\\Pi$",
+    "en": "The requested relation or conclusion is shown below.\n$\\ell\\subset\\Pi$"
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x+y+z=s-s+11=11$",
+     "en": "Apply the stated relation and retain its conditions.\n$x+y+z=s-s+11=11$"
+    },
+    {
+     "zh": "方向平行，加上有一點在平面上，可證明包含關係。",
+     "en": "Direction parallelism plus an incident point proves containment."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "n·u=0，且起點在平面上。",
+     "en": "n·u=0 and the initial point is in the plane."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-1-4-written-11",
+   "number": 11,
+   "lessonId": "s1-1-4",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求通過 P 且法向量為 n 的平面。\n$P=(1,2,12),\\quad n=(2,-1,3)$",
+    "en": "Find the plane through P with normal n.\n$P=(1,2,12),\\quad n=(2,-1,3)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$2x-y+3z=36$",
+    "en": "The requested relation or conclusion is shown below.\n$2x-y+3z=36$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2(x-1)-(y-2)+3(z-12)=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$2(x-1)-(y-2)+3(z-12)=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2x-y+3z=36$",
+     "en": "Apply the stated relation and retain its conditions.\n$2x-y+3z=36$"
+    },
+    {
+     "zh": "常數由通過的點決定；各係數構成法向量。",
+     "en": "The constant depends on the point; the coefficients specify the normal."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$n\\cdot(X-P)=0$",
+     "en": "Use this intermediate relation.\n$n\\cdot(X-P)=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-1-4-written-12",
+   "number": 12,
+   "lessonId": "s1-1-4",
+   "chapter": "s1-1",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "整條直線是否位於此平面？\n$X=(0,0,13)+s(1,-1,0), \\Pi:x+y+z=13$",
+    "en": "Does the entire line lie in the plane?\n$X=(0,0,13)+s(1,-1,0), \\Pi:x+y+z=13$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\ell\\subset\\Pi$",
+    "en": "The requested relation or conclusion is shown below.\n$\\ell\\subset\\Pi$"
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x+y+z=s-s+13=13$",
+     "en": "Apply the stated relation and retain its conditions.\n$x+y+z=s-s+13=13$"
+    },
+    {
+     "zh": "方向平行，加上有一點在平面上，可證明包含關係。",
+     "en": "Direction parallelism plus an incident point proves containment."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "n·u=0，且起點在平面上。",
+     "en": "n·u=0 and the initial point is in the plane."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-1-4-written-13",
+   "number": 13,
+   "lessonId": "s1-1-4",
+   "chapter": "s1-1",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求通過 P 且法向量為 n 的平面。\n$P=(1,2,14),\\quad n=(2,-1,3)$",
+    "en": "Find the plane through P with normal n.\n$P=(1,2,14),\\quad n=(2,-1,3)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$2x-y+3z=42$",
+    "en": "The requested relation or conclusion is shown below.\n$2x-y+3z=42$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2(x-1)-(y-2)+3(z-14)=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$2(x-1)-(y-2)+3(z-14)=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2x-y+3z=42$",
+     "en": "Apply the stated relation and retain its conditions.\n$2x-y+3z=42$"
+    },
+    {
+     "zh": "常數由通過的點決定；各係數構成法向量。",
+     "en": "The constant depends on the point; the coefficients specify the normal."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$n\\cdot(X-P)=0$",
+     "en": "Use this intermediate relation.\n$n\\cdot(X-P)=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "空間向量的應用",
+    "en": "Applications of space vectors"
+   },
+   "body": {
+    "zh": "用方向及法向量建立角度、距離及空間位置關係。",
+    "en": "Use direction and normal vectors to establish angles, distances and spatial relations."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "法向量：平面的法向量垂直於平面內所有方向。\n角度與距離：直線、平面的夾角取銳角或直角；法向量須非零，距離非負。",
+    "en": "Normals: A plane normal is perpendicular to every direction in the plane.\nAngles and distance: Use acute line/plane angles; normals must be nonzero and distances nonnegative."
+   }
+  },
+  {
+   "title": {
+    "zh": "法向量",
+    "en": "Normals"
+   },
+   "body": {
+    "zh": "平面的法向量垂直於平面內所有方向。",
+    "en": "A plane normal is perpendicular to every direction in the plane."
+   },
+   "steps": [
+    {
+     "zh": "$n\\cdot(X-P)=0$",
+     "en": "$n\\cdot(X-P)=0$"
+    }
+   ],
+   "notes": {
+    "zh": "直線與平面的夾角，與直線方向及平面法向量的夾角互餘。",
+    "en": "The line-plane angle is complementary to the angle between the line direction and plane normal."
+   }
+  },
+  {
+   "title": {
+    "zh": "角度與距離",
+    "en": "Angles and distance"
+   },
+   "body": {
+    "zh": "直線、平面的夾角取銳角或直角；法向量須非零，距離非負。",
+    "en": "Use acute line/plane angles; normals must be nonzero and distances nonnegative."
+   },
+   "steps": [
+    {
+     "zh": "$d=\\frac{|n\\cdot(P-P_0)|}{|n|}$",
+     "en": "$d=\\frac{|n\\cdot(P-P_0)|}{|n|}$"
+    }
+   ],
+   "notes": {
+    "zh": "直線與平面的夾角，與直線方向及平面法向量的夾角互餘。",
+    "en": "The line-plane angle is complementary to the angle between the line direction and plane normal."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 (1,2,3) 到平面 z = 1 的距離。",
+    "en": "Find the distance from (1,2,3) to z = 1."
+   },
+   "steps": [
+    {
+     "zh": "垂足是 (1,2,1)，距離為 2。",
+     "en": "The foot is (1,2,1), at distance 2."
+    },
+    {
+     "zh": "在法向量 (0,0,1) 上投影，取 3 − 1 的絕對值。",
+     "en": "Project onto normal (0,0,1) and take the absolute difference in heights."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n垂足是 (1,2,1)，距離為 2。\n在法向量 (0,0,1) 上投影，取 3 − 1 的絕對值。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe foot is (1,2,1), at distance 2.\nProject onto normal (0,0,1) and take the absolute difference in heights."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-4-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-4-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-1-4-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 (1,2,3) 到平面 z = 1 的距離。\n平面寫成 2z = 2，距離仍是 2。",
+    "en": "Find the distance from (1,2,3) to z = 1.\nWriting the plane as 2z = 2 leaves distance 2."
+   },
+   "steps": [
+    {
+     "zh": "代入所得差 4 要除以法向量的模 2。",
+     "en": "Divide the residual 4 by the normal length 2."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n代入所得差 4 要除以法向量的模 2。\n直線與平面的夾角，與直線方向及平面法向量的夾角互餘。",
+    "en": "True\nDivide the residual 4 by the normal length 2.\nThe line-plane angle is complementary to the angle between the line direction and plane normal."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 代入所得差 4 要除以法向量的模 2。",
+      "en": "Correct. Divide the residual 4 by the normal length 2."
+     },
+     {
+      "zh": "再檢查條件。 代入所得差 4 要除以法向量的模 2。",
+      "en": "Recheck the conditions. Divide the residual 4 by the normal length 2."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-4-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-4-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-4-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-4-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-4-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-4-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-4-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-1-4-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-4-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Translate the geometric condition into a coordinate equation.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s1-1-4-written-13"
+  }
+ ]
+}

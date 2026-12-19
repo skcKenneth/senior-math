@@ -1,0 +1,996 @@
+{
+ "id": "s2-5-1",
+ "chapter": "s2-5",
+ "kind": "lesson",
+ "title": {
+  "zh": "導數的概念及其意義",
+  "en": "Derivative: concept and meaning"
+ },
+ "path": "teaching/senior-math/lessons/s2-5-1/",
+ "count": 13,
+ "summary": {
+  "zh": "區分平均與瞬時變化率，從極限推導切線。",
+  "en": "Distinguish average and instantaneous rates and derive tangents from a limit."
+ },
+ "questions": [
+  {
+   "id": "s2-5-1-example-1",
+   "number": 1,
+   "lessonId": "s2-5-1",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "由極限求 x² 在 x=t 的導數。\n$t=2$",
+    "en": "Find the derivative of x² at x=t from the limit.\n$t=2$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(2)=\\lim_{h\\to0}(4+h)=4$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(2)=\\lim_{h\\to0}(4+h)=4$"
+    },
+    {
+     "zh": "只有 h≠0 時才約去 h，再求極限。",
+     "en": "Cancel h only while h≠0, then take the limit."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$[(t+h)^2-t^2]/h=2t+h$",
+     "en": "Use this intermediate relation.\n$[(t+h)^2-t^2]/h=2t+h$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-1-example-2",
+   "number": 2,
+   "lessonId": "s2-5-1",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "|x−t| 在 x=t 可微嗎？\n$t=3$",
+    "en": "Is |x−t| differentiable at x=t?\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$f\\prime(3)\\text{ undefined}$",
+    "en": "The requested relation or conclusion is shown below.\n$f\\prime(3)\\text{ undefined}$"
+   },
+   "steps": [
+    {
+     "zh": "比較左右差商。",
+     "en": "Compare the left and right difference quotients."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$h>0: |h|/h=1$",
+     "en": "Apply the stated relation and retain its conditions.\n$h>0: |h|/h=1$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$h<0: |h|/h=−1$",
+     "en": "Apply the stated relation and retain its conditions.\n$h<0: |h|/h=−1$"
+    },
+    {
+     "zh": "連續不能消除左右導數不相同的問題。",
+     "en": "Continuity does not remove the mismatch in the one-sided derivatives."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較左右差商。",
+     "en": "Compare the left and right difference quotients."
+    },
+    {
+     "zh": "使用此中間關係式。\n$|h|/h$",
+     "en": "Use this intermediate relation.\n$|h|/h$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-5-1-example-3",
+   "number": 3,
+   "lessonId": "s2-5-1",
+   "chapter": "s2-5",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求 y=x² 在 x=t 的法線。\n$t=4$",
+    "en": "Find the normal to y=x² at x=t.\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y-16=-\\frac1{8}(x-4)$",
+    "en": "The requested relation or conclusion is shown below.\n$y-16=-\\frac1{8}(x-4)$"
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m_{\\rm tangent}=8\\ne0$",
+     "en": "Apply the stated relation and retain its conditions.\n$m_{\\rm tangent}=8\\ne0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m_{\\rm normal}=-1/8$",
+     "en": "Apply the stated relation and retain its conditions.\n$m_{\\rm normal}=-1/8$"
+    },
+    {
+     "zh": "此題導數非零；若切線斜率為零，法線應為鉛直線。",
+     "en": "The given derivative is nonzero; a zero tangent slope would require a vertical normal."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$m_{\\rm normal}=-1/f\\prime(t)$",
+     "en": "Use this intermediate relation.\n$m_{\\rm normal}=-1/f\\prime(t)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-5-1-number-4",
+   "number": 4,
+   "lessonId": "s2-5-1",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "由極限求 x² 在 x=t 的導數。\n$t=5$",
+    "en": "Find the derivative of x² at x=t from the limit.\n$t=5$"
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(5)=\\lim_{h\\to0}(10+h)=10$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(5)=\\lim_{h\\to0}(10+h)=10$"
+    },
+    {
+     "zh": "只有 h≠0 時才約去 h，再求極限。",
+     "en": "Cancel h only while h≠0, then take the limit."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$[(t+h)^2-t^2]/h=2t+h$",
+     "en": "Use this intermediate relation.\n$[(t+h)^2-t^2]/h=2t+h$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-1-number-5",
+   "number": 5,
+   "lessonId": "s2-5-1",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 x² 從 t 到 t+1 的平均變化率。\n$t=6$",
+    "en": "Find the average rate of x² from t to t+1.\n$t=6$"
+   },
+   "answer": {
+    "zh": "所求值為 13。",
+    "en": "The requested value is 13."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(7)^2-6^2=13$",
+     "en": "Apply the stated relation and retain its conditions.\n$(7)^2-6^2=13$"
+    },
+    {
+     "zh": "有限區間的割線變化率通常不是端點的導數。",
+     "en": "A secant rate over a finite interval is not generally the endpoint derivative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$[f(t+1)-f(t)]/1$",
+     "en": "Use this intermediate relation.\n$[f(t+1)-f(t)]/1$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-1-number-6",
+   "number": 6,
+   "lessonId": "s2-5-1",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "位置 s(u)=u²+3u。求 u=t 時速度。\n$t=7$",
+    "en": "Position is s(u)=u²+3u. Find velocity at u=t.\n$t=7$"
+   },
+   "answer": {
+    "zh": "所求值為 17。",
+    "en": "The requested value is 17."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$v(7)=17$",
+     "en": "Apply the stated relation and retain its conditions.\n$v(7)=17$"
+    },
+    {
+     "zh": "速度單位是位置單位除以時間單位；加速度須再求一次導數。",
+     "en": "Velocity has position-units per time-unit; acceleration would require another derivative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$v(u)=s\\prime(u)=2u+3$",
+     "en": "Use this intermediate relation.\n$v(u)=s\\prime(u)=2u+3$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-1-written-7",
+   "number": 7,
+   "lessonId": "s2-5-1",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求 y=x² 在 x=t 的切線。\n$t=8$",
+    "en": "Find the tangent to y=x² at x=t.\n$t=8$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y-64=16(x-8)$",
+    "en": "The requested relation or conclusion is shown below.\n$y-64=16(x-8)$"
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m=16$",
+     "en": "Apply the stated relation and retain its conditions.\n$m=16$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y-64=16(x-8)$",
+     "en": "Apply the stated relation and retain its conditions.\n$y-64=16(x-8)$"
+    },
+    {
+     "zh": "斜率本身不是直線方程；須包含切點。",
+     "en": "A slope alone is not a line equation; include the point of contact."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$m=f\\prime(t),\\quad P=(t,t^2)$",
+     "en": "Use this intermediate relation.\n$m=f\\prime(t),\\quad P=(t,t^2)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-5-1-written-8",
+   "number": 8,
+   "lessonId": "s2-5-1",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求 y=x² 在 x=t 的切線。\n$t=9$",
+    "en": "Find the tangent to y=x² at x=t.\n$t=9$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y-81=18(x-9)$",
+    "en": "The requested relation or conclusion is shown below.\n$y-81=18(x-9)$"
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m=18$",
+     "en": "Apply the stated relation and retain its conditions.\n$m=18$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y-81=18(x-9)$",
+     "en": "Apply the stated relation and retain its conditions.\n$y-81=18(x-9)$"
+    },
+    {
+     "zh": "斜率本身不是直線方程；須包含切點。",
+     "en": "A slope alone is not a line equation; include the point of contact."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$m=f\\prime(t),\\quad P=(t,t^2)$",
+     "en": "Use this intermediate relation.\n$m=f\\prime(t),\\quad P=(t,t^2)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-5-1-written-9",
+   "number": 9,
+   "lessonId": "s2-5-1",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "|x−t| 在 x=t 可微嗎？\n$t=10$",
+    "en": "Is |x−t| differentiable at x=t?\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$f\\prime(10)\\text{ undefined}$",
+    "en": "The requested relation or conclusion is shown below.\n$f\\prime(10)\\text{ undefined}$"
+   },
+   "steps": [
+    {
+     "zh": "比較左右差商。",
+     "en": "Compare the left and right difference quotients."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$h>0: |h|/h=1$",
+     "en": "Apply the stated relation and retain its conditions.\n$h>0: |h|/h=1$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$h<0: |h|/h=−1$",
+     "en": "Apply the stated relation and retain its conditions.\n$h<0: |h|/h=−1$"
+    },
+    {
+     "zh": "連續不能消除左右導數不相同的問題。",
+     "en": "Continuity does not remove the mismatch in the one-sided derivatives."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較左右差商。",
+     "en": "Compare the left and right difference quotients."
+    },
+    {
+     "zh": "使用此中間關係式。\n$|h|/h$",
+     "en": "Use this intermediate relation.\n$|h|/h$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-5-1-number-10",
+   "number": 10,
+   "lessonId": "s2-5-1",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "水箱體積 V(h)=3h²。求 h=t 時 dV/dh。\n$t=11$",
+    "en": "A tank volume V(h)=3h². Find dV/dh at h=t.\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求值為 66。",
+    "en": "The requested value is 66."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$V'(11)=66$",
+     "en": "Apply the stated relation and retain its conditions.\n$V'(11)=66$"
+    },
+    {
+     "zh": "此導數是體積對高度的變化率，不一定是對時間的變化率。",
+     "en": "The derivative is volume change per height change, not necessarily volume change per time."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$dV/dh=6h$",
+     "en": "Use this intermediate relation.\n$dV/dh=6h$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-1-written-11",
+   "number": 11,
+   "lessonId": "s2-5-1",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求 y=x² 在 x=t 的法線。\n$t=12$",
+    "en": "Find the normal to y=x² at x=t.\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y-144=-\\frac1{24}(x-12)$",
+    "en": "The requested relation or conclusion is shown below.\n$y-144=-\\frac1{24}(x-12)$"
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m_{\\rm tangent}=24\\ne0$",
+     "en": "Apply the stated relation and retain its conditions.\n$m_{\\rm tangent}=24\\ne0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m_{\\rm normal}=-1/24$",
+     "en": "Apply the stated relation and retain its conditions.\n$m_{\\rm normal}=-1/24$"
+    },
+    {
+     "zh": "此題導數非零；若切線斜率為零，法線應為鉛直線。",
+     "en": "The given derivative is nonzero; a zero tangent slope would require a vertical normal."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$m_{\\rm normal}=-1/f\\prime(t)$",
+     "en": "Use this intermediate relation.\n$m_{\\rm normal}=-1/f\\prime(t)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-5-1-number-12",
+   "number": 12,
+   "lessonId": "s2-5-1",
+   "chapter": "s2-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "水箱體積 V(h)=3h²。求 h=t 時 dV/dh。\n$t=13$",
+    "en": "A tank volume V(h)=3h². Find dV/dh at h=t.\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求值為 78。",
+    "en": "The requested value is 78."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$V'(13)=78$",
+     "en": "Apply the stated relation and retain its conditions.\n$V'(13)=78$"
+    },
+    {
+     "zh": "此導數是體積對高度的變化率，不一定是對時間的變化率。",
+     "en": "The derivative is volume change per height change, not necessarily volume change per time."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$dV/dh=6h$",
+     "en": "Use this intermediate relation.\n$dV/dh=6h$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-1-written-13",
+   "number": 13,
+   "lessonId": "s2-5-1",
+   "chapter": "s2-5",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求 y=x² 在 x=t 的法線。\n$t=14$",
+    "en": "Find the normal to y=x² at x=t.\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y-196=-\\frac1{28}(x-14)$",
+    "en": "The requested relation or conclusion is shown below.\n$y-196=-\\frac1{28}(x-14)$"
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m_{\\rm tangent}=28\\ne0$",
+     "en": "Apply the stated relation and retain its conditions.\n$m_{\\rm tangent}=28\\ne0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m_{\\rm normal}=-1/28$",
+     "en": "Apply the stated relation and retain its conditions.\n$m_{\\rm normal}=-1/28$"
+    },
+    {
+     "zh": "此題導數非零；若切線斜率為零，法線應為鉛直線。",
+     "en": "The given derivative is nonzero; a zero tangent slope would require a vertical normal."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$m_{\\rm normal}=-1/f\\prime(t)$",
+     "en": "Use this intermediate relation.\n$m_{\\rm normal}=-1/f\\prime(t)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "導數的概念及其意義",
+    "en": "Derivative: concept and meaning"
+   },
+   "body": {
+    "zh": "區分平均與瞬時變化率，從極限推導切線。",
+    "en": "Distinguish average and instantaneous rates and derive tangents from a limit."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：區分平均與瞬時變化率，從極限推導切線。\n適用條件：差商要求 h≠0；可微要求左右極限相同且有限。",
+    "en": "Defining relation: Distinguish average and instantaneous rates and derive tangents from a limit.\nConditions: The difference quotient uses h≠0; differentiability requires a finite common two-sided limit."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "區分平均與瞬時變化率，從極限推導切線。",
+    "en": "Distinguish average and instantaneous rates and derive tangents from a limit."
+   },
+   "steps": [
+    {
+     "zh": "$f\\prime(a)=\\lim_{h\\to0}[f(a+h)-f(a)]/h$",
+     "en": "$f\\prime(a)=\\lim_{h\\to0}[f(a+h)-f(a)]/h$"
+    }
+   ],
+   "notes": {
+    "zh": "連續本身不能保證可微。",
+    "en": "Continuity alone does not imply differentiability."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "差商要求 h≠0；可微要求左右極限相同且有限。",
+    "en": "The difference quotient uses h≠0; differentiability requires a finite common two-sided limit."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "連續本身不能保證可微。",
+    "en": "Continuity alone does not imply differentiability."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 f(x) = x² 在 3 的切線斜率。",
+    "en": "Find the tangent slope of f(x) = x² at 3."
+   },
+   "steps": [
+    {
+     "zh": "差商 $((3+h)^2-9)/h=6+h$，令 h 趨零得 6。",
+     "en": "The quotient $((3+h)^2-9)/h=6+h$ tends to 6."
+    },
+    {
+     "zh": "冪法則得 f′(3) = 2 × 3 = 6。",
+     "en": "The power rule gives f′(3) = 6."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n差商 $((3+h)^2-9)/h=6+h$，令 h 趨零得 6。\n冪法則得 f′(3) = 2 × 3 = 6。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe quotient $((3+h)^2-9)/h=6+h$ tends to 6.\nThe power rule gives f′(3) = 6."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-1-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較左右差商。",
+    "en": "Compare the left and right difference quotients."
+   },
+   "questionId": "s2-5-1-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-1-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 f(x) = x² 在 3 的切線斜率。\n可直接把 h = 0 代入原差商。",
+    "en": "Find the tangent slope of f(x) = x² at 3.\nSubstituting h = 0 directly into the original quotient works."
+   },
+   "steps": [
+    {
+     "zh": "原差商在 h = 0 無定義。",
+     "en": "The original quotient is undefined there."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n原差商在 h = 0 無定義。\n連續本身不能保證可微。",
+    "en": "False\nThe original quotient is undefined there.\nContinuity alone does not imply differentiability."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 原差商在 h = 0 無定義。",
+      "en": "Recheck the conditions. The original quotient is undefined there."
+     },
+     {
+      "zh": "答對了。 原差商在 h = 0 無定義。",
+      "en": "Correct. The original quotient is undefined there."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-1-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-1-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-1-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-1-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-1-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較左右差商。",
+    "en": "Compare the left and right difference quotients."
+   },
+   "questionId": "s2-5-1-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-1-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-1-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-1-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Differentiate the specified function and substitute only after differentiating.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s2-5-1-written-13"
+  }
+ ]
+}

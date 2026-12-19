@@ -1,0 +1,911 @@
+{
+ "id": "c2-9-1",
+ "chapter": "c2-9",
+ "kind": "lesson",
+ "title": {
+  "zh": "隨機抽樣",
+  "en": "Random sampling"
+ },
+ "path": "teaching/senior-math/lessons/c2-9-1/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握隨機抽樣。",
+  "en": "Build understanding of random sampling through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c2-9-1-example-1",
+   "number": 1,
+   "lessonId": "c2-9-1",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "母體有100k名學生，簡單隨機抽樣取10k人。求每人被抽中的概率。\n$k=2$",
+    "en": "A population has 100k students and a simple random sample has 10k. Find each student’s inclusion probability.\n$k=2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.1。",
+    "en": "The requested value is 0.1."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$p=20/200=0.1$",
+     "en": "$p=20/200=0.1$"
+    },
+    {
+     "zh": "這是被抽中概率，不是會回覆調查的人數比例。",
+     "en": "This is inclusion probability, not the fraction who will answer a survey."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "簡單隨機抽樣要求每人機會相同。",
+     "en": "All students must have the same chance under simple random sampling."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-1-example-2",
+   "number": 2,
+   "lessonId": "c2-9-1",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "分層樣本共10k人，母體有60k初中、40k高中。按比例分配，求高中樣本數。\n$k=2$",
+    "en": "A stratified sample has total 10k from a school with 60k junior and 40k senior students. Find the senior sample size under proportional allocation.\n$k=2$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$n_s=20\\cdot80/200=8$",
+     "en": "$n_s=20\\cdot80/200=8$"
+    },
+    {
+     "zh": "分層抽樣保留重要子群代表性。",
+     "en": "Stratification keeps important subgroups represented."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "配合該層在母體中的比例。",
+     "en": "Match the stratum’s population fraction."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-1-example-3",
+   "number": 3,
+   "lessonId": "c2-9-1",
+   "chapter": "c2-9",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "研究涵蓋全部100k名學生，但尺有+1厘米偏差。有抽樣誤差嗎？有測量偏差嗎？\n$k=2$",
+    "en": "A school studies all 100k students but measures everyone’s height with a ruler biased by +1 cm. Is there sampling error? Is there measurement bias?\n$k=2$"
+   },
+   "answer": {
+    "zh": "選取方面沒有抽樣誤差，但仍有系統測量偏差。",
+    "en": "No sampling error from selection; yes, a systematic measurement bias remains."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$\\text{census}\\ne\\text{error-free measurement}$",
+     "en": "$\\text{census}\\ne\\text{error-free measurement}$"
+    },
+    {
+     "zh": "普查不能消除測量、處理或無回覆問題。",
+     "en": "A census does not remove measurement, processing or nonresponse problems."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "分清涵蓋範圍及測量方式。",
+     "en": "Separate coverage from how the measurement was obtained."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-1-number-4",
+   "number": 4,
+   "lessonId": "c2-9-1",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "母體有100k名學生，簡單隨機抽樣取10k人。求每人被抽中的概率。\n$k=3$",
+    "en": "A population has 100k students and a simple random sample has 10k. Find each student’s inclusion probability.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.1。",
+    "en": "The requested value is 0.1."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$p=30/300=0.1$",
+     "en": "$p=30/300=0.1$"
+    },
+    {
+     "zh": "這是被抽中概率，不是會回覆調查的人數比例。",
+     "en": "This is inclusion probability, not the fraction who will answer a survey."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "簡單隨機抽樣要求每人機會相同。",
+     "en": "All students must have the same chance under simple random sampling."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-1-number-5",
+   "number": 5,
+   "lessonId": "c2-9-1",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "分層樣本共10k人，母體有60k初中、40k高中。按比例分配，求高中樣本數。\n$k=3$",
+    "en": "A stratified sample has total 10k from a school with 60k junior and 40k senior students. Find the senior sample size under proportional allocation.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$n_s=30\\cdot120/300=12$",
+     "en": "$n_s=30\\cdot120/300=12$"
+    },
+    {
+     "zh": "分層抽樣保留重要子群代表性。",
+     "en": "Stratification keeps important subgroups represented."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "配合該層在母體中的比例。",
+     "en": "Match the stratum’s population fraction."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-1-number-6",
+   "number": 6,
+   "lessonId": "c2-9-1",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "從有序母體100k人中作系統抽樣取10k人。求抽樣間距。\n$k=3$",
+    "en": "Systematically select 10k from an ordered population of 100k. Find the interval.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$h=N/n=300/30=10$",
+     "en": "$h=N/n=300/30=10$"
+    },
+    {
+     "zh": "須隨機選起點，並檢查排列是否有週期性。",
+     "en": "Choose a random start and inspect ordering for periodicity."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "母體人數除以樣本人數。",
+     "en": "Divide population size by sample size."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-1-written-7",
+   "number": 7,
+   "lessonId": "c2-9-1",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "自願網上投票收到20k份回覆。回覆很多能消除自選偏差嗎？\n$k=3$",
+    "en": "A voluntary web poll receives 20k replies. Does the large reply count remove self-selection bias?\n$k=3$"
+   },
+   "answer": {
+    "zh": "不能；參與可能取決於正在量度的意見。",
+    "en": "No; participation may depend on the opinion being measured."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$\\text{large }n\\not\\Rightarrow\\text{representative sample}$",
+     "en": "$\\text{large }n\\not\\Rightarrow\\text{representative sample}$"
+    },
+    {
+     "zh": "大型偏差樣本仍可有系統地誤導。",
+     "en": "A large biased sample can remain systematically misleading."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "分清精確度與代表性。",
+     "en": "Separate precision from representativeness."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-1-number-8",
+   "number": 8,
+   "lessonId": "c2-9-1",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "抽中10k人，只有6k回覆。求回覆率。\n$k=3$",
+    "en": "A selected sample has 10k people but only 6k reply. Find the response rate.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.6。",
+    "en": "The requested value is 0.6."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$r=18/30=0.6$",
+     "en": "$r=18/30=0.6$"
+    },
+    {
+     "zh": "回覆者與不回覆者不同時，可能有無回覆偏差。",
+     "en": "Nonresponse can create bias if respondents differ from nonrespondents."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "分母用抽中的人，不是整個母體。",
+     "en": "Use selected people, not the whole population, in the denominator."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-1-number-9",
+   "number": 9,
+   "lessonId": "c2-9-1",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "從k+2人母體放回抽兩次。求兩次抽中同一人的概率。\n$k=3$",
+    "en": "Sampling with replacement chooses 2 people from a population of k+2. Find the probability the same person appears twice.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.2。",
+    "en": "The requested value is 0.2."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$P=(5)\\left(1/5\\right)^2=1/5$",
+     "en": "$P=(5)\\left(1/5\\right)^2=1/5$"
+    },
+    {
+     "zh": "此模型不同於不放回選兩個不同人。",
+     "en": "This differs from sampling two distinct people without replacement."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "把各個同人重複結果的概率相加。",
+     "en": "Sum the mutually exclusive repeated-person outcomes."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-1-written-10",
+   "number": 10,
+   "lessonId": "c2-9-1",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "研究涵蓋全部100k名學生，但尺有+1厘米偏差。有抽樣誤差嗎？有測量偏差嗎？\n$k=3$",
+    "en": "A school studies all 100k students but measures everyone’s height with a ruler biased by +1 cm. Is there sampling error? Is there measurement bias?\n$k=3$"
+   },
+   "answer": {
+    "zh": "選取方面沒有抽樣誤差，但仍有系統測量偏差。",
+    "en": "No sampling error from selection; yes, a systematic measurement bias remains."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$\\text{census}\\ne\\text{error-free measurement}$",
+     "en": "$\\text{census}\\ne\\text{error-free measurement}$"
+    },
+    {
+     "zh": "普查不能消除測量、處理或無回覆問題。",
+     "en": "A census does not remove measurement, processing or nonresponse problems."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "分清涵蓋範圍及測量方式。",
+     "en": "Separate coverage from how the measurement was obtained."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-1-number-11",
+   "number": 11,
+   "lessonId": "c2-9-1",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "母體有100k名學生，簡單隨機抽樣取10k人。求每人被抽中的概率。\n$k=4$",
+    "en": "A population has 100k students and a simple random sample has 10k. Find each student’s inclusion probability.\n$k=4$"
+   },
+   "answer": {
+    "zh": "所求值為 0.1。",
+    "en": "The requested value is 0.1."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$p=40/400=0.1$",
+     "en": "$p=40/400=0.1$"
+    },
+    {
+     "zh": "這是被抽中概率，不是會回覆調查的人數比例。",
+     "en": "This is inclusion probability, not the fraction who will answer a survey."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "簡單隨機抽樣要求每人機會相同。",
+     "en": "All students must have the same chance under simple random sampling."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-1-number-12",
+   "number": 12,
+   "lessonId": "c2-9-1",
+   "chapter": "c2-9",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "分層樣本共10k人，母體有60k初中、40k高中。按比例分配，求高中樣本數。\n$k=4$",
+    "en": "A stratified sample has total 10k from a school with 60k junior and 40k senior students. Find the senior sample size under proportional allocation.\n$k=4$"
+   },
+   "answer": {
+    "zh": "所求值為 16。",
+    "en": "The requested value is 16."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$n_s=40\\cdot160/400=16$",
+     "en": "$n_s=40\\cdot160/400=16$"
+    },
+    {
+     "zh": "分層抽樣保留重要子群代表性。",
+     "en": "Stratification keeps important subgroups represented."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "配合該層在母體中的比例。",
+     "en": "Match the stratum’s population fraction."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-1-number-13",
+   "number": 13,
+   "lessonId": "c2-9-1",
+   "chapter": "c2-9",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "從有序母體100k人中作系統抽樣取10k人。求抽樣間距。\n$k=4$",
+    "en": "Systematically select 10k from an ordered population of 100k. Find the interval.\n$k=4$"
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$h=N/n=400/40=10$",
+     "en": "$h=N/n=400/40=10$"
+    },
+    {
+     "zh": "須隨機選起點，並檢查排列是否有週期性。",
+     "en": "Choose a random start and inspect ordering for periodicity."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "母體人數除以樣本人數。",
+     "en": "Divide population size by sample size."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "隨機抽樣",
+    "en": "Random sampling"
+   },
+   "body": {
+    "zh": "運用隨機抽樣，作有理據的結論。",
+    "en": "Use random sampling to state a justified conclusion."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "運用隨機抽樣，作有理據的結論。\n抽樣設計：簡單隨機、系統及分層程序說明如何選取單位。\n誤差來源：涵蓋、無回覆及測量問題不同於隨機抽樣變異。",
+    "en": "Use random sampling to state a justified conclusion.\nSampling design: Simple random, systematic and stratified procedures define how units are selected.\nError sources: Coverage, nonresponse and measurement problems differ from random sampling variation."
+   }
+  },
+  {
+   "title": {
+    "zh": "抽樣設計",
+    "en": "Sampling design"
+   },
+   "body": {
+    "zh": "簡單隨機、系統及分層程序說明如何選取單位。",
+    "en": "Simple random, systematic and stratified procedures define how units are selected."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：簡單隨機、系統及分層程序說明如何選取單位。",
+    "en": "Expected reasoning: Simple random, systematic and stratified procedures define how units are selected."
+   }
+  },
+  {
+   "title": {
+    "zh": "誤差來源",
+    "en": "Error sources"
+   },
+   "body": {
+    "zh": "涵蓋、無回覆及測量問題不同於隨機抽樣變異。",
+    "en": "Coverage, nonresponse and measurement problems differ from random sampling variation."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：簡單隨機、系統及分層程序說明如何選取單位。",
+    "en": "Expected reasoning: Simple random, systematic and stratified procedures define how units are selected."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "兩組人數 60、40，按比例分層抽 20 人。每組抽多少？",
+    "en": "Sample 20 proportionally from strata of 60 and 40. How many per group?"
+   },
+   "steps": [
+    {
+     "zh": "各乘抽樣率 20/100，得 12 和 8。",
+     "en": "Apply the fraction 20/100 to get 12 and 8."
+    },
+    {
+     "zh": "按 3 比 2 分成五份，每份 4 人。",
+     "en": "Split 20 in the ratio 3 to 2. Each part is 4."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n各乘抽樣率 20/100，得 12 和 8。\n按 3 比 2 分成五份，每份 4 人。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nApply the fraction 20/100 to get 12 and 8.\nSplit 20 in the ratio 3 to 2. Each part is 4."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。",
+    "en": "Identify the population and sampling mechanism before scaling counts."
+   },
+   "questionId": "c2-9-1-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。",
+    "en": "Identify the population and sampling mechanism before scaling counts."
+   },
+   "questionId": "c2-9-1-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。",
+    "en": "Identify the population and sampling mechanism before scaling counts."
+   },
+   "questionId": "c2-9-1-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "兩組人數 60、40，按比例分層抽 20 人。每組抽多少？\n若兩組各隨機抽 10 人，每人入選概率相同。",
+    "en": "Sample 20 proportionally from strata of 60 and 40. How many per group?\nDrawing 10 at random from each group gives equal inclusion chances."
+   },
+   "steps": [
+    {
+     "zh": "10/60 與 10/40 不相等。",
+     "en": "10/60 differs from 10/40."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n10/60 與 10/40 不相等。\n樣本較大不會自動消除選取偏差。",
+    "en": "False\n10/60 differs from 10/40.\nA larger sample does not automatically remove selection bias."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 10/60 與 10/40 不相等。",
+      "en": "Recheck the conditions. 10/60 differs from 10/40."
+     },
+     {
+      "zh": "答對了。 10/60 與 10/40 不相等。",
+      "en": "Correct. 10/60 differs from 10/40."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。",
+    "en": "Identify the population and sampling mechanism before scaling counts."
+   },
+   "questionId": "c2-9-1-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。",
+    "en": "Identify the population and sampling mechanism before scaling counts."
+   },
+   "questionId": "c2-9-1-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。",
+    "en": "Identify the population and sampling mechanism before scaling counts."
+   },
+   "questionId": "c2-9-1-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。",
+    "en": "Identify the population and sampling mechanism before scaling counts."
+   },
+   "questionId": "c2-9-1-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。",
+    "en": "Identify the population and sampling mechanism before scaling counts."
+   },
+   "questionId": "c2-9-1-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。",
+    "en": "Identify the population and sampling mechanism before scaling counts."
+   },
+   "questionId": "c2-9-1-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。",
+    "en": "Identify the population and sampling mechanism before scaling counts."
+   },
+   "questionId": "c2-9-1-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。",
+    "en": "Identify the population and sampling mechanism before scaling counts."
+   },
+   "questionId": "c2-9-1-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。",
+    "en": "Identify the population and sampling mechanism before scaling counts."
+   },
+   "questionId": "c2-9-1-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Identify the population and sampling mechanism before scaling counts.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c2-9-1-number-13"
+  }
+ ]
+}

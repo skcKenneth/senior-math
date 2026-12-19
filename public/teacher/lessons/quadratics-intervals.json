@@ -1,0 +1,1213 @@
+{
+ "id": "quadratics-intervals",
+ "chapter": "c1-3",
+ "kind": "skill",
+ "title": {
+  "zh": "限制區間上的二次函數最值",
+  "en": "Quadratic extrema on restricted intervals"
+ },
+ "path": "teaching/senior-math/skills/quadratics-intervals/",
+ "count": 15,
+ "summary": {
+  "zh": "比較可行頂點及端點，包括開區間及移動區間。",
+  "en": "Compare admissible vertex and endpoints, including open and moving intervals."
+ },
+ "parents": [
+  "c1-3-2",
+  "c1-2-3"
+ ],
+ "questions": [
+  {
+   "id": "skill-quadratics-intervals-example-1",
+   "number": 1,
+   "lessonId": "quadratics-intervals",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求區間上的最小值。\n$f=x^2-4x+5,\\quad x\\in[0,3]$",
+    "en": "Find the minimum on the interval.\n$f=x^2-4x+5,\\quad x\\in[0,3]$"
+   },
+   "answer": {
+    "zh": "x=2 時為 1。",
+    "en": "1 at x=2."
+   },
+   "steps": [
+    {
+     "zh": "用頂點式。\n$f=(x-2)^2+1$",
+     "en": "Use vertex form.\n$f=(x-2)^2+1$"
+    },
+    {
+     "zh": "允許頂點取得下界。\n$f(2)=1$",
+     "en": "The allowed vertex attains the lower bound.\n$f(2)=1$"
+    },
+    {
+     "zh": "區間包含全域最小值輸入。",
+     "en": "The interval includes the global minimiser."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "配方並定位中心。",
+     "en": "Complete the square and locate its centre."
+    },
+    {
+     "zh": "x=2 在 [0,3] 內。",
+     "en": "x=2 is inside [0,3]."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-intervals-example-2",
+   "number": 2,
+   "lessonId": "quadratics-intervals",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求同一區間上的最大值。\n$f=(x-2)^2+1,\\quad x\\in[0,3]$",
+    "en": "Find the maximum on the same interval.\n$f=(x-2)^2+1,\\quad x\\in[0,3]$"
+   },
+   "answer": {
+    "zh": "x=0 時為 5。",
+    "en": "5 at x=0."
+   },
+   "steps": [
+    {
+     "zh": "計算兩端點。\n$f(0)=5,\\quad f(3)=2$",
+     "en": "Evaluate both endpoints.\n$f(0)=5,\\quad f(3)=2$"
+    },
+    {
+     "zh": "內部距離最多為 2。\n$f\\le5$",
+     "en": "Every interior distance is at most 2.\n$f\\le5$"
+    },
+    {
+     "zh": "右端點不自動給出最大輸出。",
+     "en": "The right endpoint is not automatically the largest output."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "a 正時用較遠端點。",
+     "en": "For positive a, use the farther endpoint."
+    },
+    {
+     "zh": "到 2 的距離為 2 及 1。",
+     "en": "Distances from 2 are 2 and 1."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-intervals-example-3",
+   "number": 3,
+   "lessonId": "quadratics-intervals",
+   "chapter": "c1-3",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求最小值作為 t 的函數。\n$f=x^2,\\quad x\\in[t,t+1]$",
+    "en": "Find the minimum as a function of t.\n$f=x^2,\\quad x\\in[t,t+1]$"
+   },
+   "answer": {
+    "zh": "分段為所列三區域的 (t+1)²、0、t²。",
+    "en": "Piecewise: (t+1)², 0, t² on the three stated regions."
+   },
+   "steps": [
+    {
+     "zh": "各情況使用最接近零的點。\n$x_* =t+1,\\ 0,\\ t$",
+     "en": "Use the nearest point to zero in each case.\n$x_* =t+1,\\ 0,\\ t$"
+    },
+    {
+     "zh": "把該點平方並保留分類邊界。\n$m(t)=\\begin{cases}(t+1)^2&t<-1\\\\0&-1\\le t\\le0\\\\t^2&t>0\\end{cases}$",
+     "en": "Square that point and retain the case boundaries.\n$m(t)=\\begin{cases}(t+1)^2&t<-1\\\\0&-1\\le t\\le0\\\\t^2&t>0\\end{cases}$"
+    },
+    {
+     "zh": "頂點進入或離開允許區間時公式改變。",
+     "en": "The formula changes when the vertex enters or leaves the allowed interval."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷零與移動區間的位置。",
+     "en": "Locate zero relative to the moving interval."
+    },
+    {
+     "zh": "分開 t<−1、−1≤t≤0、t>0。",
+     "en": "Separate t<−1, −1≤t≤0, and t>0."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-intervals-exercise-1",
+   "number": 4,
+   "lessonId": "quadratics-intervals",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求最小值。\n$f=(x-3)^2+2,\\quad x\\in[1,2]$",
+    "en": "Find the minimum.\n$f=(x-3)^2+2,\\quad x\\in[1,2]$"
+   },
+   "answer": {
+    "zh": "3。",
+    "en": "3."
+   },
+   "steps": [
+    {
+     "zh": "比較允許距離。\n$|2-3|=1<|1-3|=2$",
+     "en": "Compare allowed distances.\n$|2-3|=1<|1-3|=2$"
+    },
+    {
+     "zh": "計算最近端點。\n$f(2)=3$",
+     "en": "Evaluate the nearest endpoint.\n$f(2)=3$"
+    },
+    {
+     "zh": "全域值 2 在此區間不能取得。",
+     "en": "The global value 2 is unavailable on this interval."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "頂點在右方區間外。",
+     "en": "The vertex is outside to the right."
+    },
+    {
+     "zh": "最近輸入為 2。",
+     "en": "The nearest input is 2."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-intervals-exercise-2",
+   "number": 5,
+   "lessonId": "quadratics-intervals",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求最小值。\n$f=(x-3)^2+2,\\quad x\\in[4,6]$",
+    "en": "Find the minimum.\n$f=(x-3)^2+2,\\quad x\\in[4,6]$"
+   },
+   "answer": {
+    "zh": "3。",
+    "en": "3."
+   },
+   "steps": [
+    {
+     "zh": "此區間上平方隨距離增加。\n$1\\le x-3\\le3$",
+     "en": "The square increases with distance on this interval.\n$1\\le x-3\\le3$"
+    },
+    {
+     "zh": "計算較小距離。\n$f(4)=3$",
+     "en": "Evaluate the smaller distance.\n$f(4)=3$"
+    },
+    {
+     "zh": "軸的另一側可產生相同輸出。",
+     "en": "The same output can arise on a different side of the axis."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "整段在頂點右方。",
+     "en": "The whole interval is right of the vertex."
+    },
+    {
+     "zh": "選最近端點 4。",
+     "en": "Choose the closest endpoint 4."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-intervals-exercise-3",
+   "number": 6,
+   "lessonId": "quadratics-intervals",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求最大值。\n$f=-(x-2)^2+5,\\quad x\\in[0,3]$",
+    "en": "Find the maximum.\n$f=-(x-2)^2+5,\\quad x\\in[0,3]$"
+   },
+   "answer": {
+    "zh": "5。",
+    "en": "5."
+   },
+   "steps": [
+    {
+     "zh": "限制變動項。\n$-(x-2)^2\\le0$",
+     "en": "Bound the changing part.\n$-(x-2)^2\\le0$"
+    },
+    {
+     "zh": "檢驗等號輸入。\n$f(2)=5$",
+     "en": "Check the equality input.\n$f(2)=5$"
+    },
+    {
+     "zh": "開口向下反轉頂點的最小最大角色。",
+     "en": "Concavity reverses the minimum/maximum role of the vertex."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "負平方給出上界。",
+     "en": "A negative square gives an upper bound."
+    },
+    {
+     "zh": "允許頂點 x=2。",
+     "en": "The vertex x=2 is allowed."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-intervals-exercise-4",
+   "number": 7,
+   "lessonId": "quadratics-intervals",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求值域，包含端點狀態。\n$f=x^2,\\quad x\\in[-2,1]$",
+    "en": "Find the range, including endpoint status.\n$f=x^2,\\quad x\\in[-2,1]$"
+   },
+   "answer": {
+    "zh": "[0,4]。",
+    "en": "[0,4]."
+   },
+   "steps": [
+    {
+     "zh": "找已取得最值。\n$f(0)=0,\\quad f(-2)=4$",
+     "en": "Find attained extremal values.\n$f(0)=0,\\quad f(-2)=4$"
+    },
+    {
+     "zh": "連續性給出其中所有值。\n$f([-2,1])=[0,4]$",
+     "en": "Continuity supplies all values between them.\n$f([-2,1])=[0,4]$"
+    },
+    {
+     "zh": "只平方兩個端點會漏最小值零。",
+     "en": "Squaring only the listed endpoints would miss the minimum zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區間包含零。",
+     "en": "The interval contains zero."
+    },
+    {
+     "zh": "最遠端點為 −2。",
+     "en": "The farthest endpoint is −2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "找已取得最值。",
+     "en": "Find attained extremal values."
+    },
+    {
+     "zh": "連續性給出其中所有值。",
+     "en": "Continuity supplies all values between them."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-intervals-exercise-5",
+   "number": 8,
+   "lessonId": "quadratics-intervals",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "有最小或最大值嗎？寫出逼近的下界及上界。\n$f=x^2,\\quad0<x<1$",
+    "en": "Does a minimum or maximum exist? Give the lower and upper bounds approached.\n$f=x^2,\\quad0<x<1$"
+   },
+   "answer": {
+    "zh": "沒有最小或最大值；下確界 0，上確界 1。",
+    "en": "No minimum or maximum; infimum 0, supremum 1."
+   },
+   "steps": [
+    {
+     "zh": "輸出嚴格位於兩界限之間。\n$0<x^2<1$",
+     "en": "The outputs lie strictly between two bounds.\n$0<x^2<1$"
+    },
+    {
+     "zh": "逼近各排除端點。\n$x\\to0^{+}:f\\to0;\\quad x\\to1^{-}:f\\to1$",
+     "en": "Approach each excluded endpoint.\n$x\\to0^{+}:f\\to0;\\quad x\\to1^{-}:f\\to1$"
+    },
+    {
+     "zh": "逼近的值不一定取得。",
+     "en": "An approached value need not be attained."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "問是否允許等號輸入。",
+     "en": "Ask whether an equality input is permitted."
+    },
+    {
+     "zh": "兩候選端點均排除。",
+     "en": "Both candidate endpoints are excluded."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "輸出嚴格位於兩界限之間。",
+     "en": "The outputs lie strictly between two bounds."
+    },
+    {
+     "zh": "逼近各排除端點。",
+     "en": "Approach each excluded endpoint."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-intervals-exercise-6",
+   "number": 9,
+   "lessonId": "quadratics-intervals",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "哪些 a 使區間包含頂點？\n$f=(x-3)^2+1,\\quad x\\in[a,a+2]$",
+    "en": "For which a does the interval contain the vertex?\n$f=(x-3)^2+1,\\quad x\\in[a,a+2]$"
+   },
+   "answer": {
+    "zh": "a∈[1,3]。",
+    "en": "a∈[1,3]."
+   },
+   "steps": [
+    {
+     "zh": "包含即兩同時不等式。\n$a\\le3\\le a+2$",
+     "en": "Containment means two simultaneous inequalities.\n$a\\le3\\le a+2$"
+    },
+    {
+     "zh": "解不等式對。\n$1\\le a\\le3$",
+     "en": "Solve the pair.\n$1\\le a\\le3$"
+    },
+    {
+     "zh": "區間封閉，所以任一端點可等於頂點。",
+     "en": "Either endpoint may equal the vertex because the interval is closed."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "頂點輸入為 3。",
+     "en": "The vertex input is 3."
+    },
+    {
+     "zh": "寫兩端點比較。",
+     "en": "Write both endpoint comparisons."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "包含即兩同時不等式。",
+     "en": "Containment means two simultaneous inequalities."
+    },
+    {
+     "zh": "解不等式對。",
+     "en": "Solve the pair."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-intervals-exercise-7",
+   "number": 10,
+   "lessonId": "quadratics-intervals",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "端點輸出相等，求 h。\n$f=(x-h)^2,\\quad f(1)=f(5)$",
+    "en": "Find h if the endpoint outputs are equal.\n$f=(x-h)^2,\\quad f(1)=f(5)$"
+   },
+   "answer": {
+    "zh": "3。",
+    "en": "3."
+   },
+   "steps": [
+    {
+     "zh": "兩平方相減。\n$(1-h)^2-(5-h)^2=0$",
+     "en": "Subtract the squares.\n$(1-h)^2-(5-h)^2=0$"
+    },
+    {
+     "zh": "使用非零端點距離。\n$8h-24=0\\Rightarrow h=3$",
+     "en": "Use the nonzero endpoint separation.\n$8h-24=0\\Rightarrow h=3$"
+    },
+    {
+     "zh": "相異等高輸入的中點在軸上。",
+     "en": "Distinct equal-height inputs have their midpoint on the axis."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "等距表示中點為軸。",
+     "en": "Equal distances imply the midpoint axis."
+    },
+    {
+     "zh": "亦可令兩平方相等。",
+     "en": "Alternatively equate the two squares."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-intervals-exercise-8",
+   "number": 11,
+   "lessonId": "quadratics-intervals",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "不用導數，說明函數在整段遞增或遞減。\n$f=(x-2)^2,\\quad x\\in[-1,1]$",
+    "en": "Explain whether the function increases or decreases throughout the interval, without derivatives.\n$f=(x-2)^2,\\quad x\\in[-1,1]$"
+   },
+   "answer": {
+    "zh": "嚴格遞減。",
+    "en": "Strictly decreasing."
+   },
+   "steps": [
+    {
+     "zh": "以此區間的正距離改寫。\n$f=(2-x)^2,\\quad1\\le2-x\\le3$",
+     "en": "Rewrite using a positive distance on this interval.\n$f=(2-x)^2,\\quad1\\le2-x\\le3$"
+    },
+    {
+     "zh": "x 增加使距離及平方嚴格減少。\n$x_1<x_2\\Rightarrow f(x_1)>f(x_2)$",
+     "en": "Increasing x strictly reduces the distance and its square.\n$x_1<x_2\\Rightarrow f(x_1)>f(x_2)$"
+    },
+    {
+     "zh": "關鍵是位於軸哪側，不只是首項係數正。",
+     "en": "The side of the axis matters, not merely the positive leading coefficient."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "追蹤 x 增加時到軸的距離。",
+     "en": "Track distance from the axis as x increases."
+    },
+    {
+     "zh": "正距離 2−x 縮小。",
+     "en": "The positive distance 2−x shrinks."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "以此區間的正距離改寫。",
+     "en": "Rewrite using a positive distance on this interval."
+    },
+    {
+     "zh": "x 增加使距離及平方嚴格減少。",
+     "en": "Increasing x strictly reduces the distance and its square."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-intervals-exercise-9",
+   "number": 12,
+   "lessonId": "quadratics-intervals",
+   "chapter": "c1-3",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "選 a∈[0,1]，使 (x−a)² 在 x∈[−1,2] 的最大值盡量小，證明選擇。\n$M(a)=\\max_{-1\\le x\\le2}(x-a)^2$",
+    "en": "Choose a∈[0,1] to make the largest value of (x−a)² over x∈[−1,2] as small as possible. Prove your choice.\n$M(a)=\\max_{-1\\le x\\le2}(x-a)^2$"
+   },
+   "answer": {
+    "zh": "a=1/2；最小的最壞值為 9/4。",
+    "en": "a=1/2; smallest possible worst value 9/4."
+   },
+   "steps": [
+    {
+     "zh": "表示競爭的端點代價。\n$M(a)=\\max((a+1)^2,(2-a)^2)$",
+     "en": "Express the competing endpoint costs.\n$M(a)=\\max((a+1)^2,(2-a)^2)$"
+    },
+    {
+     "zh": "距離之和為 3，故較大者至少 1.5。\n$M(a)\\ge(3/2)^2=9/4$",
+     "en": "Their distances sum to 3, so the larger is at least 1.5.\n$M(a)\\ge(3/2)^2=9/4$"
+    },
+    {
+     "zh": "等號要求等距且中心可行。\n$a+1=2-a\\Rightarrow a=1/2$",
+     "en": "Equality requires equal distances and an allowed centre.\n$a+1=2-a\\Rightarrow a=1/2$"
+    },
+    {
+     "zh": "此題對第二變量的最大值再最小化；選頂點輸出零回答的是另一問題。",
+     "en": "This minimises a maximum over a second variable; choosing the vertex output zero would answer a different question."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "最壞輸入在端點之一。",
+     "en": "The worst input is one of the endpoints."
+    },
+    {
+     "zh": "平衡距離 a+1 及 2−a。",
+     "en": "Balance distances a+1 and 2−a."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "表示競爭的端點代價。",
+     "en": "Express the competing endpoint costs."
+    },
+    {
+     "zh": "距離之和為 3，故較大者至少 1.5。",
+     "en": "Their distances sum to 3, so the larger is at least 1.5."
+    },
+    {
+     "zh": "等號要求等距且中心可行。",
+     "en": "Equality requires equal distances and an allowed centre."
+    }
+   ]
+  },
+  {
+   "id": "skill-quadratics-intervals-exercise-10",
+   "number": 13,
+   "lessonId": "quadratics-intervals",
+   "chapter": "c1-3",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "控制器只允許 0 至 5 的整數設定。求損失最小的設定，說明只查端點及只用頂點為何均失敗。\n$L(n)=(n-2.4)^2+1$",
+    "en": "A controller allows integer settings 0 through 5. Find the setting minimising the loss, and explain why endpoint-only and vertex-only procedures both fail.\n$L(n)=(n-2.4)^2+1$"
+   },
+   "answer": {
+    "zh": "設定 2，損失 1.16。",
+    "en": "Setting 2, loss 1.16."
+   },
+   "steps": [
+    {
+     "zh": "計算最近允許候選值。\n$L(2)=1.16,\\quad L(3)=1.36$",
+     "en": "Evaluate the nearest allowed candidates.\n$L(2)=1.16,\\quad L(3)=1.36$"
+    },
+    {
+     "zh": "其他允許整數均更遠。\n$n=2\\text{ uniquely}$",
+     "en": "Every other allowed integer is farther away.\n$n=2\\text{ uniquely}$"
+    },
+    {
+     "zh": "頂點 2.4 禁止；最優整數在內部，所以只查端點亦失敗。",
+     "en": "The vertex 2.4 is forbidden; the best integer is interior, so endpoint-only checking also fails."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找實頂點兩旁整數。",
+     "en": "Find the two integers around the real vertex."
+    },
+    {
+     "zh": "比較 n=2 及 3。",
+     "en": "Compare n=2 and n=3."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "計算最近允許候選值。",
+     "en": "Evaluate the nearest allowed candidates."
+    },
+    {
+     "zh": "其他允許整數均更遠。",
+     "en": "Every other allowed integer is farther away."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-quadratics-intervals-1",
+   "number": 14,
+   "lessonId": "quadratics-intervals",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "在哪裏取得最小值？\n$f=(x-3)^2,\\quad x\\in[0,1]$\nA. x=3\nB. x=1\nC. x=0\nD. 無最小值",
+    "en": "Where is the minimum attained?\n$f=(x-3)^2,\\quad x\\in[0,1]$\nA. x=3\nB. x=1\nC. x=0\nD. No minimum"
+   },
+   "answer": {
+    "zh": "B：x=1。",
+    "en": "B: x=1."
+   },
+   "steps": [
+    {
+     "zh": "比較端點距離。\n$|1-3|=2<3=|0-3|$",
+     "en": "Compare endpoint distances.\n$|1-3|=2<3=|0-3|$"
+    },
+    {
+     "zh": "頂點不在定義域。\n$x=1$",
+     "en": "The vertex is not in the domain.\n$x=1$"
+    },
+    {
+     "zh": "無限制頂點規則不能推翻定義域。",
+     "en": "An unrestricted vertex rule cannot override the domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "標允許區間。",
+     "en": "Mark the permitted interval."
+    },
+    {
+     "zh": "用最接近 3 的允許輸入。",
+     "en": "Use the permitted input nearest 3."
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · x=3 不在 [0,1]；只能在允許輸入中求最值。",
+     "en": "A · x=3 is outside [0,1]; optimise only over allowed inputs."
+    },
+    {
+     "zh": "C · 左端點比 x=1 更遠離頂點，故平方較大。",
+     "en": "C · The left endpoint is farther from the vertex than x=1, so its square is larger."
+    },
+    {
+     "zh": "D · 區間封閉；最近端點存在並取得最小值。",
+     "en": "D · The interval is closed; the nearest endpoint is present and attains a minimum."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-quadratics-intervals-2",
+   "number": 15,
+   "lessonId": "quadratics-intervals",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "哪句正確？\n$f=x^2,\\quad x\\in(0,1)$\nA. 最小值 0\nB. 最大值 1\nC. 兩者均不存在\nD. 無界",
+    "en": "Which statement is correct?\n$f=x^2,\\quad x\\in(0,1)$\nA. Minimum 0\nB. Maximum 1\nC. Neither exists\nD. Unbounded"
+   },
+   "answer": {
+    "zh": "C：最小及最大值均不存在。",
+    "en": "C: neither minimum nor maximum exists."
+   },
+   "steps": [
+    {
+     "zh": "保留嚴格端點限制。\n$0<f<1$",
+     "en": "Keep strict endpoint restrictions.\n$0<f<1$"
+    },
+    {
+     "zh": "沒有輸出取得界限。\n$\\inf f=0,\\quad\\sup f=1$",
+     "en": "No output attains either bound.\n$\\inf f=0,\\quad\\sup f=1$"
+    },
+    {
+     "zh": "有界函數在開定義域不一定取得最值。",
+     "en": "A bounded function need not attain extrema on an open domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "可否用 x=0 或 1？",
+     "en": "Can x=0 or x=1 be used?"
+    },
+    {
+     "zh": "輸出逼近兩界限但不取得。",
+     "en": "Outputs approach both bounds but do not reach them."
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · x→0⁺ 時逼近零，但 x=0 排除，故未取得。",
+     "en": "A · Zero is approached as x→0⁺ but x=0 is excluded, so it is not attained."
+    },
+    {
+     "zh": "B · x→1⁻ 時逼近一，但 x=1 排除，故未取得。",
+     "en": "B · One is approached as x→1⁻ but x=1 is excluded, so it is not attained."
+    },
+    {
+     "zh": "D · 所有輸出介乎 0、1；未取得最值不代表無界。",
+     "en": "D · All outputs lie between 0 and 1; absence of attained extrema does not mean unboundedness."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "限制區間上的二次函數最值",
+    "en": "Quadratic extrema on restricted intervals"
+   },
+   "body": {
+    "zh": "只比較有效關鍵候選值求最值。",
+    "en": "Find extrema by comparing only valid critical candidates."
+   },
+   "steps": [
+    {
+     "zh": "區分取得的最值、未取得界限及極小化最大值設計。",
+     "en": "Distinguish attained extrema, unattained bounds and minimax design."
+    }
+   ],
+   "notes": {
+    "zh": "使用可行候選表。\n平衡端點距離。",
+    "en": "Use an admissible candidate table.\nBalance endpoint distances."
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · x=3 不在 [0,1]；只能在允許輸入中求最值。\nC · 左端點比 x=1 更遠離頂點，故平方較大。\nD · 區間封閉；最近端點存在並取得最小值。",
+    "en": "A · x=3 is outside [0,1]; optimise only over allowed inputs.\nC · The left endpoint is farther from the vertex than x=1, so its square is larger.\nD · The interval is closed; the nearest endpoint is present and attains a minimum."
+   },
+   "questionId": "diagnostic-quadratics-intervals-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · x→0⁺ 時逼近零，但 x=0 排除，故未取得。\nB · x→1⁻ 時逼近一，但 x=1 排除，故未取得。\nD · 所有輸出介乎 0、1；未取得最值不代表無界。",
+    "en": "A · Zero is approached as x→0⁺ but x=0 is excluded, so it is not attained.\nB · One is approached as x→1⁻ but x=1 is excluded, so it is not attained.\nD · All outputs lie between 0 and 1; absence of attained extrema does not mean unboundedness."
+   },
+   "questionId": "diagnostic-quadratics-intervals-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "把區間移過頂點：最小值輸入何時轉分支？",
+    "en": "Move the interval past the vertex: when does the minimising input switch branches?"
+   },
+   "steps": [
+    {
+     "zh": "只有頂點在內才與端點比較，亦檢查負係數。",
+     "en": "Compare endpoints with the vertex only when it lies inside; inspect a negative coefficient too."
+    }
+   ],
+   "notes": {
+    "zh": "先塗定義域再畫頂點，圈出排除候選值。",
+    "en": "Shade the domain before plotting the vertex; circle excluded candidates."
+   }
+  },
+  {
+   "title": {
+    "zh": "先限制再求最值",
+    "en": "Restrict before optimising"
+   },
+   "body": {
+    "zh": "指定區間可能禁止全域頂點。",
+    "en": "The global vertex can be forbidden by the specified interval."
+   },
+   "steps": [
+    {
+     "zh": "閉區間上比較端點，只在頂點位於區間內時加入它。",
+     "en": "On a closed interval, compare endpoints and include the vertex only if it lies inside."
+    },
+    {
+     "zh": "a>0 時最接近 h 的點使平方最小。\n$x_{\\min}=\\min(U,\\max(L,h))$",
+     "en": "For a>0 the nearest point to h minimises the square.\n$x_{\\min}=\\min(U,\\max(L,h))$"
+    },
+    {
+     "zh": "最遠端點使平方最大；a<0 時角色反轉。\n$d_{\\max}=\\max(|L-h|,|U-h|)$",
+     "en": "The farthest endpoint maximises it; reverse roles for a<0.\n$d_{\\max}=\\max(|L-h|,|U-h|)$"
+    }
+   ],
+   "notes": {
+    "zh": "使用標示限制區間的圖像及候選數值表。",
+    "en": "Use the graph restricted to a highlighted interval and a candidate-value table."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$f=a(x-h)^2+k,\\quad x\\in[L,U]$",
+    "en": "$f=a(x-h)^2+k,\\quad x\\in[L,U]$"
+   },
+   "steps": [
+    {
+     "zh": "L≤U 且包含端點；a=0 為常數。",
+     "en": "L≤U and endpoints included; a=0 is constant."
+    },
+    {
+     "zh": "(x−3)² 在 [0,1] 上，x=3 不是候選值。",
+     "en": "For (x−3)² on [0,1], x=3 is not a candidate."
+    }
+   ],
+   "notes": {
+    "zh": "a<0 時候選值角色如何反轉？",
+    "en": "How does the candidate role reverse if a<0?"
+   }
+  },
+  {
+   "title": {
+    "zh": "取得與競爭最值",
+    "en": "Attainment and competing extremes"
+   },
+   "body": {
+    "zh": "優化一族函數，與在一個圖像選輸入不同。",
+    "en": "Optimising a whole family differs from choosing one input in one graph."
+   },
+   "steps": [
+    {
+     "zh": "開區間上界限不一定取得；極小化最大值須平衡最壞可行情況。",
+     "en": "A bound need not be attained on an open interval; minimax balances the worst admissible cases."
+    },
+    {
+     "zh": "x² 在 (0,1) 上只逼近界限，未取得。\n$0<x^2<1$",
+     "en": "For x² on (0,1), bounds are approached but never reached.\n$0<x^2<1$"
+    },
+    {
+     "zh": "中心可移時，平衡端點距離以縮小較大者。\n$h=(L+U)/2$",
+     "en": "For a movable centre, balance endpoint distances to reduce the worst one.\n$h=(L+U)/2$"
+    }
+   ],
+   "notes": {
+    "zh": "比較開端點圖及最壞端點距離表。",
+    "en": "Contrast open-endpoint diagrams with a table of worst-case endpoint distances."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$\\max\\{(L-h)^2,(U-h)^2\\}$",
+    "en": "$\\max\\{(L-h)^2,(U-h)^2\\}$"
+   },
+   "steps": [
+    {
+     "zh": "檢查所求為最大值、上確界或最大值的最小值。",
+     "en": "Check whether the requested quantity is a maximum, supremum, or minimum of a maximum."
+    },
+    {
+     "zh": "稱 0 為 x² 在 (0,1) 的最小值是錯，因 x=0 被排除。",
+     "en": "Calling 0 a minimum of x² on (0,1) is wrong because x=0 is excluded."
+    }
+   ],
+   "notes": {
+    "zh": "a<0 時候選值角色如何反轉？",
+    "en": "How does the candidate role reverse if a<0?"
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 (x − 3)² 在 [0,2] 上的最小值。",
+    "en": "Minimise (x − 3)² on [0,2]."
+   },
+   "steps": [
+    {
+     "zh": "可行點中 2 最接近 3，最小值為 1。",
+     "en": "The closest feasible point to 3 is 2, giving 1."
+    },
+    {
+     "zh": "整段位於對稱軸左側，函數遞減，取右端。",
+     "en": "The function decreases left of the axis, so use the right endpoint."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n可行點中 2 最接近 3，最小值為 1。\n整段位於對稱軸左側，函數遞減，取右端。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe closest feasible point to 3 is 2, giving 1.\nThe function decreases left of the axis, so use the right endpoint."
+   }
+  },
+  {
+   "title": {
+    "zh": "頂點在哪裏？",
+    "en": "Locate the vertex"
+   },
+   "body": {
+    "zh": "移動 h。圖像的最低點一定在區間 [−1,1] 內嗎？",
+    "en": "Vary h. Must the lowest point lie in [−1,1]?"
+   },
+   "steps": [
+    {
+     "zh": "頂點是 (h,−1)。只有 h 在區間內才可取到 −1。",
+     "en": "The vertex is (h,−1). The interval allows −1 only if it contains h."
+    },
+    {
+     "zh": "否則選距 h 最近的端點。",
+     "en": "Otherwise choose the endpoint nearest to h."
+    }
+   ],
+   "notes": {
+    "zh": "把區間改為開區間，問最小值是否仍可取得。",
+    "en": "Open the interval. Can the lower bound still be attained?"
+   },
+   "interactive": {
+    "type": "graph"
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "配方並定位中心。",
+    "en": "Complete the square and locate its centre."
+   },
+   "questionId": "skill-quadratics-intervals-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "a 正時用較遠端點。",
+    "en": "For positive a, use the farther endpoint."
+   },
+   "questionId": "skill-quadratics-intervals-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷零與移動區間的位置。",
+    "en": "Locate zero relative to the moving interval."
+   },
+   "questionId": "skill-quadratics-intervals-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 (x − 3)² 在 [0,2] 上的最小值。\n改為 [0,2) 仍有最小值 1。",
+    "en": "Minimise (x − 3)² on [0,2].\nThe minimum is still 1 on [0,2)."
+   },
+   "steps": [
+    {
+     "zh": "1 是下確界，但不能取到。",
+     "en": "The infimum 1 is unattained."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n1 是下確界，但不能取到。\n只檢查端點會漏內部最小或最大值。\n極限界限不等於已取得最值。",
+    "en": "False\nThe infimum 1 is unattained.\nChecking only endpoints can miss an interior minimum or maximum.\nA limiting bound is not an attained extremum."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 1 是下確界，但不能取到。",
+      "en": "Recheck the conditions. The infimum 1 is unattained."
+     },
+     {
+      "zh": "答對了。 1 是下確界，但不能取到。",
+      "en": "Correct. The infimum 1 is unattained."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "頂點在右方區間外。",
+    "en": "The vertex is outside to the right."
+   },
+   "questionId": "skill-quadratics-intervals-exercise-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "整段在頂點右方。",
+    "en": "The whole interval is right of the vertex."
+   },
+   "questionId": "skill-quadratics-intervals-exercise-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "負平方給出上界。",
+    "en": "A negative square gives an upper bound."
+   },
+   "questionId": "skill-quadratics-intervals-exercise-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區間包含零。",
+    "en": "The interval contains zero."
+   },
+   "questionId": "skill-quadratics-intervals-exercise-4"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "問是否允許等號輸入。",
+    "en": "Ask whether an equality input is permitted."
+   },
+   "questionId": "skill-quadratics-intervals-exercise-5"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "頂點輸入為 3。",
+    "en": "The vertex input is 3."
+   },
+   "questionId": "skill-quadratics-intervals-exercise-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "等距表示中點為軸。",
+    "en": "Equal distances imply the midpoint axis."
+   },
+   "questionId": "skill-quadratics-intervals-exercise-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "追蹤 x 增加時到軸的距離。",
+    "en": "Track distance from the axis as x increases."
+   },
+   "questionId": "skill-quadratics-intervals-exercise-8"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "最壞輸入在端點之一。",
+    "en": "The worst input is one of the endpoints."
+   },
+   "questionId": "skill-quadratics-intervals-exercise-9"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "選左端點取得最大值而頂點取得最小值的區間。",
+    "en": "Choose an interval on which the left endpoint gives the maximum but the vertex gives the minimum."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "求 −(x−1)² 在 [2,4] 的兩最值。預期最大 −1、最小 −9。",
+    "en": "For −(x−1)² on [2,4], find both extrema. Expected maximum −1, minimum −9."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找實頂點兩旁整數。\n2 分：候選有效性。\n2 分：極小化最大值證明。",
+    "en": "Find the two integers around the real vertex.\n2 marks: candidate validity.\n2 marks: minimax proof."
+   },
+   "questionId": "skill-quadratics-intervals-exercise-10"
+  }
+ ]
+}

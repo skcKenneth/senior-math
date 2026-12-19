@@ -1,0 +1,925 @@
+{
+ "id": "sup-exponential-log-equations",
+ "chapter": "supplement",
+ "kind": "lesson",
+ "title": {
+  "zh": "指數與對數方程",
+  "en": "Exponential and logarithmic equations"
+ },
+ "path": "teaching/senior-math/lessons/sup-exponential-log-equations/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握指數與對數方程。",
+  "en": "Build understanding of exponential and logarithmic equations through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "sup-exponential-log-equations-example-1",
+   "number": 1,
+   "lessonId": "sup-exponential-log-equations",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "解指數方程。\n$2^{x+1}=2^{5}$",
+    "en": "Solve the exponential equation.\n$2^{x+1}=2^{5}$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "$x+1=5$",
+     "en": "$x+1=5$"
+    },
+    {
+     "zh": "兩邊化成相同底數後才比較指數。",
+     "en": "Compare exponents only after putting both sides over the same base."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "底數 2 的指數函數為單射。",
+     "en": "The base 2 exponential is injective."
+    }
+   ]
+  },
+  {
+   "id": "sup-exponential-log-equations-example-2",
+   "number": 2,
+   "lessonId": "sup-exponential-log-equations",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "解對數方程。\n$\\log_2(x-2)=3$",
+    "en": "Solve the logarithmic equation.\n$\\log_2(x-2)=3$"
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "$x>2;\\quad x-2=8$",
+     "en": "$x>2;\\quad x-2=8$"
+    },
+    {
+     "zh": "所得根須使真數為正。",
+     "en": "The resulting root must keep the argument positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "改寫為指數形式。",
+     "en": "Rewrite in exponential form."
+    }
+   ]
+  },
+  {
+   "id": "sup-exponential-log-equations-example-3",
+   "number": 3,
+   "lessonId": "sup-exponential-log-equations",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "用 x=−2 說明 log(x²)=2 log(x) 為何不是所有非零實數的恆等式。\n$x=-2;\\quad \\log_2(x^2)=2\\log_2 x$",
+    "en": "Use x=−2 to explain why log(x²)=2 log(x) is not an identity for every nonzero real x.\n$x=-2;\\quad \\log_2(x^2)=2\\log_2 x$"
+   },
+   "answer": {
+    "zh": "x<0 時右邊未定義；x≠0 時應用 2 log₂|x|。",
+    "en": "For x<0 the right side is undefined; use 2 log₂|x| for x≠0."
+   },
+   "steps": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "$\\log_2(x^2)=2\\log_2|x|\\quad(x\\ne0)$",
+     "en": "$\\log_2(x^2)=2\\log_2|x|\\quad(x\\ne0)$"
+    },
+    {
+     "zh": "表面合理的對數運算可能改變定義域。",
+     "en": "An algebraically plausible log law may change the domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "使用對數法則前先比較兩邊定義域。",
+     "en": "Check the domain of each side before using a log law."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-exponential-log-equations-number-4",
+   "number": 4,
+   "lessonId": "sup-exponential-log-equations",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "解指數方程。\n$2^{x+1}=2^{6}$",
+    "en": "Solve the exponential equation.\n$2^{x+1}=2^{6}$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "$x+1=6$",
+     "en": "$x+1=6$"
+    },
+    {
+     "zh": "兩邊化成相同底數後才比較指數。",
+     "en": "Compare exponents only after putting both sides over the same base."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "底數 2 的指數函數為單射。",
+     "en": "The base 2 exponential is injective."
+    }
+   ]
+  },
+  {
+   "id": "sup-exponential-log-equations-number-5",
+   "number": 5,
+   "lessonId": "sup-exponential-log-equations",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "解對數方程。\n$\\log_2(x-3)=3$",
+    "en": "Solve the logarithmic equation.\n$\\log_2(x-3)=3$"
+   },
+   "answer": {
+    "zh": "所求值為 11。",
+    "en": "The requested value is 11."
+   },
+   "steps": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "$x>3;\\quad x-3=8$",
+     "en": "$x>3;\\quad x-3=8$"
+    },
+    {
+     "zh": "所得根須使真數為正。",
+     "en": "The resulting root must keep the argument positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "改寫為指數形式。",
+     "en": "Rewrite in exponential form."
+    }
+   ]
+  },
+  {
+   "id": "sup-exponential-log-equations-number-6",
+   "number": 6,
+   "lessonId": "sup-exponential-log-equations",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "連同定義域限制解方程。\n$\\log_2(x-3)+\\log_2(x-4)=1$",
+    "en": "Solve the equation, with the domain restriction.\n$\\log_2(x-3)+\\log_2(x-4)=1$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "$x>4;\\quad (x-3)(x-4)=2;\\quad x=5\\text{ or }2$",
+     "en": "$x>4;\\quad (x-3)(x-4)=2;\\quad x=5\\text{ or }2$"
+    },
+    {
+     "zh": "較小的代數根使兩真數均為負，須排除。",
+     "en": "The smaller algebraic root makes both logarithm arguments negative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "令 t=x−3，則 t(t−1)=2。",
+     "en": "Set t=x−3; then t(t−1)=2."
+    }
+   ]
+  },
+  {
+   "id": "sup-exponential-log-equations-written-7",
+   "number": 7,
+   "lessonId": "sup-exponential-log-equations",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "完整解指數二次方程。\n$4^x-4\\cdot2^x+3=0$",
+    "en": "Solve the exponential quadratic completely.\n$4^x-4\\cdot2^x+3=0$"
+   },
+   "answer": {
+    "zh": "x=0 或 log₂(3)。",
+    "en": "x=0 or log₂(3)."
+   },
+   "steps": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "$t=2^x>0;\\quad(t-1)(t-3)=0$",
+     "en": "$t=2^x>0;\\quad(t-1)(t-3)=0$"
+    },
+    {
+     "zh": "代換變數須為正，本题兩根均為正。",
+     "en": "The substitution variable must be positive; both roots here are positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "把 4ˣ 看成 (2ˣ)²。",
+     "en": "Treat 4ˣ as (2ˣ)²."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-exponential-log-equations-written-8",
+   "number": 8,
+   "lessonId": "sup-exponential-log-equations",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "解底數小於一的對數不等式。\n$\\log_{1/2}x>3$",
+    "en": "Solve the logarithmic inequality with a base below one.\n$\\log_{1/2}x>3$"
+   },
+   "answer": {
+    "zh": "0<x<1/8。",
+    "en": "0<x<1/8."
+   },
+   "steps": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "$x>0;\\quad x<(1/2)^{3}$",
+     "en": "$x>0;\\quad x<(1/2)^{3}$"
+    },
+    {
+     "zh": "轉換對數比較時須倒轉不等號。",
+     "en": "Reverse the order when converting the logarithmic comparison."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "底數 1/2 的對數函數遞減。",
+     "en": "The base 1/2 logarithm is decreasing."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-exponential-log-equations-number-9",
+   "number": 9,
+   "lessonId": "sup-exponential-log-equations",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "人口每 3 年倍增，達初值八倍需多少年？\n$N(t)=N_0\\,2^{t/3};\\quad N_0>0$",
+    "en": "A population doubles every 3 years. How many years are needed for an eightfold increase?\n$N(t)=N_0\\,2^{t/3};\\quad N_0>0$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "$2^{t/3}=8=2^3;\\quad t=9$",
+     "en": "$2^{t/3}=8=2^3;\\quad t=9$"
+    },
+    {
+     "zh": "模型假設倍增率保持不變。",
+     "en": "The model assumes the doubling rate remains constant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "八倍即倍增三次。",
+     "en": "Eightfold means three doublings."
+    }
+   ]
+  },
+  {
+   "id": "sup-exponential-log-equations-written-10",
+   "number": 10,
+   "lessonId": "sup-exponential-log-equations",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "用 x=−3 說明 log(x²)=2 log(x) 為何不是所有非零實數的恆等式。\n$x=-3;\\quad \\log_2(x^2)=2\\log_2 x$",
+    "en": "Use x=−3 to explain why log(x²)=2 log(x) is not an identity for every nonzero real x.\n$x=-3;\\quad \\log_2(x^2)=2\\log_2 x$"
+   },
+   "answer": {
+    "zh": "x<0 時右邊未定義；x≠0 時應用 2 log₂|x|。",
+    "en": "For x<0 the right side is undefined; use 2 log₂|x| for x≠0."
+   },
+   "steps": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "$\\log_2(x^2)=2\\log_2|x|\\quad(x\\ne0)$",
+     "en": "$\\log_2(x^2)=2\\log_2|x|\\quad(x\\ne0)$"
+    },
+    {
+     "zh": "表面合理的對數運算可能改變定義域。",
+     "en": "An algebraically plausible log law may change the domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "使用對數法則前先比較兩邊定義域。",
+     "en": "Check the domain of each side before using a log law."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-exponential-log-equations-number-11",
+   "number": 11,
+   "lessonId": "sup-exponential-log-equations",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "解指數方程。\n$2^{x+1}=2^{7}$",
+    "en": "Solve the exponential equation.\n$2^{x+1}=2^{7}$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "$x+1=7$",
+     "en": "$x+1=7$"
+    },
+    {
+     "zh": "兩邊化成相同底數後才比較指數。",
+     "en": "Compare exponents only after putting both sides over the same base."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "底數 2 的指數函數為單射。",
+     "en": "The base 2 exponential is injective."
+    }
+   ]
+  },
+  {
+   "id": "sup-exponential-log-equations-number-12",
+   "number": 12,
+   "lessonId": "sup-exponential-log-equations",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "解對數方程。\n$\\log_2(x-4)=3$",
+    "en": "Solve the logarithmic equation.\n$\\log_2(x-4)=3$"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "$x>4;\\quad x-4=8$",
+     "en": "$x>4;\\quad x-4=8$"
+    },
+    {
+     "zh": "所得根須使真數為正。",
+     "en": "The resulting root must keep the argument positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "改寫為指數形式。",
+     "en": "Rewrite in exponential form."
+    }
+   ]
+  },
+  {
+   "id": "sup-exponential-log-equations-number-13",
+   "number": 13,
+   "lessonId": "sup-exponential-log-equations",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "連同定義域限制解方程。\n$\\log_2(x-4)+\\log_2(x-5)=1$",
+    "en": "Solve the equation, with the domain restriction.\n$\\log_2(x-4)+\\log_2(x-5)=1$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "$x>5;\\quad (x-4)(x-5)=2;\\quad x=6\\text{ or }3$",
+     "en": "$x>5;\\quad (x-4)(x-5)=2;\\quad x=6\\text{ or }3$"
+    },
+    {
+     "zh": "較小的代數根使兩真數均為負，須排除。",
+     "en": "The smaller algebraic root makes both logarithm arguments negative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+     "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+    },
+    {
+     "zh": "令 t=x−4，則 t(t−1)=2。",
+     "en": "Set t=x−4; then t(t−1)=2."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "指數與對數方程",
+    "en": "Exponential and logarithmic equations"
+   },
+   "body": {
+    "zh": "計算前選取等價方法並交代排除條件。",
+    "en": "Choose an equivalent method and explain exclusions before calculating."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "計算前選取等價方法並交代排除條件。\n真數為正：實數對數要求真數及底數為正，底數不等於一。\n代換：指數二次式代換產生正變數，對數法則須保留原定義域。",
+    "en": "Choose an equivalent method and explain exclusions before calculating.\nPositive arguments: A real logarithm requires a positive argument and a positive base unequal to one.\nSubstitution: Exponential quadratic substitution produces a positive variable; logarithm laws retain the original domain."
+   }
+  },
+  {
+   "title": {
+    "zh": "真數為正",
+    "en": "Positive arguments"
+   },
+   "body": {
+    "zh": "實數對數要求真數及底數為正，底數不等於一。",
+    "en": "A real logarithm requires a positive argument and a positive base unequal to one."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：實數對數要求真數及底數為正，底數不等於一。",
+    "en": "Expected reasoning: A real logarithm requires a positive argument and a positive base unequal to one."
+   }
+  },
+  {
+   "title": {
+    "zh": "代換",
+    "en": "Substitution"
+   },
+   "body": {
+    "zh": "指數二次式代換產生正變數，對數法則須保留原定義域。",
+    "en": "Exponential quadratic substitution produces a positive variable; logarithm laws retain the original domain."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：實數對數要求真數及底數為正，底數不等於一。",
+    "en": "Expected reasoning: A real logarithm requires a positive argument and a positive base unequal to one."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "解 $\\log_2(x-1)=3$。",
+    "en": "Solve $\\log_2(x-1)=3$."
+   },
+   "steps": [
+    {
+     "zh": "先限 x > 1。改寫 x − 1 = 8，得 x = 9。",
+     "en": "Require x > 1. Then x − 1 = 8 gives x = 9."
+    },
+    {
+     "zh": "以 3 = log₂8 比較兩真數，利用單調性。",
+     "en": "Write 3 as log₂8 and use one-to-one correspondence."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n先限 x > 1。改寫 x − 1 = 8，得 x = 9。\n以 3 = log₂8 比較兩真數，利用單調性。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nRequire x > 1. Then x − 1 = 8 gives x = 9.\nWrite 3 as log₂8 and use one-to-one correspondence."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+    "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+   },
+   "questionId": "sup-exponential-log-equations-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+    "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+   },
+   "questionId": "sup-exponential-log-equations-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+    "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+   },
+   "questionId": "sup-exponential-log-equations-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "解 $\\log_2(x-1)=3$。\n改底為 1/2，解變成 1 + 1/8。",
+    "en": "Solve $\\log_2(x-1)=3$.\nWith base 1/2 the answer becomes 1 + 1/8."
+   },
+   "steps": [
+    {
+     "zh": "新真數為 (1/2)³。",
+     "en": "The argument must be (1/2)³."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n新真數為 (1/2)³。\n代數產生的候選解可能違反原定義域或符號條件。",
+    "en": "True\nThe argument must be (1/2)³.\nA candidate produced by algebra may violate the original domain or sign condition."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 新真數為 (1/2)³。",
+      "en": "Correct. The argument must be (1/2)³."
+     },
+     {
+      "zh": "再檢查條件。 新真數為 (1/2)³。",
+      "en": "Recheck the conditions. The argument must be (1/2)³."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+    "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+   },
+   "questionId": "sup-exponential-log-equations-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+    "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+   },
+   "questionId": "sup-exponential-log-equations-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+    "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+   },
+   "questionId": "sup-exponential-log-equations-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+    "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+   },
+   "questionId": "sup-exponential-log-equations-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+    "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+   },
+   "questionId": "sup-exponential-log-equations-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+    "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+   },
+   "questionId": "sup-exponential-log-equations-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+    "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+   },
+   "questionId": "sup-exponential-log-equations-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+    "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+   },
+   "questionId": "sup-exponential-log-equations-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保對數真數為正，再用單調性或正的指數代換。",
+    "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution."
+   },
+   "questionId": "sup-exponential-log-equations-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先確保對數真數為正，再用單調性或正的指數代換。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Enforce positive logarithm arguments and use monotonicity or a positive exponential substitution.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "sup-exponential-log-equations-number-13"
+  }
+ ]
+}

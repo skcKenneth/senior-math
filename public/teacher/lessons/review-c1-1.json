@@ -1,0 +1,1212 @@
+{
+ "id": "review-c1-1",
+ "chapter": "c1-1",
+ "kind": "lesson",
+ "title": {
+  "zh": "集合與常用邏輯用語：綜合評估",
+  "en": "Sets and commonly used logic: mixed assessment"
+ },
+ "path": "teaching/senior-math/lessons/review-c1-1/",
+ "count": 15,
+ "summary": {
+  "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+  "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+ },
+ "questions": [
+  {
+   "id": "review-c1-1-number-1",
+   "number": 1,
+   "lessonId": "review-c1-1",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "數出不同元素個數。\n$A=\\{7,8,7,9\\}$",
+    "en": "Count the distinct elements.\n$A=\\{7,8,7,9\\}$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "$A=\\{7,8,9\\};\\quad |A|=3$",
+     "en": "$A=\\{7,8,9\\};\\quad |A|=3$"
+    },
+    {
+     "zh": "次序與重複書寫不改變集合。",
+     "en": "Order and repetition do not change a set."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "刪去重複元素。",
+     "en": "Remove the repeated entry."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-1-number-2",
+   "number": 2,
+   "lessonId": "review-c1-1",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "A 有多少個真子集？\n$|A|=8$",
+    "en": "How many proper subsets does A have?\n$|A|=8$"
+   },
+   "answer": {
+    "zh": "所求值為 255。",
+    "en": "The requested value is 255."
+   },
+   "steps": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "$2^{8}-1=255$",
+     "en": "$2^{8}-1=255$"
+    },
+    {
+     "zh": "原集合非空時，空集仍是真子集。",
+     "en": "For a nonempty set, the empty set remains a proper subset."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "只刪去原集合。",
+     "en": "Remove only the full set."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-1-number-3",
+   "number": 3,
+   "lessonId": "review-c1-1",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求補集的元素個數。\n$A\\subseteq U,\\ |U|=26,\\ |A|=9$",
+    "en": "Find the cardinality of the complement.\n$A\\subseteq U,\\ |U|=26,\\ |A|=9$"
+   },
+   "answer": {
+    "zh": "所求值為 17。",
+    "en": "The requested value is 17."
+   },
+   "steps": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "$|U\\setminus A|=26-9=17$",
+     "en": "$|U\\setminus A|=26-9=17$"
+    },
+    {
+     "zh": "補集取決於指定全集。",
+     "en": "The complement depends on the specified universal set."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "把全集分為兩個互不相交部分。",
+     "en": "Partition the universal set into two disjoint parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-1-written-4",
+   "number": 4,
+   "lessonId": "review-c1-1",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：修正此推出敘述。 乙：反駁：乘積為正，兩因數必為正。\n$\\begin{gathered}\\text{A: }xy=xz\\Rightarrow y=z\\\\\\text{B: }ab>0\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Repair this proposed implication. Part B: Disprove: a positive product forces both factors to be positive.\n$\\begin{gathered}\\text{A: }xy=xz\\Rightarrow y=z\\\\\\text{B: }ab>0\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：x≠0 時成立；缺少此條件可能失敗。 乙：取 a=-8、b=-9。",
+    "en": "A: It holds if x≠0; without this condition it can fail. B: Choose a=-8, b=-9."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "$x(y-z)=0\\Rightarrow x=0\\text{ or }y=z$",
+     "en": "$x(y-z)=0\\Rightarrow x=0\\text{ or }y=z$"
+    },
+    {
+     "zh": "約去因數要求該因數非零。",
+     "en": "Cancellation requires a nonzero factor."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "$(-8)(-9)=72>0$",
+     "en": "$(-8)(-9)=72>0$"
+    },
+    {
+     "zh": "一個合適反例已能推翻全稱敘述。",
+     "en": "A single admissible counterexample disproves the universal claim."
+    },
+    {
+     "zh": "約去因數要求該因數非零。 一個合適反例已能推翻全稱敘述。",
+     "en": "Cancellation requires a nonzero factor. A single admissible counterexample disproves the universal claim."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：檢查兩個方向，失敗時找出反例。",
+     "en": "A: Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "乙：檢查兩個方向，失敗時找出反例。",
+     "en": "B: Test both directions and seek a counterexample when a direction fails."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-1-number-5",
+   "number": 5,
+   "lessonId": "review-c1-1",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "數出可能的整數見證。\n$-7<x<7$",
+    "en": "Count the possible integer witnesses.\n$-7<x<7$"
+   },
+   "answer": {
+    "zh": "所求值為 13。",
+    "en": "The requested value is 13."
+   },
+   "steps": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "$(6)-(-6)+1=13$",
+     "en": "$(6)-(-6)+1=13$"
+    },
+    {
+     "zh": "存在只需一個見證；計數則須找所有合適見證。",
+     "en": "Existence needs one witness; counting asks for all admissible witnesses."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "排除兩端點。",
+     "en": "Exclude both endpoints."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-1-written-6",
+   "number": 6,
+   "lessonId": "review-c1-1",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "兩集合是否相等？說明理由。\n$A=\\{8,9\\},\\ B=\\{9,8,8\\}$",
+    "en": "Are the two sets equal? Explain.\n$A=\\{8,9\\},\\ B=\\{9,8,8\\}$"
+   },
+   "answer": {
+    "zh": "相等，元素完全相同。",
+    "en": "Yes; the members coincide."
+   },
+   "steps": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "$A\\subseteq B,\\quad B\\subseteq A$",
+     "en": "$A\\subseteq B,\\quad B\\subseteq A$"
+    },
+    {
+     "zh": "任一集合的每個元素均出現在另一集合中。",
+     "en": "Every element of either set occurs in the other."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "比較元素資格，不比較位置。",
+     "en": "Compare membership, not position."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-1-written-7",
+   "number": 7,
+   "lessonId": "review-c1-1",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：證明空集是任意集合的子集。 乙：A 有多少個子集？\n$\\begin{gathered}\\text{A: }\\varnothing\\subseteq A\\\\\\text{B: }|A|=10\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Prove that the empty set is a subset of every set. Part B: How many subsets does A have?\n$\\begin{gathered}\\text{A: }\\varnothing\\subseteq A\\\\\\text{B: }|A|=10\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：空集中沒有元素能違反包含條件。 乙：所求值為 1024。",
+    "en": "A: No element of the empty set can violate inclusion. B: The requested value is 1024."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "$\\neg(\\varnothing\\subseteq A)\\Rightarrow\\exists x\\in\\varnothing:x\\notin A$",
+     "en": "$\\neg(\\varnothing\\subseteq A)\\Rightarrow\\exists x\\in\\varnothing:x\\notin A$"
+    },
+    {
+     "zh": "所要求的反例不可能存在。",
+     "en": "The proposed counterexample cannot exist."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "$2^{10}=1024$",
+     "en": "$2^{10}=1024$"
+    },
+    {
+     "zh": "空集與原集合均須計算。",
+     "en": "The empty set and the full set both count."
+    },
+    {
+     "zh": "所要求的反例不可能存在。 空集與原集合均須計算。",
+     "en": "The proposed counterexample cannot exist. The empty set and the full set both count."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：逐個元素使用包含關係的定義。",
+     "en": "A: Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "乙：逐個元素使用包含關係的定義。",
+     "en": "B: Apply the element-by-element definition of inclusion."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-1-written-8",
+   "number": 8,
+   "lessonId": "review-c1-1",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求區間交集。\n$[-8,11)\\cap(8,20]$",
+    "en": "Find the interval intersection.\n$[-8,11)\\cap(8,20]$"
+   },
+   "answer": {
+    "zh": "交集為 (8,11)。",
+    "en": "The intersection is (8,11)."
+   },
+   "steps": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "$8<x<11$",
+     "en": "$8<x<11$"
+    },
+    {
+     "zh": "兩端點各違反至少一個原條件。",
+     "en": "Each endpoint fails at least one original condition."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "兩端各取較嚴格的界限。",
+     "en": "Use the tighter bound at each end."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-1-written-9",
+   "number": 9,
+   "lessonId": "review-c1-1",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：反駁：乘積為正，兩因數必為正。 乙：給出乘積為零的充要條件。\n$\\begin{gathered}\\text{A: }ab>0\\\\\\text{B: }ab=0\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Disprove: a positive product forces both factors to be positive. Part B: Give a necessary and sufficient condition for the product to vanish.\n$\\begin{gathered}\\text{A: }ab>0\\\\\\text{B: }ab=0\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：取 a=-8、b=-9。 乙：至少一個因數為零。",
+    "en": "A: Choose a=-8, b=-9. B: At least one factor is zero."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "$(-8)(-9)=72>0$",
+     "en": "$(-8)(-9)=72>0$"
+    },
+    {
+     "zh": "一個合適反例已能推翻全稱敘述。",
+     "en": "A single admissible counterexample disproves the universal claim."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "$ab=0\\iff(a=0)\\lor(b=0)$",
+     "en": "$ab=0\\iff(a=0)\\lor(b=0)$"
+    },
+    {
+     "zh": "包含式的「或」允許兩因數皆零。",
+     "en": "The inclusive “or” allows both factors to be zero."
+    },
+    {
+     "zh": "一個合適反例已能推翻全稱敘述。 包含式的「或」允許兩因數皆零。",
+     "en": "A single admissible counterexample disproves the universal claim. The inclusive “or” allows both factors to be zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：檢查兩個方向，失敗時找出反例。",
+     "en": "A: Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "乙：檢查兩個方向，失敗時找出反例。",
+     "en": "B: Test both directions and seek a counterexample when a direction fails."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-1-written-10",
+   "number": 10,
+   "lessonId": "review-c1-1",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "否定此命題。\n$\\forall x\\in\\mathbb R,\\ x^2>8$",
+    "en": "Negate this statement.\n$\\forall x\\in\\mathbb R,\\ x^2>8$"
+   },
+   "answer": {
+    "zh": "存在實數 x 使 x²≤8。",
+    "en": "Some real x satisfies x²≤8."
+   },
+   "steps": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "$\\exists x\\in\\mathbb R,\\ x^2\\le8$",
+     "en": "$\\exists x\\in\\mathbb R,\\ x^2\\le8$"
+    },
+    {
+     "zh": "否定包含相等情況。",
+     "en": "The equality case belongs in the negation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "把 ∀ 換成 ∃，並否定 >。",
+     "en": "Swap ∀ for ∃ and negate >."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-1-written-11",
+   "number": 11,
+   "lessonId": "review-c1-1",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：「有趣的書」是否明確定義集合？修正其描述。 乙：數出不同元素個數。\n$\\begin{gathered}\\text{B: }A=\\{7,8,7,9\\}\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Does “interesting books” specify a well-defined set? Repair the description. Part B: Count the distinct elements.\n$\\begin{gathered}\\text{B: }A=\\{7,8,7,9\\}\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：否；可改用某固定年份出版的書等客觀準則。 乙：所求值為 3。",
+    "en": "A: No; use an objective criterion such as books published in a fixed year. B: The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "不同讀者可能對元素資格有分歧。固定書目與出版年份後，元素資格才能明確判定。",
+     "en": "Different readers may disagree about membership. Fix a catalogue and a publication year to make membership decidable."
+    },
+    {
+     "zh": "集合元素資格須確定，不能只是個人喜好。",
+     "en": "Set membership must be definite rather than a personal preference."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "$A=\\{7,8,9\\};\\quad |A|=3$",
+     "en": "$A=\\{7,8,9\\};\\quad |A|=3$"
+    },
+    {
+     "zh": "次序與重複書寫不改變集合。",
+     "en": "Order and repetition do not change a set."
+    },
+    {
+     "zh": "集合元素資格須確定，不能只是個人喜好。 次序與重複書寫不改變集合。",
+     "en": "Set membership must be definite rather than a personal preference. Order and repetition do not change a set."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：檢查元素資格，並只計算不同物件。",
+     "en": "A: Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "乙：檢查元素資格，並只計算不同物件。",
+     "en": "B: Check the membership rule and count distinct objects."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-1-number-12",
+   "number": 12,
+   "lessonId": "review-c1-1",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "A 有多少個子集？\n$|A|=10$",
+    "en": "How many subsets does A have?\n$|A|=10$"
+   },
+   "answer": {
+    "zh": "所求值為 1024。",
+    "en": "The requested value is 1024."
+   },
+   "steps": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "$2^{10}=1024$",
+     "en": "$2^{10}=1024$"
+    },
+    {
+     "zh": "空集與原集合均須計算。",
+     "en": "The empty set and the full set both count."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "每個元素可選或不選。",
+     "en": "Each element may be included or omitted."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-1-number-13",
+   "number": 13,
+   "lessonId": "review-c1-1",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求聯集的元素個數。\n$|A|=13,\\ |B|=12,\\ |A\\cap B|=2$",
+    "en": "Find the cardinality of the union.\n$|A|=13,\\ |B|=12,\\ |A\\cap B|=2$"
+   },
+   "answer": {
+    "zh": "所求值為 23。",
+    "en": "The requested value is 23."
+   },
+   "steps": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "$|A\\cup B|=13+12-2=23$",
+     "en": "$|A\\cup B|=13+12-2=23$"
+    },
+    {
+     "zh": "聯集每個元素只計一次。",
+     "en": "Every union member must be counted once."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "扣除被重複計算的交集。",
+     "en": "Remove the overlap counted twice."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-1-written-14",
+   "number": 14,
+   "lessonId": "review-c1-1",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：給出乘積為零的充要條件。 乙：修正此推出敘述。\n$\\begin{gathered}\\text{A: }ab=0\\\\\\text{B: }xy=xz\\Rightarrow y=z\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Give a necessary and sufficient condition for the product to vanish. Part B: Repair this proposed implication.\n$\\begin{gathered}\\text{A: }ab=0\\\\\\text{B: }xy=xz\\Rightarrow y=z\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：至少一個因數為零。 乙：x≠0 時成立；缺少此條件可能失敗。",
+    "en": "A: At least one factor is zero. B: It holds if x≠0; without this condition it can fail."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "$ab=0\\iff(a=0)\\lor(b=0)$",
+     "en": "$ab=0\\iff(a=0)\\lor(b=0)$"
+    },
+    {
+     "zh": "包含式的「或」允許兩因數皆零。",
+     "en": "The inclusive “or” allows both factors to be zero."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "檢查兩個方向，失敗時找出反例。",
+     "en": "Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "$x(y-z)=0\\Rightarrow x=0\\text{ or }y=z$",
+     "en": "$x(y-z)=0\\Rightarrow x=0\\text{ or }y=z$"
+    },
+    {
+     "zh": "約去因數要求該因數非零。",
+     "en": "Cancellation requires a nonzero factor."
+    },
+    {
+     "zh": "包含式的「或」允許兩因數皆零。 約去因數要求該因數非零。",
+     "en": "The inclusive “or” allows both factors to be zero. Cancellation requires a nonzero factor."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：檢查兩個方向，失敗時找出反例。",
+     "en": "A: Test both directions and seek a counterexample when a direction fails."
+    },
+    {
+     "zh": "乙：檢查兩個方向，失敗時找出反例。",
+     "en": "B: Test both directions and seek a counterexample when a direction fails."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-1-written-15",
+   "number": 15,
+   "lessonId": "review-c1-1",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：給出一個整數反例。 乙：數出可能的整數見證。\n$\\begin{gathered}\\text{A: }\\forall n\\in\\mathbb Z,\\ n^2>n\\\\\\text{B: }-7<x<7\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Give an integer counterexample. Part B: Count the possible integer witnesses.\n$\\begin{gathered}\\text{A: }\\forall n\\in\\mathbb Z,\\ n^2>n\\\\\\text{B: }-7<x<7\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：n=0 是反例。 乙：所求值為 13。",
+    "en": "A: n=0 is a counterexample. B: The requested value is 13."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "$0^2=0\\not>0$",
+     "en": "$0^2=0\\not>0$"
+    },
+    {
+     "zh": "一個失敗的見證已足夠。",
+     "en": "One witness of failure is sufficient."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "$(6)-(-6)+1=13$",
+     "en": "$(6)-(-6)+1=13$"
+    },
+    {
+     "zh": "存在只需一個見證；計數則須找所有合適見證。",
+     "en": "Existence needs one witness; counting asks for all admissible witnesses."
+    },
+    {
+     "zh": "一個失敗的見證已足夠。 存在只需一個見證；計數則須找所有合適見證。",
+     "en": "One witness of failure is sufficient. Existence needs one witness; counting asks for all admissible witnesses."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：保留數域，區分所有值與一個見證。",
+     "en": "A: Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "乙：保留數域，區分所有值與一個見證。",
+     "en": "B: Keep the domain explicit and distinguish all values from one witness."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "集合與常用邏輯用語：綜合評估",
+    "en": "Sets and commonly used logic: mixed assessment"
+   },
+   "body": {
+    "zh": "不依賴題目排列提示，綜合運用本章知識。",
+    "en": "Connect the chapter skills without relying on the order of the exercises."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較成立的方法，並標示各自條件。",
+    "en": "Compare valid methods and annotate their conditions."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "A = {1,2}，B = {2,3}。判斷 A ⊆ B。",
+    "en": "For A = {1,2}, B = {2,3}, test A ⊆ B."
+   },
+   "steps": [
+    {
+     "zh": "反例 1 屬於 A 而不屬於 B。",
+     "en": "The element 1 is in A but outside B."
+    },
+    {
+     "zh": "A ∩ B = {2} 不等於 A。",
+     "en": "A ∩ B = {2} differs from A."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n反例 1 屬於 A 而不屬於 B。\nA ∩ B = {2} 不等於 A。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe element 1 is in A but outside B.\nA ∩ B = {2} differs from A."
+   }
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "A = {1,2}，B = {2,3}。判斷 A ⊆ B。\nA 和 B 的元素個數相同。",
+    "en": "For A = {1,2}, B = {2,3}, test A ⊆ B.\nA and B have the same size."
+   },
+   "steps": [
+    {
+     "zh": "兩集合各有兩個不同元素。",
+     "en": "Each set has two distinct members."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n兩集合各有兩個不同元素。",
+    "en": "True\nEach set has two distinct members."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 兩集合各有兩個不同元素。",
+      "en": "Correct. Each set has two distinct members."
+     },
+     {
+      "zh": "再檢查條件。 兩集合各有兩個不同元素。",
+      "en": "Recheck the conditions. Each set has two distinct members."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 1",
+    "en": "Foundation · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查元素資格，並只計算不同物件。",
+    "en": "Check the membership rule and count distinct objects."
+   },
+   "questionId": "review-c1-1-number-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 2",
+    "en": "Foundation · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "逐個元素使用包含關係的定義。",
+    "en": "Apply the element-by-element definition of inclusion."
+   },
+   "questionId": "review-c1-1-number-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 3",
+    "en": "Foundation · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把元素資格轉成「且」、「或」及「非」。",
+    "en": "Translate membership into “and”, “or”, or “not”."
+   },
+   "questionId": "review-c1-1-number-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：檢查兩個方向，失敗時找出反例。",
+    "en": "A: Test both directions and seek a counterexample when a direction fails."
+   },
+   "questionId": "review-c1-1-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留數域，區分所有值與一個見證。",
+    "en": "Keep the domain explicit and distinguish all values from one witness."
+   },
+   "questionId": "review-c1-1-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查元素資格，並只計算不同物件。",
+    "en": "Check the membership rule and count distinct objects."
+   },
+   "questionId": "review-c1-1-written-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 7",
+    "en": "Practice · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：逐個元素使用包含關係的定義。",
+    "en": "A: Apply the element-by-element definition of inclusion."
+   },
+   "questionId": "review-c1-1-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把元素資格轉成「且」、「或」及「非」。",
+    "en": "Translate membership into “and”, “or”, or “not”."
+   },
+   "questionId": "review-c1-1-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：檢查兩個方向，失敗時找出反例。",
+    "en": "A: Test both directions and seek a counterexample when a direction fails."
+   },
+   "questionId": "review-c1-1-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留數域，區分所有值與一個見證。",
+    "en": "Keep the domain explicit and distinguish all values from one witness."
+   },
+   "questionId": "review-c1-1-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：檢查元素資格，並只計算不同物件。",
+    "en": "A: Check the membership rule and count distinct objects."
+   },
+   "questionId": "review-c1-1-written-11"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 12",
+    "en": "Practice · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "逐個元素使用包含關係的定義。",
+    "en": "Apply the element-by-element definition of inclusion."
+   },
+   "questionId": "review-c1-1-number-12"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 13",
+    "en": "Transfer · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把元素資格轉成「且」、「或」及「非」。",
+    "en": "Translate membership into “and”, “or”, or “not”."
+   },
+   "questionId": "review-c1-1-number-13"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 14",
+    "en": "Transfer · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：檢查兩個方向，失敗時找出反例。",
+    "en": "A: Test both directions and seek a counterexample when a direction fails."
+   },
+   "questionId": "review-c1-1-written-14"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 15",
+    "en": "Exit check · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：保留數域，區分所有值與一個見證。\n分別檢核方法、條件、推理與結果解釋。",
+    "en": "A: Keep the domain explicit and distinguish all values from one witness.\nCheck the method, conditions, reasoning and interpretation separately."
+   },
+   "questionId": "review-c1-1-written-15"
+  }
+ ]
+}

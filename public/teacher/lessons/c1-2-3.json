@@ -1,0 +1,1023 @@
+{
+ "id": "c1-2-3",
+ "chapter": "c1-2",
+ "kind": "lesson",
+ "title": {
+  "zh": "二次函數、方程與不等式",
+  "en": "Quadratic functions, equations and inequalities"
+ },
+ "path": "teaching/senior-math/lessons/c1-2-3/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握二次函數、方程與不等式。",
+  "en": "Build understanding of quadratic functions, equations and inequalities through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-2-3-example-1",
+   "number": 1,
+   "lessonId": "c1-2-3",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "解二次不等式。\n$(x-2)(x-5)\\le0$",
+    "en": "Solve the quadratic inequality.\n$(x-2)(x-5)\\le0$"
+   },
+   "answer": {
+    "zh": "x∈[2,5]。",
+    "en": "x∈[2,5]."
+   },
+   "steps": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "$2\\le x\\le5$",
+     "en": "$2\\le x\\le5$"
+    },
+    {
+     "zh": "非嚴格比較包括兩根。",
+     "en": "The non-strict comparison includes both roots."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "開口向上的二次式在兩根間非正。",
+     "en": "The upward-opening quadratic is nonpositive between its roots."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-3-example-2",
+   "number": 2,
+   "lessonId": "c1-2-3",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "數出整數解個數。\n$(x+2)(x-4)<0$",
+    "en": "Count the integer solutions.\n$(x+2)(x-4)<0$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "$-2<x<4;\\quad (3)-(-1)+1=5$",
+     "en": "$-2<x<4;\\quad (3)-(-1)+1=5$"
+    },
+    {
+     "zh": "嚴格比較排除相等。",
+     "en": "Strict comparisons exclude equality."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "排除兩個整數根。",
+     "en": "Exclude the two integer roots."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-3-example-3",
+   "number": 3,
+   "lessonId": "c1-2-3",
+   "chapter": "c1-2",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "另解 a=0 的情況。\n$ax^2+2x-6\\ge0$",
+    "en": "Solve the case a=0 separately.\n$ax^2+2x-6\\ge0$"
+   },
+   "answer": {
+    "zh": "x≥3。",
+    "en": "x≥3."
+   },
+   "steps": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "$2x\\ge6\\Rightarrow x\\ge3$",
+     "en": "$2x\\ge6\\Rightarrow x\\ge3$"
+    },
+    {
+     "zh": "本題首項係數零使式子變成一次。",
+     "en": "A zero leading coefficient makes the expression linear here."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "使用二次公式前先代入。",
+     "en": "Substitute before applying a quadratic formula."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-3-written-4",
+   "number": 4,
+   "lessonId": "c1-2-3",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "解二次不等式。\n$(x-3)(x-6)\\le0$",
+    "en": "Solve the quadratic inequality.\n$(x-3)(x-6)\\le0$"
+   },
+   "answer": {
+    "zh": "x∈[3,6]。",
+    "en": "x∈[3,6]."
+   },
+   "steps": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "$3\\le x\\le6$",
+     "en": "$3\\le x\\le6$"
+    },
+    {
+     "zh": "非嚴格比較包括兩根。",
+     "en": "The non-strict comparison includes both roots."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "開口向上的二次式在兩根間非正。",
+     "en": "The upward-opening quadratic is nonpositive between its roots."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-3-number-5",
+   "number": 5,
+   "lessonId": "c1-2-3",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "數出整數解個數。\n$(x+3)(x-5)<0$",
+    "en": "Count the integer solutions.\n$(x+3)(x-5)<0$"
+   },
+   "answer": {
+    "zh": "所求值為 7。",
+    "en": "The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "$-3<x<5;\\quad (4)-(-2)+1=7$",
+     "en": "$-3<x<5;\\quad (4)-(-2)+1=7$"
+    },
+    {
+     "zh": "嚴格比較排除相等。",
+     "en": "Strict comparisons exclude equality."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "排除兩個整數根。",
+     "en": "Exclude the two integer roots."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-3-number-6",
+   "number": 6,
+   "lessonId": "c1-2-3",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求判別式並解釋符號。\n$x^2-6x+10=0$",
+    "en": "Calculate the discriminant and interpret its sign.\n$x^2-6x+10=0$"
+   },
+   "answer": {
+    "zh": "所求值為 -4。",
+    "en": "The requested value is -4."
+   },
+   "steps": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "$\\Delta=(-6)^2-4(10)=-4$",
+     "en": "$\\Delta=(-6)^2-4(10)=-4$"
+    },
+    {
+     "zh": "判別式為負表示沒有實根。",
+     "en": "A negative discriminant means no real root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "使用 x 的完整係數。",
+     "en": "Use the full coefficient of x."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-3-written-7",
+   "number": 7,
+   "lessonId": "c1-2-3",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "解首項係數為負的不等式。\n$-(x-3)(x-5)>0$",
+    "en": "Solve the inequality with a negative leading coefficient.\n$-(x-3)(x-5)>0$"
+   },
+   "answer": {
+    "zh": "x∈(3,5)。",
+    "en": "x∈(3,5)."
+   },
+   "steps": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "$(x-3)(x-5)<0$",
+     "en": "$(x-3)(x-5)<0$"
+    },
+    {
+     "zh": "根外的正負取決於首項係數。",
+     "en": "The sign outside the roots depends on the leading coefficient."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "乘 −1 並反向。",
+     "en": "Multiply by −1 and reverse the comparison."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-3-written-8",
+   "number": 8,
+   "lessonId": "c1-2-3",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "m 為何值時，式子對所有實數 x 均為正？\n$x^2-6x+m$",
+    "en": "For which m is this positive for every real x?\n$x^2-6x+m$"
+   },
+   "answer": {
+    "zh": "m>9。",
+    "en": "m>9."
+   },
+   "steps": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "$x^2-6x+m=(x-3)^2+m-9$",
+     "en": "$x^2-6x+m=(x-3)^2+m-9$"
+    },
+    {
+     "zh": "恆正要求最小值嚴格大於零。",
+     "en": "Strict positivity requires a strictly positive minimum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "平方為零時取得最小值。",
+     "en": "Its minimum occurs when the square vanishes."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-3-number-9",
+   "number": 9,
+   "lessonId": "c1-2-3",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求直線位於拋物線之上或相交時的 x 區間長度。\n$y=(10)x-21,\\quad y=x^2$",
+    "en": "Find the length of the x-interval where the line is above or on the parabola.\n$y=(10)x-21,\\quad y=x^2$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "$(x-3)(x-7)\\le0;\\quad (7)-3=4$",
+     "en": "$(x-3)(x-7)\\le0;\\quad (7)-3=4$"
+    },
+    {
+     "zh": "區間長度不是整數點個數。",
+     "en": "Interval length is not the count of integer points."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "比較兩圖像的高度差。",
+     "en": "Compare their vertical difference."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-3-written-10",
+   "number": 10,
+   "lessonId": "c1-2-3",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "另解 a=0 的情況。\n$ax^2+3x-12\\ge0$",
+    "en": "Solve the case a=0 separately.\n$ax^2+3x-12\\ge0$"
+   },
+   "answer": {
+    "zh": "x≥4。",
+    "en": "x≥4."
+   },
+   "steps": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "$3x\\ge12\\Rightarrow x\\ge4$",
+     "en": "$3x\\ge12\\Rightarrow x\\ge4$"
+    },
+    {
+     "zh": "本題首項係數零使式子變成一次。",
+     "en": "A zero leading coefficient makes the expression linear here."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "使用二次公式前先代入。",
+     "en": "Substitute before applying a quadratic formula."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-3-written-11",
+   "number": 11,
+   "lessonId": "c1-2-3",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "解二次不等式。\n$(x-4)(x-7)\\le0$",
+    "en": "Solve the quadratic inequality.\n$(x-4)(x-7)\\le0$"
+   },
+   "answer": {
+    "zh": "x∈[4,7]。",
+    "en": "x∈[4,7]."
+   },
+   "steps": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "$4\\le x\\le7$",
+     "en": "$4\\le x\\le7$"
+    },
+    {
+     "zh": "非嚴格比較包括兩根。",
+     "en": "The non-strict comparison includes both roots."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "開口向上的二次式在兩根間非正。",
+     "en": "The upward-opening quadratic is nonpositive between its roots."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-3-number-12",
+   "number": 12,
+   "lessonId": "c1-2-3",
+   "chapter": "c1-2",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "數出整數解個數。\n$(x+4)(x-6)<0$",
+    "en": "Count the integer solutions.\n$(x+4)(x-6)<0$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "$-4<x<6;\\quad (5)-(-3)+1=9$",
+     "en": "$-4<x<6;\\quad (5)-(-3)+1=9$"
+    },
+    {
+     "zh": "嚴格比較排除相等。",
+     "en": "Strict comparisons exclude equality."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "排除兩個整數根。",
+     "en": "Exclude the two integer roots."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-3-number-13",
+   "number": 13,
+   "lessonId": "c1-2-3",
+   "chapter": "c1-2",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求判別式並解釋符號。\n$x^2-8x+17=0$",
+    "en": "Calculate the discriminant and interpret its sign.\n$x^2-8x+17=0$"
+   },
+   "answer": {
+    "zh": "所求值為 -4。",
+    "en": "The requested value is -4."
+   },
+   "steps": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "$\\Delta=(-8)^2-4(17)=-4$",
+     "en": "$\\Delta=(-8)^2-4(17)=-4$"
+    },
+    {
+     "zh": "判別式為負表示沒有實根。",
+     "en": "A negative discriminant means no real root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找根或頂點，再檢查符號與端點。",
+     "en": "Find the roots or vertex, then check signs and endpoints."
+    },
+    {
+     "zh": "使用 x 的完整係數。",
+     "en": "Use the full coefficient of x."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "二次函數、方程與不等式",
+    "en": "Quadratic functions, equations and inequalities"
+   },
+   "body": {
+    "zh": "在明確條件下運用二次函數、方程與不等式。",
+    "en": "Apply quadratic functions, equations and inequalities with explicit conditions."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "在明確條件下運用二次函數、方程與不等式。\n符號與根：根把數線分成符號固定的區間。\n頂點與判別式：配方求極值，以判別式判斷根數。",
+    "en": "Apply quadratic functions, equations and inequalities with explicit conditions.\nSigns and roots: Roots divide the number line into intervals of fixed sign.\nVertex and discriminant: Complete the square for extrema and use the discriminant to count roots."
+   }
+  },
+  {
+   "title": {
+    "zh": "符號與根",
+    "en": "Signs and roots"
+   },
+   "body": {
+    "zh": "根把數線分成符號固定的區間。",
+    "en": "Roots divide the number line into intervals of fixed sign."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：根把數線分成符號固定的區間。",
+    "en": "Expected reasoning: Roots divide the number line into intervals of fixed sign."
+   }
+  },
+  {
+   "title": {
+    "zh": "頂點與判別式",
+    "en": "Vertex and discriminant"
+   },
+   "body": {
+    "zh": "配方求極值，以判別式判斷根數。",
+    "en": "Complete the square for extrema and use the discriminant to count roots."
+   },
+   "steps": [
+    {
+     "zh": "$\\Delta=b^2-4ac$",
+     "en": "$\\Delta=b^2-4ac$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：根把數線分成符號固定的區間。",
+    "en": "Expected reasoning: Roots divide the number line into intervals of fixed sign."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "解 $(x-2)(x-5)\\le0$。",
+    "en": "Solve $(x-2)(x-5)\\le0$."
+   },
+   "steps": [
+    {
+     "zh": "符號表的三段為正、負、正，兩根可取，解為 [2,5]。",
+     "en": "Signs are +, −, +. Include both zeros to obtain [2,5]."
+    },
+    {
+     "zh": "配方得 $(x-3.5)^2\\le 2.25$，即離 3.5 不超過 1.5。",
+     "en": "Complete the square to get $(x-3.5)^2\\le 2.25$, a distance at most 1.5 from 3.5."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n符號表的三段為正、負、正，兩根可取，解為 [2,5]。\n配方得 $(x-3.5)^2\\le 2.25$，即離 3.5 不超過 1.5。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nSigns are +, −, +. Include both zeros to obtain [2,5].\nComplete the square to get $(x-3.5)^2\\le 2.25$, a distance at most 1.5 from 3.5."
+   }
+  },
+  {
+   "title": {
+    "zh": "兩根足夠嗎？",
+    "en": "Do two roots suffice?"
+   },
+   "body": {
+    "zh": "固定兩個相異實根，讓 a 由正轉負。哪一段在橫軸上方？",
+    "en": "Keep two distinct roots fixed. Change a from positive to negative. Where is the graph above the axis?"
+   },
+   "steps": [
+    {
+     "zh": "兩根之間，兩因式異號。兩根以外，兩因式同號。",
+     "en": "The two factors have opposite signs between the roots and like signs outside."
+    },
+    {
+     "zh": "乘上負數後，正負區間對調。a = 0 時恆為零。",
+     "en": "A negative multiplier swaps the signs. At a = 0 the product vanishes everywhere."
+    }
+   ],
+   "notes": {
+    "zh": "先畫符號表，再用圖像檢查。標出嚴格不等式排除的兩個端點。",
+    "en": "Construct a sign chart and check it against the graph. Mark both excluded endpoints for a strict inequality."
+   },
+   "interactive": {
+    "type": "roots"
+   }
+  },
+  {
+   "title": {
+    "zh": "兩根重合",
+    "en": "When roots coincide"
+   },
+   "body": {
+    "zh": "比較 $(x-1)^2\\ge 0$ 與 $(x-1)^2>0$。",
+    "en": "Compare $(x-1)^2\\ge 0$ and $(x-1)^2>0$."
+   },
+   "steps": [
+    {
+     "zh": "平方恆非負，第一式在整條實數線成立。",
+     "en": "A square is nonnegative everywhere, so the first set is the real line."
+    },
+    {
+     "zh": "第二式只排除 1。圖像在該點接觸橫軸，兩側不變號。",
+     "en": "The second excludes only 1. The graph touches the axis without crossing."
+    }
+   ],
+   "notes": {
+    "zh": "變式：平方項前加負號。兩式依次只剩 1 及無解。",
+    "en": "Negate the square. The first set becomes a singleton and the second is empty."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找根或頂點，再檢查符號與端點。",
+    "en": "Find the roots or vertex, then check signs and endpoints."
+   },
+   "questionId": "c1-2-3-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找根或頂點，再檢查符號與端點。",
+    "en": "Find the roots or vertex, then check signs and endpoints."
+   },
+   "questionId": "c1-2-3-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找根或頂點，再檢查符號與端點。",
+    "en": "Find the roots or vertex, then check signs and endpoints."
+   },
+   "questionId": "c1-2-3-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "解 $(x-2)(x-5)\\le0$。\n若不等號改為 <，只需刪掉兩個端點。",
+    "en": "Solve $(x-2)(x-5)\\le0$.\nChanging ≤ to < removes just the two endpoints."
+   },
+   "steps": [
+    {
+     "zh": "只有兩根令乘積為零。",
+     "en": "Only the two roots make the product zero."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n只有兩根令乘積為零。\n另行處理 a=0。",
+    "en": "True\nOnly the two roots make the product zero.\nTreat a=0 separately."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 只有兩根令乘積為零。",
+      "en": "Correct. Only the two roots make the product zero."
+     },
+     {
+      "zh": "再檢查條件。 只有兩根令乘積為零。",
+      "en": "Recheck the conditions. Only the two roots make the product zero."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找根或頂點，再檢查符號與端點。",
+    "en": "Find the roots or vertex, then check signs and endpoints."
+   },
+   "questionId": "c1-2-3-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找根或頂點，再檢查符號與端點。",
+    "en": "Find the roots or vertex, then check signs and endpoints."
+   },
+   "questionId": "c1-2-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找根或頂點，再檢查符號與端點。",
+    "en": "Find the roots or vertex, then check signs and endpoints."
+   },
+   "questionId": "c1-2-3-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找根或頂點，再檢查符號與端點。",
+    "en": "Find the roots or vertex, then check signs and endpoints."
+   },
+   "questionId": "c1-2-3-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找根或頂點，再檢查符號與端點。",
+    "en": "Find the roots or vertex, then check signs and endpoints."
+   },
+   "questionId": "c1-2-3-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找根或頂點，再檢查符號與端點。",
+    "en": "Find the roots or vertex, then check signs and endpoints."
+   },
+   "questionId": "c1-2-3-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找根或頂點，再檢查符號與端點。",
+    "en": "Find the roots or vertex, then check signs and endpoints."
+   },
+   "questionId": "c1-2-3-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找根或頂點，再檢查符號與端點。",
+    "en": "Find the roots or vertex, then check signs and endpoints."
+   },
+   "questionId": "c1-2-3-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找根或頂點，再檢查符號與端點。",
+    "en": "Find the roots or vertex, then check signs and endpoints."
+   },
+   "questionId": "c1-2-3-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找根或頂點，再檢查符號與端點。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Find the roots or vertex, then check signs and endpoints.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-2-3-number-13"
+  }
+ ]
+}

@@ -1,0 +1,914 @@
+{
+ "id": "s1-3-1",
+ "chapter": "s1-3",
+ "kind": "lesson",
+ "title": {
+  "zh": "橢圓",
+  "en": "Ellipse"
+ },
+ "path": "teaching/senior-math/lessons/s1-3-1/",
+ "count": 13,
+ "summary": {
+  "zh": "運用橢圓的焦點定義、標準方程及幾何性質。",
+  "en": "Use the focal definition, standard equation and geometric properties of an ellipse."
+ },
+ "questions": [
+  {
+   "id": "s1-3-1-example-1",
+   "number": 1,
+   "lessonId": "s1-3-1",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求長軸長。\n$x^2/16+y^2/4=1$",
+    "en": "Find the major-axis length.\n$x^2/16+y^2/4=1$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2a=2(4)=8$",
+     "en": "Apply the stated relation and retain its conditions.\n$2a=2(4)=8$"
+    },
+    {
+     "zh": "軸長是對應半軸長的兩倍。",
+     "en": "An axis is twice the corresponding semiaxis."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\text{major axis}=2a$",
+     "en": "Use this intermediate relation.\n$\\text{major axis}=2a$"
+    }
+   ]
+  },
+  {
+   "id": "s1-3-1-example-2",
+   "number": 2,
+   "lessonId": "s1-3-1",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求 a=t+1、c=t 的水平長軸橢圓。\n$t=3$",
+    "en": "Find the horizontal ellipse with a=t+1 and c=t.\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x^2/16+y^2/7=1$",
+    "en": "The requested relation or conclusion is shown below.\n$x^2/16+y^2/7=1$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$b^2=16-9=7$",
+     "en": "Apply the stated relation and retain its conditions.\n$b^2=16-9=7$"
+    },
+    {
+     "zh": "正的平方差保證為非退化橢圓。",
+     "en": "The positive difference guarantees a nondegenerate ellipse."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$b²=a²−c²$",
+     "en": "Use this intermediate relation.\n$b²=a²−c²$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-3-1-example-3",
+   "number": 3,
+   "lessonId": "s1-3-1",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求此橢圓上 3x+4y 的最大值。\n$x^2/36+y^2/16=1$",
+    "en": "Find the largest value of 3x+4y on the ellipse.\n$x^2/36+y^2/16=1$"
+   },
+   "answer": {
+    "zh": "所求值為 24.0831891576。",
+    "en": "The requested value is 24.0831891576."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$3x+4y=18\\cos u+16\\sin u$",
+     "en": "Apply the stated relation and retain its conditions.\n$3x+4y=18\\cos u+16\\sin u$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\max=\\sqrt{580}$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\max=\\sqrt{580}$"
+    },
+    {
+     "zh": "完整三角參數範圍可達到振幅最大值。",
+     "en": "The full trigonometric range attains the amplitude."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x=a cos u, y=b sin u$",
+     "en": "Use this intermediate relation.\n$x=a cos u, y=b sin u$"
+    }
+   ]
+  },
+  {
+   "id": "s1-3-1-number-4",
+   "number": 4,
+   "lessonId": "s1-3-1",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求長軸長。\n$x^2/49+y^2/25=1$",
+    "en": "Find the major-axis length.\n$x^2/49+y^2/25=1$"
+   },
+   "answer": {
+    "zh": "所求值為 14。",
+    "en": "The requested value is 14."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2a=2(7)=14$",
+     "en": "Apply the stated relation and retain its conditions.\n$2a=2(7)=14$"
+    },
+    {
+     "zh": "軸長是對應半軸長的兩倍。",
+     "en": "An axis is twice the corresponding semiaxis."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\text{major axis}=2a$",
+     "en": "Use this intermediate relation.\n$\\text{major axis}=2a$"
+    }
+   ]
+  },
+  {
+   "id": "s1-3-1-number-5",
+   "number": 5,
+   "lessonId": "s1-3-1",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 c²。\n$a=8,\\quad b=6$",
+    "en": "Find the squared focal distance c².\n$a=8,\\quad b=6$"
+   },
+   "answer": {
+    "zh": "所求值為 28。",
+    "en": "The requested value is 28."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$c^2=64-36=28$",
+     "en": "Apply the stated relation and retain its conditions.\n$c^2=64-36=28$"
+    },
+    {
+     "zh": "橢圓的 c² 為兩半軸平方之差。",
+     "en": "For an ellipse, subtract the squared semiaxes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$c^2=a^2-b^2$",
+     "en": "Use this intermediate relation.\n$c^2=a^2-b^2$"
+    }
+   ]
+  },
+  {
+   "id": "s1-3-1-number-6",
+   "number": 6,
+   "lessonId": "s1-3-1",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求離心率。\n$x^2/81+y^2/49=1$",
+    "en": "Find the eccentricity.\n$x^2/81+y^2/49=1$"
+   },
+   "answer": {
+    "zh": "所求值為 0.628539361055。",
+    "en": "The requested value is 0.628539361055."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$c=\\sqrt{32}$",
+     "en": "Apply the stated relation and retain its conditions.\n$c=\\sqrt{32}$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$e=\\sqrt{32}/9$",
+     "en": "Apply the stated relation and retain its conditions.\n$e=\\sqrt{32}/9$"
+    },
+    {
+     "zh": "非圓且非退化的橢圓有 0<e<1。",
+     "en": "A noncircular nondegenerate ellipse has 0<e<1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$e=c/a$",
+     "en": "Use this intermediate relation.\n$e=c/a$"
+    }
+   ]
+  },
+  {
+   "id": "s1-3-1-number-7",
+   "number": 7,
+   "lessonId": "s1-3-1",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "P 在橢圓上，PF1=t。求 PF2。\n$a=10,\\quad PF_1=8$",
+    "en": "P is on the ellipse and PF1=t. Find PF2.\n$a=10,\\quad PF_1=8$"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$PF_2=20-8=12$",
+     "en": "Apply the stated relation and retain its conditions.\n$PF_2=20-8=12$"
+    },
+    {
+     "zh": "距離和定義可避免求點的座標。",
+     "en": "The distance-sum definition avoids solving coordinates."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$PF_1+PF_2=2a$",
+     "en": "Use this intermediate relation.\n$PF_1+PF_2=2a$"
+    }
+   ]
+  },
+  {
+   "id": "s1-3-1-number-8",
+   "number": 8,
+   "lessonId": "s1-3-1",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "P 在橢圓上，PF1=t。求 PF2。\n$a=11,\\quad PF_1=9$",
+    "en": "P is on the ellipse and PF1=t. Find PF2.\n$a=11,\\quad PF_1=9$"
+   },
+   "answer": {
+    "zh": "所求值為 13。",
+    "en": "The requested value is 13."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$PF_2=22-9=13$",
+     "en": "Apply the stated relation and retain its conditions.\n$PF_2=22-9=13$"
+    },
+    {
+     "zh": "距離和定義可避免求點的座標。",
+     "en": "The distance-sum definition avoids solving coordinates."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$PF_1+PF_2=2a$",
+     "en": "Use this intermediate relation.\n$PF_1+PF_2=2a$"
+    }
+   ]
+  },
+  {
+   "id": "s1-3-1-written-9",
+   "number": 9,
+   "lessonId": "s1-3-1",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求 a=t+1、c=t 的水平長軸橢圓。\n$t=10$",
+    "en": "Find the horizontal ellipse with a=t+1 and c=t.\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x^2/121+y^2/21=1$",
+    "en": "The requested relation or conclusion is shown below.\n$x^2/121+y^2/21=1$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$b^2=121-100=21$",
+     "en": "Apply the stated relation and retain its conditions.\n$b^2=121-100=21$"
+    },
+    {
+     "zh": "正的平方差保證為非退化橢圓。",
+     "en": "The positive difference guarantees a nondegenerate ellipse."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$b²=a²−c²$",
+     "en": "Use this intermediate relation.\n$b²=a²−c²$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-3-1-number-10",
+   "number": 10,
+   "lessonId": "s1-3-1",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 x=0 截得的弦長。\n$x^2/169+y^2/121=1$",
+    "en": "Find the length of the chord cut by x=0.\n$x^2/169+y^2/121=1$"
+   },
+   "answer": {
+    "zh": "所求值為 22。",
+    "en": "The requested value is 22."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=\\pm11\\Rightarrow L=22$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=\\pm11\\Rightarrow L=22$"
+    },
+    {
+     "zh": "沿 y 軸通過圓心的弦為短軸。",
+     "en": "The chord through the center along the y-axis is the minor axis."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$y^2/b^2=1$",
+     "en": "Use this intermediate relation.\n$y^2/b^2=1$"
+    }
+   ]
+  },
+  {
+   "id": "s1-3-1-number-11",
+   "number": 11,
+   "lessonId": "s1-3-1",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求此橢圓上 3x+4y 的最大值。\n$x^2/196+y^2/144=1$",
+    "en": "Find the largest value of 3x+4y on the ellipse.\n$x^2/196+y^2/144=1$"
+   },
+   "answer": {
+    "zh": "所求值為 63.7808748764。",
+    "en": "The requested value is 63.7808748764."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$3x+4y=42\\cos u+48\\sin u$",
+     "en": "Apply the stated relation and retain its conditions.\n$3x+4y=42\\cos u+48\\sin u$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\max=\\sqrt{4068}$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\max=\\sqrt{4068}$"
+    },
+    {
+     "zh": "完整三角參數範圍可達到振幅最大值。",
+     "en": "The full trigonometric range attains the amplitude."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x=a cos u, y=b sin u$",
+     "en": "Use this intermediate relation.\n$x=a cos u, y=b sin u$"
+    }
+   ]
+  },
+  {
+   "id": "s1-3-1-number-12",
+   "number": 12,
+   "lessonId": "s1-3-1",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求 x=0 截得的弦長。\n$x^2/225+y^2/169=1$",
+    "en": "Find the length of the chord cut by x=0.\n$x^2/225+y^2/169=1$"
+   },
+   "answer": {
+    "zh": "所求值為 26。",
+    "en": "The requested value is 26."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=\\pm13\\Rightarrow L=26$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=\\pm13\\Rightarrow L=26$"
+    },
+    {
+     "zh": "沿 y 軸通過圓心的弦為短軸。",
+     "en": "The chord through the center along the y-axis is the minor axis."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$y^2/b^2=1$",
+     "en": "Use this intermediate relation.\n$y^2/b^2=1$"
+    }
+   ]
+  },
+  {
+   "id": "s1-3-1-number-13",
+   "number": 13,
+   "lessonId": "s1-3-1",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求此橢圓上 3x+4y 的最大值。\n$x^2/256+y^2/196=1$",
+    "en": "Find the largest value of 3x+4y on the ellipse.\n$x^2/256+y^2/196=1$"
+   },
+   "answer": {
+    "zh": "所求值為 73.7563556583。",
+    "en": "The requested value is 73.7563556583."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$3x+4y=48\\cos u+56\\sin u$",
+     "en": "Apply the stated relation and retain its conditions.\n$3x+4y=48\\cos u+56\\sin u$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\max=\\sqrt{5440}$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\max=\\sqrt{5440}$"
+    },
+    {
+     "zh": "完整三角參數範圍可達到振幅最大值。",
+     "en": "The full trigonometric range attains the amplitude."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x=a cos u, y=b sin u$",
+     "en": "Use this intermediate relation.\n$x=a cos u, y=b sin u$"
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "橢圓",
+    "en": "Ellipse"
+   },
+   "body": {
+    "zh": "運用橢圓的焦點定義、標準方程及幾何性質。",
+    "en": "Use the focal definition, standard equation and geometric properties of an ellipse."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "焦距和：到兩焦點的距離和為2a；c²=a²−b²。\n軸的條件：水平長軸時 a>b>0；較大的分母指定長軸方向。",
+    "en": "Focal sum: Distances to the two foci sum to 2a; c²=a²−b².\nAxis conditions: For a horizontal major axis a>b>0; the larger denominator specifies the major axis."
+   }
+  },
+  {
+   "title": {
+    "zh": "焦距和",
+    "en": "Focal sum"
+   },
+   "body": {
+    "zh": "到兩焦點的距離和為2a；c²=a²−b²。",
+    "en": "Distances to the two foci sum to 2a; c²=a²−b²."
+   },
+   "steps": [
+    {
+     "zh": "$x^2/a^2+y^2/b^2=1$",
+     "en": "$x^2/a^2+y^2/b^2=1$"
+    }
+   ],
+   "notes": {
+    "zh": "x² 下的分母不一定是長半軸平方。",
+    "en": "The letter attached to x² is not always the major semiaxis."
+   }
+  },
+  {
+   "title": {
+    "zh": "軸的條件",
+    "en": "Axis conditions"
+   },
+   "body": {
+    "zh": "水平長軸時 a>b>0；較大的分母指定長軸方向。",
+    "en": "For a horizontal major axis a>b>0; the larger denominator specifies the major axis."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "x² 下的分母不一定是長半軸平方。",
+    "en": "The letter attached to x² is not always the major semiaxis."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 $x^2/25+y^2/9=1$ 的焦距。",
+    "en": "Find the distance between the foci of $x^2/25+y^2/9=1$."
+   },
+   "steps": [
+    {
+     "zh": "c² = 25 − 9 = 16，所以 2c = 8。",
+     "en": "c² = 25 − 9 = 16, so 2c = 8."
+    },
+    {
+     "zh": "短軸端點到任一焦點距離為 5。用直角三角形得 c = 4。",
+     "en": "From a minor vertex each focus is 5 away. Pythagoras gives c = 4."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\nc² = 25 − 9 = 16，所以 2c = 8。\n短軸端點到任一焦點距離為 5。用直角三角形得 c = 4。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nc² = 25 − 9 = 16, so 2c = 8.\nFrom a minor vertex each focus is 5 away. Pythagoras gives c = 4."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-1-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-1-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-1-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 $x^2/25+y^2/9=1$ 的焦距。\n交換兩個分母會改變焦距。",
+    "en": "Find the distance between the foci of $x^2/25+y^2/9=1$.\nSwapping the denominators changes the focal separation."
+   },
+   "steps": [
+    {
+     "zh": "長軸改變方向，軸長和焦距不變。",
+     "en": "The major axis changes direction. Its length and focal separation stay fixed."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n長軸改變方向，軸長和焦距不變。\nx² 下的分母不一定是長半軸平方。",
+    "en": "False\nThe major axis changes direction. Its length and focal separation stay fixed.\nThe letter attached to x² is not always the major semiaxis."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 長軸改變方向，軸長和焦距不變。",
+      "en": "Recheck the conditions. The major axis changes direction. Its length and focal separation stay fixed."
+     },
+     {
+      "zh": "答對了。 長軸改變方向，軸長和焦距不變。",
+      "en": "Correct. The major axis changes direction. Its length and focal separation stay fixed."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-1-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-1-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-1-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-1-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-1-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-1-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-1-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-1-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-1-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Translate the geometric condition into a coordinate equation.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s1-3-1-number-13"
+  }
+ ]
+}

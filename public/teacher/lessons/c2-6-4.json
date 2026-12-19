@@ -1,0 +1,897 @@
+{
+ "id": "c2-6-4",
+ "chapter": "c2-6",
+ "kind": "lesson",
+ "title": {
+  "zh": "平面向量的應用",
+  "en": "Applications of plane vectors"
+ },
+ "path": "teaching/senior-math/lessons/c2-6-4/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握平面向量的應用。",
+  "en": "Build understanding of applications of plane vectors through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c2-6-4-example-1",
+   "number": 1,
+   "lessonId": "c2-6-4",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "用餘弦定理求第三邊。\n$a=2,\\quad b=2,\\quad C=60^{\\circ}$",
+    "en": "Find the third side using the cosine rule.\n$a=2,\\quad b=2,\\quad C=60^{\\circ}$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "$c^2=4+4-2(4)\\cos60^{\\circ}=4$",
+     "en": "$c^2=4+4-2(4)\\cos60^{\\circ}=4$"
+    },
+    {
+     "zh": "邊長取正平方根。",
+     "en": "Take the positive square root for a side length."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "已知角是 a、b 的夾角。",
+     "en": "The given angle is the included angle between a and b."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-4-example-2",
+   "number": 2,
+   "lessonId": "c2-6-4",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "用正弦定理求 b。\n$a=2,\\quad A=30^{\\circ},\\quad B=90^{\\circ}$",
+    "en": "Find b using the sine rule.\n$a=2,\\quad A=30^{\\circ},\\quad B=90^{\\circ}$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "$b=a\\frac{\\sin B}{\\sin A}=2\\frac1{1/2}=4$",
+     "en": "$b=a\\frac{\\sin B}{\\sin A}=2\\frac1{1/2}=4$"
+    },
+    {
+     "zh": "直角所對邊最長。",
+     "en": "The side opposite the right angle is the longest."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "每邊配對其對角。",
+     "en": "Match each side with its opposite angle."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-4-example-3",
+   "number": 3,
+   "lessonId": "c2-6-4",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "解釋邊邊角問題使用正弦定理為何可能得兩個三角形。\n$\\sin B=s,\\quad0<s<1$",
+    "en": "Explain why the sine rule in an SSA problem may give two triangles.\n$\\sin B=s,\\quad0<s<1$"
+   },
+   "answer": {
+    "zh": "B 與 180°−B 正弦相同；兩者均須檢查餘角及邊長條件。",
+    "en": "Both B and 180°−B have the same sine; each must be checked against the remaining angle and side conditions."
+   },
+   "steps": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "$\\sin B=\\sin(180^{\\circ}-B)$",
+     "en": "$\\sin B=\\sin(180^{\\circ}-B)$"
+    },
+    {
+     "zh": "若補角候選導致角和不可能，才把它刪除。",
+     "en": "A supplementary candidate is discarded if the angle sum makes it impossible."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "計算機反正弦只給主值角。",
+     "en": "The inverse sine calculator gives only a principal angle."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-4-number-4",
+   "number": 4,
+   "lessonId": "c2-6-4",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "用餘弦定理求第三邊。\n$a=3,\\quad b=3,\\quad C=60^{\\circ}$",
+    "en": "Find the third side using the cosine rule.\n$a=3,\\quad b=3,\\quad C=60^{\\circ}$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "$c^2=9+9-2(9)\\cos60^{\\circ}=9$",
+     "en": "$c^2=9+9-2(9)\\cos60^{\\circ}=9$"
+    },
+    {
+     "zh": "邊長取正平方根。",
+     "en": "Take the positive square root for a side length."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "已知角是 a、b 的夾角。",
+     "en": "The given angle is the included angle between a and b."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-4-number-5",
+   "number": 5,
+   "lessonId": "c2-6-4",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "用正弦定理求 b。\n$a=3,\\quad A=30^{\\circ},\\quad B=90^{\\circ}$",
+    "en": "Find b using the sine rule.\n$a=3,\\quad A=30^{\\circ},\\quad B=90^{\\circ}$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "$b=a\\frac{\\sin B}{\\sin A}=3\\frac1{1/2}=6$",
+     "en": "$b=a\\frac{\\sin B}{\\sin A}=3\\frac1{1/2}=6$"
+    },
+    {
+     "zh": "直角所對邊最長。",
+     "en": "The side opposite the right angle is the longest."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "每邊配對其對角。",
+     "en": "Match each side with its opposite angle."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-4-number-6",
+   "number": 6,
+   "lessonId": "c2-6-4",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求三角形面積。\n$a=6,\\quad b=3,\\quad C=30^{\\circ}$",
+    "en": "Find the triangle area.\n$a=6,\\quad b=3,\\quad C=30^{\\circ}$"
+   },
+   "answer": {
+    "zh": "所求值為 4.5。",
+    "en": "The requested value is 4.5."
+   },
+   "steps": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "$S=\\frac12ab\\sin C=\\frac12(6)(3)(1/2)=4.5$",
+     "en": "$S=\\frac12ab\\sin C=\\frac12(6)(3)(1/2)=4.5$"
+    },
+    {
+     "zh": "須使用兩邊夾角，不可任用其他角。",
+     "en": "The angle must be the included angle, not an arbitrary triangle angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "用兩邊乘積及夾角正弦的一半。",
+     "en": "Use half the product of two sides and sine of their included angle."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-4-number-7",
+   "number": 7,
+   "lessonId": "c2-6-4",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求重心的 x 坐標。\n$A=(0,0),\\quad B=(9,0),\\quad C=(0,3)$",
+    "en": "Find the x-coordinate of the centroid.\n$A=(0,0),\\quad B=(9,0),\\quad C=(0,3)$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "$G=(A+B+C)/3=(3,1)$",
+     "en": "$G=(A+B+C)/3=(3,1)$"
+    },
+    {
+     "zh": "重心在由頂點起的中線三分之二處。",
+     "en": "The centroid lies two-thirds along each median from the vertex."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "三個頂點的位置向量取平均。",
+     "en": "Average the three vertex position vectors."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-4-number-8",
+   "number": 8,
+   "lessonId": "c2-6-4",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求恆力所作的功，單位焦耳。\n$\\mathbf F=(3,2)\\text{ N},\\quad\\mathbf s=(3,1)\\text{ m}$",
+    "en": "Find the work done by the constant force, in joules.\n$\\mathbf F=(3,2)\\text{ N},\\quad\\mathbf s=(3,1)\\text{ m}$"
+   },
+   "answer": {
+    "zh": "所求值為 11。",
+    "en": "The requested value is 11."
+   },
+   "steps": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "$W=\\mathbf F\\cdot\\mathbf s=3(3)+2=11$",
+     "en": "$W=\\mathbf F\\cdot\\mathbf s=3(3)+2=11$"
+    },
+    {
+     "zh": "數量積自動包含夾角影響。",
+     "en": "The dot product automatically accounts for the angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "功為位移方向的力分量乘路程。",
+     "en": "Work is the force component along displacement times distance."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-4-number-9",
+   "number": 9,
+   "lessonId": "c2-6-4",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求合力的模。\n$\\mathbf F_1=(9,0),\\quad\\mathbf F_2=(0,12)$",
+    "en": "Find the magnitude of the resultant force.\n$\\mathbf F_1=(9,0),\\quad\\mathbf F_2=(0,12)$"
+   },
+   "answer": {
+    "zh": "所求值為 15。",
+    "en": "The requested value is 15."
+   },
+   "steps": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "$|\\mathbf F_1+\\mathbf F_2|=\\sqrt{81+144}=15$",
+     "en": "$|\\mathbf F_1+\\mathbf F_2|=\\sqrt{81+144}=15$"
+    },
+    {
+     "zh": "只有同方向的力才可直接相加大小。",
+     "en": "Adding magnitudes directly is valid only for forces in the same direction."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "先把力作向量相加，再求模。",
+     "en": "Add forces as vectors before taking magnitude."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-4-written-10",
+   "number": 10,
+   "lessonId": "c2-6-4",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "邊長 1、1、3 能否構成可使用餘弦定理的三角形？說明。",
+    "en": "Can side lengths 1,1,3 form a triangle to which the cosine rule applies? Explain."
+   },
+   "answer": {
+    "zh": "不能：1+1<3 違反三角形不等式。",
+    "en": "No: 1+1<3 violates the triangle inequality."
+   },
+   "steps": [
+    {
+     "zh": "套公式前先檢查幾何可行性。",
+     "en": "Check geometric feasibility before applying formulas."
+    },
+    {
+     "zh": "$\\cos C=\\frac{1+1-9}{2}=-7/2\\notin[-1,1]$",
+     "en": "$\\cos C=\\frac{1+1-9}{2}=-7/2\\notin[-1,1]$"
+    },
+    {
+     "zh": "不可能的餘弦反映邊長資料矛盾，並非有效角。",
+     "en": "An impossible cosine exposes inconsistent side data rather than a valid angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "套公式前先檢查幾何可行性。",
+     "en": "Check geometric feasibility before applying formulas."
+    },
+    {
+     "zh": "兩短邊之和須大於最長邊。",
+     "en": "The two shorter sides must have sum exceeding the longest side."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-4-number-11",
+   "number": 11,
+   "lessonId": "c2-6-4",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "用餘弦定理求第三邊。\n$a=4,\\quad b=4,\\quad C=60^{\\circ}$",
+    "en": "Find the third side using the cosine rule.\n$a=4,\\quad b=4,\\quad C=60^{\\circ}$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "$c^2=16+16-2(16)\\cos60^{\\circ}=16$",
+     "en": "$c^2=16+16-2(16)\\cos60^{\\circ}=16$"
+    },
+    {
+     "zh": "邊長取正平方根。",
+     "en": "Take the positive square root for a side length."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "已知角是 a、b 的夾角。",
+     "en": "The given angle is the included angle between a and b."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-4-number-12",
+   "number": 12,
+   "lessonId": "c2-6-4",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "用正弦定理求 b。\n$a=4,\\quad A=30^{\\circ},\\quad B=90^{\\circ}$",
+    "en": "Find b using the sine rule.\n$a=4,\\quad A=30^{\\circ},\\quad B=90^{\\circ}$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "$b=a\\frac{\\sin B}{\\sin A}=4\\frac1{1/2}=8$",
+     "en": "$b=a\\frac{\\sin B}{\\sin A}=4\\frac1{1/2}=8$"
+    },
+    {
+     "zh": "直角所對邊最長。",
+     "en": "The side opposite the right angle is the longest."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "每邊配對其對角。",
+     "en": "Match each side with its opposite angle."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-4-number-13",
+   "number": 13,
+   "lessonId": "c2-6-4",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求三角形面積。\n$a=8,\\quad b=3,\\quad C=30^{\\circ}$",
+    "en": "Find the triangle area.\n$a=8,\\quad b=3,\\quad C=30^{\\circ}$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "$S=\\frac12ab\\sin C=\\frac12(8)(3)(1/2)=6$",
+     "en": "$S=\\frac12ab\\sin C=\\frac12(8)(3)(1/2)=6$"
+    },
+    {
+     "zh": "須使用兩邊夾角，不可任用其他角。",
+     "en": "The angle must be the included angle, not an arbitrary triangle angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "用兩邊乘積及夾角正弦的一半。",
+     "en": "Use half the product of two sides and sine of their included angle."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "平面向量的應用",
+    "en": "Applications of plane vectors"
+   },
+   "body": {
+    "zh": "連結平面向量的應用的幾何與代數表示。",
+    "en": "Connect geometric and algebraic forms of applications of plane vectors."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "連結平面向量的應用的幾何與代數表示。\n幾何：向量可導出度量關係、正餘弦定理及三角形中心。\n物理量：力以向量相加；功用數量積計算。",
+    "en": "Connect geometric and algebraic forms of applications of plane vectors.\nGeometry: Vectors yield metric relations, sine and cosine rules, and triangle centres.\nPhysical quantities: Add forces as vectors; calculate work with a dot product."
+   }
+  },
+  {
+   "title": {
+    "zh": "幾何",
+    "en": "Geometry"
+   },
+   "body": {
+    "zh": "向量可導出度量關係、正餘弦定理及三角形中心。",
+    "en": "Vectors yield metric relations, sine and cosine rules, and triangle centres."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：向量可導出度量關係、正餘弦定理及三角形中心。",
+    "en": "Expected reasoning: Vectors yield metric relations, sine and cosine rules, and triangle centres."
+   }
+  },
+  {
+   "title": {
+    "zh": "物理量",
+    "en": "Physical quantities"
+   },
+   "body": {
+    "zh": "力以向量相加；功用數量積計算。",
+    "en": "Add forces as vectors; calculate work with a dot product."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：向量可導出度量關係、正餘弦定理及三角形中心。",
+    "en": "Expected reasoning: Vectors yield metric relations, sine and cosine rules, and triangle centres."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "力 (3,4) 沿位移 (2,0) 做多少功？",
+    "en": "Find work by force (3,4) over displacement (2,0)."
+   },
+   "steps": [
+    {
+     "zh": "數量積為 3 × 2 + 4 × 0 = 6。",
+     "en": "The dot product gives 3 × 2 + 4 × 0 = 6."
+    },
+    {
+     "zh": "水平分力為 3，行程 2，功為 6。",
+     "en": "The horizontal force is 3 over distance 2, giving 6."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n數量積為 3 × 2 + 4 × 0 = 6。\n水平分力為 3，行程 2，功為 6。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe dot product gives 3 × 2 + 4 × 0 = 6.\nThe horizontal force is 3 over distance 2, giving 6."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+    "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+   },
+   "questionId": "c2-6-4-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+    "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+   },
+   "questionId": "c2-6-4-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+    "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+   },
+   "questionId": "c2-6-4-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "力 (3,4) 沿位移 (2,0) 做多少功？\n反向位移做功變為 −6。",
+    "en": "Find work by force (3,4) over displacement (2,0).\nReversing the displacement gives work −6."
+   },
+   "steps": [
+    {
+     "zh": "水平分力與位移方向相反。",
+     "en": "The horizontal component opposes the displacement."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n水平分力與位移方向相反。\n邊邊角三角形可能有兩個有效構形。",
+    "en": "True\nThe horizontal component opposes the displacement.\nAn SSA triangle may have two valid configurations."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 水平分力與位移方向相反。",
+      "en": "Correct. The horizontal component opposes the displacement."
+     },
+     {
+      "zh": "再檢查條件。 水平分力與位移方向相反。",
+      "en": "Recheck the conditions. The horizontal component opposes the displacement."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+    "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+   },
+   "questionId": "c2-6-4-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+    "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+   },
+   "questionId": "c2-6-4-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+    "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+   },
+   "questionId": "c2-6-4-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+    "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+   },
+   "questionId": "c2-6-4-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+    "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+   },
+   "questionId": "c2-6-4-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+    "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+   },
+   "questionId": "c2-6-4-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "套公式前先檢查幾何可行性。",
+    "en": "Check geometric feasibility before applying formulas."
+   },
+   "questionId": "c2-6-4-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+    "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+   },
+   "questionId": "c2-6-4-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+    "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+   },
+   "questionId": "c2-6-4-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何或物理量轉成向量，並檢查角度約定。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Translate the geometry or physical quantity into vectors and check angle conventions.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c2-6-4-number-13"
+  }
+ ]
+}

@@ -1,0 +1,1020 @@
+{
+ "id": "sup-polar",
+ "chapter": "supplement",
+ "kind": "lesson",
+ "title": {
+  "zh": "極座標",
+  "en": "Polar coordinates"
+ },
+ "path": "teaching/senior-math/lessons/sup-polar/",
+ "count": 13,
+ "summary": {
+  "zh": "轉換座標表示，消去極座標變量時保留幾何範圍。",
+  "en": "Convert representations and eliminate polar variables without losing the geometric range."
+ },
+ "questions": [
+  {
+   "id": "sup-polar-example-1",
+   "number": 1,
+   "lessonId": "sup-polar",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求極座標點的 x。\n$(r,\\theta)=(2,0)$",
+    "en": "Find x for the polar point.\n$(r,\\theta)=(2,0)$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=2\\cos0=2$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=2\\cos0=2$"
+    },
+    {
+     "zh": "角零指向正 x 軸。",
+     "en": "Angle zero points along the positive x-axis."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x=r\\cos\\theta$",
+     "en": "Use this intermediate relation.\n$x=r\\cos\\theta$"
+    }
+   ]
+  },
+  {
+   "id": "sup-polar-example-2",
+   "number": 2,
+   "lessonId": "sup-polar",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "把極座標曲線轉成直角座標式。\n$r=6\\cos\\theta$",
+    "en": "Convert the polar curve to Cartesian form.\n$r=6\\cos\\theta$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$(x-3)^2+y^2=9$",
+    "en": "The requested relation or conclusion is shown below.\n$(x-3)^2+y^2=9$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r^2=2(3)r\\cos\\theta$",
+     "en": "Apply the stated relation and retain its conditions.\n$r^2=2(3)r\\cos\\theta$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x^2+y^2=6x$",
+     "en": "Apply the stated relation and retain its conditions.\n$x^2+y^2=6x$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(x-3)^2+y^2=9$",
+     "en": "Apply the stated relation and retain its conditions.\n$(x-3)^2+y^2=9$"
+    },
+    {
+     "zh": "r≥0 時，非零點要求 cosθ≥0，但仍可描出完整直角座標圓。",
+     "en": "Under r≥0, only cosθ≥0 contributes nonzero points, but the complete Cartesian circle is still traced."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "兩邊乘 r，再使用 r²=x²+y²。",
+     "en": "Multiply by r and use r²=x²+y²."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-polar-example-3",
+   "number": 3,
+   "lessonId": "sup-polar",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "描述所列 r≥0 的極座標軌跡，並與整條支撐直線比較。\n$\\theta=\\pi/6,\\quad r\\ge0$",
+    "en": "Describe the displayed polar locus with r≥0, and compare it with its full supporting line.\n$\\theta=\\pi/6,\\quad r\\ge0$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y=\\tan(\\pi/6)x,\\quad x\\ge0$",
+    "en": "The requested relation or conclusion is shown below.\n$y=\\tan(\\pi/6)x,\\quad x\\ge0$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=\\tan(\\pi/6)x, x\\ge0$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=\\tan(\\pi/6)x, x\\ge0$"
+    },
+    {
+     "zh": "極座標軌跡為射線；漏掉正負限制會加上反向射線。",
+     "en": "The polar locus is a ray; dropping the sign restriction would add the opposite ray."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用兩個座標關係，並保留半徑非負的條件。",
+     "en": "Use both coordinate relations and retain the nonnegative radius."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-polar-number-4",
+   "number": 4,
+   "lessonId": "sup-polar",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求極座標點的 x。\n$(r,\\theta)=(5,0)$",
+    "en": "Find x for the polar point.\n$(r,\\theta)=(5,0)$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=5\\cos0=5$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=5\\cos0=5$"
+    },
+    {
+     "zh": "角零指向正 x 軸。",
+     "en": "Angle zero points along the positive x-axis."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x=r\\cos\\theta$",
+     "en": "Use this intermediate relation.\n$x=r\\cos\\theta$"
+    }
+   ]
+  },
+  {
+   "id": "sup-polar-number-5",
+   "number": 5,
+   "lessonId": "sup-polar",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求極座標點的 y。\n$(r,\\theta)=(6,\\pi/2)$",
+    "en": "Find y for the polar point.\n$(r,\\theta)=(6,\\pi/2)$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=6\\sin(\\pi/2)=6$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=6\\sin(\\pi/2)=6$"
+    },
+    {
+     "zh": "π/2 方向位於正 y 軸。",
+     "en": "The π/2 direction lies on the positive y-axis."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$y=r\\sin\\theta$",
+     "en": "Use this intermediate relation.\n$y=r\\sin\\theta$"
+    }
+   ]
+  },
+  {
+   "id": "sup-polar-number-6",
+   "number": 6,
+   "lessonId": "sup-polar",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求直角座標點的 r≥0。\n$P=(21,28)$",
+    "en": "Find r≥0 for the Cartesian point.\n$P=(21,28)$"
+   },
+   "answer": {
+    "zh": "所求值為 35。",
+    "en": "The requested value is 35."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r=\\sqrt{441+784}=35$",
+     "en": "Apply the stated relation and retain its conditions.\n$r=\\sqrt{441+784}=35$"
+    },
+    {
+     "zh": "使用到原點的非負距離。",
+     "en": "Use the nonnegative distance from the origin."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$r=\\sqrt{x^2+y^2}$",
+     "en": "Use this intermediate relation.\n$r=\\sqrt{x^2+y^2}$"
+    }
+   ]
+  },
+  {
+   "id": "sup-polar-written-7",
+   "number": 7,
+   "lessonId": "sup-polar",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "寫出 (−t,0) 的正半徑極座標表示。\n$t=8$",
+    "en": "Give a positive-radius polar representation of (−t,0).\n$t=8$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$(r,\\theta)=(8,\\pi)$",
+    "en": "The requested relation or conclusion is shown below.\n$(r,\\theta)=(8,\\pi)$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=8\\cos\\pi=-8,\\quad y=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=8\\cos\\pi=-8,\\quad y=0$"
+    },
+    {
+     "zh": "半徑為正時，此點極角為 π，不是零。",
+     "en": "The angle is π rather than zero when radius is positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "此點位於負 x 軸。",
+     "en": "The point is on the negative x-axis."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-polar-written-8",
+   "number": 8,
+   "lessonId": "sup-polar",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "寫出 (−t,0) 的正半徑極座標表示。\n$t=9$",
+    "en": "Give a positive-radius polar representation of (−t,0).\n$t=9$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$(r,\\theta)=(9,\\pi)$",
+    "en": "The requested relation or conclusion is shown below.\n$(r,\\theta)=(9,\\pi)$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=9\\cos\\pi=-9,\\quad y=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=9\\cos\\pi=-9,\\quad y=0$"
+    },
+    {
+     "zh": "半徑為正時，此點極角為 π，不是零。",
+     "en": "The angle is π rather than zero when radius is positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "此點位於負 x 軸。",
+     "en": "The point is on the negative x-axis."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-polar-written-9",
+   "number": 9,
+   "lessonId": "sup-polar",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "把極座標曲線轉成直角座標式。\n$r=20\\cos\\theta$",
+    "en": "Convert the polar curve to Cartesian form.\n$r=20\\cos\\theta$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$(x-10)^2+y^2=100$",
+    "en": "The requested relation or conclusion is shown below.\n$(x-10)^2+y^2=100$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r^2=2(10)r\\cos\\theta$",
+     "en": "Apply the stated relation and retain its conditions.\n$r^2=2(10)r\\cos\\theta$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x^2+y^2=20x$",
+     "en": "Apply the stated relation and retain its conditions.\n$x^2+y^2=20x$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(x-10)^2+y^2=100$",
+     "en": "Apply the stated relation and retain its conditions.\n$(x-10)^2+y^2=100$"
+    },
+    {
+     "zh": "r≥0 時，非零點要求 cosθ≥0，但仍可描出完整直角座標圓。",
+     "en": "Under r≥0, only cosθ≥0 contributes nonzero points, but the complete Cartesian circle is still traced."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "兩邊乘 r，再使用 r²=x²+y²。",
+     "en": "Multiply by r and use r²=x²+y²."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-polar-written-10",
+   "number": 10,
+   "lessonId": "sup-polar",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "在帶符號半徑慣例下，證明兩個極座標對表示同一點。\n$(11,\\pi/3),\\quad(-11,4\\pi/3)$",
+    "en": "Under the signed-radius convention, show that the two polar pairs represent the same point.\n$(11,\\pi/3),\\quad(-11,4\\pi/3)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x=11/2,\\quad y=11\\sqrt3/2$",
+    "en": "The requested relation or conclusion is shown below.\n$x=11/2,\\quad y=11\\sqrt3/2$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(-11)\\cos(4\\pi/3)=11/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$(-11)\\cos(4\\pi/3)=11/2$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(-11)\\sin(4\\pi/3)=11\\sqrt3/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$(-11)\\sin(4\\pi/3)=11\\sqrt3/2$"
+    },
+    {
+     "zh": "半徑負號抵消反向方向。",
+     "en": "The sign of the radius cancels the reversed direction."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$cos(θ+π)=−cosθ; sin(θ+π)=−sinθ.$",
+     "en": "Use this intermediate relation.\n$cos(θ+π)=−cosθ; sin(θ+π)=−sinθ.$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-polar-written-11",
+   "number": 11,
+   "lessonId": "sup-polar",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "描述所列 r≥0 的極座標軌跡，並與整條支撐直線比較。\n$\\theta=\\pi/7,\\quad r\\ge0$",
+    "en": "Describe the displayed polar locus with r≥0, and compare it with its full supporting line.\n$\\theta=\\pi/7,\\quad r\\ge0$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y=\\tan(\\pi/7)x,\\quad x\\ge0$",
+    "en": "The requested relation or conclusion is shown below.\n$y=\\tan(\\pi/7)x,\\quad x\\ge0$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=\\tan(\\pi/7)x, x\\ge0$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=\\tan(\\pi/7)x, x\\ge0$"
+    },
+    {
+     "zh": "極座標軌跡為射線；漏掉正負限制會加上反向射線。",
+     "en": "The polar locus is a ray; dropping the sign restriction would add the opposite ray."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用兩個座標關係，並保留半徑非負的條件。",
+     "en": "Use both coordinate relations and retain the nonnegative radius."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-polar-written-12",
+   "number": 12,
+   "lessonId": "sup-polar",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "在帶符號半徑慣例下，證明兩個極座標對表示同一點。\n$(13,\\pi/3),\\quad(-13,4\\pi/3)$",
+    "en": "Under the signed-radius convention, show that the two polar pairs represent the same point.\n$(13,\\pi/3),\\quad(-13,4\\pi/3)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x=13/2,\\quad y=13\\sqrt3/2$",
+    "en": "The requested relation or conclusion is shown below.\n$x=13/2,\\quad y=13\\sqrt3/2$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(-13)\\cos(4\\pi/3)=13/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$(-13)\\cos(4\\pi/3)=13/2$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(-13)\\sin(4\\pi/3)=13\\sqrt3/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$(-13)\\sin(4\\pi/3)=13\\sqrt3/2$"
+    },
+    {
+     "zh": "半徑負號抵消反向方向。",
+     "en": "The sign of the radius cancels the reversed direction."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$cos(θ+π)=−cosθ; sin(θ+π)=−sinθ.$",
+     "en": "Use this intermediate relation.\n$cos(θ+π)=−cosθ; sin(θ+π)=−sinθ.$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-polar-written-13",
+   "number": 13,
+   "lessonId": "sup-polar",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "描述所列 r≥0 的極座標軌跡，並與整條支撐直線比較。\n$\\theta=\\pi/2,\\quad r\\ge0$",
+    "en": "Describe the displayed polar locus with r≥0, and compare it with its full supporting line.\n$\\theta=\\pi/2,\\quad r\\ge0$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x=0, y\\ge0$",
+    "en": "The requested relation or conclusion is shown below.\n$x=0, y\\ge0$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=0, y=r\\ge0$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=0, y=r\\ge0$"
+    },
+    {
+     "zh": "極座標軌跡為射線；漏掉正負限制會加上反向射線。",
+     "en": "The polar locus is a ray; dropping the sign restriction would add the opposite ray."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用兩個座標關係，並保留半徑非負的條件。",
+     "en": "Use both coordinate relations and retain the nonnegative radius."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "極座標",
+    "en": "Polar coordinates"
+   },
+   "body": {
+    "zh": "轉換座標表示，消去極座標變量時保留幾何範圍。",
+    "en": "Convert representations and eliminate polar variables without losing the geometric range."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "模型或定義：轉換座標表示，消去極座標變量時保留幾何範圍。\n適用條件：角度採弧度；除非明確允許帶符號半徑，否則 r≥0。原點的極角不唯一。",
+    "en": "Model or definition: Convert representations and eliminate polar variables without losing the geometric range.\nConditions: Angles are in radians; r≥0 is used unless a signed-radius convention is explicitly allowed. The origin has no unique polar angle."
+   }
+  },
+  {
+   "title": {
+    "zh": "模型或定義",
+    "en": "Model or definition"
+   },
+   "body": {
+    "zh": "轉換座標表示，消去極座標變量時保留幾何範圍。",
+    "en": "Convert representations and eliminate polar variables without losing the geometric range."
+   },
+   "steps": [
+    {
+     "zh": "$x=r\\cos\\theta,\\quad y=r\\sin\\theta$",
+     "en": "$x=r\\cos\\theta,\\quad y=r\\sin\\theta$"
+    }
+   ],
+   "notes": {
+    "zh": "等價角可相差2π；帶符號負半徑亦可表示同一點。",
+    "en": "Equivalent angles differ by 2π; the same point may also have a signed negative-radius representation."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "角度採弧度；除非明確允許帶符號半徑，否則 r≥0。原點的極角不唯一。",
+    "en": "Angles are in radians; r≥0 is used unless a signed-radius convention is explicitly allowed. The origin has no unique polar angle."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "等價角可相差2π；帶符號負半徑亦可表示同一點。",
+    "en": "Equivalent angles differ by 2π; the same point may also have a signed negative-radius representation."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "把極坐標 (2,π/3) 化成直角坐標。",
+    "en": "Convert (2,π/3) to Cartesian coordinates."
+   },
+   "steps": [
+    {
+     "zh": "x = 2 cos(π/3) = 1，y = 2 sin(π/3) = √3。",
+     "en": "x = 2 cos(π/3) = 1 and y = 2 sin(π/3) = √3."
+    },
+    {
+     "zh": "用第一象限的 30°、60°、90° 三角形讀取兩直角邊。",
+     "en": "Read the legs of the first-quadrant 30°–60°–90° triangle."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\nx = 2 cos(π/3) = 1，y = 2 sin(π/3) = √3。\n用第一象限的 30°、60°、90° 三角形讀取兩直角邊。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nx = 2 cos(π/3) = 1 and y = 2 sin(π/3) = √3.\nRead the legs of the first-quadrant 30°–60°–90° triangle."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-polar-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-polar-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-polar-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "把極坐標 (2,π/3) 化成直角坐標。\n(2,7π/3) 表示同一點。",
+    "en": "Convert (2,π/3) to Cartesian coordinates.\n(2,7π/3) represents the same point."
+   },
+   "steps": [
+    {
+     "zh": "角度恰好多一周。",
+     "en": "The angle differs by one full turn."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n角度恰好多一周。\n等價角可相差2π；帶符號負半徑亦可表示同一點。",
+    "en": "True\nThe angle differs by one full turn.\nEquivalent angles differ by 2π; the same point may also have a signed negative-radius representation."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 角度恰好多一周。",
+      "en": "Correct. The angle differs by one full turn."
+     },
+     {
+      "zh": "再檢查條件。 角度恰好多一周。",
+      "en": "Recheck the conditions. The angle differs by one full turn."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-polar-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-polar-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-polar-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-polar-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-polar-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-polar-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-polar-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-polar-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-polar-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "sup-polar-written-13"
+  }
+ ]
+}

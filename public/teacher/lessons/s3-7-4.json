@@ -1,0 +1,870 @@
+{
+ "id": "s3-7-4",
+ "chapter": "s3-7",
+ "kind": "lesson",
+ "title": {
+  "zh": "二項分佈與超幾何分佈",
+  "en": "Binomial and hypergeometric distributions"
+ },
+ "path": "teaching/senior-math/lessons/s3-7-4/",
+ "count": 13,
+ "summary": {
+  "zh": "為重複獨立試驗或不放回抽樣選擇正確模型。",
+  "en": "Choose the correct model for repeated independent trials or sampling without replacement."
+ },
+ "questions": [
+  {
+   "id": "s3-7-4-example-1",
+   "number": 1,
+   "lessonId": "s3-7-4",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "X~Bin(m,1/2)。求 P(X=0)。\n$m=5$",
+    "en": "X~Bin(m,1/2). Find P(X=0).\n$m=5$"
+   },
+   "answer": {
+    "zh": "所求值為 0.03125。",
+    "en": "The requested value is 0.03125."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X=0)=2^{-5}$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X=0)=2^{-5}$"
+    },
+    {
+     "zh": "零次成功要求每次獨立試驗均失敗。",
+     "en": "Zero successes requires failure in every independent trial."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P(X=0)=(1-p)^m$",
+     "en": "Use this intermediate relation.\n$P(X=0)=(1-p)^m$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-4-example-2",
+   "number": 2,
+   "lessonId": "s3-7-4",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "袋有 t 紅3藍；不放回選2球。求兩球均藍的概率。\n$t=3$",
+    "en": "A bag has t red and 3 blue balls; select 2 without replacement. Find the probability both are blue.\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.2。",
+    "en": "The requested value is 0.2."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P=3/15$",
+     "en": "Apply the stated relation and retain its conditions.\n$P=3/15$"
+    },
+    {
+     "zh": "無序樣本的分母計算二球組合，不是獨立試驗。",
+     "en": "The unordered sample denominator counts pairs, not independent trials."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C_3^2/C_{t+3}^2$",
+     "en": "Use this intermediate relation.\n$C_3^2/C_{t+3}^2$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-4-example-3",
+   "number": 3,
+   "lessonId": "s3-7-4",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "獨立試驗的成功概率為1/2。求使至少一次成功概率≥1−2^(−m) 的最小 n。\n$m=7$",
+    "en": "Independent trials succeed with probability 1/2. Find the least n for success at least once with probability ≥1−2^(−m).\n$m=7$"
+   },
+   "answer": {
+    "zh": "所求值為 7。",
+    "en": "The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2^{-n}\\le2^{-7}\\Rightarrow n\\ge7$",
+     "en": "Apply the stated relation and retain its conditions.\n$2^{-n}\\le2^{-7}\\Rightarrow n\\ge7$"
+    },
+    {
+     "zh": "使用一次都沒有成功的補事件。",
+     "en": "Use the complementary event of no successes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$1-2^{-n}\\ge1-2^{-m}$",
+     "en": "Use this intermediate relation.\n$1-2^{-n}\\ge1-2^{-m}$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-4-number-4",
+   "number": 4,
+   "lessonId": "s3-7-4",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "X~Bin(m,1/2)。求 P(X=0)。\n$m=8$",
+    "en": "X~Bin(m,1/2). Find P(X=0).\n$m=8$"
+   },
+   "answer": {
+    "zh": "所求值為 0.00390625。",
+    "en": "The requested value is 0.00390625."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X=0)=2^{-8}$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X=0)=2^{-8}$"
+    },
+    {
+     "zh": "零次成功要求每次獨立試驗均失敗。",
+     "en": "Zero successes requires failure in every independent trial."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P(X=0)=(1-p)^m$",
+     "en": "Use this intermediate relation.\n$P(X=0)=(1-p)^m$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-4-number-5",
+   "number": 5,
+   "lessonId": "s3-7-4",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "X~Bin(m,1/2)。求 P(X=1)。\n$m=9$",
+    "en": "X~Bin(m,1/2). Find P(X=1).\n$m=9$"
+   },
+   "answer": {
+    "zh": "所求值為 0.017578125。",
+    "en": "The requested value is 0.017578125."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X=1)=9/512$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X=1)=9/512$"
+    },
+    {
+     "zh": "恰好一次成功可出現在 m 個位置。",
+     "en": "There are m possible locations of the single success."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P(X=1)=C_m^1/2^m$",
+     "en": "Use this intermediate relation.\n$P(X=1)=C_m^1/2^m$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-4-number-6",
+   "number": 6,
+   "lessonId": "s3-7-4",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "X~Bin(m,1/4)。求 E(X)。\n$m=10$",
+    "en": "X~Bin(m,1/4). Find E(X).\n$m=10$"
+   },
+   "answer": {
+    "zh": "所求值為 2.5。",
+    "en": "The requested value is 2.5."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$E(X)=10/4$",
+     "en": "Apply the stated relation and retain its conditions.\n$E(X)=10/4$"
+    },
+    {
+     "zh": "期望表示平均成功次數。",
+     "en": "Expectation counts the mean number of successes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$E(X)=mp$",
+     "en": "Use this intermediate relation.\n$E(X)=mp$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-4-number-7",
+   "number": 7,
+   "lessonId": "s3-7-4",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "X~Bin(m,1/4)。求 Var(X)。\n$m=11$",
+    "en": "X~Bin(m,1/4). Find Var(X).\n$m=11$"
+   },
+   "answer": {
+    "zh": "所求值為 2.0625。",
+    "en": "The requested value is 2.0625."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$Var(X)=11(1/4)(3/4)=33/16$",
+     "en": "Apply the stated relation and retain its conditions.\n$Var(X)=11(1/4)(3/4)=33/16$"
+    },
+    {
+     "zh": "須同時包含失敗概率及成功概率。",
+     "en": "Include the failure probability as well as the success probability."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$Var(X)=mp(1-p)$",
+     "en": "Use this intermediate relation.\n$Var(X)=mp(1-p)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-4-number-8",
+   "number": 8,
+   "lessonId": "s3-7-4",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "X~Bin(m,1/4)。求 Var(X)。\n$m=12$",
+    "en": "X~Bin(m,1/4). Find Var(X).\n$m=12$"
+   },
+   "answer": {
+    "zh": "所求值為 2.25。",
+    "en": "The requested value is 2.25."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$Var(X)=12(1/4)(3/4)=36/16$",
+     "en": "Apply the stated relation and retain its conditions.\n$Var(X)=12(1/4)(3/4)=36/16$"
+    },
+    {
+     "zh": "須同時包含失敗概率及成功概率。",
+     "en": "Include the failure probability as well as the success probability."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$Var(X)=mp(1-p)$",
+     "en": "Use this intermediate relation.\n$Var(X)=mp(1-p)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-4-number-9",
+   "number": 9,
+   "lessonId": "s3-7-4",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "袋有 t 紅3藍；不放回選2球。求兩球均藍的概率。\n$t=10$",
+    "en": "A bag has t red and 3 blue balls; select 2 without replacement. Find the probability both are blue.\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求值為 0.0384615384615。",
+    "en": "The requested value is 0.0384615384615."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P=3/78$",
+     "en": "Apply the stated relation and retain its conditions.\n$P=3/78$"
+    },
+    {
+     "zh": "無序樣本的分母計算二球組合，不是獨立試驗。",
+     "en": "The unordered sample denominator counts pairs, not independent trials."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C_3^2/C_{t+3}^2$",
+     "en": "Use this intermediate relation.\n$C_3^2/C_{t+3}^2$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-4-number-10",
+   "number": 10,
+   "lessonId": "s3-7-4",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "從 t 紅3藍不放回選2球。求恰有一紅的概率。\n$t=11$",
+    "en": "From t red and 3 blue balls, select 2 without replacement. Find the probability exactly one is red.\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求值為 0.362637362637。",
+    "en": "The requested value is 0.362637362637."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P=33/91$",
+     "en": "Apply the stated relation and retain its conditions.\n$P=33/91$"
+    },
+    {
+     "zh": "每種顏色各選一球；不要額外乘上次序因子。",
+     "en": "Choose one from each color; do not add a spurious ordering factor."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C_t^1C_3^1/C_{t+3}^2$",
+     "en": "Use this intermediate relation.\n$C_t^1C_3^1/C_{t+3}^2$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-4-number-11",
+   "number": 11,
+   "lessonId": "s3-7-4",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "獨立試驗的成功概率為1/2。求使至少一次成功概率≥1−2^(−m) 的最小 n。\n$m=4$",
+    "en": "Independent trials succeed with probability 1/2. Find the least n for success at least once with probability ≥1−2^(−m).\n$m=4$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2^{-n}\\le2^{-4}\\Rightarrow n\\ge4$",
+     "en": "Apply the stated relation and retain its conditions.\n$2^{-n}\\le2^{-4}\\Rightarrow n\\ge4$"
+    },
+    {
+     "zh": "使用一次都沒有成功的補事件。",
+     "en": "Use the complementary event of no successes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$1-2^{-n}\\ge1-2^{-m}$",
+     "en": "Use this intermediate relation.\n$1-2^{-n}\\ge1-2^{-m}$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-4-number-12",
+   "number": 12,
+   "lessonId": "s3-7-4",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "從 t 紅3藍不放回選2球。求恰有一紅的概率。\n$t=13$",
+    "en": "From t red and 3 blue balls, select 2 without replacement. Find the probability exactly one is red.\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求值為 0.325。",
+    "en": "The requested value is 0.325."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P=39/120$",
+     "en": "Apply the stated relation and retain its conditions.\n$P=39/120$"
+    },
+    {
+     "zh": "每種顏色各選一球；不要額外乘上次序因子。",
+     "en": "Choose one from each color; do not add a spurious ordering factor."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C_t^1C_3^1/C_{t+3}^2$",
+     "en": "Use this intermediate relation.\n$C_t^1C_3^1/C_{t+3}^2$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-4-number-13",
+   "number": 13,
+   "lessonId": "s3-7-4",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "獨立試驗的成功概率為1/2。求使至少一次成功概率≥1−2^(−m) 的最小 n。\n$m=6$",
+    "en": "Independent trials succeed with probability 1/2. Find the least n for success at least once with probability ≥1−2^(−m).\n$m=6$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2^{-n}\\le2^{-6}\\Rightarrow n\\ge6$",
+     "en": "Apply the stated relation and retain its conditions.\n$2^{-n}\\le2^{-6}\\Rightarrow n\\ge6$"
+    },
+    {
+     "zh": "使用一次都沒有成功的補事件。",
+     "en": "Use the complementary event of no successes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$1-2^{-n}\\ge1-2^{-m}$",
+     "en": "Use this intermediate relation.\n$1-2^{-n}\\ge1-2^{-m}$"
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "二項分佈與超幾何分佈",
+    "en": "Binomial and hypergeometric distributions"
+   },
+   "body": {
+    "zh": "為重複獨立試驗或不放回抽樣選擇正確模型。",
+    "en": "Choose the correct model for repeated independent trials or sampling without replacement."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：為重複獨立試驗或不放回抽樣選擇正確模型。\n適用條件：二項試驗有固定 n、相同 p 及獨立性；超幾何抽樣使用有限母體且不放回。",
+    "en": "Defining relation: Choose the correct model for repeated independent trials or sampling without replacement.\nConditions: Binomial trials have fixed n, common p and independence; hypergeometric sampling uses a finite population without replacement."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "為重複獨立試驗或不放回抽樣選擇正確模型。",
+    "en": "Choose the correct model for repeated independent trials or sampling without replacement."
+   },
+   "steps": [
+    {
+     "zh": "$P(X=k)=C_n^kp^k(1-p)^{n-k}$",
+     "en": "$P(X=k)=C_n^kp^k(1-p)^{n-k}$"
+    }
+   ],
+   "notes": {
+    "zh": "不放回抽樣通常不是二項分佈。",
+    "en": "Sampling without replacement is not generally binomial."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "二項試驗有固定 n、相同 p 及獨立性；超幾何抽樣使用有限母體且不放回。",
+    "en": "Binomial trials have fixed n, common p and independence; hypergeometric sampling uses a finite population without replacement."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "不放回抽樣通常不是二項分佈。",
+    "en": "Sampling without replacement is not generally binomial."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "3 紅 2 白，不放回抽兩球。全紅概率？",
+    "en": "Draw twice without replacement from 3 red and 2 white balls. Find P(two red)."
+   },
+   "steps": [
+    {
+     "zh": "依次相乘得 (3/5)(2/4) = 3/10。",
+     "en": "Multiply (3/5)(2/4) to obtain 3/10."
+    },
+    {
+     "zh": "10 個無序球對中有 3 個全紅。",
+     "en": "Among 10 unordered pairs, 3 are all red."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n依次相乘得 (3/5)(2/4) = 3/10。\n10 個無序球對中有 3 個全紅。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nMultiply (3/5)(2/4) to obtain 3/10.\nAmong 10 unordered pairs, 3 are all red."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-4-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-4-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-4-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "3 紅 2 白，不放回抽兩球。全紅概率？\n改成放回，答案為 9/25。",
+    "en": "Draw twice without replacement from 3 red and 2 white balls. Find P(two red).\nWith replacement the answer is 9/25."
+   },
+   "steps": [
+    {
+     "zh": "第二次紅球比例仍為 3/5。",
+     "en": "The red fraction remains 3/5 on the second draw."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n第二次紅球比例仍為 3/5。\n不放回抽樣通常不是二項分佈。",
+    "en": "True\nThe red fraction remains 3/5 on the second draw.\nSampling without replacement is not generally binomial."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 第二次紅球比例仍為 3/5。",
+      "en": "Correct. The red fraction remains 3/5 on the second draw."
+     },
+     {
+      "zh": "再檢查條件。 第二次紅球比例仍為 3/5。",
+      "en": "Recheck the conditions. The red fraction remains 3/5 on the second draw."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-4-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-4-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-4-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-4-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "s3-7-4-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-4-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-4-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-4-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-4-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Express the event with a conditional probability or a disjoint partition.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s3-7-4-number-13"
+  }
+ ]
+}

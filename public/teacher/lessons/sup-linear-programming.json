@@ -1,0 +1,898 @@
+{
+ "id": "sup-linear-programming",
+ "chapter": "supplement",
+ "kind": "lesson",
+ "title": {
+  "zh": "線性規劃及整數可行性",
+  "en": "Linear programming and discrete feasibility"
+ },
+ "path": "teaching/senior-math/lessons/sup-linear-programming/",
+ "count": 13,
+ "summary": {
+  "zh": "繪出可行區域並優化線性目標；需要時再檢查整數限制。",
+  "en": "Draw a feasible region and optimise a linear objective, then check integer restrictions when required."
+ },
+ "questions": [
+  {
+   "id": "sup-linear-programming-example-1",
+   "number": 1,
+   "lessonId": "sup-linear-programming",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "(t,0) 是否可行？是輸入1，否輸入0。\n$x,y\\ge0,\\quad x+y\\le2$",
+    "en": "Is (t,0) feasible? Enter 1 for yes, 0 for no.\n$x,y\\ge0,\\quad x+y\\le2$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2+0\\le2$",
+     "en": "Apply the stated relation and retain its conditions.\n$2+0\\le2$"
+    },
+    {
+     "zh": "非嚴格不等式包含邊界。",
+     "en": "The boundary is included by the non-strict inequality."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "代入兩個座標。",
+     "en": "Substitute both coordinates."
+    }
+   ]
+  },
+  {
+   "id": "sup-linear-programming-example-2",
+   "number": 2,
+   "lessonId": "sup-linear-programming",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "在 x,y≥0 下，所列目標函數有最大值嗎？\n$z=3x+y$",
+    "en": "Does the displayed objective have a maximum over x,y≥0?\n$z=3x+y$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{unbounded above}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{unbounded above}$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$z=3s\\to\\infty$",
+     "en": "Apply the stated relation and retain its conditions.\n$z=3s\\to\\infty$"
+    },
+    {
+     "zh": "沒有資源限制阻止沿可行射線增長。",
+     "en": "No resource constraint blocks growth along the feasible ray."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "嘗試可行射線 (x,y)=(s,0)。",
+     "en": "Try the feasible ray (x,y)=(s,0)."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-linear-programming-example-3",
+   "number": 3,
+   "lessonId": "sup-linear-programming",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "產品 x 每件用2單位資源，y 每件用1單位，共有2t；利潤為3x+y。求連續模型最大利潤。\n$x,y\\ge0,\\ 2x+y\\le8$",
+    "en": "Production uses 2 units per x item and 1 per y item, with 2t units available. Profit is 3x+y. Find maximum continuous profit.\n$x,y\\ge0,\\ 2x+y\\le8$"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$z=0,12,8\\Rightarrow z_{\\max}=12$",
+     "en": "Apply the stated relation and retain its conditions.\n$z=0,12,8\\Rightarrow z_{\\max}=12$"
+    },
+    {
+     "zh": "比較每單位資源的利潤，並區分題定連續模型與整數生產模型。",
+     "en": "Compare profit per resource; distinguish the stated continuous model from an integer production model."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "頂點為 (0,0)、(t,0)、(0,2t)。",
+     "en": "Vertices (0,0),(t,0),(0,2t)."
+    }
+   ]
+  },
+  {
+   "id": "sup-linear-programming-number-4",
+   "number": 4,
+   "lessonId": "sup-linear-programming",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "(t,0) 是否可行？是輸入1，否輸入0。\n$x,y\\ge0,\\quad x+y\\le5$",
+    "en": "Is (t,0) feasible? Enter 1 for yes, 0 for no.\n$x,y\\ge0,\\quad x+y\\le5$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$5+0\\le5$",
+     "en": "Apply the stated relation and retain its conditions.\n$5+0\\le5$"
+    },
+    {
+     "zh": "非嚴格不等式包含邊界。",
+     "en": "The boundary is included by the non-strict inequality."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "代入兩個座標。",
+     "en": "Substitute both coordinates."
+    }
+   ]
+  },
+  {
+   "id": "sup-linear-programming-number-5",
+   "number": 5,
+   "lessonId": "sup-linear-programming",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "在 x,y≥0、x+y≤t 下，求 z=x+y 的最大值。\n$t=6$",
+    "en": "Maximise z=x+y over x,y≥0 and x+y≤t.\n$t=6$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$z\\le6;\\quad (x,y)=(6,0)\\text{ attains equality}$",
+     "en": "Apply the stated relation and retain its conditions.\n$z\\le6;\\quad (x,y)=(6,0)\\text{ attains equality}$"
+    },
+    {
+     "zh": "上方邊界上的每一點都達到同一最佳值。",
+     "en": "Every point on the upper boundary attains the same optimum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "目標式與受界限的限制式相同。",
+     "en": "The objective equals the bounded constraint."
+    }
+   ]
+  },
+  {
+   "id": "sup-linear-programming-number-6",
+   "number": 6,
+   "lessonId": "sup-linear-programming",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "在 x,y≥0、x+y≤t 下，求 z=2x+y 的最大值。\n$t=7$",
+    "en": "Maximise z=2x+y over x,y≥0 and x+y≤t.\n$t=7$"
+   },
+   "answer": {
+    "zh": "所求值為 14。",
+    "en": "The requested value is 14."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$z=0,14,7\\Rightarrow z_{\\max}=14$",
+     "en": "Apply the stated relation and retain its conditions.\n$z=0,14,7\\Rightarrow z_{\\max}=14$"
+    },
+    {
+     "zh": "x 的目標係數較大。",
+     "en": "The x-resource receives the larger objective coefficient."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "計算頂點 (0,0)、(t,0)、(0,t) 的目標值。",
+     "en": "Evaluate vertices (0,0),(t,0),(0,t)."
+    }
+   ]
+  },
+  {
+   "id": "sup-linear-programming-number-7",
+   "number": 7,
+   "lessonId": "sup-linear-programming",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "在 x,y≥0、x+y≥t 下，求 x+y 的最小值。\n$t=8$",
+    "en": "Minimise x+y for x,y≥0 and x+y≥t.\n$t=8$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x+y\\ge8\\text{ with equality at }(8,0)$",
+     "en": "Apply the stated relation and retain its conditions.\n$x+y\\ge8\\text{ with equality at }(8,0)$"
+    },
+    {
+     "zh": "無界區域仍可能有有限最小值。",
+     "en": "An unbounded region can still have a finite minimum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "下方邊界是可行的。",
+     "en": "The lower boundary is feasible."
+    }
+   ]
+  },
+  {
+   "id": "sup-linear-programming-number-8",
+   "number": 8,
+   "lessonId": "sup-linear-programming",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "在 x,y≥0、x+y≥t 下，求 x+y 的最小值。\n$t=9$",
+    "en": "Minimise x+y for x,y≥0 and x+y≥t.\n$t=9$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x+y\\ge9\\text{ with equality at }(9,0)$",
+     "en": "Apply the stated relation and retain its conditions.\n$x+y\\ge9\\text{ with equality at }(9,0)$"
+    },
+    {
+     "zh": "無界區域仍可能有有限最小值。",
+     "en": "An unbounded region can still have a finite minimum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "下方邊界是可行的。",
+     "en": "The lower boundary is feasible."
+    }
+   ]
+  },
+  {
+   "id": "sup-linear-programming-written-9",
+   "number": 9,
+   "lessonId": "sup-linear-programming",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "在 x,y≥0 下，所列目標函數有最大值嗎？\n$z=10x+y$",
+    "en": "Does the displayed objective have a maximum over x,y≥0?\n$z=10x+y$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{unbounded above}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{unbounded above}$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$z=10s\\to\\infty$",
+     "en": "Apply the stated relation and retain its conditions.\n$z=10s\\to\\infty$"
+    },
+    {
+     "zh": "沒有資源限制阻止沿可行射線增長。",
+     "en": "No resource constraint blocks growth along the feasible ray."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "嘗試可行射線 (x,y)=(s,0)。",
+     "en": "Try the feasible ray (x,y)=(s,0)."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-linear-programming-number-10",
+   "number": 10,
+   "lessonId": "sup-linear-programming",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "x、y 為非負整數，2x+2y≤2t+1。求 x+y 的最大值。\n$t=11$",
+    "en": "For integer x,y≥0 and 2x+2y≤2t+1, find max(x+y).\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求值為 11。",
+    "en": "The requested value is 11."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x+y\\le11\\text{ and }(11,0)\\text{ is feasible}$",
+     "en": "Apply the stated relation and retain its conditions.\n$x+y\\le11\\text{ and }(11,0)\\text{ is feasible}$"
+    },
+    {
+     "zh": "整數最佳值不同於連續邊界值 t+1/2。",
+     "en": "The integer optimum differs from the continuous boundary value t+1/2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x+y\\le t+1/2;\\quad x+y\\in\\mathbb Z$",
+     "en": "Use this intermediate relation.\n$x+y\\le t+1/2;\\quad x+y\\in\\mathbb Z$"
+    }
+   ]
+  },
+  {
+   "id": "sup-linear-programming-number-11",
+   "number": 11,
+   "lessonId": "sup-linear-programming",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "產品 x 每件用2單位資源，y 每件用1單位，共有2t；利潤為3x+y。求連續模型最大利潤。\n$x,y\\ge0,\\ 2x+y\\le24$",
+    "en": "Production uses 2 units per x item and 1 per y item, with 2t units available. Profit is 3x+y. Find maximum continuous profit.\n$x,y\\ge0,\\ 2x+y\\le24$"
+   },
+   "answer": {
+    "zh": "所求值為 36。",
+    "en": "The requested value is 36."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$z=0,36,24\\Rightarrow z_{\\max}=36$",
+     "en": "Apply the stated relation and retain its conditions.\n$z=0,36,24\\Rightarrow z_{\\max}=36$"
+    },
+    {
+     "zh": "比較每單位資源的利潤，並區分題定連續模型與整數生產模型。",
+     "en": "Compare profit per resource; distinguish the stated continuous model from an integer production model."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "頂點為 (0,0)、(t,0)、(0,2t)。",
+     "en": "Vertices (0,0),(t,0),(0,2t)."
+    }
+   ]
+  },
+  {
+   "id": "sup-linear-programming-number-12",
+   "number": 12,
+   "lessonId": "sup-linear-programming",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "x、y 為非負整數，2x+2y≤2t+1。求 x+y 的最大值。\n$t=13$",
+    "en": "For integer x,y≥0 and 2x+2y≤2t+1, find max(x+y).\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求值為 13。",
+    "en": "The requested value is 13."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x+y\\le13\\text{ and }(13,0)\\text{ is feasible}$",
+     "en": "Apply the stated relation and retain its conditions.\n$x+y\\le13\\text{ and }(13,0)\\text{ is feasible}$"
+    },
+    {
+     "zh": "整數最佳值不同於連續邊界值 t+1/2。",
+     "en": "The integer optimum differs from the continuous boundary value t+1/2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x+y\\le t+1/2;\\quad x+y\\in\\mathbb Z$",
+     "en": "Use this intermediate relation.\n$x+y\\le t+1/2;\\quad x+y\\in\\mathbb Z$"
+    }
+   ]
+  },
+  {
+   "id": "sup-linear-programming-number-13",
+   "number": 13,
+   "lessonId": "sup-linear-programming",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "產品 x 每件用2單位資源，y 每件用1單位，共有2t；利潤為3x+y。求連續模型最大利潤。\n$x,y\\ge0,\\ 2x+y\\le28$",
+    "en": "Production uses 2 units per x item and 1 per y item, with 2t units available. Profit is 3x+y. Find maximum continuous profit.\n$x,y\\ge0,\\ 2x+y\\le28$"
+   },
+   "answer": {
+    "zh": "所求值為 42。",
+    "en": "The requested value is 42."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$z=0,42,28\\Rightarrow z_{\\max}=42$",
+     "en": "Apply the stated relation and retain its conditions.\n$z=0,42,28\\Rightarrow z_{\\max}=42$"
+    },
+    {
+     "zh": "比較每單位資源的利潤，並區分題定連續模型與整數生產模型。",
+     "en": "Compare profit per resource; distinguish the stated continuous model from an integer production model."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "頂點為 (0,0)、(t,0)、(0,2t)。",
+     "en": "Vertices (0,0),(t,0),(0,2t)."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "線性規劃及整數可行性",
+    "en": "Linear programming and discrete feasibility"
+   },
+   "body": {
+    "zh": "繪出可行區域並優化線性目標；需要時再檢查整數限制。",
+    "en": "Draw a feasible region and optimise a linear objective, then check integer restrictions when required."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "模型或定義：繪出可行區域並優化線性目標；需要時再檢查整數限制。\n適用條件：頂點搜尋須有非空有界多邊形或合理有限最佳值；整數解可能與連續最佳解不同。",
+    "en": "Model or definition: Draw a feasible region and optimise a linear objective, then check integer restrictions when required.\nConditions: A vertex search needs a nonempty bounded polygon or a justified finite optimum; integer solutions may differ from continuous optima."
+   }
+  },
+  {
+   "title": {
+    "zh": "模型或定義",
+    "en": "Model or definition"
+   },
+   "body": {
+    "zh": "繪出可行區域並優化線性目標；需要時再檢查整數限制。",
+    "en": "Draw a feasible region and optimise a linear objective, then check integer restrictions when required."
+   },
+   "steps": [
+    {
+     "zh": "$z=ax+by$",
+     "en": "$z=ax+by$"
+    }
+   ],
+   "notes": {
+    "zh": "若有可行方向使目標無界改善，便沒有最佳值。",
+    "en": "An objective has no optimum if it is unbounded in an improving feasible direction."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "頂點搜尋須有非空有界多邊形或合理有限最佳值；整數解可能與連續最佳解不同。",
+    "en": "A vertex search needs a nonempty bounded polygon or a justified finite optimum; integer solutions may differ from continuous optima."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "若有可行方向使目標無界改善，便沒有最佳值。",
+    "en": "An objective has no optimum if it is unbounded in an improving feasible direction."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "x,y ≥ 0 且 x + y ≤ 4，求 2x + y 最大值。",
+    "en": "Maximise 2x + y for x,y ≥ 0 and x + y ≤ 4."
+   },
+   "steps": [
+    {
+     "zh": "三個頂點的值是 0、8、4，最大 8。",
+     "en": "Vertex values are 0, 8 and 4, so the maximum is 8."
+    },
+    {
+     "zh": "直接估計 2x + y ≤ 2(x + y) ≤ 8，在 (4,0) 取到。",
+     "en": "Use 2x + y ≤ 2(x + y) ≤ 8, attained at (4,0)."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n三個頂點的值是 0、8、4，最大 8。\n直接估計 2x + y ≤ 2(x + y) ≤ 8，在 (4,0) 取到。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nVertex values are 0, 8 and 4, so the maximum is 8.\nUse 2x + y ≤ 2(x + y) ≤ 8, attained at (4,0)."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-linear-programming-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-linear-programming-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-linear-programming-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "x,y ≥ 0 且 x + y ≤ 4，求 2x + y 最大值。\n改為 x + y < 4，仍可取到 8。",
+    "en": "Maximise 2x + y for x,y ≥ 0 and x + y ≤ 4.\nThe strict bound x + y < 4 still permits 8."
+   },
+   "steps": [
+    {
+     "zh": "此時上面的估計給出嚴格小於 8。",
+     "en": "The same bound is now strictly below 8."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n此時上面的估計給出嚴格小於 8。\n若有可行方向使目標無界改善，便沒有最佳值。",
+    "en": "False\nThe same bound is now strictly below 8.\nAn objective has no optimum if it is unbounded in an improving feasible direction."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 此時上面的估計給出嚴格小於 8。",
+      "en": "Recheck the conditions. The same bound is now strictly below 8."
+     },
+     {
+      "zh": "答對了。 此時上面的估計給出嚴格小於 8。",
+      "en": "Correct. The same bound is now strictly below 8."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-linear-programming-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-linear-programming-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-linear-programming-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-linear-programming-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-linear-programming-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-linear-programming-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-linear-programming-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-linear-programming-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-linear-programming-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "sup-linear-programming-number-13"
+  }
+ ]
+}

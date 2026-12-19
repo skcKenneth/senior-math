@@ -1,0 +1,1007 @@
+{
+ "id": "s1-2-5",
+ "chapter": "s1-2",
+ "kind": "lesson",
+ "title": {
+  "zh": "直線與圓、圓與圓的位置關係",
+  "en": "Relations between lines and circles"
+ },
+ "path": "teaching/senior-math/lessons/s1-2-5/",
+ "count": 13,
+ "summary": {
+  "zh": "用距離、判別式及公共弦分類相交與相切關係。",
+  "en": "Classify intersection and tangency using distances, discriminants and common chords."
+ },
+ "questions": [
+  {
+   "id": "s1-2-5-example-1",
+   "number": 1,
+   "lessonId": "s1-2-5",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求公共點個數。\n$x^2+y^2=4,\\quad y=2$",
+    "en": "Find the number of common points.\n$x^2+y^2=4,\\quad y=2$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d=2=r\\Rightarrow\\text{tangent}$",
+     "en": "Apply the stated relation and retain its conditions.\n$d=2=r\\Rightarrow\\text{tangent}$"
+    },
+    {
+     "zh": "距離等於半徑時有一個切點。",
+     "en": "Equality gives one tangent point."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$d=r$",
+     "en": "Use this intermediate relation.\n$d=r$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-5-example-2",
+   "number": 2,
+   "lessonId": "s1-2-5",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求根軸，並說明何時它是公共弦所在直線。\n$x^2+y^2=25,\\quad(x-3)^2+y^2=25$",
+    "en": "Find the radical axis and state when it is a common chord line.\n$x^2+y^2=25,\\quad(x-3)^2+y^2=25$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x=1.5$",
+    "en": "The requested relation or conclusion is shown below.\n$x=1.5$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$-2(3)x+9=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$-2(3)x+9=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=3/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=3/2$"
+    },
+    {
+     "zh": "圓心距為 3。有兩個公共點，因此此線是公共弦所在直線。",
+     "en": "The center distance is 3. There are two common points, so this is their chord line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "把兩個方程相減。",
+     "en": "Subtract the equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-5-example-3",
+   "number": 3,
+   "lessonId": "s1-2-5",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求使 y=a 與圓 x²+y²=t² 相切的所有 a。\n$t=4$",
+    "en": "Find all values of a for which y=a is tangent to x²+y²=t².\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$a=\\pm4$",
+    "en": "The requested relation or conclusion is shown below.\n$a=\\pm4$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$|a|=4\\Rightarrow a=\\pm4$",
+     "en": "Apply the stated relation and retain its conditions.\n$|a|=4\\Rightarrow a=\\pm4$"
+    },
+    {
+     "zh": "須保留上方及下方兩條水平切線。",
+     "en": "Both the upper and lower horizontal tangents must be retained."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$d=|a|=r$",
+     "en": "Use this intermediate relation.\n$d=|a|=r$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-5-number-4",
+   "number": 4,
+   "lessonId": "s1-2-5",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求公共點個數。\n$x^2+y^2=25,\\quad y=5$",
+    "en": "Find the number of common points.\n$x^2+y^2=25,\\quad y=5$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d=5=r\\Rightarrow\\text{tangent}$",
+     "en": "Apply the stated relation and retain its conditions.\n$d=5=r\\Rightarrow\\text{tangent}$"
+    },
+    {
+     "zh": "距離等於半徑時有一個切點。",
+     "en": "Equality gives one tangent point."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$d=r$",
+     "en": "Use this intermediate relation.\n$d=r$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-5-number-5",
+   "number": 5,
+   "lessonId": "s1-2-5",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求弦長。\n$x^2+y^2=25,\\quad y=3$",
+    "en": "Find the length of the chord.\n$x^2+y^2=25,\\quad y=3$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$L=2\\sqrt{25-9}=8$",
+     "en": "Apply the stated relation and retain its conditions.\n$L=2\\sqrt{25-9}=8$"
+    },
+    {
+     "zh": "圓心到弦的垂線平分此弦。",
+     "en": "The perpendicular from the center bisects the chord."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$L=2\\sqrt{r^2-d^2}$",
+     "en": "Use this intermediate relation.\n$L=2\\sqrt{r^2-d^2}$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-5-number-6",
+   "number": 6,
+   "lessonId": "s1-2-5",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 P 到圓的切線長。\n$P=(9,0),\\quad x^2+y^2=4$",
+    "en": "Find the tangent length from P to the circle.\n$P=(9,0),\\quad x^2+y^2=4$"
+   },
+   "answer": {
+    "zh": "所求值為 8.77496438739。",
+    "en": "The requested value is 8.77496438739."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$PT=\\sqrt{81-4}$",
+     "en": "Apply the stated relation and retain its conditions.\n$PT=\\sqrt{81-4}$"
+    },
+    {
+     "zh": "外點、切點及圓心形成直角三角形。",
+     "en": "The external point, tangent point and center form a right triangle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$PT^2=OP^2-r^2$",
+     "en": "Use this intermediate relation.\n$PT^2=OP^2-r^2$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-5-written-7",
+   "number": 7,
+   "lessonId": "s1-2-5",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "分類這兩個圓的位置關係。\n$C_1:x^2+y^2=64, C_2:(x-11)^2+y^2=9$",
+    "en": "Classify the relation of these two circles.\n$C_1:x^2+y^2=64, C_2:(x-11)^2+y^2=9$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$d=r_1+r_2=11$",
+    "en": "The requested relation or conclusion is shown below.\n$d=r_1+r_2=11$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d=11=r_1+r_2$",
+     "en": "Apply the stated relation and retain its conditions.\n$d=11=r_1+r_2$"
+    },
+    {
+     "zh": "兩圓外切。",
+     "en": "The circles are externally tangent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$d=r1+r2$",
+     "en": "Use this intermediate relation.\n$d=r1+r2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-5-written-8",
+   "number": 8,
+   "lessonId": "s1-2-5",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "分類這兩個圓的位置關係。\n$C_1:x^2+y^2=81, C_2:(x-12)^2+y^2=9$",
+    "en": "Classify the relation of these two circles.\n$C_1:x^2+y^2=81, C_2:(x-12)^2+y^2=9$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$d=r_1+r_2=12$",
+    "en": "The requested relation or conclusion is shown below.\n$d=r_1+r_2=12$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d=12=r_1+r_2$",
+     "en": "Apply the stated relation and retain its conditions.\n$d=12=r_1+r_2$"
+    },
+    {
+     "zh": "兩圓外切。",
+     "en": "The circles are externally tangent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$d=r1+r2$",
+     "en": "Use this intermediate relation.\n$d=r1+r2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-5-written-9",
+   "number": 9,
+   "lessonId": "s1-2-5",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求根軸，並說明何時它是公共弦所在直線。\n$x^2+y^2=25,\\quad(x-10)^2+y^2=25$",
+    "en": "Find the radical axis and state when it is a common chord line.\n$x^2+y^2=25,\\quad(x-10)^2+y^2=25$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x=5$",
+    "en": "The requested relation or conclusion is shown below.\n$x=5$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$-2(10)x+100=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$-2(10)x+100=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=10/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=10/2$"
+    },
+    {
+     "zh": "圓心距為 10。兩圓相切，沒有非零公共弦。",
+     "en": "The center distance is 10. The circles are tangent, so there is no nonzero common chord."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "把兩個方程相減。",
+     "en": "Subtract the equations."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-5-written-10",
+   "number": 10,
+   "lessonId": "s1-2-5",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求在所給點的切線。\n$x^2+y^2=3025, P=(33,44)$",
+    "en": "Find the tangent at the given point.\n$x^2+y^2=3025, P=(33,44)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$3x+4y=275$",
+    "en": "The requested relation or conclusion is shown below.\n$3x+4y=275$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$3(x-33)+4(y-44)=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$3(x-33)+4(y-44)=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$3x+4y=275$",
+     "en": "Apply the stated relation and retain its conditions.\n$3x+4y=275$"
+    },
+    {
+     "zh": "所給點在圓上，並決定切線常數。",
+     "en": "The point is on the circle and fixes the tangent constant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "半徑是切線的法向量。",
+     "en": "The radius is normal to the tangent."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-5-written-11",
+   "number": 11,
+   "lessonId": "s1-2-5",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求使 y=a 與圓 x²+y²=t² 相切的所有 a。\n$t=12$",
+    "en": "Find all values of a for which y=a is tangent to x²+y²=t².\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$a=\\pm12$",
+    "en": "The requested relation or conclusion is shown below.\n$a=\\pm12$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$|a|=12\\Rightarrow a=\\pm12$",
+     "en": "Apply the stated relation and retain its conditions.\n$|a|=12\\Rightarrow a=\\pm12$"
+    },
+    {
+     "zh": "須保留上方及下方兩條水平切線。",
+     "en": "Both the upper and lower horizontal tangents must be retained."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$d=|a|=r$",
+     "en": "Use this intermediate relation.\n$d=|a|=r$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-5-written-12",
+   "number": 12,
+   "lessonId": "s1-2-5",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求在所給點的切線。\n$x^2+y^2=4225, P=(39,52)$",
+    "en": "Find the tangent at the given point.\n$x^2+y^2=4225, P=(39,52)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$3x+4y=325$",
+    "en": "The requested relation or conclusion is shown below.\n$3x+4y=325$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$3(x-39)+4(y-52)=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$3(x-39)+4(y-52)=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$3x+4y=325$",
+     "en": "Apply the stated relation and retain its conditions.\n$3x+4y=325$"
+    },
+    {
+     "zh": "所給點在圓上，並決定切線常數。",
+     "en": "The point is on the circle and fixes the tangent constant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "半徑是切線的法向量。",
+     "en": "The radius is normal to the tangent."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-5-written-13",
+   "number": 13,
+   "lessonId": "s1-2-5",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求使 y=a 與圓 x²+y²=t² 相切的所有 a。\n$t=14$",
+    "en": "Find all values of a for which y=a is tangent to x²+y²=t².\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$a=\\pm14$",
+    "en": "The requested relation or conclusion is shown below.\n$a=\\pm14$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$|a|=14\\Rightarrow a=\\pm14$",
+     "en": "Apply the stated relation and retain its conditions.\n$|a|=14\\Rightarrow a=\\pm14$"
+    },
+    {
+     "zh": "須保留上方及下方兩條水平切線。",
+     "en": "Both the upper and lower horizontal tangents must be retained."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$d=|a|=r$",
+     "en": "Use this intermediate relation.\n$d=|a|=r$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "直線與圓、圓與圓的位置關係",
+    "en": "Relations between lines and circles"
+   },
+   "body": {
+    "zh": "用距離、判別式及公共弦分類相交與相切關係。",
+    "en": "Classify intersection and tangency using distances, discriminants and common chords."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "直線與圓的關係：比較圓心到直線的距離與半徑；割線的半弦長為 √(r²−d²)。\n兩圓條件：比較圓心距與 r1+r2 及 |r1−r2|；同心圓須另行處理。",
+    "en": "Line-circle relation: Compare center-to-line distance with radius; a secant chord has half-length √(r²−d²).\nCircle-circle conditions: Compare center distance with r1+r2 and |r1−r2|; equal centers require separate treatment."
+   }
+  },
+  {
+   "title": {
+    "zh": "直線與圓的關係",
+    "en": "Line-circle relation"
+   },
+   "body": {
+    "zh": "比較圓心到直線的距離與半徑；割線的半弦長為 √(r²−d²)。",
+    "en": "Compare center-to-line distance with radius; a secant chord has half-length √(r²−d²)."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只有相異圓心及正半徑時，圓心距等於半徑差才表示內切。",
+    "en": "Equal center distance and radius difference is internal tangency only for distinct centers and positive radii."
+   }
+  },
+  {
+   "title": {
+    "zh": "兩圓條件",
+    "en": "Circle-circle conditions"
+   },
+   "body": {
+    "zh": "比較圓心距與 r1+r2 及 |r1−r2|；同心圓須另行處理。",
+    "en": "Compare center distance with r1+r2 and |r1−r2|; equal centers require separate treatment."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只有相異圓心及正半徑時，圓心距等於半徑差才表示內切。",
+    "en": "Equal center distance and radius difference is internal tangency only for distinct centers and positive radii."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "直線 y = 3 與 $x^2+y^2=9$ 有多少個交點？",
+    "en": "How many points satisfy y = 3 and $x^2+y^2=9$?"
+   },
+   "steps": [
+    {
+     "zh": "代入得 x² = 0，只有 (0,3)。",
+     "en": "Substitute to obtain x² = 0 and only (0,3)."
+    },
+    {
+     "zh": "圓心到直線距離等於半徑，故相切。",
+     "en": "The centre-to-line distance equals the radius, so the line is tangent."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n代入得 x² = 0，只有 (0,3)。\n圓心到直線距離等於半徑，故相切。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nSubstitute to obtain x² = 0 and only (0,3).\nThe centre-to-line distance equals the radius, so the line is tangent."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-5-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-5-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-5-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "直線 y = 3 與 $x^2+y^2=9$ 有多少個交點？\n把直線降至 y = 2，便有兩個交點。",
+    "en": "How many points satisfy y = 3 and $x^2+y^2=9$?\nLowering the line to y = 2 gives two intersections."
+   },
+   "steps": [
+    {
+     "zh": "此時 x² = 5，有兩個相反數解。",
+     "en": "Then x² = 5 has two opposite roots."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n此時 x² = 5，有兩個相反數解。\n只有相異圓心及正半徑時，圓心距等於半徑差才表示內切。",
+    "en": "True\nThen x² = 5 has two opposite roots.\nEqual center distance and radius difference is internal tangency only for distinct centers and positive radii."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 此時 x² = 5，有兩個相反數解。",
+      "en": "Correct. Then x² = 5 has two opposite roots."
+     },
+     {
+      "zh": "再檢查條件。 此時 x² = 5，有兩個相反數解。",
+      "en": "Recheck the conditions. Then x² = 5 has two opposite roots."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-5-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-5-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-5-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-5-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-5-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-5-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-5-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-5-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-5-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Translate the geometric condition into a coordinate equation.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s1-2-5-written-13"
+  }
+ ]
+}

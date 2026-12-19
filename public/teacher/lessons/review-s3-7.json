@@ -1,0 +1,978 @@
+{
+ "id": "review-s3-7",
+ "chapter": "s3-7",
+ "kind": "lesson",
+ "title": {
+  "zh": "隨機變量及其分佈：混合複習",
+  "en": "Random variables and distributions: mixed review"
+ },
+ "path": "teaching/senior-math/lessons/review-s3-7/",
+ "count": 15,
+ "summary": {
+  "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+  "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+ },
+ "questions": [
+  {
+   "id": "review-s3-7-number-1",
+   "number": 1,
+   "lessonId": "review-s3-7",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "由已知概率求 P(A|B)。\n$P(A\\cap B)=1/24,\\quad P(B)=2/24$",
+    "en": "Find P(A|B) from the given probabilities.\n$P(A\\cap B)=1/24,\\quad P(B)=2/24$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(A|B)=(1/u)/(2/u)=1/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(A|B)=(1/u)/(2/u)=1/2$"
+    },
+    {
+     "zh": "把樣本空間限制到 B。",
+     "en": "Restrict the sample space to B."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P(A|B)=P(A\\cap B)/P(B)$",
+     "en": "Use this intermediate relation.\n$P(A|B)=P(A\\cap B)/P(B)$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-7-number-2",
+   "number": 2,
+   "lessonId": "review-s3-7",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 P(X≥t)。\n$t=21;\\quad X\\in\\{0,21,22\\};\\quad P=(1/4,1/4,1/2)$",
+    "en": "Find P(X≥t).\n$t=21;\\quad X\\in\\{0,21,22\\};\\quad P=(1/4,1/4,1/2)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.75。",
+    "en": "The requested value is 0.75."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X\\ge t)=1/4+1/2=3/4$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X\\ge t)=1/4+1/2=3/4$"
+    },
+    {
+     "zh": "先按門檻選取值，再加上其概率。",
+     "en": "The threshold selects values, then their probabilities are added."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "把取值 t、t+1 的概率相加。",
+     "en": "Add probabilities at t and t+1."
+    }
+   ]
+  },
+  {
+   "id": "review-s3-7-number-3",
+   "number": 3,
+   "lessonId": "review-s3-7",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 Var(X)。\n$X=0,22;\\quad P=1/2,1/2$",
+    "en": "Find Var(X).\n$X=0,22;\\quad P=1/2,1/2$"
+   },
+   "answer": {
+    "zh": "所求值為 121。",
+    "en": "The requested value is 121."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$Var(X)=484/2-(22/2)^2=484/4$",
+     "en": "Apply the stated relation and retain its conditions.\n$Var(X)=484/2-(22/2)^2=484/4$"
+    },
+    {
+     "zh": "方差的單位為取值單位的平方。",
+     "en": "The variance has squared outcome units."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$Var(X)=E(X^2)-E(X)^2$",
+     "en": "Use this intermediate relation.\n$Var(X)=E(X^2)-E(X)^2$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-7-number-4",
+   "number": 4,
+   "lessonId": "review-s3-7",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "X~Bin(m,1/4)。求 Var(X)。\n$m=4$",
+    "en": "X~Bin(m,1/4). Find Var(X).\n$m=4$"
+   },
+   "answer": {
+    "zh": "所求值為 0.75。",
+    "en": "The requested value is 0.75."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$Var(X)=4(1/4)(3/4)=12/16$",
+     "en": "Apply the stated relation and retain its conditions.\n$Var(X)=4(1/4)(3/4)=12/16$"
+    },
+    {
+     "zh": "須同時包含失敗概率及成功概率。",
+     "en": "Include the failure probability as well as the success probability."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$Var(X)=mp(1-p)$",
+     "en": "Use this intermediate relation.\n$Var(X)=mp(1-p)$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-7-number-5",
+   "number": 5,
+   "lessonId": "review-s3-7",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "X~N(t,4)。求標準差。\n$t=24$",
+    "en": "X~N(t,4). Find its standard deviation.\n$t=24$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\sigma=\\sqrt4=2$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\sigma=\\sqrt4=2$"
+    },
+    {
+     "zh": "方差4的平方根為2。",
+     "en": "The variance 4 has square root 2."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\sigma=\\sqrt{\\sigma^2}$",
+     "en": "Use this intermediate relation.\n$\\sigma=\\sqrt{\\sigma^2}$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-7-number-6",
+   "number": 6,
+   "lessonId": "review-s3-7",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "袋有 t 個紅球及2個藍球，不放回抽兩球。已知首球紅色，求第二球藍色的概率。\n$t=25$",
+    "en": "From a bag of t red and 2 blue balls, two are drawn without replacement. Given the first is red, find the probability the second is blue.\n$t=25$"
+   },
+   "answer": {
+    "zh": "所求值為 0.0769230769231。",
+    "en": "The requested value is 0.0769230769231."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P=2/26$",
+     "en": "Apply the stated relation and retain its conditions.\n$P=2/26$"
+    },
+    {
+     "zh": "顏色數及分母須反映已知資訊。",
+     "en": "The color count and denominator must reflect the information already given."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "抽出紅球後，總數為 t+1，藍球仍為2。",
+     "en": "After a red draw, total=t+1 and blue=2."
+    }
+   ]
+  },
+  {
+   "id": "review-s3-7-written-7",
+   "number": 7,
+   "lessonId": "review-s3-7",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "寫出 Y=2X+1 的分佈列。\n$X=0,26;\\quad P=1/3,2/3$",
+    "en": "Give the distribution of Y=2X+1.\n$X=0,26;\\quad P=1/3,2/3$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$Y=1,53;\\quad P=1/3,2/3$",
+    "en": "The requested relation or conclusion is shown below.\n$Y=1,53;\\quad P=1/3,2/3$"
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$0\\mapsto1,\\quad 26\\mapsto53$",
+     "en": "Apply the stated relation and retain its conditions.\n$0\\mapsto1,\\quad 26\\mapsto53$"
+    },
+    {
+     "zh": "一對一取值變換保留對應概率。",
+     "en": "An injective value transformation keeps the corresponding probabilities."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "把每個可能取值代入 Y=2X+1。",
+     "en": "Map each support value through Y=2X+1."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "review-s3-7-number-8",
+   "number": 8,
+   "lessonId": "review-s3-7",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 Var(3X+2)。\n$Var(X)=27$",
+    "en": "Find Var(3X+2).\n$Var(X)=27$"
+   },
+   "answer": {
+    "zh": "所求值為 243。",
+    "en": "The requested value is 243."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$Var(3X+2)=9(27)=243$",
+     "en": "Apply the stated relation and retain its conditions.\n$Var(3X+2)=9(27)=243$"
+    },
+    {
+     "zh": "平移常數不影響方差。",
+     "en": "A constant shift has no effect on variance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$Var(aX+b)=a^2Var(X)$",
+     "en": "Use this intermediate relation.\n$Var(aX+b)=a^2Var(X)$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-7-number-9",
+   "number": 9,
+   "lessonId": "review-s3-7",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "從 t 紅3藍不放回選2球。求恰有一紅的概率。\n$t=28$",
+    "en": "From t red and 3 blue balls, select 2 without replacement. Find the probability exactly one is red.\n$t=28$"
+   },
+   "answer": {
+    "zh": "所求值為 0.18064516129。",
+    "en": "The requested value is 0.18064516129."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P=84/465$",
+     "en": "Apply the stated relation and retain its conditions.\n$P=84/465$"
+    },
+    {
+     "zh": "每種顏色各選一球；不要額外乘上次序因子。",
+     "en": "Choose one from each color; do not add a spurious ordering factor."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C_t^1C_3^1/C_{t+3}^2$",
+     "en": "Use this intermediate relation.\n$C_t^1C_3^1/C_{t+3}^2$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-7-number-10",
+   "number": 10,
+   "lessonId": "review-s3-7",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "X~N(t,4)，Φ(1)=0.8413。求 P(t−2≤X≤t+2)。\n$t=29$",
+    "en": "X~N(t,4), Φ(1)=0.8413. Find P(t−2≤X≤t+2).\n$t=29$"
+   },
+   "answer": {
+    "zh": "所求值為 0.6826。",
+    "en": "The requested value is 0.6826."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(-1\\le Z\\le1)=2\\Phi(1)-1=0.6826$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(-1\\le Z\\le1)=2\\Phi(1)-1=0.6826$"
+    },
+    {
+     "zh": "須減去左尾，不是把兩個累積概率相加。",
+     "en": "Subtract the lower tail rather than adding two cumulative probabilities."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\Phi(-1)=1-\\Phi(1)$",
+     "en": "Use this intermediate relation.\n$\\Phi(-1)=1-\\Phi(1)$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-7-number-11",
+   "number": 11,
+   "lessonId": "review-s3-7",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "以1/(t+2)概率選機器1，否則選機器2；失敗率為1/10及1/5。已知失敗，求使用機器1的概率。\n$t=30$",
+    "en": "Choose machine 1 with probability 1/(t+2), otherwise machine 2; their failure rates are 1/10 and 1/5. Given failure, find P(machine 1).\n$t=30$"
+   },
+   "answer": {
+    "zh": "所求值為 0.015873015873。",
+    "en": "The requested value is 0.015873015873."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(F)=63/[10(32)]$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(F)=63/[10(32)]$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(M_1|F)=\\frac{1/[10(32)]}{63/[10(32)]}=1/63$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(M_1|F)=\\frac{1/[10(32)]}{63/[10(32)]}=1/63$"
+    },
+    {
+     "zh": "後驗概率的分母包含兩台機器的失敗情況。",
+     "en": "The posterior denominator includes failures from both machines."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P(M_1|F)=P(M_1\\cap F)/P(F)$",
+     "en": "Use this intermediate relation.\n$P(M_1|F)=P(M_1\\cap F)/P(F)$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-7-written-12",
+   "number": 12,
+   "lessonId": "review-s3-7",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "這些數字可構成概率分佈嗎？說明。\n$X=0,31,32;\\quad P=0.6,0.5,-0.1$",
+    "en": "Can these numbers be a probability distribution? Explain.\n$X=0,31,32;\\quad P=0.6,0.5,-0.1$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{invalid}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{invalid}$"
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$0.6+0.5-0.1=1$",
+     "en": "Apply the stated relation and retain its conditions.\n$0.6+0.5-0.1=1$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X=t+1)=-0.1<0$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X=t+1)=-0.1<0$"
+    },
+    {
+     "zh": "總和為一並不足夠。",
+     "en": "A sum of one alone is insufficient."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "除了總和，亦須檢查非負性。",
+     "en": "Check nonnegativity as well as the total."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "review-s3-7-number-13",
+   "number": 13,
+   "lessonId": "review-s3-7",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "獨立 X、Y 的方差為 t 及2。求 Var(X+Y)。\n$t=32$",
+    "en": "Independent X,Y have variances t and 2. Find Var(X+Y).\n$t=32$"
+   },
+   "answer": {
+    "zh": "所求值為 34。",
+    "en": "The requested value is 34."
+   },
+   "steps": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$Var(X+Y)=32+2=34$",
+     "en": "Apply the stated relation and retain its conditions.\n$Var(X+Y)=32+2=34$"
+    },
+    {
+     "zh": "此處獨立性使協方差為零。",
+     "en": "Independence supplies zero covariance here."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先列出可能值及概率，再計算數字特徵。",
+     "en": "List the possible values and probabilities before computing moments."
+    },
+    {
+     "zh": "使用此中間關係式。\n$Var(X+Y)=Var(X)+Var(Y)$",
+     "en": "Use this intermediate relation.\n$Var(X+Y)=Var(X)+Var(Y)$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-7-number-14",
+   "number": 14,
+   "lessonId": "review-s3-7",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "獨立試驗的成功概率為1/2。求使至少一次成功概率≥1−2^(−m) 的最小 n。\n$m=3$",
+    "en": "Independent trials succeed with probability 1/2. Find the least n for success at least once with probability ≥1−2^(−m).\n$m=3$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2^{-n}\\le2^{-3}\\Rightarrow n\\ge3$",
+     "en": "Apply the stated relation and retain its conditions.\n$2^{-n}\\le2^{-3}\\Rightarrow n\\ge3$"
+    },
+    {
+     "zh": "使用一次都沒有成功的補事件。",
+     "en": "Use the complementary event of no successes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$1-2^{-n}\\ge1-2^{-m}$",
+     "en": "Use this intermediate relation.\n$1-2^{-n}\\ge1-2^{-m}$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-7-number-15",
+   "number": 15,
+   "lessonId": "review-s3-7",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "X~N(t,4)。求 P(X=t)。\n$t=34$",
+    "en": "X~N(t,4). Find P(X=t).\n$t=34$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(X=\\mu)=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(X=\\mu)=0$"
+    },
+    {
+     "zh": "平均數處密度最大，但單點概率仍為零。",
+     "en": "The density is largest at the mean, but point probability is still zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "連續分佈的單點概率為零。",
+     "en": "A continuous distribution assigns zero mass to a point."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "隨機變量及其分佈：混合複習",
+    "en": "Random variables and distributions: mixed review"
+   },
+   "body": {
+    "zh": "不依賴題目排列提示，綜合運用本章知識。",
+    "en": "Connect the chapter skills without relying on the order of the exercises."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較成立的方法，並標示各自條件。",
+    "en": "Compare valid methods and annotate their conditions."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "獨立擲三枚公平硬幣，正面數期望為何？",
+    "en": "Find expected heads in three independent fair tosses."
+   },
+   "steps": [
+    {
+     "zh": "三個指示變量的期望相加為 3/2。",
+     "en": "Sum three indicator means for 3/2."
+    },
+    {
+     "zh": "由分佈計 (0 + 3 + 6 + 3)/8。",
+     "en": "Use the distribution to compute (0 + 3 + 6 + 3)/8."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n三個指示變量的期望相加為 3/2。\n由分佈計 (0 + 3 + 6 + 3)/8。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nSum three indicator means for 3/2.\nUse the distribution to compute (0 + 3 + 6 + 3)/8."
+   }
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "獨立擲三枚公平硬幣，正面數期望為何？\n單次三擲可剛好出現 1.5 個正面。",
+    "en": "Find expected heads in three independent fair tosses.\nOne trial of three tosses can yield exactly 1.5 heads."
+   },
+   "steps": [
+    {
+     "zh": "期望無須是可能取值。",
+     "en": "An expectation need not be an outcome."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n期望無須是可能取值。",
+    "en": "False\nAn expectation need not be an outcome."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 期望無須是可能取值。",
+      "en": "Recheck the conditions. An expectation need not be an outcome."
+     },
+     {
+      "zh": "答對了。 期望無須是可能取值。",
+      "en": "Correct. An expectation need not be an outcome."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 1",
+    "en": "Foundation · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "review-s3-7-number-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 2",
+    "en": "Foundation · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "review-s3-7-number-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 3",
+    "en": "Foundation · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "review-s3-7-number-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "review-s3-7-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "review-s3-7-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "review-s3-7-number-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 7",
+    "en": "Practice · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "review-s3-7-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "review-s3-7-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "review-s3-7-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "review-s3-7-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "review-s3-7-number-11"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 12",
+    "en": "Practice · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "review-s3-7-written-12"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 13",
+    "en": "Transfer · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先列出可能值及概率，再計算數字特徵。",
+    "en": "List the possible values and probabilities before computing moments."
+   },
+   "questionId": "review-s3-7-number-13"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 14",
+    "en": "Transfer · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "review-s3-7-number-14"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 15",
+    "en": "Exit check · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。\n分別檢核方法、條件、推理與結果解釋。",
+    "en": "Express the event with a conditional probability or a disjoint partition.\nCheck the method, conditions, reasoning and interpretation separately."
+   },
+   "questionId": "review-s3-7-number-15"
+  }
+ ]
+}

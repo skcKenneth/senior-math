@@ -1,0 +1,968 @@
+{
+ "id": "s3-8-3",
+ "chapter": "s3-8",
+ "kind": "lesson",
+ "title": {
+  "zh": "列聯表與獨立性檢驗",
+  "en": "Contingency tables and independence tests"
+ },
+ "path": "teaching/senior-math/lessons/s3-8-3/",
+ "count": 13,
+ "summary": {
+  "zh": "計算期望頻數及卡方統計量，並作有界限的結論。",
+  "en": "Compute expected counts and a chi-square statistic and state a bounded conclusion."
+ },
+ "questions": [
+  {
+   "id": "s3-8-3-example-1",
+   "number": 1,
+   "lessonId": "s3-8-3",
+   "chapter": "s3-8",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求第一列總數。\n$O=\\begin{pmatrix}24&12\\\\12&24\\end{pmatrix}$",
+    "en": "Find the first row total.\n$O=\\begin{pmatrix}24&12\\\\12&24\\end{pmatrix}$"
+   },
+   "answer": {
+    "zh": "所求值為 36。",
+    "en": "The requested value is 36."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$R_1=24+12=36$",
+     "en": "Apply the stated relation and retain its conditions.\n$R_1=24+12=36$"
+    },
+    {
+     "zh": "邊際總數合併分類，不改變配對。",
+     "en": "Marginal totals sum categories without changing their pairing."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$R_1=O_{11}+O_{12}$",
+     "en": "Use this intermediate relation.\n$R_1=O_{11}+O_{12}$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-3-example-2",
+   "number": 2,
+   "lessonId": "s3-8-3",
+   "chapter": "s3-8",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "四格均為 t 的完全獨立表，求 χ²。\n$t=13$",
+    "en": "Under perfect independence in a table with all four cells t, find χ².\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\chi^2=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\chi^2=0$"
+    },
+    {
+     "zh": "觀察頻數恰好等於獨立假設期望頻數。",
+     "en": "Observed counts exactly equal independence expectations."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$O_{ij}=E_{ij}=t$",
+     "en": "Use this intermediate relation.\n$O_{ij}=E_{ij}=t$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-3-example-3",
+   "number": 3,
+   "lessonId": "s3-8-3",
+   "chapter": "s3-8",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "所列統計量低於提供的5%臨界值3.841。寫出合理結論。\n$\\chi^2=1+4/5$",
+    "en": "The displayed test statistic is below the supplied 5% threshold 3.841. State the defensible conclusion.\n$\\chi^2=1+4/5$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{do not reject independence at this level}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{do not reject independence at this level}$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\text{insufficient evidence against independence under the stated model}$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\text{insufficient evidence against independence under the stated model}$"
+    },
+    {
+     "zh": "證據不足不等於證明無關聯；樣本檢定能力及假設仍須考慮。",
+     "en": "Absence of sufficient evidence is not proof of no association; sample power and assumptions still matter."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$1<t/(t+1)+1<2<3.841$",
+     "en": "Use this intermediate relation.\n$1<t/(t+1)+1<2<3.841$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-8-3-number-4",
+   "number": 4,
+   "lessonId": "s3-8-3",
+   "chapter": "s3-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求第一列總數。\n$O=\\begin{pmatrix}30&15\\\\15&30\\end{pmatrix}$",
+    "en": "Find the first row total.\n$O=\\begin{pmatrix}30&15\\\\15&30\\end{pmatrix}$"
+   },
+   "answer": {
+    "zh": "所求值為 45。",
+    "en": "The requested value is 45."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$R_1=30+15=45$",
+     "en": "Apply the stated relation and retain its conditions.\n$R_1=30+15=45$"
+    },
+    {
+     "zh": "邊際總數合併分類，不改變配對。",
+     "en": "Marginal totals sum categories without changing their pairing."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$R_1=O_{11}+O_{12}$",
+     "en": "Use this intermediate relation.\n$R_1=O_{11}+O_{12}$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-3-number-5",
+   "number": 5,
+   "lessonId": "s3-8-3",
+   "chapter": "s3-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "在獨立假設下，求 E11。\n$O=\\begin{pmatrix}32&16\\\\16&32\\end{pmatrix}$",
+    "en": "Under independence, find E11.\n$O=\\begin{pmatrix}32&16\\\\16&32\\end{pmatrix}$"
+   },
+   "answer": {
+    "zh": "所求值為 24。",
+    "en": "The requested value is 24."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$E_{11}=(48)^2/96=24$",
+     "en": "Apply the stated relation and retain its conditions.\n$E_{11}=(48)^2/96=24$"
+    },
+    {
+     "zh": "使用相關列總數、欄總數及完整樣本量。",
+     "en": "Use both relevant margins and the full sample size."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$E_{11}=R_1C_1/N$",
+     "en": "Use this intermediate relation.\n$E_{11}=R_1C_1/N$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-3-number-6",
+   "number": 6,
+   "lessonId": "s3-8-3",
+   "chapter": "s3-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "計算此表的 χ²。\n$O=\\begin{pmatrix}34&17\\\\17&34\\end{pmatrix}$",
+    "en": "Calculate χ² for the table.\n$O=\\begin{pmatrix}34&17\\\\17&34\\end{pmatrix}$"
+   },
+   "answer": {
+    "zh": "所求值為 11.3333333333。",
+    "en": "The requested value is 11.3333333333."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\chi^2=4[(17/2)^2/(51/2)]=34/3$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\chi^2=4[(17/2)^2/(51/2)]=34/3$"
+    },
+    {
+     "zh": "須計入全部四格非負貢獻。",
+     "en": "All four nonnegative cell contributions must be included."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "全部期望格數均為3u/2。",
+     "en": "All expected cells are 3u/2."
+    }
+   ]
+  },
+  {
+   "id": "s3-8-3-written-7",
+   "number": 7,
+   "lessonId": "s3-8-3",
+   "chapter": "s3-8",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "用所提供的5%臨界值3.841（自由度1），評估獨立性。\n$O=\\begin{pmatrix}36&18\\\\18&36\\end{pmatrix}$",
+    "en": "Use the supplied 5% critical value 3.841 (one degree of freedom) to assess independence.\n$O=\\begin{pmatrix}36&18\\\\18&36\\end{pmatrix}$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{reject independence at the stated 5\\% rule}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{reject independence at the stated 5\\% rule}$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\chi^2=12>3.841$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\chi^2=12>3.841$"
+    },
+    {
+     "zh": "此規則提供關聯證據，不估計因果效應。",
+     "en": "The rule provides evidence of association; it does not estimate a causal effect."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\chi^2=2u/3$",
+     "en": "Use this intermediate relation.\n$\\chi^2=2u/3$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-8-3-written-8",
+   "number": 8,
+   "lessonId": "s3-8-3",
+   "chapter": "s3-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "用所提供的5%臨界值3.841（自由度1），評估獨立性。\n$O=\\begin{pmatrix}38&19\\\\19&38\\end{pmatrix}$",
+    "en": "Use the supplied 5% critical value 3.841 (one degree of freedom) to assess independence.\n$O=\\begin{pmatrix}38&19\\\\19&38\\end{pmatrix}$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{reject independence at the stated 5\\% rule}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{reject independence at the stated 5\\% rule}$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\chi^2=12.6666666667>3.841$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\chi^2=12.6666666667>3.841$"
+    },
+    {
+     "zh": "此規則提供關聯證據，不估計因果效應。",
+     "en": "The rule provides evidence of association; it does not estimate a causal effect."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\chi^2=2u/3$",
+     "en": "Use this intermediate relation.\n$\\chi^2=2u/3$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-8-3-number-9",
+   "number": 9,
+   "lessonId": "s3-8-3",
+   "chapter": "s3-8",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "四格均為 t 的完全獨立表，求 χ²。\n$t=20$",
+    "en": "Under perfect independence in a table with all four cells t, find χ².\n$t=20$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\chi^2=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\chi^2=0$"
+    },
+    {
+     "zh": "觀察頻數恰好等於獨立假設期望頻數。",
+     "en": "Observed counts exactly equal independence expectations."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$O_{ij}=E_{ij}=t$",
+     "en": "Use this intermediate relation.\n$O_{ij}=E_{ij}=t$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-3-written-10",
+   "number": 10,
+   "lessonId": "s3-8-3",
+   "chapter": "s3-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "分類前後表把同一批 t 人記錄兩次。一般獨立觀察卡方分析可把兩次記錄當作不同的人嗎？\n$t=21$",
+    "en": "A before/after category table records the same t people twice. Can a standard independent-observation chi-square analysis treat the records as separate people?\n$t=21$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{the independent-observation assumption fails}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{the independent-observation assumption fails}$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\text{paired records are dependent}$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\text{paired records are dependent}$"
+    },
+    {
+     "zh": "此研究須用配對分類結果的方法，不能把重複記錄的人視為獨立。",
+     "en": "The study needs a method for paired categorical outcomes rather than treating repeated people as independent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "檢查各列是否包含相同參與者。",
+     "en": "Check whether rows share participants."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-8-3-written-11",
+   "number": 11,
+   "lessonId": "s3-8-3",
+   "chapter": "s3-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "所列統計量低於提供的5%臨界值3.841。寫出合理結論。\n$\\chi^2=1+12/13$",
+    "en": "The displayed test statistic is below the supplied 5% threshold 3.841. State the defensible conclusion.\n$\\chi^2=1+12/13$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{do not reject independence at this level}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{do not reject independence at this level}$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\text{insufficient evidence against independence under the stated model}$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\text{insufficient evidence against independence under the stated model}$"
+    },
+    {
+     "zh": "證據不足不等於證明無關聯；樣本檢定能力及假設仍須考慮。",
+     "en": "Absence of sufficient evidence is not proof of no association; sample power and assumptions still matter."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$1<t/(t+1)+1<2<3.841$",
+     "en": "Use this intermediate relation.\n$1<t/(t+1)+1<2<3.841$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-8-3-written-12",
+   "number": 12,
+   "lessonId": "s3-8-3",
+   "chapter": "s3-8",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "分類前後表把同一批 t 人記錄兩次。一般獨立觀察卡方分析可把兩次記錄當作不同的人嗎？\n$t=23$",
+    "en": "A before/after category table records the same t people twice. Can a standard independent-observation chi-square analysis treat the records as separate people?\n$t=23$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{the independent-observation assumption fails}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{the independent-observation assumption fails}$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\text{paired records are dependent}$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\text{paired records are dependent}$"
+    },
+    {
+     "zh": "此研究須用配對分類結果的方法，不能把重複記錄的人視為獨立。",
+     "en": "The study needs a method for paired categorical outcomes rather than treating repeated people as independent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "檢查各列是否包含相同參與者。",
+     "en": "Check whether rows share participants."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-8-3-written-13",
+   "number": 13,
+   "lessonId": "s3-8-3",
+   "chapter": "s3-8",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "所列統計量低於提供的5%臨界值3.841。寫出合理結論。\n$\\chi^2=1+14/15$",
+    "en": "The displayed test statistic is below the supplied 5% threshold 3.841. State the defensible conclusion.\n$\\chi^2=1+14/15$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{do not reject independence at this level}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{do not reject independence at this level}$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\text{insufficient evidence against independence under the stated model}$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\text{insufficient evidence against independence under the stated model}$"
+    },
+    {
+     "zh": "證據不足不等於證明無關聯；樣本檢定能力及假設仍須考慮。",
+     "en": "Absence of sufficient evidence is not proof of no association; sample power and assumptions still matter."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$1<t/(t+1)+1<2<3.841$",
+     "en": "Use this intermediate relation.\n$1<t/(t+1)+1<2<3.841$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "列聯表與獨立性檢驗",
+    "en": "Contingency tables and independence tests"
+   },
+   "body": {
+    "zh": "計算期望頻數及卡方統計量，並作有界限的結論。",
+    "en": "Compute expected counts and a chi-square statistic and state a bounded conclusion."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：計算期望頻數及卡方統計量，並作有界限的結論。\n適用條件：觀察須獨立；期望頻數須支持所提供的大樣本近似。拒絕獨立只表示關聯證據，不是因果。",
+    "en": "Defining relation: Compute expected counts and a chi-square statistic and state a bounded conclusion.\nConditions: Observations must be independent; expected counts support the supplied large-sample approximation. Rejection is evidence of association, not causation."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "計算期望頻數及卡方統計量，並作有界限的結論。",
+    "en": "Compute expected counts and a chi-square statistic and state a bounded conclusion."
+   },
+   "steps": [
+    {
+     "zh": "$E_{ij}=R_iC_j/N;\\quad\\chi^2=\\sum(O-E)^2/E$",
+     "en": "$E_{ij}=R_iC_j/N;\\quad\\chi^2=\\sum(O-E)^2/E$"
+    }
+   ],
+   "notes": {
+    "zh": "未拒絕不能證明獨立。",
+    "en": "Failure to reject does not prove independence."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "觀察須獨立；期望頻數須支持所提供的大樣本近似。拒絕獨立只表示關聯證據，不是因果。",
+    "en": "Observations must be independent; expected counts support the supplied large-sample approximation. Rejection is evidence of association, not causation."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "未拒絕不能證明獨立。",
+    "en": "Failure to reject does not prove independence."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "列聯表第一行總數 30，第一列總數 40，總數 100。獨立模型下左上格期望頻數？",
+    "en": "Row one totals 30, column one 40 and the grand total is 100. Find the first expected count under independence."
+   },
+   "steps": [
+    {
+     "zh": "行列總數相乘再除總數，得 12。",
+     "en": "Multiply the margins and divide by 100 to obtain 12."
+    },
+    {
+     "zh": "第一列比例是 40%，第一行 30 人按此比例分配。",
+     "en": "Assign 40% of the first row’s 30 people to column one."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n行列總數相乘再除總數，得 12。\n第一列比例是 40%，第一行 30 人按此比例分配。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nMultiply the margins and divide by 100 to obtain 12.\nAssign 40% of the first row’s 30 people to column one."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-3-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-3-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-3-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "列聯表第一行總數 30，第一列總數 40，總數 100。獨立模型下左上格期望頻數？\n實測為 12 就可斷定母體一定獨立。",
+    "en": "Row one totals 30, column one 40 and the grand total is 100. Find the first expected count under independence.\nObserving 12 proves population independence."
+   },
+   "steps": [
+    {
+     "zh": "樣本符合某一格的期望不構成母體證明。",
+     "en": "A sample count matching one expectation is not a population proof."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n樣本符合某一格的期望不構成母體證明。\n未拒絕不能證明獨立。",
+    "en": "False\nA sample count matching one expectation is not a population proof.\nFailure to reject does not prove independence."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 樣本符合某一格的期望不構成母體證明。",
+      "en": "Recheck the conditions. A sample count matching one expectation is not a population proof."
+     },
+     {
+      "zh": "答對了。 樣本符合某一格的期望不構成母體證明。",
+      "en": "Correct. A sample count matching one expectation is not a population proof."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-3-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-3-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-3-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-3-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-3-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-3-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-3-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-3-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Use the paired-data summaries, preserving which observations belong together.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s3-8-3-written-13"
+  }
+ ]
+}

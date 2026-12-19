@@ -1,0 +1,883 @@
+{
+ "id": "c2-6-3",
+ "chapter": "c2-6",
+ "kind": "lesson",
+ "title": {
+  "zh": "平面向量基本定理及坐標表示",
+  "en": "Basis theorem and coordinate representation"
+ },
+ "path": "teaching/senior-math/lessons/c2-6-3/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握平面向量基本定理及坐標表示。",
+  "en": "Build understanding of basis theorem and coordinate representation through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c2-6-3-example-1",
+   "number": 1,
+   "lessonId": "c2-6-3",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求基底表示中 e₁ 的係數。\n$\\mathbf e_1=(1,0),\\quad\\mathbf e_2=(1,1),\\quad\\mathbf a=(5,3)$",
+    "en": "Find the coefficient of e₁ in the given basis representation.\n$\\mathbf e_1=(1,0),\\quad\\mathbf e_2=(1,1),\\quad\\mathbf a=(5,3)$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "$\\mathbf a=\\lambda(1,0)+\\mu(1,1);\\quad\\mu=3,\\ \\lambda=2$",
+     "en": "$\\mathbf a=\\lambda(1,0)+\\mu(1,1);\\quad\\mu=3,\\ \\lambda=2$"
+    },
+    {
+     "zh": "兩基向量不平行，因此係數唯一。",
+     "en": "The two basis vectors are nonparallel, so the coefficients are unique."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "先看第二坐標。",
+     "en": "Read the second coordinate first."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-3-example-2",
+   "number": 2,
+   "lessonId": "c2-6-3",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求中點的 x 坐標。\n$A=(2,1),\\quad B=(6,5)$",
+    "en": "Find the midpoint x-coordinate.\n$A=(2,1),\\quad B=(6,5)$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "$M=\\frac{A+B}{2}=(4,3)$",
+     "en": "$M=\\frac{A+B}{2}=(4,3)$"
+    },
+    {
+     "zh": "中點為係數和等於一的仿射組合。",
+     "en": "A midpoint is an affine combination with coefficients summing to one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "對應端點坐標取平均。",
+     "en": "Average the corresponding endpoint coordinates."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-3-example-3",
+   "number": 3,
+   "lessonId": "c2-6-3",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求兩點距離。\n$A=(2,2),\\quad B=(5,6)$",
+    "en": "Find the distance between the two points.\n$A=(2,2),\\quad B=(5,6)$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "$|\\overrightarrow{AB}|=\\sqrt{3^2+4^2}=5$",
+     "en": "$|\\overrightarrow{AB}|=\\sqrt{3^2+4^2}=5$"
+    },
+    {
+     "zh": "兩點同時平移不改變距離。",
+     "en": "Translation of both points does not change their distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "先減坐標，再求模。",
+     "en": "Subtract coordinates before computing the norm."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-3-number-4",
+   "number": 4,
+   "lessonId": "c2-6-3",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求基底表示中 e₁ 的係數。\n$\\mathbf e_1=(1,0),\\quad\\mathbf e_2=(1,1),\\quad\\mathbf a=(6,3)$",
+    "en": "Find the coefficient of e₁ in the given basis representation.\n$\\mathbf e_1=(1,0),\\quad\\mathbf e_2=(1,1),\\quad\\mathbf a=(6,3)$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "$\\mathbf a=\\lambda(1,0)+\\mu(1,1);\\quad\\mu=3,\\ \\lambda=3$",
+     "en": "$\\mathbf a=\\lambda(1,0)+\\mu(1,1);\\quad\\mu=3,\\ \\lambda=3$"
+    },
+    {
+     "zh": "兩基向量不平行，因此係數唯一。",
+     "en": "The two basis vectors are nonparallel, so the coefficients are unique."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "先看第二坐標。",
+     "en": "Read the second coordinate first."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-3-number-5",
+   "number": 5,
+   "lessonId": "c2-6-3",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求中點的 x 坐標。\n$A=(3,1),\\quad B=(7,5)$",
+    "en": "Find the midpoint x-coordinate.\n$A=(3,1),\\quad B=(7,5)$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "$M=\\frac{A+B}{2}=(5,3)$",
+     "en": "$M=\\frac{A+B}{2}=(5,3)$"
+    },
+    {
+     "zh": "中點為係數和等於一的仿射組合。",
+     "en": "A midpoint is an affine combination with coefficients summing to one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "對應端點坐標取平均。",
+     "en": "Average the corresponding endpoint coordinates."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-3-number-6",
+   "number": 6,
+   "lessonId": "c2-6-3",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 m 使兩向量平行。\n$\\mathbf a=(2,3),\\quad\\mathbf b=(6,m)$",
+    "en": "Find m for the two vectors to be parallel.\n$\\mathbf a=(2,3),\\quad\\mathbf b=(6,m)$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "$\\mathbf b=3\\mathbf a\\Rightarrow m=9$",
+     "en": "$\\mathbf b=3\\mathbf a\\Rightarrow m=9$"
+    },
+    {
+     "zh": "第二坐標須使用同一倍數。",
+     "en": "The second coordinate must use the same multiplier."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "用第一坐標求倍數。",
+     "en": "Compare the first coordinate to find the scalar multiple."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-3-number-7",
+   "number": 7,
+   "lessonId": "c2-6-3",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 m 使向量垂直。\n$\\mathbf a=(1,3),\\quad\\mathbf b=(m,2)$",
+    "en": "Find m for the vectors to be perpendicular.\n$\\mathbf a=(1,3),\\quad\\mathbf b=(m,2)$"
+   },
+   "answer": {
+    "zh": "所求值為 -6。",
+    "en": "The requested value is -6."
+   },
+   "steps": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "$m+2(3)=0\\Rightarrow m=-6$",
+     "en": "$m+2(3)=0\\Rightarrow m=-6$"
+    },
+    {
+     "zh": "所給坐標保證兩向量非零。",
+     "en": "Both vectors remain nonzero for the stated coordinates."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "令數量積等於零。",
+     "en": "Set the dot product equal to zero."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-3-written-8",
+   "number": 8,
+   "lessonId": "c2-6-3",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "解釋平行向量為何不能作平面的基底。\n$\\mathbf e_2=2\\mathbf e_1$",
+    "en": "Explain why parallel vectors cannot form a basis for the plane.\n$\\mathbf e_2=2\\mathbf e_1$"
+   },
+   "answer": {
+    "zh": "所有線性組合仍在同一直線上。",
+    "en": "All their linear combinations stay on one line."
+   },
+   "steps": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "$a\\mathbf e_1+b\\mathbf e_2=(a+2b)\\mathbf e_1$",
+     "en": "$a\\mathbf e_1+b\\mathbf e_2=(a+2b)\\mathbf e_1$"
+    },
+    {
+     "zh": "它們不能表示該線以外的向量。",
+     "en": "They cannot represent a vector outside that line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "代入相依關係。",
+     "en": "Substitute the dependence relation."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-3-number-9",
+   "number": 9,
+   "lessonId": "c2-6-3",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求在 x 正向的帶符號標量投影。\n$\\mathbf a=(-3,3)$",
+    "en": "Find the signed scalar projection on the positive x-axis.\n$\\mathbf a=(-3,3)$"
+   },
+   "answer": {
+    "zh": "所求值為 -3。",
+    "en": "The requested value is -3."
+   },
+   "steps": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "$\\mathbf a\\cdot(1,0)=-3$",
+     "en": "$\\mathbf a\\cdot(1,0)=-3$"
+    },
+    {
+     "zh": "帶符號投影可為負，長度則非負。",
+     "en": "A signed projection may be negative even though a length is nonnegative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "與目標方向的單位向量作數量積。",
+     "en": "Dot with a unit vector along the target direction."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-3-number-10",
+   "number": 10,
+   "lessonId": "c2-6-3",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求兩點距離。\n$A=(3,2),\\quad B=(6,6)$",
+    "en": "Find the distance between the two points.\n$A=(3,2),\\quad B=(6,6)$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "$|\\overrightarrow{AB}|=\\sqrt{3^2+4^2}=5$",
+     "en": "$|\\overrightarrow{AB}|=\\sqrt{3^2+4^2}=5$"
+    },
+    {
+     "zh": "兩點同時平移不改變距離。",
+     "en": "Translation of both points does not change their distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "先減坐標，再求模。",
+     "en": "Subtract coordinates before computing the norm."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-3-number-11",
+   "number": 11,
+   "lessonId": "c2-6-3",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求基底表示中 e₁ 的係數。\n$\\mathbf e_1=(1,0),\\quad\\mathbf e_2=(1,1),\\quad\\mathbf a=(7,3)$",
+    "en": "Find the coefficient of e₁ in the given basis representation.\n$\\mathbf e_1=(1,0),\\quad\\mathbf e_2=(1,1),\\quad\\mathbf a=(7,3)$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "$\\mathbf a=\\lambda(1,0)+\\mu(1,1);\\quad\\mu=3,\\ \\lambda=4$",
+     "en": "$\\mathbf a=\\lambda(1,0)+\\mu(1,1);\\quad\\mu=3,\\ \\lambda=4$"
+    },
+    {
+     "zh": "兩基向量不平行，因此係數唯一。",
+     "en": "The two basis vectors are nonparallel, so the coefficients are unique."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "先看第二坐標。",
+     "en": "Read the second coordinate first."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-3-number-12",
+   "number": 12,
+   "lessonId": "c2-6-3",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求中點的 x 坐標。\n$A=(4,1),\\quad B=(8,5)$",
+    "en": "Find the midpoint x-coordinate.\n$A=(4,1),\\quad B=(8,5)$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "$M=\\frac{A+B}{2}=(6,3)$",
+     "en": "$M=\\frac{A+B}{2}=(6,3)$"
+    },
+    {
+     "zh": "中點為係數和等於一的仿射組合。",
+     "en": "A midpoint is an affine combination with coefficients summing to one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "對應端點坐標取平均。",
+     "en": "Average the corresponding endpoint coordinates."
+    }
+   ]
+  },
+  {
+   "id": "c2-6-3-number-13",
+   "number": 13,
+   "lessonId": "c2-6-3",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求 m 使兩向量平行。\n$\\mathbf a=(2,3),\\quad\\mathbf b=(8,m)$",
+    "en": "Find m for the two vectors to be parallel.\n$\\mathbf a=(2,3),\\quad\\mathbf b=(8,m)$"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "$\\mathbf b=4\\mathbf a\\Rightarrow m=12$",
+     "en": "$\\mathbf b=4\\mathbf a\\Rightarrow m=12$"
+    },
+    {
+     "zh": "第二坐標須使用同一倍數。",
+     "en": "The second coordinate must use the same multiplier."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "用第一坐標求倍數。",
+     "en": "Compare the first coordinate to find the scalar multiple."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "平面向量基本定理及坐標表示",
+    "en": "Basis theorem and coordinate representation"
+   },
+   "body": {
+    "zh": "連結平面向量基本定理及坐標表示的幾何與代數表示。",
+    "en": "Connect geometric and algebraic forms of basis theorem and coordinate representation."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "連結平面向量基本定理及坐標表示的幾何與代數表示。\n基底：兩個不平行向量可唯一表示任意平面向量。\n坐標判準：平行用倍數關係；非零向量垂直用數量積零。",
+    "en": "Connect geometric and algebraic forms of basis theorem and coordinate representation.\nBasis: Two nonparallel vectors represent every plane vector uniquely.\nCoordinate tests: Use scalar multiples for parallelism and zero dot product for perpendicular nonzero vectors."
+   }
+  },
+  {
+   "title": {
+    "zh": "基底",
+    "en": "Basis"
+   },
+   "body": {
+    "zh": "兩個不平行向量可唯一表示任意平面向量。",
+    "en": "Two nonparallel vectors represent every plane vector uniquely."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：兩個不平行向量可唯一表示任意平面向量。",
+    "en": "Expected reasoning: Two nonparallel vectors represent every plane vector uniquely."
+   }
+  },
+  {
+   "title": {
+    "zh": "坐標判準",
+    "en": "Coordinate tests"
+   },
+   "body": {
+    "zh": "平行用倍數關係；非零向量垂直用數量積零。",
+    "en": "Use scalar multiples for parallelism and zero dot product for perpendicular nonzero vectors."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：兩個不平行向量可唯一表示任意平面向量。",
+    "en": "Expected reasoning: Two nonparallel vectors represent every plane vector uniquely."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "用 u = (1,1)、v = (1,−1) 表示 (4,2)。",
+    "en": "Express (4,2) using u = (1,1) and v = (1,−1)."
+   },
+   "steps": [
+    {
+     "zh": "解 a + b = 4、a − b = 2，得 3u + v。",
+     "en": "Solve a + b = 4 and a − b = 2 to get 3u + v."
+    },
+    {
+     "zh": "u、v 正交，分別投影得係數 6/2、2/2。",
+     "en": "Orthogonal projection gives coefficients 6/2 and 2/2."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n解 a + b = 4、a − b = 2，得 3u + v。\nu、v 正交，分別投影得係數 6/2、2/2。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nSolve a + b = 4 and a − b = 2 to get 3u + v.\nOrthogonal projection gives coefficients 6/2 and 2/2."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用不平行基底或直角坐標，解分量方程。",
+    "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+   },
+   "questionId": "c2-6-3-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用不平行基底或直角坐標，解分量方程。",
+    "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+   },
+   "questionId": "c2-6-3-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用不平行基底或直角坐標，解分量方程。",
+    "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+   },
+   "questionId": "c2-6-3-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "用 u = (1,1)、v = (1,−1) 表示 (4,2)。\n把 v 改為 2u 仍可表示 (4,2)。",
+    "en": "Express (4,2) using u = (1,1) and v = (1,−1).\nReplacing v by 2u still allows (4,2)."
+   },
+   "steps": [
+    {
+     "zh": "所有線性組合的兩個坐標相同。",
+     "en": "Every resulting combination has equal coordinates."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n所有線性組合的兩個坐標相同。\n平行的候選基向量不能生成整個平面。",
+    "en": "False\nEvery resulting combination has equal coordinates.\nParallel basis candidates do not span the whole plane."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 所有線性組合的兩個坐標相同。",
+      "en": "Recheck the conditions. Every resulting combination has equal coordinates."
+     },
+     {
+      "zh": "答對了。 所有線性組合的兩個坐標相同。",
+      "en": "Correct. Every resulting combination has equal coordinates."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用不平行基底或直角坐標，解分量方程。",
+    "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+   },
+   "questionId": "c2-6-3-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用不平行基底或直角坐標，解分量方程。",
+    "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+   },
+   "questionId": "c2-6-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用不平行基底或直角坐標，解分量方程。",
+    "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+   },
+   "questionId": "c2-6-3-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用不平行基底或直角坐標，解分量方程。",
+    "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+   },
+   "questionId": "c2-6-3-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用不平行基底或直角坐標，解分量方程。",
+    "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+   },
+   "questionId": "c2-6-3-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用不平行基底或直角坐標，解分量方程。",
+    "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+   },
+   "questionId": "c2-6-3-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用不平行基底或直角坐標，解分量方程。",
+    "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+   },
+   "questionId": "c2-6-3-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用不平行基底或直角坐標，解分量方程。",
+    "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+   },
+   "questionId": "c2-6-3-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用不平行基底或直角坐標，解分量方程。",
+    "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+   },
+   "questionId": "c2-6-3-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用不平行基底或直角坐標，解分量方程。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c2-6-3-number-13"
+  }
+ ]
+}

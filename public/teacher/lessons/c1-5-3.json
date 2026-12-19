@@ -1,0 +1,939 @@
+{
+ "id": "c1-5-3",
+ "chapter": "c1-5",
+ "kind": "lesson",
+ "title": {
+  "zh": "誘導公式",
+  "en": "Reduction formulas"
+ },
+ "path": "teaching/senior-math/lessons/c1-5-3/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握誘導公式。",
+  "en": "Build understanding of reduction formulas through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-5-3-example-1",
+   "number": 1,
+   "lessonId": "c1-5-3",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求變換後的正弦值。\n$\\sin\\alpha=3/5;\\quad\\sin(2\\pi+\\alpha)$",
+    "en": "Find the transformed sine value.\n$\\sin\\alpha=3/5;\\quad\\sin(2\\pi+\\alpha)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.6。",
+    "en": "The requested value is 0.6."
+   },
+   "steps": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "$\\sin(2\\pi+\\alpha)=\\sin\\alpha=3/5$",
+     "en": "$\\sin(2\\pi+\\alpha)=\\sin\\alpha=3/5$"
+    },
+    {
+     "zh": "正弦以 2π 為周期。",
+     "en": "Sine has period 2π."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "一整周回到單位圓同一點。",
+     "en": "A full turn returns to the same unit-circle point."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-3-example-2",
+   "number": 2,
+   "lessonId": "c1-5-3",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求反射後的餘弦值。\n$\\cos\\alpha=4/5;\\quad\\cos(\\pi-\\alpha)$",
+    "en": "Find the reflected cosine value.\n$\\cos\\alpha=4/5;\\quad\\cos(\\pi-\\alpha)$"
+   },
+   "answer": {
+    "zh": "所求值為 -0.8。",
+    "en": "The requested value is -0.8."
+   },
+   "steps": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "$\\cos(\\pi-\\alpha)=-\\cos\\alpha=-4/5$",
+     "en": "$\\cos(\\pi-\\alpha)=-\\cos\\alpha=-4/5$"
+    },
+    {
+     "zh": "餘弦反映橫坐標。",
+     "en": "Cosine tracks the horizontal coordinate."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "沿縱軸反射會改變 x 符號，不改變 y。",
+     "en": "Reflection across the vertical axis changes x but not y."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-3-example-3",
+   "number": 3,
+   "lessonId": "c1-5-3",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "否定 cos(π−α)=cos α 對所有 α 成立的聲稱。\n$\\cos(\\pi-\\alpha)=\\cos\\alpha$",
+    "en": "Disprove the claim that cos(π−α)=cos α for every α.\n$\\cos(\\pi-\\alpha)=\\cos\\alpha$"
+   },
+   "answer": {
+    "zh": "取 α=0，得到 −1≠1。",
+    "en": "Take α=0: −1≠1."
+   },
+   "steps": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "$\\cos\\pi=-1,\\quad\\cos0=1$",
+     "en": "$\\cos\\pi=-1,\\quad\\cos0=1$"
+    },
+    {
+     "zh": "正確恆等式須有負號。",
+     "en": "The correct identity has a minus sign."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "選餘弦非零的角。",
+     "en": "Choose an angle with nonzero cosine."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-3-number-4",
+   "number": 4,
+   "lessonId": "c1-5-3",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "不用計算機求 cos 420°。\n$\\cos420^{\\circ}$",
+    "en": "Evaluate cos 420° without a calculator.\n$\\cos420^{\\circ}$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "減去一整周。",
+     "en": "Remove one full turn."
+    },
+    {
+     "zh": "$\\cos420^{\\circ}=\\cos60^{\\circ}=1/2$",
+     "en": "$\\cos420^{\\circ}=\\cos60^{\\circ}=1/2$"
+    },
+    {
+     "zh": "一整周不改變餘弦。",
+     "en": "Cosine is unchanged by a full turn."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "減去一整周。",
+     "en": "Remove one full turn."
+    },
+    {
+     "zh": "420° 與 60° 同終邊。",
+     "en": "420° and 60° have the same terminal ray."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-3-number-5",
+   "number": 5,
+   "lessonId": "c1-5-3",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "精確求 sin 225°。\n$\\sin225^{\\circ}$",
+    "en": "Evaluate sin 225° exactly.\n$\\sin225^{\\circ}$"
+   },
+   "answer": {
+    "zh": "−√2/2。",
+    "en": "−√2/2."
+   },
+   "steps": [
+    {
+     "zh": "辨識參考角及象限。",
+     "en": "Identify the reference angle and quadrant."
+    },
+    {
+     "zh": "$\\sin(180^{\\circ}+45^{\\circ})=-\\sin45^{\\circ}=-\\sqrt2/2$",
+     "en": "$\\sin(180^{\\circ}+45^{\\circ})=-\\sin45^{\\circ}=-\\sqrt2/2$"
+    },
+    {
+     "zh": "下半平面的正弦為負。",
+     "en": "Sine is negative in the lower half-plane."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識參考角及象限。",
+     "en": "Identify the reference angle and quadrant."
+    },
+    {
+     "zh": "角在第三象限。",
+     "en": "The angle is in quadrant III."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-3-number-6",
+   "number": 6,
+   "lessonId": "c1-5-3",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求轉半周後的正切值。\n$\\tan\\alpha=3;\\quad\\tan(\\pi+\\alpha)$",
+    "en": "Find tangent after a half turn.\n$\\tan\\alpha=3;\\quad\\tan(\\pi+\\alpha)$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "$\\tan(\\pi+\\alpha)=\\tan\\alpha=3$",
+     "en": "$\\tan(\\pi+\\alpha)=\\tan\\alpha=3$"
+    },
+    {
+     "zh": "有定義時，兩者之商保持不變。",
+     "en": "Their quotient stays unchanged when defined."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "正弦與餘弦同時變號。",
+     "en": "Both sine and cosine change sign."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-3-number-7",
+   "number": 7,
+   "lessonId": "c1-5-3",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求相反角的正弦。\n$\\sin\\alpha=5/13;\\quad\\sin(-\\alpha)$",
+    "en": "Evaluate sine at the opposite angle.\n$\\sin\\alpha=5/13;\\quad\\sin(-\\alpha)$"
+   },
+   "answer": {
+    "zh": "所求值為 -0.38461538。",
+    "en": "The requested value is -0.38461538."
+   },
+   "steps": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "$\\sin(-\\alpha)=-\\sin\\alpha=-5/13$",
+     "en": "$\\sin(-\\alpha)=-\\sin\\alpha=-5/13$"
+    },
+    {
+     "zh": "角取相反數相當於沿橫軸反射。",
+     "en": "Negating the angle reflects in the horizontal axis."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "正弦為奇函數。",
+     "en": "Sine is an odd function."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-3-written-8",
+   "number": 8,
+   "lessonId": "c1-5-3",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "化簡餘角式。\n$\\sin(\\pi/2-\\alpha)$",
+    "en": "Simplify the complementary-angle expression.\n$\\sin(\\pi/2-\\alpha)$"
+   },
+   "answer": {
+    "zh": "cos α。",
+    "en": "cos α."
+   },
+   "steps": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "$\\sin(\\pi/2-\\alpha)=\\cos\\alpha$",
+     "en": "$\\sin(\\pi/2-\\alpha)=\\cos\\alpha$"
+    },
+    {
+     "zh": "此恆等式對所有實數 α 成立。",
+     "en": "The identity holds for every real α."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "餘角交換正弦與餘弦。",
+     "en": "A complementary angle exchanges sine and cosine."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-3-number-9",
+   "number": 9,
+   "lessonId": "c1-5-3",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "不用計算機計算。\n$\\sin(\\pi)+\\sin(0)$",
+    "en": "Evaluate without a calculator.\n$\\sin(\\pi)+\\sin(0)$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "$\\sin(\\pi)+\\sin(0)=0$",
+     "en": "$\\sin(\\pi)+\\sin(0)=0$"
+    },
+    {
+     "zh": "π 的整數倍位置正弦坐標為零。",
+     "en": "The sine coordinate is zero at integer multiples of π."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "兩個終邊均在橫軸。",
+     "en": "Both terminal rays lie on the horizontal axis."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-3-written-10",
+   "number": 10,
+   "lessonId": "c1-5-3",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "推導餘切誘導公式，並列出定義域限制。\n$\\cot(\\pi-\\alpha)$",
+    "en": "Derive the cotangent reduction identity and state a domain restriction.\n$\\cot(\\pi-\\alpha)$"
+   },
+   "answer": {
+    "zh": "−cot α，其中 sin α≠0。",
+    "en": "−cot α, where sin α≠0."
+   },
+   "steps": [
+    {
+     "zh": "把餘切寫成餘弦除以正弦。",
+     "en": "Write cotangent as cosine divided by sine."
+    },
+    {
+     "zh": "$\\cot(\\pi-\\alpha)=\\frac{-\\cos\\alpha}{\\sin\\alpha}=-\\cot\\alpha$",
+     "en": "$\\cot(\\pi-\\alpha)=\\frac{-\\cos\\alpha}{\\sin\\alpha}=-\\cot\\alpha$"
+    },
+    {
+     "zh": "兩邊均要求正弦分母非零。",
+     "en": "Both sides require a nonzero sine denominator."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把餘切寫成餘弦除以正弦。",
+     "en": "Write cotangent as cosine divided by sine."
+    },
+    {
+     "zh": "分別使用兩個反射恆等式。",
+     "en": "Apply the two reflection identities separately."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-3-number-11",
+   "number": 11,
+   "lessonId": "c1-5-3",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "計算 tan(−π/4)。\n$\\tan(-\\pi/4)$",
+    "en": "Evaluate tan(−π/4).\n$\\tan(-\\pi/4)$"
+   },
+   "answer": {
+    "zh": "所求值為 -1。",
+    "en": "The requested value is -1."
+   },
+   "steps": [
+    {
+     "zh": "使用正切奇性。",
+     "en": "Use the oddness of tangent."
+    },
+    {
+     "zh": "$\\tan(-\\pi/4)=-\\tan(\\pi/4)=-1$",
+     "en": "$\\tan(-\\pi/4)=-\\tan(\\pi/4)=-1$"
+    },
+    {
+     "zh": "結果符合第四象限的正切符號。",
+     "en": "The result has the sign expected in quadrant IV."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用正切奇性。",
+     "en": "Use the oddness of tangent."
+    },
+    {
+     "zh": "此角的餘弦分母非零。",
+     "en": "The cosine denominator is nonzero at this angle."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-3-number-12",
+   "number": 12,
+   "lessonId": "c1-5-3",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "化簡正弦的四分之三周平移。\n$\\sin(3\\pi/2+\\alpha)$",
+    "en": "Simplify sine after a three-quarter-turn shift.\n$\\sin(3\\pi/2+\\alpha)$"
+   },
+   "answer": {
+    "zh": "−cos α。",
+    "en": "−cos α."
+   },
+   "steps": [
+    {
+     "zh": "用和角公式或單位圓旋轉。",
+     "en": "Use the addition formula or a unit-circle rotation."
+    },
+    {
+     "zh": "$\\sin(3\\pi/2+\\alpha)=(-1)\\cos\\alpha+0\\sin\\alpha$",
+     "en": "$\\sin(3\\pi/2+\\alpha)=(-1)\\cos\\alpha+0\\sin\\alpha$"
+    },
+    {
+     "zh": "四分之一周類平移交換坐標角色，正負由方向決定。",
+     "en": "Quarter-turn shifts exchange the coordinate roles, with a sign determined by orientation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用和角公式或單位圓旋轉。",
+     "en": "Use the addition formula or a unit-circle rotation."
+    },
+    {
+     "zh": "sin(3π/2)=−1，cos(3π/2)=0。",
+     "en": "sin(3π/2)=−1 and cos(3π/2)=0."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-3-number-13",
+   "number": 13,
+   "lessonId": "c1-5-3",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求轉半周後的正切值。\n$\\tan\\alpha=4;\\quad\\tan(\\pi+\\alpha)$",
+    "en": "Find tangent after a half turn.\n$\\tan\\alpha=4;\\quad\\tan(\\pi+\\alpha)$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "$\\tan(\\pi+\\alpha)=\\tan\\alpha=4$",
+     "en": "$\\tan(\\pi+\\alpha)=\\tan\\alpha=4$"
+    },
+    {
+     "zh": "有定義時，兩者之商保持不變。",
+     "en": "Their quotient stays unchanged when defined."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "正弦與餘弦同時變號。",
+     "en": "Both sine and cosine change sign."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "誘導公式",
+    "en": "Reduction formulas"
+   },
+   "body": {
+    "zh": "運用誘導公式，並明示角量單位及定義域。",
+    "en": "Use reduction formulas with explicit angle units and domains."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "運用誘導公式，並明示角量單位及定義域。\n對稱：反射決定哪個坐標變號。\n周期性：整周保持正弦餘弦；半周保持有定義的正切。",
+    "en": "Use reduction formulas with explicit angle units and domains.\nSymmetry: Reflections determine which coordinate changes sign.\nPeriodicity: A full turn preserves sine and cosine; a half turn preserves tangent when defined."
+   }
+  },
+  {
+   "title": {
+    "zh": "對稱",
+    "en": "Symmetry"
+   },
+   "body": {
+    "zh": "反射決定哪個坐標變號。",
+    "en": "Reflections determine which coordinate changes sign."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：反射決定哪個坐標變號。",
+    "en": "Expected reasoning: Reflections determine which coordinate changes sign."
+   }
+  },
+  {
+   "title": {
+    "zh": "周期性",
+    "en": "Periodicity"
+   },
+   "body": {
+    "zh": "整周保持正弦餘弦；半周保持有定義的正切。",
+    "en": "A full turn preserves sine and cosine; a half turn preserves tangent when defined."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：反射決定哪個坐標變號。",
+    "en": "Expected reasoning: Reflections determine which coordinate changes sign."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 sin 150°。",
+    "en": "Find sin 150°."
+   },
+   "steps": [
+    {
+     "zh": "以 180° − 30° 化簡得 sin 30° = 1/2。",
+     "en": "Reduce 180° − 30° to sin 30° = 1/2."
+    },
+    {
+     "zh": "單位圓上兩點沿縱軸對稱，高度不變。",
+     "en": "The unit-circle points are reflections across the y-axis, so their heights match."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n以 180° − 30° 化簡得 sin 30° = 1/2。\n單位圓上兩點沿縱軸對稱，高度不變。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nReduce 180° − 30° to sin 30° = 1/2.\nThe unit-circle points are reflections across the y-axis, so their heights match."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+    "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+   },
+   "questionId": "c1-5-3-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+    "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+   },
+   "questionId": "c1-5-3-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+    "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+   },
+   "questionId": "c1-5-3-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 sin 150°。\ncos 150° 也等於 cos 30°。",
+    "en": "Find sin 150°.\ncos 150° also equals cos 30°."
+   },
+   "steps": [
+    {
+     "zh": "反射使橫坐標變號。",
+     "en": "Reflection changes the sign of the horizontal coordinate."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n反射使橫坐標變號。\n反射後餘弦可能須變號。",
+    "en": "False\nReflection changes the sign of the horizontal coordinate.\nA reflected cosine often changes sign."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 反射使橫坐標變號。",
+      "en": "Recheck the conditions. Reflection changes the sign of the horizontal coordinate."
+     },
+     {
+      "zh": "答對了。 反射使橫坐標變號。",
+      "en": "Correct. Reflection changes the sign of the horizontal coordinate."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "減去一整周。",
+    "en": "Remove one full turn."
+   },
+   "questionId": "c1-5-3-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識參考角及象限。",
+    "en": "Identify the reference angle and quadrant."
+   },
+   "questionId": "c1-5-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+    "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+   },
+   "questionId": "c1-5-3-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+    "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+   },
+   "questionId": "c1-5-3-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+    "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+   },
+   "questionId": "c1-5-3-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+    "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+   },
+   "questionId": "c1-5-3-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把餘切寫成餘弦除以正弦。",
+    "en": "Write cotangent as cosine divided by sine."
+   },
+   "questionId": "c1-5-3-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用正切奇性。",
+    "en": "Use the oddness of tangent."
+   },
+   "questionId": "c1-5-3-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用和角公式或單位圓旋轉。",
+    "en": "Use the addition formula or a unit-circle rotation."
+   },
+   "questionId": "c1-5-3-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-5-3-number-13"
+  }
+ ]
+}

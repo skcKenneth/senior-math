@@ -1,0 +1,1049 @@
+{
+ "id": "review-c2-9",
+ "chapter": "c2-9",
+ "kind": "lesson",
+ "title": {
+  "zh": "統計：綜合評估",
+  "en": "Statistics: mixed assessment"
+ },
+ "path": "teaching/senior-math/lessons/review-c2-9/",
+ "count": 15,
+ "summary": {
+  "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+  "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+ },
+ "questions": [
+  {
+   "id": "review-c2-9-number-1",
+   "number": 1,
+   "lessonId": "review-c2-9",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "母體有100k名學生，簡單隨機抽樣取10k人。求每人被抽中的概率。\n$k=7$",
+    "en": "A population has 100k students and a simple random sample has 10k. Find each student’s inclusion probability.\n$k=7$"
+   },
+   "answer": {
+    "zh": "所求值為 0.1。",
+    "en": "The requested value is 0.1."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$p=70/700=0.1$",
+     "en": "$p=70/700=0.1$"
+    },
+    {
+     "zh": "這是被抽中概率，不是會回覆調查的人數比例。",
+     "en": "This is inclusion probability, not the fraction who will answer a survey."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "簡單隨機抽樣要求每人機會相同。",
+     "en": "All students must have the same chance under simple random sampling."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-9-number-2",
+   "number": 2,
+   "lessonId": "review-c2-9",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "具代表性的樣本估計比例1/4，母體有80k人。估計相應人數。\n$k=7$",
+    "en": "A representative sample estimates a proportion 1/4 in a population of 80k. Estimate the corresponding count.\n$k=7$"
+   },
+   "answer": {
+    "zh": "所求值為 140。",
+    "en": "The requested value is 140."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$\\hat N=560/4=140$",
+     "en": "$\\hat N=560/4=140$"
+    },
+    {
+     "zh": "估計人數仍有抽樣及涵蓋不確定性。",
+     "en": "The estimated count inherits sampling and coverage uncertainty."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "估計比例乘母體人數。",
+     "en": "Multiply the estimated fraction by the population size."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-9-written-3",
+   "number": 3,
+   "lessonId": "review-c2-9",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "只訪問8時前到校的同學，估計全校通勤時間時有何涵蓋問題？\n$n=70$",
+    "en": "A questionnaire asks only classmates arriving before 8 am. Explain a coverage issue when estimating the whole school’s commute time.\n$n=70$"
+   },
+   "answer": {
+    "zh": "遲到校學生被排除，通勤時間可能有系統差異。",
+    "en": "Late-arriving students are excluded and may have systematically different commutes."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$\\text{sampling frame}\\subsetneq\\text{target population}$",
+     "en": "$\\text{sampling frame}\\subsetneq\\text{target population}$"
+    },
+    {
+     "zh": "在相同受限抽樣框增加回覆不能修補排除。",
+     "en": "More responses within the same restricted frame do not repair that exclusion."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "比較抽樣框及目標母體。",
+     "en": "Compare the sampling frame with the target population."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-9-written-4",
+   "number": 4,
+   "lessonId": "review-c2-9",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "自願網上投票收到20k份回覆。回覆很多能消除自選偏差嗎？\n$k=8$",
+    "en": "A voluntary web poll receives 20k replies. Does the large reply count remove self-selection bias?\n$k=8$"
+   },
+   "answer": {
+    "zh": "不能；參與可能取決於正在量度的意見。",
+    "en": "No; participation may depend on the opinion being measured."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$\\text{large }n\\not\\Rightarrow\\text{representative sample}$",
+     "en": "$\\text{large }n\\not\\Rightarrow\\text{representative sample}$"
+    },
+    {
+     "zh": "大型偏差樣本仍可有系統地誤導。",
+     "en": "A large biased sample can remain systematically misleading."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "分清精確度與代表性。",
+     "en": "Separate precision from representativeness."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-9-number-5",
+   "number": 5,
+   "lessonId": "review-c2-9",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "觀察值k、k+2、k+4，依題目指定分母3求方差。\n$k=8$",
+    "en": "For observations k,k+2,k+4, find variance using denominator 3 as specified.\n$k=8$"
+   },
+   "answer": {
+    "zh": "所求值為 2.66666667。",
+    "en": "The requested value is 2.66666667."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$v=[(-2)^2+0^2+2^2]/3=8/3$",
+     "en": "$v=[(-2)^2+0^2+2^2]/3=8/3$"
+    },
+    {
+     "zh": "此描述方差不同於分母n−1的不偏樣本方差。",
+     "en": "This descriptive variance differs from an unbiased sample variance using n−1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "先中心化再平方，使用指定分母。",
+     "en": "Center the data before squaring; use the stated denominator."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-9-written-6",
+   "number": 6,
+   "lessonId": "review-c2-9",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "調查發現通勤較長與出席率較低有關。能證明通勤造成該出席模式嗎？\n$n=160$",
+    "en": "A survey finds longer commute is associated with lower attendance. Does the survey prove that commute caused the attendance pattern?\n$n=160$"
+   },
+   "answer": {
+    "zh": "不能。學校位置、交通可靠度或其他因素可能混雜關係。",
+    "en": "No. School location, transport reliability or other factors may confound the relation."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$\\text{association}\\not\\Rightarrow\\text{causation}$",
+     "en": "$\\text{association}\\not\\Rightarrow\\text{causation}$"
+    },
+    {
+     "zh": "結論須與調查設計相稱。",
+     "en": "Use a conclusion proportional to the survey design."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "區分觀察及因果聲稱。",
+     "en": "Distinguish the observation from a causal claim."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-9-written-7",
+   "number": 7,
+   "lessonId": "review-c2-9",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "研究涵蓋全部100k名學生，但尺有+1厘米偏差。有抽樣誤差嗎？有測量偏差嗎？\n$k=9$",
+    "en": "A school studies all 100k students but measures everyone’s height with a ruler biased by +1 cm. Is there sampling error? Is there measurement bias?\n$k=9$"
+   },
+   "answer": {
+    "zh": "選取方面沒有抽樣誤差，但仍有系統測量偏差。",
+    "en": "No sampling error from selection; yes, a systematic measurement bias remains."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$\\text{census}\\ne\\text{error-free measurement}$",
+     "en": "$\\text{census}\\ne\\text{error-free measurement}$"
+    },
+    {
+     "zh": "普查不能消除測量、處理或無回覆問題。",
+     "en": "A census does not remove measurement, processing or nonresponse problems."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "分清涵蓋範圍及測量方式。",
+     "en": "Separate coverage from how the measurement was obtained."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-9-number-8",
+   "number": 8,
+   "lessonId": "review-c2-9",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "20k人的樣本中5k乘公共交通。估計母體比例。\n$k=9$",
+    "en": "In a sample of 20k, 5k use public transport. Estimate the population proportion.\n$k=9$"
+   },
+   "answer": {
+    "zh": "所求值為 0.25。",
+    "en": "The requested value is 0.25."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$\\hat p=45/180=0.25$",
+     "en": "$\\hat p=45/180=0.25$"
+    },
+    {
+     "zh": "母體比例是估計值，不是精確已知。",
+     "en": "The population proportion is estimated rather than known exactly."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "以觀察比例作估計。",
+     "en": "Use the observed fraction as an estimate."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-9-number-9",
+   "number": 9,
+   "lessonId": "review-c2-9",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "兩層平均通勤時間20及40分鐘，人數3k及k。求總平均。\n$k=9$",
+    "en": "Two strata have mean commute times 20 and 40 minutes and sizes 3k and k. Find the overall mean.\n$k=9$"
+   },
+   "answer": {
+    "zh": "所求值為 25。",
+    "en": "The requested value is 25."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$\\bar x=[20(27)+40(9)]/36=25$",
+     "en": "$\\bar x=[20(27)+40(9)]/36=25$"
+    },
+    {
+     "zh": "直接平均兩個平均數會忽略不同人數。",
+     "en": "A simple average of the two means would incorrectly ignore the unequal sizes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "按各層人數加權平均。",
+     "en": "Weight stratum means by their sizes."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-9-number-10",
+   "number": 10,
+   "lessonId": "review-c2-9",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "從有序母體100k人中作系統抽樣取10k人。求抽樣間距。\n$k=10$",
+    "en": "Systematically select 10k from an ordered population of 100k. Find the interval.\n$k=10$"
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$h=N/n=1000/100=10$",
+     "en": "$h=N/n=1000/100=10$"
+    },
+    {
+     "zh": "須隨機選起點，並檢查排列是否有週期性。",
+     "en": "Choose a random start and inspect ordering for periodicity."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "母體人數除以樣本人數。",
+     "en": "Divide population size by sample size."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-9-number-11",
+   "number": 11,
+   "lessonId": "review-c2-9",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "觀察值k、k+2、k+4，求樣本平均數。\n$k=10$",
+    "en": "For observations k,k+2,k+4, find the sample mean.\n$k=10$"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$\\bar x=(10+12+14)/3=12$",
+     "en": "$\\bar x=(10+12+14)/3=12$"
+    },
+    {
+     "zh": "此無權重樣本每個觀察值權重相同。",
+     "en": "Every observation is equally weighted in this unweighted sample."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "所有觀察值相加，再除以個數。",
+     "en": "Add all observations and divide by their count."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-9-written-12",
+   "number": 12,
+   "lessonId": "review-c2-9",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "5k份回覆中2k用秒作答，但問題要求分鐘。可直接合併嗎？\n$k=10$",
+    "en": "Survey responses 5k contain 2k reports in seconds although the question asked minutes. Is direct pooling valid?\n$k=10$"
+   },
+   "answer": {
+    "zh": "不能。先轉換相容單位，並標示含糊回覆。",
+    "en": "No. Convert compatible units and flag ambiguous responses before analysis."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$1\\text{ minute}=60\\text{ seconds}$",
+     "en": "$1\\text{ minute}=60\\text{ seconds}$"
+    },
+    {
+     "zh": "清理決定須有紀錄，不能默默刪去困難個案。",
+     "en": "Cleaning decisions should remain documented, not silently delete difficult cases."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "摘要統計前先檢查定義及單位。",
+     "en": "Check definitions and units before summary statistics."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-9-number-13",
+   "number": 13,
+   "lessonId": "review-c2-9",
+   "chapter": "c2-9",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "從k+2人母體放回抽兩次。求兩次抽中同一人的概率。\n$k=11$",
+    "en": "Sampling with replacement chooses 2 people from a population of k+2. Find the probability the same person appears twice.\n$k=11$"
+   },
+   "answer": {
+    "zh": "所求值為 0.07692308。",
+    "en": "The requested value is 0.07692308."
+   },
+   "steps": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "$P=(13)\\left(1/13\\right)^2=1/13$",
+     "en": "$P=(13)\\left(1/13\\right)^2=1/13$"
+    },
+    {
+     "zh": "此模型不同於不放回選兩個不同人。",
+     "en": "This differs from sampling two distinct people without replacement."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨識母體及抽樣機制，再按比例計算。",
+     "en": "Identify the population and sampling mechanism before scaling counts."
+    },
+    {
+     "zh": "把各個同人重複結果的概率相加。",
+     "en": "Sum the mutually exclusive repeated-person outcomes."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-9-written-14",
+   "number": 14,
+   "lessonId": "review-c2-9",
+   "chapter": "c2-9",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "樣本平均數為k，再加入極端觀察值100k。中位數必須與平均數改變同樣多嗎？說明。\n$k=11$",
+    "en": "A sample’s mean is k and one extreme observation 100k is added. Must the median change as much as the mean? Explain.\n$k=11$"
+   },
+   "answer": {
+    "zh": "不必。平均數使用數值大小，中位數主要由排序位置決定。",
+    "en": "No. The mean uses numerical magnitudes; the median mainly depends on ranks."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$\\bar x_{new}=(n\\bar x+100k)/(n+1)$",
+     "en": "$\\bar x_{new}=(n\\bar x+100k)/(n+1)$"
+    },
+    {
+     "zh": "中位數變化取決於排序數據，不能只由平均數推定。",
+     "en": "The change in the median depends on the ordered data; it cannot be inferred from the mean alone."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "比較數值權重與排序統計量。",
+     "en": "Compare value weighting with order statistics."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-9-number-15",
+   "number": 15,
+   "lessonId": "review-c2-9",
+   "chapter": "c2-9",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "匿名上學交通調查有20k人，12k通勤不超過30分鐘。求樣本比例。\n$k=11$",
+    "en": "An anonymous commute survey records 20k students; 12k travel at most 30 minutes. Find the sample proportion.\n$k=11$"
+   },
+   "answer": {
+    "zh": "所求值為 0.6。",
+    "en": "The requested value is 0.6."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$\\hat p=132/220=0.6$",
+     "en": "$\\hat p=132/220=0.6$"
+    },
+    {
+     "zh": "所量度為時間，不是距離。",
+     "en": "The measured outcome is duration, not distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "計入符合非嚴格門檻的人數。",
+     "en": "Count the students meeting the stated inclusive threshold."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "統計：綜合評估",
+    "en": "Statistics: mixed assessment"
+   },
+   "body": {
+    "zh": "不依賴題目排列提示，綜合運用本章知識。",
+    "en": "Connect the chapter skills without relying on the order of the exercises."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較成立的方法，並標示各自條件。",
+    "en": "Compare valid methods and annotate their conditions."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "數據 1、2、3 各加 5。平均數與方差如何變？",
+    "en": "Add 5 to each of 1,2,3. Compare mean and variance."
+   },
+   "steps": [
+    {
+     "zh": "新平均為 7，離差仍是 −1、0、1。",
+     "en": "The new mean is 7. Deviations remain −1, 0, 1."
+    },
+    {
+     "zh": "總和增加 15，平均增加 5，中心化後加數抵消。",
+     "en": "The total rises by 15, the mean by 5. Centring cancels the shift."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n新平均為 7，離差仍是 −1、0、1。\n總和增加 15，平均增加 5，中心化後加數抵消。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe new mean is 7. Deviations remain −1, 0, 1.\nThe total rises by 15, the mean by 5. Centring cancels the shift."
+   }
+  },
+  {
+   "title": {
+    "zh": "改動一筆數據",
+    "en": "Change one observation"
+   },
+   "body": {
+    "zh": "只把最大值再調高，平均數、中位數和方差會怎樣改變？",
+    "en": "Raise only the largest observation. How do mean, median and variance change?"
+   },
+   "steps": [
+    {
+     "zh": "平均數和方差增加，中間兩項不變。",
+     "en": "The mean and variance rise. The middle two values stay the same."
+    }
+   ],
+   "notes": {
+    "zh": "先記原始數值，再比較前後差距。",
+    "en": "Record the starting values before comparing the changes."
+   },
+   "interactive": {
+    "type": "stats"
+   }
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "數據 1、2、3 各加 5。平均數與方差如何變？\n若改為乘 5，方差也是不變。",
+    "en": "Add 5 to each of 1,2,3. Compare mean and variance.\nMultiplying by 5 also preserves variance."
+   },
+   "steps": [
+    {
+     "zh": "離差乘 5，方差乘 25。",
+     "en": "Deviations scale by 5 and variance by 25."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n離差乘 5，方差乘 25。",
+    "en": "False\nDeviations scale by 5 and variance by 25."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 離差乘 5，方差乘 25。",
+      "en": "Recheck the conditions. Deviations scale by 5 and variance by 25."
+     },
+     {
+      "zh": "答對了。 離差乘 5，方差乘 25。",
+      "en": "Correct. Deviations scale by 5 and variance by 25."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 1",
+    "en": "Foundation · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。",
+    "en": "Identify the population and sampling mechanism before scaling counts."
+   },
+   "questionId": "review-c2-9-number-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 2",
+    "en": "Foundation · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+   },
+   "questionId": "review-c2-9-number-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 3",
+    "en": "Foundation · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+   },
+   "questionId": "review-c2-9-written-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。",
+    "en": "Identify the population and sampling mechanism before scaling counts."
+   },
+   "questionId": "review-c2-9-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+   },
+   "questionId": "review-c2-9-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+   },
+   "questionId": "review-c2-9-written-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 7",
+    "en": "Practice · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。",
+    "en": "Identify the population and sampling mechanism before scaling counts."
+   },
+   "questionId": "review-c2-9-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+   },
+   "questionId": "review-c2-9-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+   },
+   "questionId": "review-c2-9-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。",
+    "en": "Identify the population and sampling mechanism before scaling counts."
+   },
+   "questionId": "review-c2-9-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+   },
+   "questionId": "review-c2-9-number-11"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 12",
+    "en": "Practice · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+   },
+   "questionId": "review-c2-9-written-12"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 13",
+    "en": "Transfer · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨識母體及抽樣機制，再按比例計算。",
+    "en": "Identify the population and sampling mechanism before scaling counts."
+   },
+   "questionId": "review-c2-9-number-13"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 14",
+    "en": "Transfer · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+   },
+   "questionId": "review-c2-9-written-14"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 15",
+    "en": "Exit check · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。\n分別檢核方法、條件、推理與結果解釋。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion.\nCheck the method, conditions, reasoning and interpretation separately."
+   },
+   "questionId": "review-c2-9-number-15"
+  }
+ ]
+}

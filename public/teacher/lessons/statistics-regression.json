@@ -1,0 +1,1228 @@
+{
+ "id": "statistics-regression",
+ "chapter": "skills-probability-statistics",
+ "kind": "skill",
+ "title": {
+  "zh": "配對數據、回歸直線與有據預測",
+  "en": "Paired data, fitted lines and responsible prediction"
+ },
+ "path": "teaching/senior-math/skills/statistics-regression/",
+ "count": 15,
+ "summary": {
+  "zh": "由配對中心化數據求最小二乘直線，解釋殘差及單位。",
+  "en": "Calculate a least-squares line from paired centered data and interpret residuals and units."
+ },
+ "parents": [
+  "s3-8-1",
+  "s3-8-2"
+ ],
+ "questions": [
+  {
+   "id": "skill-statistics-regression-example-1",
+   "number": 1,
+   "lessonId": "statistics-regression",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "配對 (1,1)、(2,3)、(3,2)，求最小二乘斜率。\n$(x,y)=(1,1),(2,3),(3,2)$",
+    "en": "For pairs (1,1),(2,3),(3,2), find the least-squares slope.\n$(x,y)=(1,1),(2,3),(3,2)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "保持配對，把兩個坐標中心化。",
+     "en": "Center both coordinates while preserving pairs."
+    },
+    {
+     "zh": "$\\bar x=\\bar y=2;\\ S_{xx}=2;\\ S_{xy}=1$",
+     "en": "$\\bar x=\\bar y=2;\\ S_{xx}=2;\\ S_{xy}=1$"
+    },
+    {
+     "zh": "$b=S_{xy}/S_{xx}=1/2$",
+     "en": "$b=S_{xy}/S_{xx}=1/2$"
+    },
+    {
+     "zh": "任選端點連線的斜率不必等於回歸斜率。",
+     "en": "A slope between selected endpoints need not be the fitted slope."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保持配對，把兩個坐標中心化。",
+     "en": "Center both coordinates while preserving pairs."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\bar x=\\bar y=2;\\ S_{xx}=2;\\ S_{xy}=1$",
+     "en": "Start from this intermediate relation.\n$\\bar x=\\bar y=2;\\ S_{xx}=2;\\ S_{xy}=1$"
+    }
+   ]
+  },
+  {
+   "id": "skill-statistics-regression-example-2",
+   "number": 2,
+   "lessonId": "statistics-regression",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "回歸式 ŷ=1+2x，觀察點 (3,8)，求殘差。\n$\\hat y=1+2x;\\ (x,y)=(3,8)$",
+    "en": "For fitted ŷ=1+2x and observation (3,8), find the residual.\n$\\hat y=1+2x;\\ (x,y)=(3,8)$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "觀察值減預測值。",
+     "en": "Subtract predicted from observed response."
+    },
+    {
+     "zh": "$\\hat y(3)=7$",
+     "en": "$\\hat y(3)=7$"
+    },
+    {
+     "zh": "$e=8-7=1$",
+     "en": "$e=8-7=1$"
+    },
+    {
+     "zh": "相減次序反轉會改變殘差正負號。",
+     "en": "Reversing the subtraction changes the residual sign."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "觀察值減預測值。",
+     "en": "Subtract predicted from observed response."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\hat y(3)=7$",
+     "en": "Start from this intermediate relation.\n$\\hat y(3)=7$"
+    }
+   ]
+  },
+  {
+   "id": "skill-statistics-regression-example-3",
+   "number": 3,
+   "lessonId": "statistics-regression",
+   "chapter": "skills-probability-statistics",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "x 以小時計時的回歸斜率為 2。改用分鐘 x′=60x 後求新斜率，說明哪些預測保持不變。\n$\\hat y=a+2x;\\ x\\prime=60x$",
+    "en": "A fitted slope is 2 when x is measured in hours. If x′=60x measures minutes, find the new slope. Explain what remains unchanged.\n$\\hat y=a+2x;\\ x\\prime=60x$"
+   },
+   "answer": {
+    "zh": "所求值為 0.03333333333333333。",
+    "en": "The requested value is 0.03333333333333333."
+   },
+   "steps": [
+    {
+     "zh": "把新坐標代入同一回歸關係。",
+     "en": "Substitute the new coordinate into the same fitted relation."
+    },
+    {
+     "zh": "$x=x\\prime/60$",
+     "en": "$x=x\\prime/60$"
+    },
+    {
+     "zh": "$\\hat y=a+(1/30)x\\prime$",
+     "en": "$\\hat y=a+(1/30)x\\prime$"
+    },
+    {
+     "zh": "斜率數值隨自變量單位改變，配對預測則保持相同。",
+     "en": "The numerical slope changes with input units while paired predictions stay the same."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把新坐標代入同一回歸關係。",
+     "en": "Substitute the new coordinate into the same fitted relation."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$x=x\\prime/60$",
+     "en": "Start from this intermediate relation.\n$x=x\\prime/60$"
+    }
+   ]
+  },
+  {
+   "id": "skill-statistics-regression-practice-4",
+   "number": 4,
+   "lessonId": "statistics-regression",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "回歸斜率 3，樣本平均 x̄=2、ȳ=8，求截距。\n$b=3;\\ \\bar x=2;\\ \\bar y=8$",
+    "en": "A fitted slope is 3 and the sample means are x̄=2,ȳ=8. Find the intercept.\n$b=3;\\ \\bar x=2;\\ \\bar y=8$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "有截距的最小二乘直線經過中心點。",
+     "en": "The least-squares line with intercept passes through the centroid."
+    },
+    {
+     "zh": "$a=\\bar y-b\\bar x$",
+     "en": "$a=\\bar y-b\\bar x$"
+    },
+    {
+     "zh": "$a=8-3(2)=2$",
+     "en": "$a=8-3(2)=2$"
+    },
+    {
+     "zh": "通過中心點不代表通過每個觀察值。",
+     "en": "The centroid property does not require the line to pass through every observation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "有截距的最小二乘直線經過中心點。",
+     "en": "The least-squares line with intercept passes through the centroid."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$a=\\bar y-b\\bar x$",
+     "en": "Start from this intermediate relation.\n$a=\\bar y-b\\bar x$"
+    }
+   ]
+  },
+  {
+   "id": "skill-statistics-regression-practice-5",
+   "number": 5,
+   "lessonId": "statistics-regression",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "ŷ=2+3x，預測 x=4 的 y。\n$\\hat y=2+3x;\\ x=4$",
+    "en": "For ŷ=2+3x, predict y at x=4.\n$\\hat y=2+3x;\\ x=4$"
+   },
+   "answer": {
+    "zh": "所求值為 14。",
+    "en": "The requested value is 14."
+   },
+   "steps": [
+    {
+     "zh": "使用回歸方程，區分預測及觀察。",
+     "en": "Use the fitted equation and distinguish prediction from observation."
+    },
+    {
+     "zh": "$\\hat y(4)=2+3(4)$",
+     "en": "$\\hat y(4)=2+3(4)$"
+    },
+    {
+     "zh": "$\\hat y(4)=14$",
+     "en": "$\\hat y(4)=14$"
+    },
+    {
+     "zh": "這是模型預測，不是保證精確的觀察值。",
+     "en": "This is a model prediction, not guaranteed exact data."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用回歸方程，區分預測及觀察。",
+     "en": "Use the fitted equation and distinguish prediction from observation."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\hat y(4)=2+3(4)$",
+     "en": "Start from this intermediate relation.\n$\\hat y(4)=2+3(4)$"
+    }
+   ]
+  },
+  {
+   "id": "skill-statistics-regression-practice-6",
+   "number": 6,
+   "lessonId": "statistics-regression",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "所有觀察 x 值均為 2，Sxy/Sxx 可確定唯一斜率嗎？\n$x_i=2\\text{ for all }i$",
+    "en": "All observed x-values equal 2. Can Sxy/Sxx determine a unique fitted slope?\n$x_i=2\\text{ for all }i$"
+   },
+   "answer": {
+    "zh": "不可以；Sxx=0，無限多組截距及斜率在數據上給出同一常數。",
+    "en": "No; Sxx=0, and infinitely many intercept/slope pairs give the same fitted constant on the data."
+   },
+   "steps": [
+    {
+     "zh": "相除前先檢查自變量是否有變異。",
+     "en": "Check variation in the predictor before dividing."
+    },
+    {
+     "zh": "$S_{xx}=\\sum_i(x_i-2)^2=0$",
+     "en": "$S_{xx}=\\sum_i(x_i-2)^2=0$"
+    },
+    {
+     "zh": "$a+2b=\\bar y$",
+     "en": "$a+2b=\\bar y$"
+    },
+    {
+     "zh": "平均反應可配適，但斜率無法識別。",
+     "en": "The average response is fitted, but slope is not identifiable."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "相除前先檢查自變量是否有變異。",
+     "en": "Check variation in the predictor before dividing."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$S_{xx}=\\sum_i(x_i-2)^2=0$",
+     "en": "Start from this intermediate relation.\n$S_{xx}=\\sum_i(x_i-2)^2=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "相除前先檢查自變量是否有變異。",
+     "en": "Check variation in the predictor before dividing."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "平均反應可配適，但斜率無法識別。",
+     "en": "The average response is fitted, but slope is not identifiable."
+    }
+   ]
+  },
+  {
+   "id": "skill-statistics-regression-practice-7",
+   "number": 7,
+   "lessonId": "statistics-regression",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "調查把補習時間與考試分數連結，回歸是否證明補習造成分數改變？\n$\\text{observational survey}$",
+    "en": "A survey links tutoring hours and exam scores. Does the regression establish tutoring as the cause?\n$\\text{observational survey}$"
+   },
+   "answer": {
+    "zh": "不是；原有程度及自選因素可能混雜關係。",
+    "en": "No; prior attainment and selection can confound the association."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察配適及因果設計。",
+     "en": "Separate an observational fit from a causal design."
+    },
+    {
+     "zh": "$\\text{association}\\not\\Rightarrow\\text{causation}$",
+     "en": "$\\text{association}\\not\\Rightarrow\\text{causation}$"
+    },
+    {
+     "zh": "$\\text{selection and confounding require investigation}$",
+     "en": "$\\text{selection and confounding require investigation}$"
+    },
+    {
+     "zh": "精確斜率不能修補無法識別因果的研究設計。",
+     "en": "A precise slope cannot repair a design that does not identify causation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察配適及因果設計。",
+     "en": "Separate an observational fit from a causal design."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\text{association}\\not\\Rightarrow\\text{causation}$",
+     "en": "Start from this intermediate relation.\n$\\text{association}\\not\\Rightarrow\\text{causation}$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "區分觀察配適及因果設計。",
+     "en": "Separate an observational fit from a causal design."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "精確斜率不能修補無法識別因果的研究設計。",
+     "en": "A precise slope cannot repair a design that does not identify causation."
+    }
+   ]
+  },
+  {
+   "id": "skill-statistics-regression-practice-8",
+   "number": 8,
+   "lessonId": "statistics-regression",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "Sxx=4、Syy=9、Sxy=3，求皮爾遜 r。\n$S_{xx}=4;\\ S_{yy}=9;\\ S_{xy}=3$",
+    "en": "For Sxx=4,Syy=9,Sxy=3, find Pearson r.\n$S_{xx}=4;\\ S_{yy}=9;\\ S_{xy}=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "用兩個坐標尺度標準化交叉變異。",
+     "en": "Normalize cross-variation by both coordinate scales."
+    },
+    {
+     "zh": "$r=S_{xy}/\\sqrt{S_{xx}S_{yy}}$",
+     "en": "$r=S_{xy}/\\sqrt{S_{xx}S_{yy}}$"
+    },
+    {
+     "zh": "$r=3/6=1/2$",
+     "en": "$r=3/6=1/2$"
+    },
+    {
+     "zh": "回歸斜率 3/4 不是相關係數。",
+     "en": "Regression slope 3/4 is not correlation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用兩個坐標尺度標準化交叉變異。",
+     "en": "Normalize cross-variation by both coordinate scales."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$r=S_{xy}/\\sqrt{S_{xx}S_{yy}}$",
+     "en": "Start from this intermediate relation.\n$r=S_{xy}/\\sqrt{S_{xx}S_{yy}}$"
+    }
+   ]
+  },
+  {
+   "id": "skill-statistics-regression-practice-9",
+   "number": 9,
+   "lessonId": "statistics-regression",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "對 (−1,1)、(0,0)、(1,1)，證明相關為零但存在非線性關係。\n$y=x^2;\\ x=-1,0,1$",
+    "en": "For (−1,1),(0,0),(1,1), show the correlation is zero despite a nonlinear relationship.\n$y=x^2;\\ x=-1,0,1$"
+   },
+   "answer": {
+    "zh": "r=0；三點遵循 U 形二次關係。",
+    "en": "r=0; the points follow a U-shaped quadratic relation."
+   },
+   "steps": [
+    {
+     "zh": "計算中心化交叉積，不要把散點當成隨機。",
+     "en": "Compute centered cross-products rather than judging the scatter as random."
+    },
+    {
+     "zh": "$\\bar x=0;\\ \\bar y=2/3;\\ S_{xy}=-1/3+1/3=0$",
+     "en": "$\\bar x=0;\\ \\bar y=2/3;\\ S_{xy}=-1/3+1/3=0$"
+    },
+    {
+     "zh": "$S_{xx}=2;\\ S_{yy}=2/3;\\ r=0$",
+     "en": "$S_{xx}=2;\\ S_{yy}=2/3;\\ r=0$"
+    },
+    {
+     "zh": "皮爾遜相關為零不代表完全無相依關係。",
+     "en": "Zero Pearson correlation excludes a linear covariance, not all dependence."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "計算中心化交叉積，不要把散點當成隨機。",
+     "en": "Compute centered cross-products rather than judging the scatter as random."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\bar x=0;\\ \\bar y=2/3;\\ S_{xy}=-1/3+1/3=0$",
+     "en": "Start from this intermediate relation.\n$\\bar x=0;\\ \\bar y=2/3;\\ S_{xy}=-1/3+1/3=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "計算中心化交叉積，不要把散點當成隨機。",
+     "en": "Compute centered cross-products rather than judging the scatter as random."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "皮爾遜相關為零不代表完全無相依關係。",
+     "en": "Zero Pearson correlation excludes a linear covariance, not all dependence."
+    }
+   ]
+  },
+  {
+   "id": "skill-statistics-regression-practice-10",
+   "number": 10,
+   "lessonId": "statistics-regression",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "配對 (0,1)、(1,3)、(2,2)，證明有截距回歸的殘差和為零。\n$(x,y)=(0,1),(1,3),(2,2)$",
+    "en": "For pairs (0,1),(1,3),(2,2), show fitted residuals sum to zero when an intercept is fitted.\n$(x,y)=(0,1),(1,3),(2,2)$"
+   },
+   "answer": {
+    "zh": "ŷ=1.5+0.5x；殘差 −0.5、1、−0.5 的和為零。",
+    "en": "ŷ=1.5+0.5x; residuals −0.5,1,−0.5 sum to zero."
+   },
+   "steps": [
+    {
+     "zh": "使用回歸的中心點關係。",
+     "en": "Use the fitted centroid relation."
+    },
+    {
+     "zh": "$\\sum e_i=\\sum y_i-na-b\\sum x_i$",
+     "en": "$\\sum e_i=\\sum y_i-na-b\\sum x_i$"
+    },
+    {
+     "zh": "$a=\\bar y-b\\bar x\\implies\\sum e_i=0$",
+     "en": "$a=\\bar y-b\\bar x\\implies\\sum e_i=0$"
+    },
+    {
+     "zh": "殘差和為零的性質要求模型配適截距。",
+     "en": "The residual-sum property depends on fitting an intercept."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用回歸的中心點關係。",
+     "en": "Use the fitted centroid relation."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\sum e_i=\\sum y_i-na-b\\sum x_i$",
+     "en": "Start from this intermediate relation.\n$\\sum e_i=\\sum y_i-na-b\\sum x_i$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用回歸的中心點關係。",
+     "en": "Use the fitted centroid relation."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "殘差和為零的性質要求模型配適截距。",
+     "en": "The residual-sum property depends on fitting an intercept."
+    }
+   ]
+  },
+  {
+   "id": "skill-statistics-regression-practice-11",
+   "number": 11,
+   "lessonId": "statistics-regression",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "觀察 x 範圍為 1 至 5，只因直線配適貼近，x=100 的預測就可靠嗎？\n$1\\le x_{observed}\\le5;\\ x_{new}=100$",
+    "en": "The observed x range is 1–5. Is prediction at x=100 reliable just because the line fits closely?\n$1\\le x_{observed}\\le5;\\ x_{new}=100$"
+   },
+   "answer": {
+    "zh": "不可靠；這是遠距外推，須另有實質理據。",
+    "en": "No; this is far extrapolation and needs separate substantive evidence."
+   },
+   "steps": [
+    {
+     "zh": "比較預測自變量及觀察範圍。",
+     "en": "Compare the prediction input with the observed range."
+    },
+    {
+     "zh": "$100\\notin[1,5]$",
+     "en": "$100\\notin[1,5]$"
+    },
+    {
+     "zh": "$\\text{in-range fit does not validate out-of-range form}$",
+     "en": "$\\text{in-range fit does not validate out-of-range form}$"
+    },
+    {
+     "zh": "關係可能在量度範圍以外改變。",
+     "en": "The relation may change outside the measured range."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較預測自變量及觀察範圍。",
+     "en": "Compare the prediction input with the observed range."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$100\\notin[1,5]$",
+     "en": "Start from this intermediate relation.\n$100\\notin[1,5]$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "比較預測自變量及觀察範圍。",
+     "en": "Compare the prediction input with the observed range."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "關係可能在量度範圍以外改變。",
+     "en": "The relation may change outside the measured range."
+    }
+   ]
+  },
+  {
+   "id": "skill-statistics-regression-practice-12",
+   "number": 12,
+   "lessonId": "statistics-regression",
+   "chapter": "skills-probability-statistics",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "比較 (1,1)、(2,2)、(3,3) 與 y 值重新配對後 (1,3)、(2,2)、(3,1) 的斜率，解釋為何配對重要。\n$x=(1,2,3);\\ y_A=(1,2,3);\\ y_B=(3,2,1)$",
+    "en": "Compare slopes for pairs (1,1),(2,2),(3,3) and for the same y-values reordered to (1,3),(2,2),(3,1). Explain why pairing matters.\n$x=(1,2,3);\\ y_A=(1,2,3);\\ y_B=(3,2,1)$"
+   },
+   "answer": {
+    "zh": "斜率為 1 及 −1；相同邊際列表不能決定配對關係。",
+    "en": "Slopes 1 and −1; identical marginal lists do not determine the relationship."
+   },
+   "steps": [
+    {
+     "zh": "計算交叉積時保留每行配對。",
+     "en": "Keep row identity while calculating cross-products."
+    },
+    {
+     "zh": "$S_{xx}=2;\\ S_{xy,A}=2;\\ S_{xy,B}=-2$",
+     "en": "$S_{xx}=2;\\ S_{xy,A}=2;\\ S_{xy,B}=-2$"
+    },
+    {
+     "zh": "$b_A=1;\\ b_B=-1$",
+     "en": "$b_A=1;\\ b_B=-1$"
+    },
+    {
+     "zh": "各欄分開排序會破壞原有關聯。",
+     "en": "Sorting each column independently destroys the original association."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "計算交叉積時保留每行配對。",
+     "en": "Keep row identity while calculating cross-products."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$S_{xx}=2;\\ S_{xy,A}=2;\\ S_{xy,B}=-2$",
+     "en": "Start from this intermediate relation.\n$S_{xx}=2;\\ S_{xy,A}=2;\\ S_{xy,B}=-2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "計算交叉積時保留每行配對。",
+     "en": "Keep row identity while calculating cross-products."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "各欄分開排序會破壞原有關聯。",
+     "en": "Sorting each column independently destroys the original association."
+    }
+   ]
+  },
+  {
+   "id": "skill-statistics-regression-practice-13",
+   "number": 13,
+   "lessonId": "statistics-regression",
+   "chapter": "skills-probability-statistics",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "x=0 的 y 值為 0、0、3，比較常數預測 c=1 及 c=0，哪個較小平方誤差，哪個較小絕對誤差？\n$y=(0,0,3);\\ \\hat y=c$",
+    "en": "For y-values 0,0,3 at x=0, compare constant predictions c=1 and c=0. Which minimizes squared error and which minimizes absolute error?\n$y=(0,0,3);\\ \\hat y=c$"
+   },
+   "answer": {
+    "zh": "c=1 最小化平方誤差；c=0 最小化絕對誤差。",
+    "en": "c=1 minimizes squared error; c=0 minimizes absolute error."
+   },
+   "steps": [
+    {
+     "zh": "選取摘要前先指定損失函數。",
+     "en": "Choose the loss function before selecting a summary."
+    },
+    {
+     "zh": "$SSE(1)=6<SSE(0)=9$",
+     "en": "$SSE(1)=6<SSE(0)=9$"
+    },
+    {
+     "zh": "$SAE(0)=3<SAE(1)=4$",
+     "en": "$SAE(0)=3<SAE(1)=4$"
+    },
+    {
+     "zh": "最小二乘針對平均值；絕對誤差配適針對中位數。",
+     "en": "Least squares targets the mean; absolute-error fitting targets a median."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選取摘要前先指定損失函數。",
+     "en": "Choose the loss function before selecting a summary."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$SSE(1)=6<SSE(0)=9$",
+     "en": "Start from this intermediate relation.\n$SSE(1)=6<SSE(0)=9$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "選取摘要前先指定損失函數。",
+     "en": "Choose the loss function before selecting a summary."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "最小二乘針對平均值；絕對誤差配適針對中位數。",
+     "en": "Least squares targets the mean; absolute-error fitting targets a median."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-statistics-regression-1",
+   "number": 14,
+   "lessonId": "statistics-regression",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "觀察 y=8、預測 ŷ=6，殘差是多少？\n$y=8;\\ \\hat y=6$\nA. −2\nB. 14\nC. 2\nD. 6",
+    "en": "Observed y=8 and predicted ŷ=6. What is the residual?\n$y=8;\\ \\hat y=6$\nA. −2\nB. 14\nC. 2\nD. 6"
+   },
+   "answer": {
+    "zh": "C. 2",
+    "en": "C. 2"
+   },
+   "steps": [
+    {
+     "zh": "觀察值減預測值。",
+     "en": "Subtract predicted from observed."
+    },
+    {
+     "zh": "$e=y-\\hat y$",
+     "en": "$e=y-\\hat y$"
+    },
+    {
+     "zh": "$e=2$",
+     "en": "$e=2$"
+    },
+    {
+     "zh": "正負號記錄觀察值位於回歸線的哪一側。",
+     "en": "The sign records which side of the fitted line the observation lies on."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "觀察值減預測值。",
+     "en": "Subtract predicted from observed."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$e=y-\\hat y$",
+     "en": "Start from this intermediate relation.\n$e=y-\\hat y$"
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 預測值減觀察值，倒轉殘差次序。",
+     "en": "A · Subtracts observed from predicted response."
+    },
+    {
+     "zh": "B · 把觀察值及預測值相加。",
+     "en": "B · Adds observed and predicted responses."
+    },
+    {
+     "zh": "D · 把預測值當殘差。",
+     "en": "D · Reports the prediction as the residual."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-statistics-regression-2",
+   "number": 15,
+   "lessonId": "statistics-regression",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "r=0 可以排除 x、y 之間的所有關係嗎？\nA. 可以，變量必定獨立。\nB. 不可以，仍可有非線性關係。\nC. 可以，所有 y 值為零。\nD. 不可以，r 只可在 0 至 1。",
+    "en": "Can r=0 rule out every relationship between x and y?\nA. Yes, all variables are independent.\nB. No; a nonlinear relationship can remain.\nC. Yes, all y-values are zero.\nD. No; r must be between 0 and 1 only."
+   },
+   "answer": {
+    "zh": "B. 不可以，仍可有非線性關係。",
+    "en": "B. No; a nonlinear relationship can remain."
+   },
+   "steps": [
+    {
+     "zh": "考慮對稱二次散點。",
+     "en": "Consider a symmetric quadratic scatter."
+    },
+    {
+     "zh": "$x=(-1,0,1);\\ y=(1,0,1)$",
+     "en": "$x=(-1,0,1);\\ y=(1,0,1)$"
+    },
+    {
+     "zh": "$S_{xy}=0;\\ y=x^2$",
+     "en": "$S_{xy}=0;\\ y=x^2$"
+    },
+    {
+     "zh": "皮爾遜 r 量度線性關聯。",
+     "en": "Pearson r measures linear association."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "考慮對稱二次散點。",
+     "en": "Consider a symmetric quadratic scatter."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$x=(-1,0,1);\\ y=(1,0,1)$",
+     "en": "Start from this intermediate relation.\n$x=(-1,0,1);\\ y=(1,0,1)$"
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 把零線性相關解釋為獨立。",
+     "en": "A · Interprets zero linear correlation as independence."
+    },
+    {
+     "zh": "C · 把標準化關聯與觀察反應值混淆。",
+     "en": "C · Confuses a standardized association with observed response values."
+    },
+    {
+     "zh": "D · 把負相關排除在有效範圍以外。",
+     "en": "D · Excludes negative correlations from the valid range."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "配對數據、回歸直線與有據預測",
+    "en": "Paired data, fitted lines and responsible prediction"
+   },
+   "body": {
+    "zh": "由配對中心化數據求最小二乘直線，解釋殘差及單位。",
+    "en": "Calculate a least-squares line from paired centered data and interpret residuals and units."
+   },
+   "steps": [
+    {
+     "zh": "區分線性關聯、非線性相依、外推及因果聲稱。",
+     "en": "Distinguish linear association, nonlinear dependence, extrapolation and causal claims."
+    }
+   ],
+   "notes": {
+    "zh": "配適配對而非分離列表",
+    "en": "Fit a line to pairs, not independent lists"
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 預測值減觀察值，倒轉殘差次序。\nB · 把觀察值及預測值相加。\nD · 把預測值當殘差。",
+    "en": "A · Subtracts observed from predicted response.\nB · Adds observed and predicted responses.\nD · Reports the prediction as the residual."
+   },
+   "questionId": "diagnostic-statistics-regression-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 把零線性相關解釋為獨立。\nC · 把標準化關聯與觀察反應值混淆。\nD · 把負相關排除在有效範圍以外。",
+    "en": "A · Interprets zero linear correlation as independence.\nC · Confuses a standardized association with observed response values.\nD · Excludes negative correlations from the valid range."
+   },
+   "questionId": "diagnostic-statistics-regression-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "預測改變最後一個配對反應及整體平移，如何影響斜率、截距及殘差。",
+    "en": "Predict how changing the last paired response and shifting all responses affect slope, intercept and residuals."
+   },
+   "steps": [
+    {
+     "zh": "讀取散點、回歸線及可列印的觀察／預測／殘差表。",
+     "en": "Read the scatter, fitted line and printable table of observed/predicted/residual values."
+    }
+   ],
+   "notes": {
+    "zh": "示例回答：保留配對，用中心化 Sxy/Sxx；不要各欄分開排序。\n返回首個例題，找出遺漏條件，再不看解答完成一道新題。",
+    "en": "Sample response: keep pairs and use centered Sxy/Sxx; do not sort each column separately.\nReturn to the first example, identify the missing condition, then solve one fresh task without viewing its solution."
+   }
+  },
+  {
+   "title": {
+    "zh": "配適配對而非分離列表",
+    "en": "Fit a line to pairs, not independent lists"
+   },
+   "body": {
+    "zh": "預測摘要關係，但不要求每個觀察值位於直線上。",
+    "en": "A prediction summarizes a relationship but does not force every observation to lie on the line."
+   },
+   "steps": [
+    {
+     "zh": "最小二乘選取垂直殘差平方和最小的直線，配適截距時通過中心點。",
+     "en": "Least squares chooses the line minimizing squared vertical residuals and passing through the centroid when an intercept is fitted."
+    },
+    {
+     "zh": "$\\partial SSE/\\partial a=-2\\sum_i(y_i-a-bx_i)=0$",
+     "en": "$\\partial SSE/\\partial a=-2\\sum_i(y_i-a-bx_i)=0$"
+    },
+    {
+     "zh": "$\\partial SSE/\\partial b=0\\implies b=S_{xy}/S_{xx}$",
+     "en": "$\\partial SSE/\\partial b=0\\implies b=S_{xy}/S_{xx}$"
+    }
+   ],
+   "notes": {
+    "zh": "配對表、散點圖、殘差線段、中心點及平方誤差計算。",
+    "en": "Paired table, scatterplot, residual segments, centroid and squared-error calculation."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$b=S_{xy}/S_{xx};\\ a=\\bar y-b\\bar x;\\ e=y-\\hat y$",
+    "en": "$b=S_{xy}/S_{xx};\\ a=\\bar y-b\\bar x;\\ e=y-\\hat y$"
+   },
+   "steps": [
+    {
+     "zh": "唯一斜率要求 Sxx>0，相關另須 Syy>0。",
+     "en": "Sxx>0 for a unique slope; correlation also needs Syy>0."
+    },
+    {
+     "zh": "超出觀察範圍的預測及因果解釋須額外理據。",
+     "en": "Prediction beyond the observed range and causal interpretation need additional evidence."
+    },
+    {
+     "zh": "對稱的 y=x² 點可有 r=0，儘管存在確定的非線性關係。",
+     "en": "The symmetric points of y=x² can have r=0 despite a deterministic nonlinear relation."
+    }
+   ],
+   "notes": {
+    "zh": "追問：觀察值減預測值。 再解釋 −2 為何不成立。\n追問：考慮對稱二次散點。 再解釋 可以，變量必定獨立。 為何不成立。",
+    "en": "Follow-up: Subtract predicted from observed. Then explain why −2 fails.\nFollow-up: Consider a symmetric quadratic scatter. Then explain why Yes, all variables are independent. fails."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "回歸斜率 3，平均點 (2,7)。求截距。",
+    "en": "A regression line has slope 3 and mean point (2,7). Find its intercept."
+   },
+   "steps": [
+    {
+     "zh": "代 7 = 3 × 2 + b，得 b = 1。",
+     "en": "Substitute 7 = 3 × 2 + b to get b = 1."
+    },
+    {
+     "zh": "寫成 y − 7 = 3(x − 2)，令 x = 0。",
+     "en": "Use y − 7 = 3(x − 2) and set x = 0."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n代 7 = 3 × 2 + b，得 b = 1。\n寫成 y − 7 = 3(x − 2)，令 x = 0。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nSubstitute 7 = 3 × 2 + b to get b = 1.\nUse y − 7 = 3(x − 2) and set x = 0."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保持配對，把兩個坐標中心化。",
+    "en": "Center both coordinates while preserving pairs."
+   },
+   "questionId": "skill-statistics-regression-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "觀察值減預測值。",
+    "en": "Subtract predicted from observed response."
+   },
+   "questionId": "skill-statistics-regression-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把新坐標代入同一回歸關係。",
+    "en": "Substitute the new coordinate into the same fitted relation."
+   },
+   "questionId": "skill-statistics-regression-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "回歸斜率 3，平均點 (2,7)。求截距。\n把所有 y 增加 4，截距也增加 4。",
+    "en": "A regression line has slope 3 and mean point (2,7). Find its intercept.\nRaising all y values by 4 also raises the intercept by 4."
+   },
+   "steps": [
+    {
+     "zh": "中心化離差不變，斜率不變，平均高度增加 4。",
+     "en": "Centred deviations and slope stay fixed. The mean height rises by 4."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n中心化離差不變，斜率不變，平均高度增加 4。\n把殘差相減次序反轉。\n把相關當成獨立或因果的判別。",
+    "en": "True\nCentred deviations and slope stay fixed. The mean height rises by 4.\nReversing residual subtraction.\nEquating correlation with independence or causation."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 中心化離差不變，斜率不變，平均高度增加 4。",
+      "en": "Correct. Centred deviations and slope stay fixed. The mean height rises by 4."
+     },
+     {
+      "zh": "再檢查條件。 中心化離差不變，斜率不變，平均高度增加 4。",
+      "en": "Recheck the conditions. Centred deviations and slope stay fixed. The mean height rises by 4."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "有截距的最小二乘直線經過中心點。",
+    "en": "The least-squares line with intercept passes through the centroid."
+   },
+   "questionId": "skill-statistics-regression-practice-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用回歸方程，區分預測及觀察。",
+    "en": "Use the fitted equation and distinguish prediction from observation."
+   },
+   "questionId": "skill-statistics-regression-practice-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "相除前先檢查自變量是否有變異。",
+    "en": "Check variation in the predictor before dividing."
+   },
+   "questionId": "skill-statistics-regression-practice-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察配適及因果設計。",
+    "en": "Separate an observational fit from a causal design."
+   },
+   "questionId": "skill-statistics-regression-practice-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用兩個坐標尺度標準化交叉變異。",
+    "en": "Normalize cross-variation by both coordinate scales."
+   },
+   "questionId": "skill-statistics-regression-practice-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "計算中心化交叉積，不要把散點當成隨機。",
+    "en": "Compute centered cross-products rather than judging the scatter as random."
+   },
+   "questionId": "skill-statistics-regression-practice-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用回歸的中心點關係。",
+    "en": "Use the fitted centroid relation."
+   },
+   "questionId": "skill-statistics-regression-practice-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較預測自變量及觀察範圍。",
+    "en": "Compare the prediction input with the observed range."
+   },
+   "questionId": "skill-statistics-regression-practice-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "計算交叉積時保留每行配對。",
+    "en": "Keep row identity while calculating cross-products."
+   },
+   "questionId": "skill-statistics-regression-practice-12"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "解釋整體反應平移為何只改截距而不改殘差及斜率。",
+    "en": "Explain why an overall response shift changes the intercept but leaves residuals and slope unchanged."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "課末：回歸直線不是因果證據，外推至 x=100 須另有理據。",
+    "en": "Exit: a fitted line is not causal evidence, and extrapolation to x=100 needs separate justification."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選取摘要前先指定損失函數。\n表示法及條件\n連貫數學推理",
+    "en": "Choose the loss function before selecting a summary.\nRepresentation and conditions\nConnected mathematical reasoning"
+   },
+   "questionId": "skill-statistics-regression-practice-13"
+  }
+ ]
+}

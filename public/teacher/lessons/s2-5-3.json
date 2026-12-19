@@ -1,0 +1,995 @@
+{
+ "id": "s2-5-3",
+ "chapter": "s2-5",
+ "kind": "lesson",
+ "title": {
+  "zh": "導數在研究函數中的應用",
+  "en": "Applications of derivatives"
+ },
+ "path": "teaching/senior-math/lessons/s2-5-3/",
+ "count": 13,
+ "summary": {
+  "zh": "用導數符號、邊界值及模型，說明極值與最佳化。",
+  "en": "Use derivative signs, boundary values and models to justify extrema and optimization."
+ },
+ "questions": [
+  {
+   "id": "s2-5-3-example-1",
+   "number": 1,
+   "lessonId": "s2-5-3",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求在所有實數 x 中使函數最小的 x。\n$f(x)=x^2-4x+1$",
+    "en": "Find the minimizing x over all real x.\n$f(x)=x^2-4x+1$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(x)=0\\Rightarrow x=2$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(x)=0\\Rightarrow x=2$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f''(x)=2>0$",
+     "en": "Apply the stated relation and retain its conditions.\n$f''(x)=2>0$"
+    },
+    {
+     "zh": "正首項二次函數有唯一全域最小值。",
+     "en": "A positive quadratic has a unique global minimum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=2x-2t$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=2x-2t$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-3-example-2",
+   "number": 2,
+   "lessonId": "s2-5-3",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "矩形周長為4t。求最大面積。\n$t=3$",
+    "en": "A rectangle has perimeter 4t. Find its maximum area.\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A'=6-2x=0\\Rightarrow x=3$",
+     "en": "Apply the stated relation and retain its conditions.\n$A'=6-2x=0\\Rightarrow x=3$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A_{\\max}=9$",
+     "en": "Apply the stated relation and retain its conditions.\n$A_{\\max}=9$"
+    },
+    {
+     "zh": "定義域 0<x<2t 包含正方形；邊界面積趨近零。",
+     "en": "The domain 0<x<2t admits the square, and boundary areas approach zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$y=2t-x;\\quad A=x(2t-x)$",
+     "en": "Use this intermediate relation.\n$y=2t-x;\\quad A=x(2t-x)$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-3-example-3",
+   "number": 3,
+   "lessonId": "s2-5-3",
+   "chapter": "s2-5",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "利潤 P(x)=−x²+2tx−3，0≤x≤t+2。求最大利潤。\n$t=4$",
+    "en": "Profit is P(x)=−x²+2tx−3, for 0≤x≤t+2. Find maximum profit.\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求值為 13。",
+    "en": "The requested value is 13."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=4\\text{ lies in the domain}$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=4\\text{ lies in the domain}$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(4)=13$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(4)=13$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P''=-2<0$",
+     "en": "Apply the stated relation and retain its conditions.\n$P''=-2<0$"
+    },
+    {
+     "zh": "可行頂點給出最佳利潤；此模型不是總收入。",
+     "en": "The feasible vertex gives the optimum; the model concerns profit, not gross revenue."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P\\prime(x)=2t-2x$",
+     "en": "Use this intermediate relation.\n$P\\prime(x)=2t-2x$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-3-number-4",
+   "number": 4,
+   "lessonId": "s2-5-3",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求在所有實數 x 中使函數最小的 x。\n$f(x)=x^2-10x+1$",
+    "en": "Find the minimizing x over all real x.\n$f(x)=x^2-10x+1$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(x)=0\\Rightarrow x=5$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(x)=0\\Rightarrow x=5$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f''(x)=2>0$",
+     "en": "Apply the stated relation and retain its conditions.\n$f''(x)=2>0$"
+    },
+    {
+     "zh": "正首項二次函數有唯一全域最小值。",
+     "en": "A positive quadratic has a unique global minimum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=2x-2t$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=2x-2t$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-3-number-5",
+   "number": 5,
+   "lessonId": "s2-5-3",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 f 在 [0,t] 的最大值。\n$f(x)=x^2,\\quad t=6$",
+    "en": "Find the maximum of f on [0,t].\n$f(x)=x^2,\\quad t=6$"
+   },
+   "answer": {
+    "zh": "所求值為 36。",
+    "en": "The requested value is 36."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f(0)=0,\\quad f(6)=36$",
+     "en": "Apply the stated relation and retain its conditions.\n$f(0)=0,\\quad f(6)=36$"
+    },
+    {
+     "zh": "比較閉區間兩個端點。",
+     "en": "Compare the endpoints of the closed interval."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=2x\\ge0$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=2x\\ge0$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-3-written-6",
+   "number": 6,
+   "lessonId": "s2-5-3",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求遞增及遞減區間。\n$f(x)=x^2-14x$",
+    "en": "Find the increasing and decreasing intervals.\n$f(x)=x^2-14x$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$(-\\infty,7):\\searrow;\\quad(7,\\infty):\\nearrow$",
+    "en": "The requested relation or conclusion is shown below.\n$(-\\infty,7):\\searrow;\\quad(7,\\infty):\\nearrow$"
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x<7:f'<0;\\quad x>7:f'>0$",
+     "en": "Apply the stated relation and retain its conditions.\n$x<7:f'<0;\\quad x>7:f'>0$"
+    },
+    {
+     "zh": "導數符號由負轉正。",
+     "en": "The derivative sign changes from negative to positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=2(x-t)$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=2(x-t)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-5-3-written-7",
+   "number": 7,
+   "lessonId": "s2-5-3",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "x=t 是 (x−t)³ 的局部極值點嗎？\n$t=8$",
+    "en": "Is x=t a local extremum of (x−t)³?\n$t=8$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{stationary inflection; no local extremum}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{stationary inflection; no local extremum}$"
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f\\prime(x)>0\\quad(x\\ne8)$",
+     "en": "Apply the stated relation and retain its conditions.\n$f\\prime(x)>0\\quad(x\\ne8)$"
+    },
+    {
+     "zh": "兩側導數具有相同正負號。",
+     "en": "The derivative has the same sign on both sides."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=3(x-t)^2$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=3(x-t)^2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-5-3-written-8",
+   "number": 8,
+   "lessonId": "s2-5-3",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "x=t 是 (x−t)³ 的局部極值點嗎？\n$t=9$",
+    "en": "Is x=t a local extremum of (x−t)³?\n$t=9$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{stationary inflection; no local extremum}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{stationary inflection; no local extremum}$"
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f\\prime(x)>0\\quad(x\\ne9)$",
+     "en": "Apply the stated relation and retain its conditions.\n$f\\prime(x)>0\\quad(x\\ne9)$"
+    },
+    {
+     "zh": "兩側導數具有相同正負號。",
+     "en": "The derivative has the same sign on both sides."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=3(x-t)^2$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=3(x-t)^2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-5-3-number-9",
+   "number": 9,
+   "lessonId": "s2-5-3",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "矩形周長為4t。求最大面積。\n$t=10$",
+    "en": "A rectangle has perimeter 4t. Find its maximum area.\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求值為 100。",
+    "en": "The requested value is 100."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A'=20-2x=0\\Rightarrow x=10$",
+     "en": "Apply the stated relation and retain its conditions.\n$A'=20-2x=0\\Rightarrow x=10$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A_{\\max}=100$",
+     "en": "Apply the stated relation and retain its conditions.\n$A_{\\max}=100$"
+    },
+    {
+     "zh": "定義域 0<x<2t 包含正方形；邊界面積趨近零。",
+     "en": "The domain 0<x<2t admits the square, and boundary areas approach zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$y=2t-x;\\quad A=x(2t-x)$",
+     "en": "Use this intermediate relation.\n$y=2t-x;\\quad A=x(2t-x)$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-3-number-10",
+   "number": 10,
+   "lessonId": "s2-5-3",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "x>0 時，求 x+t²/x 的最小值。\n$t=11$",
+    "en": "Find the minimum of x+t²/x for x>0.\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求值為 22。",
+    "en": "The requested value is 22."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'=0\\Rightarrow x=11$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'=0\\Rightarrow x=11$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f''=242/x^3>0$",
+     "en": "Apply the stated relation and retain its conditions.\n$f''=242/x^3>0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f(11)=22$",
+     "en": "Apply the stated relation and retain its conditions.\n$f(11)=22$"
+    },
+    {
+     "zh": "負的駐點解不在正數定義域內。",
+     "en": "The negative critical solution is outside the positive domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=1-t^2/x^2$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=1-t^2/x^2$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-3-number-11",
+   "number": 11,
+   "lessonId": "s2-5-3",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "利潤 P(x)=−x²+2tx−3，0≤x≤t+2。求最大利潤。\n$t=12$",
+    "en": "Profit is P(x)=−x²+2tx−3, for 0≤x≤t+2. Find maximum profit.\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求值為 141。",
+    "en": "The requested value is 141."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=12\\text{ lies in the domain}$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=12\\text{ lies in the domain}$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(12)=141$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(12)=141$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P''=-2<0$",
+     "en": "Apply the stated relation and retain its conditions.\n$P''=-2<0$"
+    },
+    {
+     "zh": "可行頂點給出最佳利潤；此模型不是總收入。",
+     "en": "The feasible vertex gives the optimum; the model concerns profit, not gross revenue."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P\\prime(x)=2t-2x$",
+     "en": "Use this intermediate relation.\n$P\\prime(x)=2t-2x$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-3-number-12",
+   "number": 12,
+   "lessonId": "s2-5-3",
+   "chapter": "s2-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "x>0 時，求 x+t²/x 的最小值。\n$t=13$",
+    "en": "Find the minimum of x+t²/x for x>0.\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求值為 26。",
+    "en": "The requested value is 26."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'=0\\Rightarrow x=13$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'=0\\Rightarrow x=13$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f''=338/x^3>0$",
+     "en": "Apply the stated relation and retain its conditions.\n$f''=338/x^3>0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f(13)=26$",
+     "en": "Apply the stated relation and retain its conditions.\n$f(13)=26$"
+    },
+    {
+     "zh": "負的駐點解不在正數定義域內。",
+     "en": "The negative critical solution is outside the positive domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=1-t^2/x^2$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=1-t^2/x^2$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-3-number-13",
+   "number": 13,
+   "lessonId": "s2-5-3",
+   "chapter": "s2-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "利潤 P(x)=−x²+2tx−3，0≤x≤t+2。求最大利潤。\n$t=14$",
+    "en": "Profit is P(x)=−x²+2tx−3, for 0≤x≤t+2. Find maximum profit.\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求值為 193。",
+    "en": "The requested value is 193."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=14\\text{ lies in the domain}$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=14\\text{ lies in the domain}$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(14)=193$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(14)=193$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P''=-2<0$",
+     "en": "Apply the stated relation and retain its conditions.\n$P''=-2<0$"
+    },
+    {
+     "zh": "可行頂點給出最佳利潤；此模型不是總收入。",
+     "en": "The feasible vertex gives the optimum; the model concerns profit, not gross revenue."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P\\prime(x)=2t-2x$",
+     "en": "Use this intermediate relation.\n$P\\prime(x)=2t-2x$"
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "導數在研究函數中的應用",
+    "en": "Applications of derivatives"
+   },
+   "body": {
+    "zh": "用導數符號、邊界值及模型，說明極值與最佳化。",
+    "en": "Use derivative signs, boundary values and models to justify extrema and optimization."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：用導數符號、邊界值及模型，說明極值與最佳化。\n適用條件：駐點須檢查符號或二階導數；閉區間全域極值亦須比較端點。",
+    "en": "Defining relation: Use derivative signs, boundary values and models to justify extrema and optimization.\nConditions: A critical point needs a sign or second-derivative check; closed-interval global extrema also require endpoints."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "用導數符號、邊界值及模型，說明極值與最佳化。",
+    "en": "Use derivative signs, boundary values and models to justify extrema and optimization."
+   },
+   "steps": [
+    {
+     "zh": "$f\\prime>0\\Rightarrow f\\text{ increasing}$",
+     "en": "$f\\prime>0\\Rightarrow f\\text{ increasing}$"
+    }
+   ],
+   "notes": {
+    "zh": "導數為零本身不表示最大或最小。",
+    "en": "A zero derivative alone does not imply a maximum or minimum."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "駐點須檢查符號或二階導數；閉區間全域極值亦須比較端點。",
+    "en": "A critical point needs a sign or second-derivative check; closed-interval global extrema also require endpoints."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "導數為零本身不表示最大或最小。",
+    "en": "A zero derivative alone does not imply a maximum or minimum."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 x² − 4x + 1 在 [0,3] 的最小值。",
+    "en": "Minimise x² − 4x + 1 over [0,3]."
+   },
+   "steps": [
+    {
+     "zh": "配方為 (x − 2)² − 3，得最小值 −3。",
+     "en": "Completing the square gives (x − 2)² − 3 and a minimum of −3."
+    },
+    {
+     "zh": "導數在 2 由負變正，兩端點值 1、−2 都較大。",
+     "en": "The derivative changes from negative to positive at 2. Both endpoint values, 1 and −2, are larger."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n配方為 (x − 2)² − 3，得最小值 −3。\n導數在 2 由負變正，兩端點值 1、−2 都較大。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nCompleting the square gives (x − 2)² − 3 and a minimum of −3.\nThe derivative changes from negative to positive at 2. Both endpoint values, 1 and −2, are larger."
+   }
+  },
+  {
+   "title": {
+    "zh": "同一高度",
+    "en": "Same height"
+   },
+   "body": {
+    "zh": "選取一點。附近是否還有另一個輸入，給出同一個函數值？",
+    "en": "Choose a point. Is there another nearby input with the same function value?"
+   },
+   "steps": [
+    {
+     "zh": "沿水平方向檢查其他交點，再以代數核對。",
+     "en": "Look along the horizontal line for other intersections. Verify algebraically."
+    }
+   ],
+   "notes": {
+    "zh": "比較局部與整個定義域。有限視窗不足以證明單調性。",
+    "en": "Compare local and global behaviour. A finite plot alone cannot prove monotonicity."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "x^2-4*x+1",
+    "params": [],
+    "probe": true,
+    "x": 2
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-3-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-3-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-3-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 x² − 4x + 1 在 [0,3] 的最小值。\n把區間改為 (2,3]，仍能取得 −3。",
+    "en": "Minimise x² − 4x + 1 over [0,3].\nThe value −3 is still attained on (2,3]."
+   },
+   "steps": [
+    {
+     "zh": "唯一可取到該值的 2 已被排除。",
+     "en": "The sole minimiser 2 is excluded."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n唯一可取到該值的 2 已被排除。\n導數為零本身不表示最大或最小。",
+    "en": "False\nThe sole minimiser 2 is excluded.\nA zero derivative alone does not imply a maximum or minimum."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 唯一可取到該值的 2 已被排除。",
+      "en": "Recheck the conditions. The sole minimiser 2 is excluded."
+     },
+     {
+      "zh": "答對了。 唯一可取到該值的 2 已被排除。",
+      "en": "Correct. The sole minimiser 2 is excluded."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-3-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-3-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-3-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-3-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-3-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-3-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-3-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-3-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Differentiate the specified function and substitute only after differentiating.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s2-5-3-number-13"
+  }
+ ]
+}

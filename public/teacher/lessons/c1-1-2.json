@@ -1,0 +1,916 @@
+{
+ "id": "c1-1-2",
+ "chapter": "c1-1",
+ "kind": "lesson",
+ "title": {
+  "zh": "集合間的基本關係",
+  "en": "Basic relations between sets"
+ },
+ "path": "teaching/senior-math/lessons/c1-1-2/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握集合間的基本關係。",
+  "en": "Build understanding of basic relations between sets through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-1-2-example-1",
+   "number": 1,
+   "lessonId": "c1-1-2",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "A 有多少個子集？\n$|A|=3$",
+    "en": "How many subsets does A have?\n$|A|=3$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "$2^{3}=8$",
+     "en": "$2^{3}=8$"
+    },
+    {
+     "zh": "空集與原集合均須計算。",
+     "en": "The empty set and the full set both count."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "每個元素可選或不選。",
+     "en": "Each element may be included or omitted."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-2-example-2",
+   "number": 2,
+   "lessonId": "c1-1-2",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "A 有多少個真子集？\n$|A|=3$",
+    "en": "How many proper subsets does A have?\n$|A|=3$"
+   },
+   "answer": {
+    "zh": "所求值為 7。",
+    "en": "The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "$2^{3}-1=7$",
+     "en": "$2^{3}-1=7$"
+    },
+    {
+     "zh": "原集合非空時，空集仍是真子集。",
+     "en": "For a nonempty set, the empty set remains a proper subset."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "只刪去原集合。",
+     "en": "Remove only the full set."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-2-example-3",
+   "number": 3,
+   "lessonId": "c1-1-2",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "數出不含某指定元素的非空子集個數。\n$|A|=3$",
+    "en": "Count the nonempty subsets that omit one specified element.\n$|A|=3$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "$2^{2}-1=3$",
+     "en": "$2^{2}-1=3$"
+    },
+    {
+     "zh": "兩項限制均須套用。",
+     "en": "The two restrictions must both be applied."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "先排除該元素，再刪去空的選擇。",
+     "en": "First omit the element, then exclude the empty choice."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-2-number-4",
+   "number": 4,
+   "lessonId": "c1-1-2",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "A 有多少個子集？\n$|A|=4$",
+    "en": "How many subsets does A have?\n$|A|=4$"
+   },
+   "answer": {
+    "zh": "所求值為 16。",
+    "en": "The requested value is 16."
+   },
+   "steps": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "$2^{4}=16$",
+     "en": "$2^{4}=16$"
+    },
+    {
+     "zh": "空集與原集合均須計算。",
+     "en": "The empty set and the full set both count."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "每個元素可選或不選。",
+     "en": "Each element may be included or omitted."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-2-number-5",
+   "number": 5,
+   "lessonId": "c1-1-2",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "A 有多少個真子集？\n$|A|=4$",
+    "en": "How many proper subsets does A have?\n$|A|=4$"
+   },
+   "answer": {
+    "zh": "所求值為 15。",
+    "en": "The requested value is 15."
+   },
+   "steps": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "$2^{4}-1=15$",
+     "en": "$2^{4}-1=15$"
+    },
+    {
+     "zh": "原集合非空時，空集仍是真子集。",
+     "en": "For a nonempty set, the empty set remains a proper subset."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "只刪去原集合。",
+     "en": "Remove only the full set."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-2-number-6",
+   "number": 6,
+   "lessonId": "c1-1-2",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "有多少個子集必須包含某指定元素？\n$|A|=4$",
+    "en": "How many subsets must contain one specified element?\n$|A|=4$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "$2^{3}=8$",
+     "en": "$2^{3}=8$"
+    },
+    {
+     "zh": "必選元素不增加二選一的自由度。",
+     "en": "A required element contributes no extra binary choice."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "固定該元素，其餘仍可自由選擇。",
+     "en": "Fix that element; the others remain free."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-2-written-7",
+   "number": 7,
+   "lessonId": "c1-1-2",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "解釋兩敘述為何等價。\n$0\\in A;\\quad \\{0\\}\\subseteq A$",
+    "en": "Explain why these statements are equivalent.\n$0\\in A;\\quad \\{0\\}\\subseteq A$"
+   },
+   "answer": {
+    "zh": "兩者均表示零屬於 A。",
+    "en": "Both say that zero belongs to A."
+   },
+   "steps": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "$\\{0\\}\\subseteq A\\iff(\\forall x\\in\\{0\\},x\\in A)\\iff0\\in A$",
+     "en": "$\\{0\\}\\subseteq A\\iff(\\forall x\\in\\{0\\},x\\in A)\\iff0\\in A$"
+    },
+    {
+     "zh": "屬於與包含所涉及的物件類型不同。",
+     "en": "Membership and inclusion use different types of objects."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "單元素集只有一個元素須檢查。",
+     "en": "A singleton has one element to check."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-2-written-8",
+   "number": 8,
+   "lessonId": "c1-1-2",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "證明空集是任意集合的子集。\n$\\varnothing\\subseteq A$",
+    "en": "Prove that the empty set is a subset of every set.\n$\\varnothing\\subseteq A$"
+   },
+   "answer": {
+    "zh": "空集中沒有元素能違反包含條件。",
+    "en": "No element of the empty set can violate inclusion."
+   },
+   "steps": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "$\\neg(\\varnothing\\subseteq A)\\Rightarrow\\exists x\\in\\varnothing:x\\notin A$",
+     "en": "$\\neg(\\varnothing\\subseteq A)\\Rightarrow\\exists x\\in\\varnothing:x\\notin A$"
+    },
+    {
+     "zh": "所要求的反例不可能存在。",
+     "en": "The proposed counterexample cannot exist."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "反例首先須屬於空集。",
+     "en": "A counterexample would have to belong to the empty set."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-2-written-9",
+   "number": 9,
+   "lessonId": "c1-1-2",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "證明包含關係的傳遞性。\n$A\\subseteq B,\\ B\\subseteq C$",
+    "en": "Prove transitivity of inclusion.\n$A\\subseteq B,\\ B\\subseteq C$"
+   },
+   "answer": {
+    "zh": "A 的每個元素均屬於 C。",
+    "en": "Every member of A is a member of C."
+   },
+   "steps": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "$x\\in A\\Rightarrow x\\in B\\Rightarrow x\\in C$",
+     "en": "$x\\in A\\Rightarrow x\\in B\\Rightarrow x\\in C$"
+    },
+    {
+     "zh": "任意元素的論證能證明整個集合的包含關係。",
+     "en": "An arbitrary-element argument proves the inclusion for the whole set."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "沿兩個包含關係追蹤任意元素。",
+     "en": "Follow an arbitrary element through the two inclusions."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-2-number-10",
+   "number": 10,
+   "lessonId": "c1-1-2",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "數出不含某指定元素的非空子集個數。\n$|A|=4$",
+    "en": "Count the nonempty subsets that omit one specified element.\n$|A|=4$"
+   },
+   "answer": {
+    "zh": "所求值為 7。",
+    "en": "The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "$2^{3}-1=7$",
+     "en": "$2^{3}-1=7$"
+    },
+    {
+     "zh": "兩項限制均須套用。",
+     "en": "The two restrictions must both be applied."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "先排除該元素，再刪去空的選擇。",
+     "en": "First omit the element, then exclude the empty choice."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-2-number-11",
+   "number": 11,
+   "lessonId": "c1-1-2",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "A 有多少個子集？\n$|A|=5$",
+    "en": "How many subsets does A have?\n$|A|=5$"
+   },
+   "answer": {
+    "zh": "所求值為 32。",
+    "en": "The requested value is 32."
+   },
+   "steps": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "$2^{5}=32$",
+     "en": "$2^{5}=32$"
+    },
+    {
+     "zh": "空集與原集合均須計算。",
+     "en": "The empty set and the full set both count."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "每個元素可選或不選。",
+     "en": "Each element may be included or omitted."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-2-number-12",
+   "number": 12,
+   "lessonId": "c1-1-2",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "A 有多少個真子集？\n$|A|=5$",
+    "en": "How many proper subsets does A have?\n$|A|=5$"
+   },
+   "answer": {
+    "zh": "所求值為 31。",
+    "en": "The requested value is 31."
+   },
+   "steps": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "$2^{5}-1=31$",
+     "en": "$2^{5}-1=31$"
+    },
+    {
+     "zh": "原集合非空時，空集仍是真子集。",
+     "en": "For a nonempty set, the empty set remains a proper subset."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "只刪去原集合。",
+     "en": "Remove only the full set."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-2-number-13",
+   "number": 13,
+   "lessonId": "c1-1-2",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "有多少個子集必須包含某指定元素？\n$|A|=5$",
+    "en": "How many subsets must contain one specified element?\n$|A|=5$"
+   },
+   "answer": {
+    "zh": "所求值為 16。",
+    "en": "The requested value is 16."
+   },
+   "steps": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "$2^{4}=16$",
+     "en": "$2^{4}=16$"
+    },
+    {
+     "zh": "必選元素不增加二選一的自由度。",
+     "en": "A required element contributes no extra binary choice."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "逐個元素使用包含關係的定義。",
+     "en": "Apply the element-by-element definition of inclusion."
+    },
+    {
+     "zh": "固定該元素，其餘仍可自由選擇。",
+     "en": "Fix that element; the others remain free."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "集合間的基本關係",
+    "en": "Basic relations between sets"
+   },
+   "body": {
+    "zh": "在明確條件下運用集合間的基本關係。",
+    "en": "Apply basic relations between sets with explicit conditions."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "在明確條件下運用集合間的基本關係。\n包含：A 每個元素均須屬於 B。\n相等：相等要求互相包含。",
+    "en": "Apply basic relations between sets with explicit conditions.\nInclusion: Every member of A must belong to B.\nEquality: Equality requires inclusion in both directions."
+   }
+  },
+  {
+   "title": {
+    "zh": "包含",
+    "en": "Inclusion"
+   },
+   "body": {
+    "zh": "A 每個元素均須屬於 B。",
+    "en": "Every member of A must belong to B."
+   },
+   "steps": [
+    {
+     "zh": "$A\\subseteq B$",
+     "en": "$A\\subseteq B$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：A 每個元素均須屬於 B。",
+    "en": "Expected reasoning: Every member of A must belong to B."
+   }
+  },
+  {
+   "title": {
+    "zh": "相等",
+    "en": "Equality"
+   },
+   "body": {
+    "zh": "相等要求互相包含。",
+    "en": "Equality requires inclusion in both directions."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：A 每個元素均須屬於 B。",
+    "en": "Expected reasoning: Every member of A must belong to B."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "A = {1,2}，B = {1,2,3}。A 是 B 的真子集嗎？",
+    "en": "Is A = {1,2} a proper subset of B = {1,2,3}?"
+   },
+   "steps": [
+    {
+     "zh": "逐個檢查 1 和 2 都屬 B，再找出 B 中額外的 3。",
+     "en": "Verify 1 and 2 are in B. The element 3 is extra."
+    },
+    {
+     "zh": "計算 A ∩ B = A，而 A ≠ B。",
+     "en": "Check that A ∩ B = A and A ≠ B."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n逐個檢查 1 和 2 都屬 B，再找出 B 中額外的 3。\n計算 A ∩ B = A，而 A ≠ B。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nVerify 1 and 2 are in B. The element 3 is extra.\nCheck that A ∩ B = A and A ≠ B."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "逐個元素使用包含關係的定義。",
+    "en": "Apply the element-by-element definition of inclusion."
+   },
+   "questionId": "c1-1-2-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "逐個元素使用包含關係的定義。",
+    "en": "Apply the element-by-element definition of inclusion."
+   },
+   "questionId": "c1-1-2-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "逐個元素使用包含關係的定義。",
+    "en": "Apply the element-by-element definition of inclusion."
+   },
+   "questionId": "c1-1-2-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "A = {1,2}，B = {1,2,3}。A 是 B 的真子集嗎？\n只知道有限集 A 比 B 少一個元素，已足夠。",
+    "en": "Is A = {1,2} a proper subset of B = {1,2,3}?\nOne fewer element in a finite set guarantees inclusion."
+   },
+   "steps": [
+    {
+     "zh": "{4,5} 也比 B 少一個元素，但不是子集。",
+     "en": "The set {4,5} also has one fewer element but is not contained in B."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n{4,5} 也比 B 少一個元素，但不是子集。\n區分元素及其單元素集。",
+    "en": "False\nThe set {4,5} also has one fewer element but is not contained in B.\nDistinguish an element from its singleton set."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 {4,5} 也比 B 少一個元素，但不是子集。",
+      "en": "Recheck the conditions. The set {4,5} also has one fewer element but is not contained in B."
+     },
+     {
+      "zh": "答對了。 {4,5} 也比 B 少一個元素，但不是子集。",
+      "en": "Correct. The set {4,5} also has one fewer element but is not contained in B."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "逐個元素使用包含關係的定義。",
+    "en": "Apply the element-by-element definition of inclusion."
+   },
+   "questionId": "c1-1-2-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "逐個元素使用包含關係的定義。",
+    "en": "Apply the element-by-element definition of inclusion."
+   },
+   "questionId": "c1-1-2-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "逐個元素使用包含關係的定義。",
+    "en": "Apply the element-by-element definition of inclusion."
+   },
+   "questionId": "c1-1-2-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "逐個元素使用包含關係的定義。",
+    "en": "Apply the element-by-element definition of inclusion."
+   },
+   "questionId": "c1-1-2-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "逐個元素使用包含關係的定義。",
+    "en": "Apply the element-by-element definition of inclusion."
+   },
+   "questionId": "c1-1-2-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "逐個元素使用包含關係的定義。",
+    "en": "Apply the element-by-element definition of inclusion."
+   },
+   "questionId": "c1-1-2-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "逐個元素使用包含關係的定義。",
+    "en": "Apply the element-by-element definition of inclusion."
+   },
+   "questionId": "c1-1-2-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "逐個元素使用包含關係的定義。",
+    "en": "Apply the element-by-element definition of inclusion."
+   },
+   "questionId": "c1-1-2-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "逐個元素使用包含關係的定義。",
+    "en": "Apply the element-by-element definition of inclusion."
+   },
+   "questionId": "c1-1-2-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "逐個元素使用包含關係的定義。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Apply the element-by-element definition of inclusion.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-1-2-number-13"
+  }
+ ]
+}

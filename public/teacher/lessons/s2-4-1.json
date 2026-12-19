@@ -1,0 +1,928 @@
+{
+ "id": "s2-4-1",
+ "chapter": "s2-4",
+ "kind": "lesson",
+ "title": {
+  "zh": "數列的概念",
+  "en": "Concept of a sequence"
+ },
+ "path": "teaching/senior-math/lessons/s2-4-1/",
+ "count": 13,
+ "summary": {
+  "zh": "連結通項、遞推關係及部分和。",
+  "en": "Connect general terms, recurrence relations and partial sums."
+ },
+ "questions": [
+  {
+   "id": "s2-4-1-example-1",
+   "number": 1,
+   "lessonId": "s2-4-1",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求 a3。\n$a_n=2n+1$",
+    "en": "Find a3.\n$a_n=2n+1$"
+   },
+   "answer": {
+    "zh": "所求值為 7。",
+    "en": "The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_3=2\\cdot3+1=7$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_3=2\\cdot3+1=7$"
+    },
+    {
+     "zh": "下標須代入每個 n 的位置。",
+     "en": "The index is substituted in every occurrence of n."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a_3=3t+1$",
+     "en": "Use this intermediate relation.\n$a_3=3t+1$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-1-example-2",
+   "number": 2,
+   "lessonId": "s2-4-1",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求使 an>t 的最小正整數下標。\n$a_n=2n-1,\\quad t=3$",
+    "en": "Find the smallest positive index with an>t.\n$a_n=2n-1,\\quad t=3$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n>2$",
+     "en": "Apply the stated relation and retain its conditions.\n$n>2$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n_{\\min}=3$",
+     "en": "Apply the stated relation and retain its conditions.\n$n_{\\min}=3$"
+    },
+    {
+     "zh": "嚴格不等式及整數下標要求取下一個較大整數。",
+     "en": "A strict inequality and an integer index require the next larger integer."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "使用此中間關係式。\n$2n-1>t$",
+     "en": "Use this intermediate relation.\n$2n-1>t$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-1-example-3",
+   "number": 3,
+   "lessonId": "s2-4-1",
+   "chapter": "s2-4",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "證明此數列嚴格遞增。\n$a_n=1-\\frac{4}{n+1},\\quad n\\ge1$",
+    "en": "Prove that the sequence is strictly increasing.\n$a_n=1-\\frac{4}{n+1},\\quad n\\ge1$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$a_{n+1}-a_n>0$",
+    "en": "The requested relation or conclusion is shown below.\n$a_{n+1}-a_n>0$"
+   },
+   "steps": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_{n+1}-a_n=4/[(n+1)(n+2)]>0$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_{n+1}-a_n=4/[(n+1)(n+2)]>0$"
+    },
+    {
+     "zh": "分母及 t 均為正，故所有允許下標均有遞增性。",
+     "en": "Positive denominators and t>0 establish monotonicity for every allowed index."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "比較相鄰兩項。",
+     "en": "Compare consecutive terms."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-4-1-number-4",
+   "number": 4,
+   "lessonId": "s2-4-1",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 a3。\n$a_n=5n+1$",
+    "en": "Find a3.\n$a_n=5n+1$"
+   },
+   "answer": {
+    "zh": "所求值為 16。",
+    "en": "The requested value is 16."
+   },
+   "steps": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_3=5\\cdot3+1=16$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_3=5\\cdot3+1=16$"
+    },
+    {
+     "zh": "下標須代入每個 n 的位置。",
+     "en": "The index is substituted in every occurrence of n."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a_3=3t+1$",
+     "en": "Use this intermediate relation.\n$a_3=3t+1$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-1-number-5",
+   "number": 5,
+   "lessonId": "s2-4-1",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "由遞推式求 a4。\n$a_1=2,\\quad a_{n+1}=a_n+6$",
+    "en": "Find a4 from the recurrence.\n$a_1=2,\\quad a_{n+1}=a_n+6$"
+   },
+   "answer": {
+    "zh": "所求值為 20。",
+    "en": "The requested value is 20."
+   },
+   "steps": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_2=8,\\ a_3=14,\\ a_4=20$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_2=8,\\ a_3=14,\\ a_4=20$"
+    },
+    {
+     "zh": "從下標1到4須作三次遞推。",
+     "en": "Three transitions lead from index 1 to index 4."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a_4=a_1+3t$",
+     "en": "Use this intermediate relation.\n$a_4=a_1+3t$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-1-number-6",
+   "number": 6,
+   "lessonId": "s2-4-1",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 a1。\n$S_n=n^2+7\\quad(n\\ge1)$",
+    "en": "Find a1.\n$S_n=n^2+7\\quad(n\\ge1)$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_1=1^2+7=8$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_1=1^2+7=8$"
+    },
+    {
+     "zh": "公式未指定 n=0；減去外推的 S0 會錯誤消去常數。",
+     "en": "The formula was not given at n=0; subtracting its extrapolated S0 would lose the constant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a_1=S_1$",
+     "en": "Use this intermediate relation.\n$a_1=S_1$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-1-number-7",
+   "number": 7,
+   "lessonId": "s2-4-1",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 a5。\n$S_n=8n^2+1\\quad(n\\ge1)$",
+    "en": "Find a5.\n$S_n=8n^2+1\\quad(n\\ge1)$"
+   },
+   "answer": {
+    "zh": "所求值為 72。",
+    "en": "The requested value is 72."
+   },
+   "steps": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_5=(200+1)-(128+1)=72$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_5=(200+1)-(128+1)=72$"
+    },
+    {
+     "zh": "n≥2 時，相鄰部分和之差會消去常數。",
+     "en": "For n≥2 the constants cancel in successive differences."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a_5=S_5-S_4$",
+     "en": "Use this intermediate relation.\n$a_5=S_5-S_4$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-1-number-8",
+   "number": 8,
+   "lessonId": "s2-4-1",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 a5。\n$S_n=9n^2+1\\quad(n\\ge1)$",
+    "en": "Find a5.\n$S_n=9n^2+1\\quad(n\\ge1)$"
+   },
+   "answer": {
+    "zh": "所求值為 81。",
+    "en": "The requested value is 81."
+   },
+   "steps": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_5=(225+1)-(144+1)=81$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_5=(225+1)-(144+1)=81$"
+    },
+    {
+     "zh": "n≥2 時，相鄰部分和之差會消去常數。",
+     "en": "For n≥2 the constants cancel in successive differences."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a_5=S_5-S_4$",
+     "en": "Use this intermediate relation.\n$a_5=S_5-S_4$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-1-number-9",
+   "number": 9,
+   "lessonId": "s2-4-1",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求使 an>t 的最小正整數下標。\n$a_n=2n-1,\\quad t=10$",
+    "en": "Find the smallest positive index with an>t.\n$a_n=2n-1,\\quad t=10$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n>5.5$",
+     "en": "Apply the stated relation and retain its conditions.\n$n>5.5$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n_{\\min}=6$",
+     "en": "Apply the stated relation and retain its conditions.\n$n_{\\min}=6$"
+    },
+    {
+     "zh": "嚴格不等式及整數下標要求取下一個較大整數。",
+     "en": "A strict inequality and an integer index require the next larger integer."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "使用此中間關係式。\n$2n-1>t$",
+     "en": "Use this intermediate relation.\n$2n-1>t$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-1-number-10",
+   "number": 10,
+   "lessonId": "s2-4-1",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求前 t 項和。\n$a_n=\\frac1{n(n+1)},\\quad t=11$",
+    "en": "Find the sum of the first t terms.\n$a_n=\\frac1{n(n+1)},\\quad t=11$"
+   },
+   "answer": {
+    "zh": "所求值為 0.916666666667。",
+    "en": "The requested value is 0.916666666667."
+   },
+   "steps": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_t=(1-1/2)+(1/2-1/3)+\\cdots+(1/11-1/12)$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_t=(1-1/2)+(1/2-1/3)+\\cdots+(1/11-1/12)$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_t=1-1/12=11/12$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_t=1-1/12=11/12$"
+    },
+    {
+     "zh": "裂項相消後須保留兩個邊界項。",
+     "en": "Retain the two boundary terms after telescoping."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "使用此中間關係式。\n$1/[n(n+1)]=1/n-1/(n+1)$",
+     "en": "Use this intermediate relation.\n$1/[n(n+1)]=1/n-1/(n+1)$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-1-written-11",
+   "number": 11,
+   "lessonId": "s2-4-1",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "證明此數列嚴格遞增。\n$a_n=1-\\frac{12}{n+1},\\quad n\\ge1$",
+    "en": "Prove that the sequence is strictly increasing.\n$a_n=1-\\frac{12}{n+1},\\quad n\\ge1$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$a_{n+1}-a_n>0$",
+    "en": "The requested relation or conclusion is shown below.\n$a_{n+1}-a_n>0$"
+   },
+   "steps": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_{n+1}-a_n=12/[(n+1)(n+2)]>0$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_{n+1}-a_n=12/[(n+1)(n+2)]>0$"
+    },
+    {
+     "zh": "分母及 t 均為正，故所有允許下標均有遞增性。",
+     "en": "Positive denominators and t>0 establish monotonicity for every allowed index."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "比較相鄰兩項。",
+     "en": "Compare consecutive terms."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-4-1-number-12",
+   "number": 12,
+   "lessonId": "s2-4-1",
+   "chapter": "s2-4",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求前 t 項和。\n$a_n=\\frac1{n(n+1)},\\quad t=13$",
+    "en": "Find the sum of the first t terms.\n$a_n=\\frac1{n(n+1)},\\quad t=13$"
+   },
+   "answer": {
+    "zh": "所求值為 0.928571428571。",
+    "en": "The requested value is 0.928571428571."
+   },
+   "steps": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_t=(1-1/2)+(1/2-1/3)+\\cdots+(1/13-1/14)$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_t=(1-1/2)+(1/2-1/3)+\\cdots+(1/13-1/14)$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_t=1-1/14=13/14$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_t=1-1/14=13/14$"
+    },
+    {
+     "zh": "裂項相消後須保留兩個邊界項。",
+     "en": "Retain the two boundary terms after telescoping."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "使用此中間關係式。\n$1/[n(n+1)]=1/n-1/(n+1)$",
+     "en": "Use this intermediate relation.\n$1/[n(n+1)]=1/n-1/(n+1)$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-1-written-13",
+   "number": 13,
+   "lessonId": "s2-4-1",
+   "chapter": "s2-4",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "證明此數列嚴格遞增。\n$a_n=1-\\frac{14}{n+1},\\quad n\\ge1$",
+    "en": "Prove that the sequence is strictly increasing.\n$a_n=1-\\frac{14}{n+1},\\quad n\\ge1$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$a_{n+1}-a_n>0$",
+    "en": "The requested relation or conclusion is shown below.\n$a_{n+1}-a_n>0$"
+   },
+   "steps": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_{n+1}-a_n=14/[(n+1)(n+2)]>0$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_{n+1}-a_n=14/[(n+1)(n+2)]>0$"
+    },
+    {
+     "zh": "分母及 t 均為正，故所有允許下標均有遞增性。",
+     "en": "Positive denominators and t>0 establish monotonicity for every allowed index."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先表示各項或部分和，再作化簡。",
+     "en": "Express the indexed terms or partial sums before simplifying."
+    },
+    {
+     "zh": "比較相鄰兩項。",
+     "en": "Compare consecutive terms."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "數列的概念",
+    "en": "Concept of a sequence"
+   },
+   "body": {
+    "zh": "連結通項、遞推關係及部分和。",
+    "en": "Connect general terms, recurrence relations and partial sums."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：連結通項、遞推關係及部分和。\n適用條件：下標為正整數；a1=S1 須獨立處理。",
+    "en": "Defining relation: Connect general terms, recurrence relations and partial sums.\nConditions: Indices are positive integers; a1=S1 needs separate treatment."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "連結通項、遞推關係及部分和。",
+    "en": "Connect general terms, recurrence relations and partial sums."
+   },
+   "steps": [
+    {
+     "zh": "$a_n=S_n-S_{n-1}\\ (n\\ge2)$",
+     "en": "$a_n=S_n-S_{n-1}\\ (n\\ge2)$"
+    }
+   ],
+   "notes": {
+    "zh": "把只對 n≥1 成立的公式延伸到 S0，可能得到錯誤首項。",
+    "en": "Using S0 from a formula stated only for n≥1 can give a wrong first term."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "下標為正整數；a1=S1 須獨立處理。",
+    "en": "Indices are positive integers; a1=S1 needs separate treatment."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把只對 n≥1 成立的公式延伸到 S0，可能得到錯誤首項。",
+    "en": "Using S0 from a formula stated only for n≥1 can give a wrong first term."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "$a_n=2n+1$，求第三項。",
+    "en": "Find the third term of $a_n=2n+1$."
+   },
+   "steps": [
+    {
+     "zh": "代 n = 3，得 7。",
+     "en": "Substitute n = 3 to obtain 7."
+    },
+    {
+     "zh": "由首項 3 連加兩次 2。",
+     "en": "Start from 3 and add 2 twice."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n代 n = 3，得 7。\n由首項 3 連加兩次 2。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nSubstitute n = 3 to obtain 7.\nStart from 3 and add 2 twice."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示各項或部分和，再作化簡。",
+    "en": "Express the indexed terms or partial sums before simplifying."
+   },
+   "questionId": "s2-4-1-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示各項或部分和，再作化簡。",
+    "en": "Express the indexed terms or partial sums before simplifying."
+   },
+   "questionId": "s2-4-1-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示各項或部分和，再作化簡。",
+    "en": "Express the indexed terms or partial sums before simplifying."
+   },
+   "questionId": "s2-4-1-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "$a_n=2n+1$，求第三項。\n只給首三項 3、5、7，第四項必為 9。",
+    "en": "Find the third term of $a_n=2n+1$.\nKnowing just 3, 5, 7 forces the fourth term to be 9."
+   },
+   "steps": [
+    {
+     "zh": "沒有指定規律，第四項也可以是 10。",
+     "en": "Without a rule the next term could be 10."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n沒有指定規律，第四項也可以是 10。\n把只對 n≥1 成立的公式延伸到 S0，可能得到錯誤首項。",
+    "en": "False\nWithout a rule the next term could be 10.\nUsing S0 from a formula stated only for n≥1 can give a wrong first term."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 沒有指定規律，第四項也可以是 10。",
+      "en": "Recheck the conditions. Without a rule the next term could be 10."
+     },
+     {
+      "zh": "答對了。 沒有指定規律，第四項也可以是 10。",
+      "en": "Correct. Without a rule the next term could be 10."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示各項或部分和，再作化簡。",
+    "en": "Express the indexed terms or partial sums before simplifying."
+   },
+   "questionId": "s2-4-1-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示各項或部分和，再作化簡。",
+    "en": "Express the indexed terms or partial sums before simplifying."
+   },
+   "questionId": "s2-4-1-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示各項或部分和，再作化簡。",
+    "en": "Express the indexed terms or partial sums before simplifying."
+   },
+   "questionId": "s2-4-1-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示各項或部分和，再作化簡。",
+    "en": "Express the indexed terms or partial sums before simplifying."
+   },
+   "questionId": "s2-4-1-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示各項或部分和，再作化簡。",
+    "en": "Express the indexed terms or partial sums before simplifying."
+   },
+   "questionId": "s2-4-1-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示各項或部分和，再作化簡。",
+    "en": "Express the indexed terms or partial sums before simplifying."
+   },
+   "questionId": "s2-4-1-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示各項或部分和，再作化簡。",
+    "en": "Express the indexed terms or partial sums before simplifying."
+   },
+   "questionId": "s2-4-1-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示各項或部分和，再作化簡。",
+    "en": "Express the indexed terms or partial sums before simplifying."
+   },
+   "questionId": "s2-4-1-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示各項或部分和，再作化簡。",
+    "en": "Express the indexed terms or partial sums before simplifying."
+   },
+   "questionId": "s2-4-1-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先表示各項或部分和，再作化簡。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Express the indexed terms or partial sums before simplifying.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s2-4-1-written-13"
+  }
+ ]
+}

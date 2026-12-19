@@ -1,0 +1,938 @@
+{
+ "id": "s1-2-1",
+ "chapter": "s1-2",
+ "kind": "lesson",
+ "title": {
+  "zh": "直線的傾斜角與斜率",
+  "en": "Inclination and slope of a line"
+ },
+ "path": "teaching/senior-math/lessons/s1-2-1/",
+ "count": 13,
+ "summary": {
+  "zh": "連結斜率、傾斜角及平行垂直方向，並處理鉛直直線。",
+  "en": "Connect slope, inclination and parallel/perpendicular directions, including vertical lines."
+ },
+ "questions": [
+  {
+   "id": "s1-2-1-example-1",
+   "number": 1,
+   "lessonId": "s1-2-1",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求 AB 的斜率。\n$A=(1,2),\\ B=(3,6)$",
+    "en": "Find the slope of AB.\n$A=(1,2),\\ B=(3,6)$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m=(6-2)/(3-1)=2$",
+     "en": "Apply the stated relation and retain its conditions.\n$m=(6-2)/(3-1)=2$"
+    },
+    {
+     "zh": "分子分母必須使用一致的兩點次序。",
+     "en": "Use consistent order in numerator and denominator."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$m=\\Delta y/\\Delta x$",
+     "en": "Use this intermediate relation.\n$m=\\Delta y/\\Delta x$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-1-example-2",
+   "number": 2,
+   "lessonId": "s1-2-1",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求 a，使兩條非鉛直直線平行。\n$y=(2a+1)x+3,\\quad y=7x-1$",
+    "en": "Find a so that the two nonvertical lines are parallel.\n$y=(2a+1)x+3,\\quad y=7x-1$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2a+1=7\\Rightarrow a=3$",
+     "en": "Apply the stated relation and retain its conditions.\n$2a+1=7\\Rightarrow a=3$"
+    },
+    {
+     "zh": "斜率相同且截距不同，保證為兩條相異平行線。",
+     "en": "Different intercepts ensure distinct parallel lines once slopes match."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$2a+1=2t+1$",
+     "en": "Use this intermediate relation.\n$2a+1=2t+1$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-1-example-3",
+   "number": 3,
+   "lessonId": "s1-2-1",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "通過 O 的直線與 A=(t,1)、B=(t,3) 的線段相交。求斜率範圍。\n$t=4$",
+    "en": "Lines through O meet the segment from A=(t,1) to B=(t,3). Find the slope range.\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\frac1{4}\\le m\\le\\frac3{4}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\frac1{4}\\le m\\le\\frac3{4}$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$1\\le 4m\\le3$",
+     "en": "Apply the stated relation and retain its conditions.\n$1\\le 4m\\le3$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$1/4\\le m\\le3/4$",
+     "en": "Apply the stated relation and retain its conditions.\n$1/4\\le m\\le3/4$"
+    },
+    {
+     "zh": "線段給出閉區間；若改成整條支撐直線，答案會改變。",
+     "en": "A segment gives a closed range; replacing it by the full supporting line would change the answer."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$y=mt,\\quad 1\\le y\\le3$",
+     "en": "Use this intermediate relation.\n$y=mt,\\quad 1\\le y\\le3$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-1-number-4",
+   "number": 4,
+   "lessonId": "s1-2-1",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 AB 的斜率。\n$A=(1,2),\\ B=(3,12)$",
+    "en": "Find the slope of AB.\n$A=(1,2),\\ B=(3,12)$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m=(12-2)/(3-1)=5$",
+     "en": "Apply the stated relation and retain its conditions.\n$m=(12-2)/(3-1)=5$"
+    },
+    {
+     "zh": "分子分母必須使用一致的兩點次序。",
+     "en": "Use consistent order in numerator and denominator."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$m=\\Delta y/\\Delta x$",
+     "en": "Use this intermediate relation.\n$m=\\Delta y/\\Delta x$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-1-number-5",
+   "number": 5,
+   "lessonId": "s1-2-1",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "直線傾斜角為135°。求斜率。\n$m=\\tan135^\\circ$",
+    "en": "A line has inclination 135°. Find its slope.\n$m=\\tan135^\\circ$"
+   },
+   "answer": {
+    "zh": "所求值為 -1。",
+    "en": "The requested value is -1."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m=-1$",
+     "en": "Apply the stated relation and retain its conditions.\n$m=-1$"
+    },
+    {
+     "zh": "傾斜角在 [0°,180°)；第二象限的正切為負。",
+     "en": "Inclination lies in [0°,180°); a second-quadrant angle has negative tangent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\tan(180^\\circ-45^\\circ)=-\\tan45^\\circ$",
+     "en": "Use this intermediate relation.\n$\\tan(180^\\circ-45^\\circ)=-\\tan45^\\circ$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-1-written-6",
+   "number": 6,
+   "lessonId": "s1-2-1",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "描述此直線的傾斜角及斜率。\n$x=7$",
+    "en": "Describe the inclination and slope of the line.\n$x=7$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\alpha=90^\\circ;\\quad m\\text{ undefined}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\alpha=90^\\circ;\\quad m\\text{ undefined}$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m=\\Delta y/0\\text{ is not defined}$",
+     "en": "Apply the stated relation and retain its conditions.\n$m=\\Delta y/0\\text{ is not defined}$"
+    },
+    {
+     "zh": "不要把未定義的斜率當作數值無窮大。",
+     "en": "Do not replace an undefined slope by the number infinity."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\Delta x=0$",
+     "en": "Use this intermediate relation.\n$\\Delta x=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-1-number-7",
+   "number": 7,
+   "lessonId": "s1-2-1",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求垂直於 y=tx+1 的直線斜率。\n$t=8$",
+    "en": "Find the slope of a line perpendicular to y=tx+1.\n$t=8$"
+   },
+   "answer": {
+    "zh": "所求值為 -0.125。",
+    "en": "The requested value is -0.125."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m_2=-1/8$",
+     "en": "Apply the stated relation and retain its conditions.\n$m_2=-1/8$"
+    },
+    {
+     "zh": "所給斜率非零，可以使用負倒數法則。",
+     "en": "The given slope is nonzero, so the negative reciprocal rule applies."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$m_1m_2=-1$",
+     "en": "Use this intermediate relation.\n$m_1m_2=-1$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-1-number-8",
+   "number": 8,
+   "lessonId": "s1-2-1",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求垂直於 y=tx+1 的直線斜率。\n$t=9$",
+    "en": "Find the slope of a line perpendicular to y=tx+1.\n$t=9$"
+   },
+   "answer": {
+    "zh": "所求值為 -0.111111111111。",
+    "en": "The requested value is -0.111111111111."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m_2=-1/9$",
+     "en": "Apply the stated relation and retain its conditions.\n$m_2=-1/9$"
+    },
+    {
+     "zh": "所給斜率非零，可以使用負倒數法則。",
+     "en": "The given slope is nonzero, so the negative reciprocal rule applies."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$m_1m_2=-1$",
+     "en": "Use this intermediate relation.\n$m_1m_2=-1$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-1-number-9",
+   "number": 9,
+   "lessonId": "s1-2-1",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 a，使兩條非鉛直直線平行。\n$y=(2a+1)x+3,\\quad y=21x-1$",
+    "en": "Find a so that the two nonvertical lines are parallel.\n$y=(2a+1)x+3,\\quad y=21x-1$"
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2a+1=21\\Rightarrow a=10$",
+     "en": "Apply the stated relation and retain its conditions.\n$2a+1=21\\Rightarrow a=10$"
+    },
+    {
+     "zh": "斜率相同且截距不同，保證為兩條相異平行線。",
+     "en": "Different intercepts ensure distinct parallel lines once slopes match."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$2a+1=2t+1$",
+     "en": "Use this intermediate relation.\n$2a+1=2t+1$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-1-number-10",
+   "number": 10,
+   "lessonId": "s1-2-1",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求斜率為0及 t 的兩直線銳角之正切。\n$t=11$",
+    "en": "Find the tangent of the acute angle between slopes 0 and t.\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求值為 11。",
+    "en": "The requested value is 11."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\tan\\theta=|(11-0)/(1+0)|=11$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\tan\\theta=|(11-0)/(1+0)|=11$"
+    },
+    {
+     "zh": "此題分母非零；垂直直線須另行處理。",
+     "en": "The denominator is nonzero here; perpendicular lines require separate handling."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\tan\\theta=|(m_2-m_1)/(1+m_1m_2)|$",
+     "en": "Use this intermediate relation.\n$\\tan\\theta=|(m_2-m_1)/(1+m_1m_2)|$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-1-written-11",
+   "number": 11,
+   "lessonId": "s1-2-1",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "通過 O 的直線與 A=(t,1)、B=(t,3) 的線段相交。求斜率範圍。\n$t=12$",
+    "en": "Lines through O meet the segment from A=(t,1) to B=(t,3). Find the slope range.\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\frac1{12}\\le m\\le\\frac3{12}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\frac1{12}\\le m\\le\\frac3{12}$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$1\\le 12m\\le3$",
+     "en": "Apply the stated relation and retain its conditions.\n$1\\le 12m\\le3$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$1/12\\le m\\le3/12$",
+     "en": "Apply the stated relation and retain its conditions.\n$1/12\\le m\\le3/12$"
+    },
+    {
+     "zh": "線段給出閉區間；若改成整條支撐直線，答案會改變。",
+     "en": "A segment gives a closed range; replacing it by the full supporting line would change the answer."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$y=mt,\\quad 1\\le y\\le3$",
+     "en": "Use this intermediate relation.\n$y=mt,\\quad 1\\le y\\le3$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-1-number-12",
+   "number": 12,
+   "lessonId": "s1-2-1",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求斜率為0及 t 的兩直線銳角之正切。\n$t=13$",
+    "en": "Find the tangent of the acute angle between slopes 0 and t.\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求值為 13。",
+    "en": "The requested value is 13."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\tan\\theta=|(13-0)/(1+0)|=13$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\tan\\theta=|(13-0)/(1+0)|=13$"
+    },
+    {
+     "zh": "此題分母非零；垂直直線須另行處理。",
+     "en": "The denominator is nonzero here; perpendicular lines require separate handling."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\tan\\theta=|(m_2-m_1)/(1+m_1m_2)|$",
+     "en": "Use this intermediate relation.\n$\\tan\\theta=|(m_2-m_1)/(1+m_1m_2)|$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-1-written-13",
+   "number": 13,
+   "lessonId": "s1-2-1",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "通過 O 的直線與 A=(t,1)、B=(t,3) 的線段相交。求斜率範圍。\n$t=14$",
+    "en": "Lines through O meet the segment from A=(t,1) to B=(t,3). Find the slope range.\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\frac1{14}\\le m\\le\\frac3{14}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\frac1{14}\\le m\\le\\frac3{14}$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$1\\le 14m\\le3$",
+     "en": "Apply the stated relation and retain its conditions.\n$1\\le 14m\\le3$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$1/14\\le m\\le3/14$",
+     "en": "Apply the stated relation and retain its conditions.\n$1/14\\le m\\le3/14$"
+    },
+    {
+     "zh": "線段給出閉區間；若改成整條支撐直線，答案會改變。",
+     "en": "A segment gives a closed range; replacing it by the full supporting line would change the answer."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$y=mt,\\quad 1\\le y\\le3$",
+     "en": "Use this intermediate relation.\n$y=mt,\\quad 1\\le y\\le3$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "直線的傾斜角與斜率",
+    "en": "Inclination and slope of a line"
+   },
+   "body": {
+    "zh": "連結斜率、傾斜角及平行垂直方向，並處理鉛直直線。",
+    "en": "Connect slope, inclination and parallel/perpendicular directions, including vertical lines."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "斜率：非鉛直直線的斜率為縱向變化除以橫向變化，等於傾斜角的正切。\n特殊方向：鉛直直線沒有有限斜率；m1m2=−1 只在兩個斜率均存在時適用。",
+    "en": "Slope: For a nonvertical line, slope is rise divided by run and equals tan of the inclination.\nExceptional directions: A vertical line has no finite slope; m1m2=−1 applies only when both slopes exist."
+   }
+  },
+  {
+   "title": {
+    "zh": "斜率",
+    "en": "Slope"
+   },
+   "body": {
+    "zh": "非鉛直直線的斜率為縱向變化除以橫向變化，等於傾斜角的正切。",
+    "en": "For a nonvertical line, slope is rise divided by run and equals tan of the inclination."
+   },
+   "steps": [
+    {
+     "zh": "$m=(y_2-y_1)/(x_2-x_1)$",
+     "en": "$m=(y_2-y_1)/(x_2-x_1)$"
+    }
+   ],
+   "notes": {
+    "zh": "鉛直線與水平線垂直，雖然鉛直線斜率未定義。",
+    "en": "A vertical line is perpendicular to a horizontal line even though its slope is undefined."
+   }
+  },
+  {
+   "title": {
+    "zh": "特殊方向",
+    "en": "Exceptional directions"
+   },
+   "body": {
+    "zh": "鉛直直線沒有有限斜率；m1m2=−1 只在兩個斜率均存在時適用。",
+    "en": "A vertical line has no finite slope; m1m2=−1 applies only when both slopes exist."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "鉛直線與水平線垂直，雖然鉛直線斜率未定義。",
+    "en": "A vertical line is perpendicular to a horizontal line even though its slope is undefined."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "過 (1,2)、(3,6) 的直線斜率？",
+    "en": "Find the slope through (1,2) and (3,6)."
+   },
+   "steps": [
+    {
+     "zh": "高度差 4 除以橫距 2，得 2。",
+     "en": "Rise 4 divided by run 2 gives 2."
+    },
+    {
+     "zh": "兩點同時滿足 y = 2x，讀出斜率 2。",
+     "en": "Both satisfy y = 2x, which has slope 2."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n高度差 4 除以橫距 2，得 2。\n兩點同時滿足 y = 2x，讀出斜率 2。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nRise 4 divided by run 2 gives 2.\nBoth satisfy y = 2x, which has slope 2."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-1-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-1-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-1-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "過 (1,2)、(3,6) 的直線斜率？\n第二點改成 (1,6)，斜率為零。",
+    "en": "Find the slope through (1,2) and (3,6).\nReplacing the second point by (1,6) gives slope zero."
+   },
+   "steps": [
+    {
+     "zh": "橫距為零，斜率無定義。",
+     "en": "Zero run makes the slope undefined."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n橫距為零，斜率無定義。\n鉛直線與水平線垂直，雖然鉛直線斜率未定義。",
+    "en": "False\nZero run makes the slope undefined.\nA vertical line is perpendicular to a horizontal line even though its slope is undefined."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 橫距為零，斜率無定義。",
+      "en": "Recheck the conditions. Zero run makes the slope undefined."
+     },
+     {
+      "zh": "答對了。 橫距為零，斜率無定義。",
+      "en": "Correct. Zero run makes the slope undefined."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-1-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-1-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-1-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-1-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-1-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-1-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-1-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-1-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-1-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Translate the geometric condition into a coordinate equation.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s1-2-1-written-13"
+  }
+ ]
+}

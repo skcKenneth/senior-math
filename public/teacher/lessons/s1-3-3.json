@@ -1,0 +1,981 @@
+{
+ "id": "s1-3-3",
+ "chapter": "s1-3",
+ "kind": "lesson",
+ "title": {
+  "zh": "拋物線",
+  "en": "Parabola"
+ },
+ "path": "teaching/senior-math/lessons/s1-3-3/",
+ "count": 13,
+ "summary": {
+  "zh": "連結焦點、準線及頂點，並在直線與拋物線相交時保留條件。",
+  "en": "Relate focus, directrix and vertex, and retain conditions in line-parabola intersections."
+ },
+ "questions": [
+  {
+   "id": "s1-3-3-example-1",
+   "number": 1,
+   "lessonId": "s1-3-3",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求焦點的 x 座標。\n$y^2=8x$",
+    "en": "Find the x-coordinate of the focus.\n$y^2=8x$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a=2\\Rightarrow F=(2,0)$",
+     "en": "Apply the stated relation and retain its conditions.\n$a=2\\Rightarrow F=(2,0)$"
+    },
+    {
+     "zh": "先把係數對應為4a，再讀取焦點參數。",
+     "en": "Read the focal parameter after matching the coefficient 4a."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$4a=4t$",
+     "en": "Use this intermediate relation.\n$4a=4t$"
+    }
+   ]
+  },
+  {
+   "id": "s1-3-3-example-2",
+   "number": 2,
+   "lessonId": "s1-3-3",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求垂直於對稱軸的焦弦長。\n$y^2=12x$",
+    "en": "Find the length of the focal chord perpendicular to the axis.\n$y^2=12x$"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=\\pm2(3)\\Rightarrow L=12$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=\\pm2(3)\\Rightarrow L=12$"
+    },
+    {
+     "zh": "正焦弦長為4|a|。",
+     "en": "The latus rectum has length 4|a|."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x=a\\Rightarrow y^2=4a^2$",
+     "en": "Use this intermediate relation.\n$x=a\\Rightarrow y^2=4a^2$"
+    }
+   ]
+  },
+  {
+   "id": "s1-3-3-example-3",
+   "number": 3,
+   "lessonId": "s1-3-3",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求使公共點恰有一個的所有 k。\n$y^2=16x, y=kx+8$",
+    "en": "Find all k giving exactly one common point.\n$y^2=16x, y=kx+8$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$k=0\\quad\\text{or}\\quad k=1/2$",
+    "en": "The requested relation or conclusion is shown below.\n$k=0\\quad\\text{or}\\quad k=1/2$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$k=0 ⇒ y=8, x=4$",
+     "en": "Apply the stated relation and retain its conditions.\n$k=0 ⇒ y=8, x=4$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$k≠0: \\Delta=256(1-2k)$",
+     "en": "Apply the stated relation and retain its conditions.\n$k≠0: \\Delta=256(1-2k)$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\Delta=0 ⇒ k=1/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\Delta=0 ⇒ k=1/2$"
+    },
+    {
+     "zh": "水平線情況為橫截；另一情況才是相切。",
+     "en": "The horizontal case is transverse; the second case is tangent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用判別式前，先獨立處理 k=0。",
+     "en": "Handle k=0 before using a discriminant."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-3-3-number-4",
+   "number": 4,
+   "lessonId": "s1-3-3",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求焦點的 x 座標。\n$y^2=20x$",
+    "en": "Find the x-coordinate of the focus.\n$y^2=20x$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a=5\\Rightarrow F=(5,0)$",
+     "en": "Apply the stated relation and retain its conditions.\n$a=5\\Rightarrow F=(5,0)$"
+    },
+    {
+     "zh": "先把係數對應為4a，再讀取焦點參數。",
+     "en": "Read the focal parameter after matching the coefficient 4a."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$4a=4t$",
+     "en": "Use this intermediate relation.\n$4a=4t$"
+    }
+   ]
+  },
+  {
+   "id": "s1-3-3-number-5",
+   "number": 5,
+   "lessonId": "s1-3-3",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求準線的 x 座標。\n$y^2=24x$",
+    "en": "Find the x-coordinate of the directrix.\n$y^2=24x$"
+   },
+   "answer": {
+    "zh": "所求值為 -6。",
+    "en": "The requested value is -6."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=-6$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=-6$"
+    },
+    {
+     "zh": "焦點及準線位於頂點兩側。",
+     "en": "Focus and directrix are on opposite sides of the vertex."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\text{directrix}:x=-a$",
+     "en": "Use this intermediate relation.\n$\\text{directrix}:x=-a$"
+    }
+   ]
+  },
+  {
+   "id": "s1-3-3-written-6",
+   "number": 6,
+   "lessonId": "s1-3-3",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求頂點為 O、焦點為 (0,−t) 的拋物線。\n$t=7$",
+    "en": "Find the parabola with vertex O and focus (0,−t).\n$t=7$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x^2=-28y$",
+    "en": "The requested relation or conclusion is shown below.\n$x^2=-28y$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x^2=4(-7)y$",
+     "en": "Apply the stated relation and retain its conditions.\n$x^2=4(-7)y$"
+    },
+    {
+     "zh": "焦點在頂點下方，拋物線向下開口。",
+     "en": "The focus below the vertex gives a downward opening."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x^2=4ay,\\quad a=-t$",
+     "en": "Use this intermediate relation.\n$x^2=4ay,\\quad a=-t$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-3-3-number-7",
+   "number": 7,
+   "lessonId": "s1-3-3",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "在 y²=4tx 上，P 的 x 座標為2t。求 PF。\n$t=8$",
+    "en": "On y²=4tx, P has x-coordinate 2t. Find PF.\n$t=8$"
+   },
+   "answer": {
+    "zh": "所求值為 24。",
+    "en": "The requested value is 24."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$PF=|16+8|=24$",
+     "en": "Apply the stated relation and retain its conditions.\n$PF=|16+8|=24$"
+    },
+    {
+     "zh": "利用到焦點及準線距離相等，無須求 y。",
+     "en": "Use equal distance to focus and directrix without solving y."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$PF=\\operatorname{dist}(P,x=-t)$",
+     "en": "Use this intermediate relation.\n$PF=\\operatorname{dist}(P,x=-t)$"
+    }
+   ]
+  },
+  {
+   "id": "s1-3-3-number-8",
+   "number": 8,
+   "lessonId": "s1-3-3",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "在 y²=4tx 上，P 的 x 座標為2t。求 PF。\n$t=9$",
+    "en": "On y²=4tx, P has x-coordinate 2t. Find PF.\n$t=9$"
+   },
+   "answer": {
+    "zh": "所求值為 27。",
+    "en": "The requested value is 27."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$PF=|18+9|=27$",
+     "en": "Apply the stated relation and retain its conditions.\n$PF=|18+9|=27$"
+    },
+    {
+     "zh": "利用到焦點及準線距離相等，無須求 y。",
+     "en": "Use equal distance to focus and directrix without solving y."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$PF=\\operatorname{dist}(P,x=-t)$",
+     "en": "Use this intermediate relation.\n$PF=\\operatorname{dist}(P,x=-t)$"
+    }
+   ]
+  },
+  {
+   "id": "s1-3-3-number-9",
+   "number": 9,
+   "lessonId": "s1-3-3",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求垂直於對稱軸的焦弦長。\n$y^2=40x$",
+    "en": "Find the length of the focal chord perpendicular to the axis.\n$y^2=40x$"
+   },
+   "answer": {
+    "zh": "所求值為 40。",
+    "en": "The requested value is 40."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=\\pm2(10)\\Rightarrow L=40$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=\\pm2(10)\\Rightarrow L=40$"
+    },
+    {
+     "zh": "正焦弦長為4|a|。",
+     "en": "The latus rectum has length 4|a|."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x=a\\Rightarrow y^2=4a^2$",
+     "en": "Use this intermediate relation.\n$x=a\\Rightarrow y^2=4a^2$"
+    }
+   ]
+  },
+  {
+   "id": "s1-3-3-written-10",
+   "number": 10,
+   "lessonId": "s1-3-3",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求斜率為1且與 y²=4tx 相切的直線。\n$t=11$",
+    "en": "Find the tangent of slope 1 to y²=4tx.\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y=x+11$",
+    "en": "The requested relation or conclusion is shown below.\n$y=x+11$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\Delta=(2b-44)^2-4b^2=176(11-b)$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\Delta=(2b-44)^2-4b^2=176(11-b)$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\Delta=0\\Rightarrow b=11$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\Delta=0\\Rightarrow b=11$"
+    },
+    {
+     "zh": "二次項係數不為零，因此重根可確定相切。",
+     "en": "The quadratic coefficient remains nonzero, so a repeated root establishes tangency."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$y=x+b\\Rightarrow x^2+(2b-4t)x+b^2=0$",
+     "en": "Use this intermediate relation.\n$y=x+b\\Rightarrow x^2+(2b-4t)x+b^2=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-3-3-written-11",
+   "number": 11,
+   "lessonId": "s1-3-3",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求使公共點恰有一個的所有 k。\n$y^2=48x, y=kx+24$",
+    "en": "Find all k giving exactly one common point.\n$y^2=48x, y=kx+24$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$k=0\\quad\\text{or}\\quad k=1/2$",
+    "en": "The requested relation or conclusion is shown below.\n$k=0\\quad\\text{or}\\quad k=1/2$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$k=0 ⇒ y=24, x=12$",
+     "en": "Apply the stated relation and retain its conditions.\n$k=0 ⇒ y=24, x=12$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$k≠0: \\Delta=2304(1-2k)$",
+     "en": "Apply the stated relation and retain its conditions.\n$k≠0: \\Delta=2304(1-2k)$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\Delta=0 ⇒ k=1/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\Delta=0 ⇒ k=1/2$"
+    },
+    {
+     "zh": "水平線情況為橫截；另一情況才是相切。",
+     "en": "The horizontal case is transverse; the second case is tangent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用判別式前，先獨立處理 k=0。",
+     "en": "Handle k=0 before using a discriminant."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-3-3-written-12",
+   "number": 12,
+   "lessonId": "s1-3-3",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求斜率為1且與 y²=4tx 相切的直線。\n$t=13$",
+    "en": "Find the tangent of slope 1 to y²=4tx.\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y=x+13$",
+    "en": "The requested relation or conclusion is shown below.\n$y=x+13$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\Delta=(2b-52)^2-4b^2=208(13-b)$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\Delta=(2b-52)^2-4b^2=208(13-b)$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\Delta=0\\Rightarrow b=13$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\Delta=0\\Rightarrow b=13$"
+    },
+    {
+     "zh": "二次項係數不為零，因此重根可確定相切。",
+     "en": "The quadratic coefficient remains nonzero, so a repeated root establishes tangency."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$y=x+b\\Rightarrow x^2+(2b-4t)x+b^2=0$",
+     "en": "Use this intermediate relation.\n$y=x+b\\Rightarrow x^2+(2b-4t)x+b^2=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-3-3-written-13",
+   "number": 13,
+   "lessonId": "s1-3-3",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求使公共點恰有一個的所有 k。\n$y^2=56x, y=kx+28$",
+    "en": "Find all k giving exactly one common point.\n$y^2=56x, y=kx+28$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$k=0\\quad\\text{or}\\quad k=1/2$",
+    "en": "The requested relation or conclusion is shown below.\n$k=0\\quad\\text{or}\\quad k=1/2$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$k=0 ⇒ y=28, x=14$",
+     "en": "Apply the stated relation and retain its conditions.\n$k=0 ⇒ y=28, x=14$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$k≠0: \\Delta=3136(1-2k)$",
+     "en": "Apply the stated relation and retain its conditions.\n$k≠0: \\Delta=3136(1-2k)$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\Delta=0 ⇒ k=1/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\Delta=0 ⇒ k=1/2$"
+    },
+    {
+     "zh": "水平線情況為橫截；另一情況才是相切。",
+     "en": "The horizontal case is transverse; the second case is tangent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用判別式前，先獨立處理 k=0。",
+     "en": "Handle k=0 before using a discriminant."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "拋物線",
+    "en": "Parabola"
+   },
+   "body": {
+    "zh": "連結焦點、準線及頂點，並在直線與拋物線相交時保留條件。",
+    "en": "Relate focus, directrix and vertex, and retain conditions in line-parabola intersections."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "焦點準線：y²=4ax 的焦點為 (a,0)，準線為 x=−a。\n非退化條件：a 須非零；拋物線有頂點，沒有對稱中心。",
+    "en": "Focus-directrix: y²=4ax has focus (a,0) and directrix x=−a.\nNondegeneracy: a must be nonzero; a parabola has a vertex and no center of symmetry."
+   }
+  },
+  {
+   "title": {
+    "zh": "焦點準線",
+    "en": "Focus-directrix"
+   },
+   "body": {
+    "zh": "y²=4ax 的焦點為 (a,0)，準線為 x=−a。",
+    "en": "y²=4ax has focus (a,0) and directrix x=−a."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "對 y²=2px，焦點橫座標為 p/2，不是 p。",
+    "en": "For y²=2px the focal coordinate is p/2, not p."
+   }
+  },
+  {
+   "title": {
+    "zh": "非退化條件",
+    "en": "Nondegeneracy"
+   },
+   "body": {
+    "zh": "a 須非零；拋物線有頂點，沒有對稱中心。",
+    "en": "a must be nonzero; a parabola has a vertex and no center of symmetry."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "對 y²=2px，焦點橫座標為 p/2，不是 p。",
+    "en": "For y²=2px the focal coordinate is p/2, not p."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 $y^2=8x$ 的焦點。",
+    "en": "Locate the focus of $y^2=8x$."
+   },
+   "steps": [
+    {
+     "zh": "比較 $y^2=4px$，得 p = 2，焦點 (2,0)。",
+     "en": "Match $y^2=4px$ to get p = 2 and focus (2,0)."
+    },
+    {
+     "zh": "令到 (2,0) 與到 x = −2 的距離相等，平方後回到原式。",
+     "en": "Equate distances to (2,0) and x = −2. Squaring recovers the equation."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n比較 $y^2=4px$，得 p = 2，焦點 (2,0)。\n令到 (2,0) 與到 x = −2 的距離相等，平方後回到原式。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nMatch $y^2=4px$ to get p = 2 and focus (2,0).\nEquate distances to (2,0) and x = −2. Squaring recovers the equation."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-3-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-3-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-3-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 $y^2=8x$ 的焦點。\n改成 $x^2=8y$，焦點不變。",
+    "en": "Locate the focus of $y^2=8x$.\nThe focus is unchanged for $x^2=8y$."
+   },
+   "steps": [
+    {
+     "zh": "交換坐標後焦點是 (0,2)。",
+     "en": "Exchanging coordinates gives focus (0,2)."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n交換坐標後焦點是 (0,2)。\n對 y²=2px，焦點橫座標為 p/2，不是 p。",
+    "en": "False\nExchanging coordinates gives focus (0,2).\nFor y²=2px the focal coordinate is p/2, not p."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 交換坐標後焦點是 (0,2)。",
+      "en": "Recheck the conditions. Exchanging coordinates gives focus (0,2)."
+     },
+     {
+      "zh": "答對了。 交換坐標後焦點是 (0,2)。",
+      "en": "Correct. Exchanging coordinates gives focus (0,2)."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-3-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-3-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-3-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-3-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-3-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-3-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-3-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-3-3-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Translate the geometric condition into a coordinate equation.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s1-3-3-written-13"
+  }
+ ]
+}

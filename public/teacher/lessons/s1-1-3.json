@@ -1,0 +1,949 @@
+{
+ "id": "s1-1-3",
+ "chapter": "s1-1",
+ "kind": "lesson",
+ "title": {
+  "zh": "空間向量及其座標表示",
+  "en": "Coordinate representation of space vectors"
+ },
+ "path": "teaching/senior-math/lessons/s1-1-3/",
+ "count": 13,
+ "summary": {
+  "zh": "利用座標計算空間長度、角度、投影及垂直方向。",
+  "en": "Calculate spatial lengths, angles, projections and perpendicular directions from coordinates."
+ },
+ "questions": [
+  {
+   "id": "s1-1-3-example-1",
+   "number": 1,
+   "lessonId": "s1-1-3",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求 AB²。\n$A=(1,2,3),\\ B=(3,5,7)$",
+    "en": "Find AB².\n$A=(1,2,3),\\ B=(3,5,7)$"
+   },
+   "answer": {
+    "zh": "所求值為 29。",
+    "en": "The requested value is 29."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$B-A=(2,3,4)$",
+     "en": "Apply the stated relation and retain its conditions.\n$B-A=(2,3,4)$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$AB^2=4+9+16=29$",
+     "en": "Apply the stated relation and retain its conditions.\n$AB^2=4+9+16=29$"
+    },
+    {
+     "zh": "距離使用位移向量，不是單獨的點向量。",
+     "en": "Distance uses the displacement, not either point vector alone."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$AB^2=(B-A)\\cdot(B-A)$",
+     "en": "Use this intermediate relation.\n$AB^2=(B-A)\\cdot(B-A)$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-3-example-2",
+   "number": 2,
+   "lessonId": "s1-1-3",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求 v 在 u 方向的有向純量投影。\n$v=(3,2,0),\\ u=(1,0,0)$",
+    "en": "Find the signed scalar projection of v onto u.\n$v=(3,2,0),\\ u=(1,0,0)$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$s=3/1=3$",
+     "en": "Apply the stated relation and retain its conditions.\n$s=3/1=3$"
+    },
+    {
+     "zh": "單位座標方向會取出對應分量。",
+     "en": "A unit coordinate direction picks out the matching component."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$s=v\\cdot u/|u|$",
+     "en": "Use this intermediate relation.\n$s=v\\cdot u/|u|$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-3-example-3",
+   "number": 3,
+   "lessonId": "s1-1-3",
+   "chapter": "s1-1",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求同時垂直於 a、b 的非零向量，且第三分量為1。\n$a=(1,0,4),\\ b=(0,1,2)$",
+    "en": "Find a nonzero vector perpendicular to both a and b, with third component 1.\n$a=(1,0,4),\\ b=(0,1,2)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$u=(-4,-2,1)$",
+    "en": "The requested relation or conclusion is shown below.\n$u=(-4,-2,1)$"
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x+4z=0,\\quad y+2z=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$x+4z=0,\\quad y+2z=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$z=1\\Rightarrow x=-4,\\ y=-2$",
+     "en": "Apply the stated relation and retain its conditions.\n$z=1\\Rightarrow x=-4,\\ y=-2$"
+    },
+    {
+     "zh": "兩個線性條件決定垂直方向，仍可作非零數乘。",
+     "en": "Two linear constraints determine a perpendicular direction up to scale."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$u\\cdot a=u\\cdot b=0$",
+     "en": "Use this intermediate relation.\n$u\\cdot a=u\\cdot b=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-1-3-number-4",
+   "number": 4,
+   "lessonId": "s1-1-3",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 AB²。\n$A=(1,2,3),\\ B=(6,5,7)$",
+    "en": "Find AB².\n$A=(1,2,3),\\ B=(6,5,7)$"
+   },
+   "answer": {
+    "zh": "所求值為 50。",
+    "en": "The requested value is 50."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$B-A=(5,3,4)$",
+     "en": "Apply the stated relation and retain its conditions.\n$B-A=(5,3,4)$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$AB^2=25+9+16=50$",
+     "en": "Apply the stated relation and retain its conditions.\n$AB^2=25+9+16=50$"
+    },
+    {
+     "zh": "距離使用位移向量，不是單獨的點向量。",
+     "en": "Distance uses the displacement, not either point vector alone."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$AB^2=(B-A)\\cdot(B-A)$",
+     "en": "Use this intermediate relation.\n$AB^2=(B-A)\\cdot(B-A)$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-3-number-5",
+   "number": 5,
+   "lessonId": "s1-1-3",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 A、B 中點的 z 座標。\n$A=(1,2,6),\\ B=(3,4,12)$",
+    "en": "Find the z-coordinate of the midpoint of A and B.\n$A=(1,2,6),\\ B=(3,4,12)$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$M_z=(6+12)/2=9$",
+     "en": "Apply the stated relation and retain its conditions.\n$M_z=(6+12)/2=9$"
+    },
+    {
+     "zh": "中點公式對三個座標分別取平均。",
+     "en": "Midpoint averaging applies separately to all three coordinates."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$M=(A+B)/2$",
+     "en": "Use this intermediate relation.\n$M=(A+B)/2$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-3-number-6",
+   "number": 6,
+   "lessonId": "s1-1-3",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 λ，使 a 與 b 垂直。\n$a=(1,2,3),\\ b=(7,1,\\lambda)$",
+    "en": "Find λ so that a and b are perpendicular.\n$a=(1,2,3),\\ b=(7,1,\\lambda)$"
+   },
+   "answer": {
+    "zh": "所求值為 -3。",
+    "en": "The requested value is -3."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$7+2+3\\lambda=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$7+2+3\\lambda=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\lambda=-9/3$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\lambda=-9/3$"
+    },
+    {
+     "zh": "使用內積為零，不能要求每個分量的乘積都為零。",
+     "en": "Use a zero dot product, not componentwise multiplication equal to zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a\\cdot b=0$",
+     "en": "Use this intermediate relation.\n$a\\cdot b=0$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-3-number-7",
+   "number": 7,
+   "lessonId": "s1-1-3",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 a 與 b 夾角的 cos θ。\n$a=(1,1,0), b=(0,8,1)$",
+    "en": "Find cos θ between a and b.\n$a=(1,1,0), b=(0,8,1)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.701646415446。",
+    "en": "The requested value is 0.701646415446."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a\\cdot b=8, |a|=\\sqrt2, |b|=\\sqrt{65}$",
+     "en": "Apply the stated relation and retain its conditions.\n$a\\cdot b=8, |a|=\\sqrt2, |b|=\\sqrt{65}$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\cos\\theta=8/\\sqrt{130}$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\cos\\theta=8/\\sqrt{130}$"
+    },
+    {
+     "zh": "分母須包含兩個向量長度。",
+     "en": "Both vector lengths enter the denominator."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$cosθ=(a·b)/(|a||b|)$",
+     "en": "Use this intermediate relation.\n$cosθ=(a·b)/(|a||b|)$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-3-number-8",
+   "number": 8,
+   "lessonId": "s1-1-3",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 a 與 b 夾角的 cos θ。\n$a=(1,1,0), b=(0,9,1)$",
+    "en": "Find cos θ between a and b.\n$a=(1,1,0), b=(0,9,1)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.702781928499。",
+    "en": "The requested value is 0.702781928499."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a\\cdot b=9, |a|=\\sqrt2, |b|=\\sqrt{82}$",
+     "en": "Apply the stated relation and retain its conditions.\n$a\\cdot b=9, |a|=\\sqrt2, |b|=\\sqrt{82}$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\cos\\theta=9/\\sqrt{164}$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\cos\\theta=9/\\sqrt{164}$"
+    },
+    {
+     "zh": "分母須包含兩個向量長度。",
+     "en": "Both vector lengths enter the denominator."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$cosθ=(a·b)/(|a||b|)$",
+     "en": "Use this intermediate relation.\n$cosθ=(a·b)/(|a||b|)$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-3-number-9",
+   "number": 9,
+   "lessonId": "s1-1-3",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 v 在 u 方向的有向純量投影。\n$v=(10,2,0),\\ u=(1,0,0)$",
+    "en": "Find the signed scalar projection of v onto u.\n$v=(10,2,0),\\ u=(1,0,0)$"
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$s=10/1=10$",
+     "en": "Apply the stated relation and retain its conditions.\n$s=10/1=10$"
+    },
+    {
+     "zh": "單位座標方向會取出對應分量。",
+     "en": "A unit coordinate direction picks out the matching component."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$s=v\\cdot u/|u|$",
+     "en": "Use this intermediate relation.\n$s=v\\cdot u/|u|$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-3-number-10",
+   "number": 10,
+   "lessonId": "s1-1-3",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "單位方向有 cos²α=1/t²、cos²β=1/9。求 cos²γ。\n$t=11$",
+    "en": "A unit direction has cos²α=1/t², cos²β=1/9. Find cos²γ.\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求值為 0.880624426079。",
+    "en": "The requested value is 0.880624426079."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\cos^2\\gamma=1-1/121-1/9$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\cos^2\\gamma=1-1/121-1/9$"
+    },
+    {
+     "zh": "方向餘弦平方之和為一。",
+     "en": "The squared direction cosines sum to one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$cos²α+cos²β+cos²γ=1$",
+     "en": "Use this intermediate relation.\n$cos²α+cos²β+cos²γ=1$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-3-written-11",
+   "number": 11,
+   "lessonId": "s1-1-3",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求同時垂直於 a、b 的非零向量，且第三分量為1。\n$a=(1,0,12),\\ b=(0,1,2)$",
+    "en": "Find a nonzero vector perpendicular to both a and b, with third component 1.\n$a=(1,0,12),\\ b=(0,1,2)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$u=(-12,-2,1)$",
+    "en": "The requested relation or conclusion is shown below.\n$u=(-12,-2,1)$"
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x+12z=0,\\quad y+2z=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$x+12z=0,\\quad y+2z=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$z=1\\Rightarrow x=-12,\\ y=-2$",
+     "en": "Apply the stated relation and retain its conditions.\n$z=1\\Rightarrow x=-12,\\ y=-2$"
+    },
+    {
+     "zh": "兩個線性條件決定垂直方向，仍可作非零數乘。",
+     "en": "Two linear constraints determine a perpendicular direction up to scale."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$u\\cdot a=u\\cdot b=0$",
+     "en": "Use this intermediate relation.\n$u\\cdot a=u\\cdot b=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-1-3-number-12",
+   "number": 12,
+   "lessonId": "s1-1-3",
+   "chapter": "s1-1",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "單位方向有 cos²α=1/t²、cos²β=1/9。求 cos²γ。\n$t=13$",
+    "en": "A unit direction has cos²α=1/t², cos²β=1/9. Find cos²γ.\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求值為 0.882971729126。",
+    "en": "The requested value is 0.882971729126."
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\cos^2\\gamma=1-1/169-1/9$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\cos^2\\gamma=1-1/169-1/9$"
+    },
+    {
+     "zh": "方向餘弦平方之和為一。",
+     "en": "The squared direction cosines sum to one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$cos²α+cos²β+cos²γ=1$",
+     "en": "Use this intermediate relation.\n$cos²α+cos²β+cos²γ=1$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-3-written-13",
+   "number": 13,
+   "lessonId": "s1-1-3",
+   "chapter": "s1-1",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求同時垂直於 a、b 的非零向量，且第三分量為1。\n$a=(1,0,14),\\ b=(0,1,2)$",
+    "en": "Find a nonzero vector perpendicular to both a and b, with third component 1.\n$a=(1,0,14),\\ b=(0,1,2)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$u=(-14,-2,1)$",
+    "en": "The requested relation or conclusion is shown below.\n$u=(-14,-2,1)$"
+   },
+   "steps": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x+14z=0,\\quad y+2z=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$x+14z=0,\\quad y+2z=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$z=1\\Rightarrow x=-14,\\ y=-2$",
+     "en": "Apply the stated relation and retain its conditions.\n$z=1\\Rightarrow x=-14,\\ y=-2$"
+    },
+    {
+     "zh": "兩個線性條件決定垂直方向，仍可作非零數乘。",
+     "en": "Two linear constraints determine a perpendicular direction up to scale."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用內積連結座標與長度或角度。",
+     "en": "Use the dot product to connect coordinates with length or angle."
+    },
+    {
+     "zh": "使用此中間關係式。\n$u\\cdot a=u\\cdot b=0$",
+     "en": "Use this intermediate relation.\n$u\\cdot a=u\\cdot b=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "空間向量及其座標表示",
+    "en": "Coordinate representation of space vectors"
+   },
+   "body": {
+    "zh": "利用座標計算空間長度、角度、投影及垂直方向。",
+    "en": "Calculate spatial lengths, angles, projections and perpendicular directions from coordinates."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "座標：以終點座標減起點座標，得到位移向量。\n投影條件：投影方向須非零；有向純量投影可以是負數。",
+    "en": "Coordinates: Subtract point coordinates to obtain a displacement vector.\nProjection conditions: Projection requires a nonzero direction; signed scalar projection can be negative."
+   }
+  },
+  {
+   "title": {
+    "zh": "座標",
+    "en": "Coordinates"
+   },
+   "body": {
+    "zh": "以終點座標減起點座標，得到位移向量。",
+    "en": "Subtract point coordinates to obtain a displacement vector."
+   },
+   "steps": [
+    {
+     "zh": "$\\overrightarrow{AB}=B-A$",
+     "en": "$\\overrightarrow{AB}=B-A$"
+    }
+   ],
+   "notes": {
+    "zh": "投影向量與其有向純量分量是不同概念。",
+    "en": "A projection vector and its signed scalar component are different objects."
+   }
+  },
+  {
+   "title": {
+    "zh": "投影條件",
+    "en": "Projection conditions"
+   },
+   "body": {
+    "zh": "投影方向須非零；有向純量投影可以是負數。",
+    "en": "Projection requires a nonzero direction; signed scalar projection can be negative."
+   },
+   "steps": [
+    {
+     "zh": "$\\operatorname{proj}_{u}v=\\frac{v\\cdot u}{u\\cdot u}u$",
+     "en": "$\\operatorname{proj}_{u}v=\\frac{v\\cdot u}{u\\cdot u}u$"
+    }
+   ],
+   "notes": {
+    "zh": "投影向量與其有向純量分量是不同概念。",
+    "en": "A projection vector and its signed scalar component are different objects."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 (2,3,4) 在 x 軸上的投影向量。",
+    "en": "Project (2,3,4) onto the x-axis."
+   },
+   "steps": [
+    {
+     "zh": "保留第一分量得 (2,0,0)。",
+     "en": "Keep only the first coordinate to obtain (2,0,0)."
+    },
+    {
+     "zh": "與單位方向 (1,0,0) 作數量積得 2，再乘該方向。",
+     "en": "Dot with the unit direction (1,0,0) to get 2 and multiply by that direction."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n保留第一分量得 (2,0,0)。\n與單位方向 (1,0,0) 作數量積得 2，再乘該方向。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nKeep only the first coordinate to obtain (2,0,0).\nDot with the unit direction (1,0,0) to get 2 and multiply by that direction."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-3-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-3-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-3-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 (2,3,4) 在 x 軸上的投影向量。\n把方向寫為 (2,0,0)，投影向量會加倍。",
+    "en": "Project (2,3,4) onto the x-axis.\nChoosing direction (2,0,0) doubles the projection."
+   },
+   "steps": [
+    {
+     "zh": "須先單位化，投影只跟直線有關。",
+     "en": "Normalising recovers the same direction and projection."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n須先單位化，投影只跟直線有關。\n投影向量與其有向純量分量是不同概念。",
+    "en": "False\nNormalising recovers the same direction and projection.\nA projection vector and its signed scalar component are different objects."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 須先單位化，投影只跟直線有關。",
+      "en": "Recheck the conditions. Normalising recovers the same direction and projection."
+     },
+     {
+      "zh": "答對了。 須先單位化，投影只跟直線有關。",
+      "en": "Correct. Normalising recovers the same direction and projection."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-3-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-1-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-3-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-3-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-3-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-3-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-3-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-3-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。",
+    "en": "Use the dot product to connect coordinates with length or angle."
+   },
+   "questionId": "s1-1-3-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用內積連結座標與長度或角度。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Use the dot product to connect coordinates with length or angle.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s1-1-3-written-13"
+  }
+ ]
+}

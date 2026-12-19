@@ -1,0 +1,1044 @@
+{
+ "id": "sup-parameter-equations",
+ "chapter": "supplement",
+ "kind": "lesson",
+ "title": {
+  "zh": "參數曲線及範圍保留",
+  "en": "Parametric curves and preserved domains"
+ },
+ "path": "teaching/senior-math/lessons/sup-parameter-equations/",
+ "count": 13,
+ "summary": {
+  "zh": "消去參數，同時保留範圍、缺點及軌跡的幾何意義。",
+  "en": "Eliminate parameters while retaining ranges, missing points and the geometry of the locus."
+ },
+ "questions": [
+  {
+   "id": "sup-parameter-equations-example-1",
+   "number": 1,
+   "lessonId": "sup-parameter-equations",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "消去此直線表示中的 s。\n$x=s+2,\\quad y=2s+1$",
+    "en": "Eliminate s from the line representation.\n$x=s+2,\\quad y=2s+1$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y=2x-3$",
+    "en": "The requested relation or conclusion is shown below.\n$y=2x-3$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=2(x-2)+1=2x-3$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=2(x-2)+1=2x-3$"
+    },
+    {
+     "zh": "無限制的實參數描出整條直線。",
+     "en": "An unrestricted real parameter traces the entire line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$s=x−t$",
+     "en": "Use this intermediate relation.\n$s=x−t$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-parameter-equations-example-2",
+   "number": 2,
+   "lessonId": "sup-parameter-equations",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "在 x=t cos s、y=2sin s 上，求 x+ty 的最大值。\n$t=3$",
+    "en": "A point on x=t cos s,y=2sin s maximises x+ty. Find the maximum.\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求值為 6.7082039325。",
+    "en": "The requested value is 6.7082039325."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\max=t\\sqrt{1^2+2^2}=3\\sqrt5$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\max=t\\sqrt{1^2+2^2}=3\\sqrt5$"
+    },
+    {
+     "zh": "完整角度範圍使振幅最大值可達到。",
+     "en": "The full angle range permits the amplitude maximum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x+ty=t(cos s+2sin s)$",
+     "en": "Use this intermediate relation.\n$x+ty=t(cos s+2sin s)$"
+    }
+   ]
+  },
+  {
+   "id": "sup-parameter-equations-example-3",
+   "number": 3,
+   "lessonId": "sup-parameter-equations",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "由 x=t+s、y=t−s 消去 s，並在0≤s≤2時求範圍。\n$t=4$",
+    "en": "Eliminate s from x=t+s,y=t−s and find the range if 0≤s≤2.\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x+y=8,\\quad 4\\le x\\le6$",
+    "en": "The requested relation or conclusion is shown below.\n$x+y=8,\\quad 4\\le x\\le6$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x+y=8$",
+     "en": "Apply the stated relation and retain its conditions.\n$x+y=8$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$4\\le t+s\\le6$",
+     "en": "Apply the stated relation and retain its conditions.\n$4\\le t+s\\le6$"
+    },
+    {
+     "zh": "結果是線段，不是整條支撐直線。",
+     "en": "The result is a segment, not the entire supporting line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "把兩式相加，並轉換參數區間。",
+     "en": "Add equations and translate the parameter interval."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-parameter-equations-written-4",
+   "number": 4,
+   "lessonId": "sup-parameter-equations",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "消去此直線表示中的 s。\n$x=s+5,\\quad y=2s+1$",
+    "en": "Eliminate s from the line representation.\n$x=s+5,\\quad y=2s+1$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y=2x-9$",
+    "en": "The requested relation or conclusion is shown below.\n$y=2x-9$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=2(x-5)+1=2x-9$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=2(x-5)+1=2x-9$"
+    },
+    {
+     "zh": "無限制的實參數描出整條直線。",
+     "en": "An unrestricted real parameter traces the entire line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$s=x−t$",
+     "en": "Use this intermediate relation.\n$s=x−t$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-parameter-equations-written-5",
+   "number": 5,
+   "lessonId": "sup-parameter-equations",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "消去 s 並保留範圍。\n$x=s^2,\\quad y=s^4+6$",
+    "en": "Eliminate s and retain the range.\n$x=s^2,\\quad y=s^4+6$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y=x^2+6,\\quad x\\ge0$",
+    "en": "The requested relation or conclusion is shown below.\n$y=x^2+6,\\quad x\\ge0$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=(s^2)^2+6=x^2+6$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=(s^2)^2+6=x^2+6$"
+    },
+    {
+     "zh": "只描出拋物線的右半部。",
+     "en": "Only the right half of the parabola is traced."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x=s²≥0$",
+     "en": "Use this intermediate relation.\n$x=s²≥0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-parameter-equations-written-6",
+   "number": 6,
+   "lessonId": "sup-parameter-equations",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求參數圓的直角座標式。\n$x=1+7\\cos s,\\quad y=2+7\\sin s$",
+    "en": "Find the Cartesian equation of the parametrised circle.\n$x=1+7\\cos s,\\quad y=2+7\\sin s$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$(x-1)^2+(y-2)^2=49$",
+    "en": "The requested relation or conclusion is shown below.\n$(x-1)^2+(y-2)^2=49$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(x-1)^2+(y-2)^2=49(\\cos^2s+\\sin^2s)$",
+     "en": "Apply the stated relation and retain its conditions.\n$(x-1)^2+(y-2)^2=49(\\cos^2s+\\sin^2s)$"
+    },
+    {
+     "zh": "無限制的角參數描出完整圓。",
+     "en": "An unrestricted angle traces the complete circle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$cos²s+sin²s=1$",
+     "en": "Use this intermediate relation.\n$cos²s+sin²s=1$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-parameter-equations-written-7",
+   "number": 7,
+   "lessonId": "sup-parameter-equations",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "消去 s，並保留排除點。\n$x=1/s,\\quad y=8/s,\\quad s\\ne0$",
+    "en": "Eliminate s, retaining the excluded point.\n$x=1/s,\\quad y=8/s,\\quad s\\ne0$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y=8x,\\quad x\\ne0$",
+    "en": "The requested relation or conclusion is shown below.\n$y=8x,\\quad x\\ne0$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=8x$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=8x$"
+    },
+    {
+     "zh": "原點符合直線方程，卻永不被此參數表示取到。",
+     "en": "The origin satisfies the line equation but is never reached by this parametrisation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "x=1/s 不可能等於零。",
+     "en": "x=1/s cannot equal zero."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-parameter-equations-written-8",
+   "number": 8,
+   "lessonId": "sup-parameter-equations",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "消去 s，並保留排除點。\n$x=1/s,\\quad y=9/s,\\quad s\\ne0$",
+    "en": "Eliminate s, retaining the excluded point.\n$x=1/s,\\quad y=9/s,\\quad s\\ne0$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y=9x,\\quad x\\ne0$",
+    "en": "The requested relation or conclusion is shown below.\n$y=9x,\\quad x\\ne0$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=9x$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=9x$"
+    },
+    {
+     "zh": "原點符合直線方程，卻永不被此參數表示取到。",
+     "en": "The origin satisfies the line equation but is never reached by this parametrisation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "x=1/s 不可能等於零。",
+     "en": "x=1/s cannot equal zero."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-parameter-equations-number-9",
+   "number": 9,
+   "lessonId": "sup-parameter-equations",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "在 x=t cos s、y=2sin s 上，求 x+ty 的最大值。\n$t=10$",
+    "en": "A point on x=t cos s,y=2sin s maximises x+ty. Find the maximum.\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求值為 22.360679775。",
+    "en": "The requested value is 22.360679775."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\max=t\\sqrt{1^2+2^2}=10\\sqrt5$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\max=t\\sqrt{1^2+2^2}=10\\sqrt5$"
+    },
+    {
+     "zh": "完整角度範圍使振幅最大值可達到。",
+     "en": "The full angle range permits the amplitude maximum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x+ty=t(cos s+2sin s)$",
+     "en": "Use this intermediate relation.\n$x+ty=t(cos s+2sin s)$"
+    }
+   ]
+  },
+  {
+   "id": "sup-parameter-equations-written-10",
+   "number": 10,
+   "lessonId": "sup-parameter-equations",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "x=t cos s、y=t sin s，0≤s≤π。描述軌跡。\n$t=11$",
+    "en": "Describe the locus when x=t cos s,y=t sin s and 0≤s≤π.\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x^2+y^2=121,\\quad y\\ge0$",
+    "en": "The requested relation or conclusion is shown below.\n$x^2+y^2=121,\\quad y\\ge0$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x^2+y^2=121$",
+     "en": "Apply the stated relation and retain its conditions.\n$x^2+y^2=121$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=11\\sin s\\ge0$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=11\\sin s\\ge0$"
+    },
+    {
+     "zh": "角度限制只描出上半圓。",
+     "en": "The angle restriction traces the upper semicircle only."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "在所指定區間中 sin s≥0。",
+     "en": "sin s≥0 on the stated interval."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-parameter-equations-written-11",
+   "number": 11,
+   "lessonId": "sup-parameter-equations",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "由 x=t+s、y=t−s 消去 s，並在0≤s≤2時求範圍。\n$t=12$",
+    "en": "Eliminate s from x=t+s,y=t−s and find the range if 0≤s≤2.\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x+y=24,\\quad 12\\le x\\le14$",
+    "en": "The requested relation or conclusion is shown below.\n$x+y=24,\\quad 12\\le x\\le14$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x+y=24$",
+     "en": "Apply the stated relation and retain its conditions.\n$x+y=24$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$12\\le t+s\\le14$",
+     "en": "Apply the stated relation and retain its conditions.\n$12\\le t+s\\le14$"
+    },
+    {
+     "zh": "結果是線段，不是整條支撐直線。",
+     "en": "The result is a segment, not the entire supporting line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "把兩式相加，並轉換參數區間。",
+     "en": "Add equations and translate the parameter interval."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-parameter-equations-written-12",
+   "number": 12,
+   "lessonId": "sup-parameter-equations",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "x=t cos s、y=t sin s，0≤s≤π。描述軌跡。\n$t=13$",
+    "en": "Describe the locus when x=t cos s,y=t sin s and 0≤s≤π.\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x^2+y^2=169,\\quad y\\ge0$",
+    "en": "The requested relation or conclusion is shown below.\n$x^2+y^2=169,\\quad y\\ge0$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x^2+y^2=169$",
+     "en": "Apply the stated relation and retain its conditions.\n$x^2+y^2=169$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=13\\sin s\\ge0$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=13\\sin s\\ge0$"
+    },
+    {
+     "zh": "角度限制只描出上半圓。",
+     "en": "The angle restriction traces the upper semicircle only."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "在所指定區間中 sin s≥0。",
+     "en": "sin s≥0 on the stated interval."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-parameter-equations-written-13",
+   "number": 13,
+   "lessonId": "sup-parameter-equations",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "由 x=t+s、y=t−s 消去 s，並在0≤s≤2時求範圍。\n$t=14$",
+    "en": "Eliminate s from x=t+s,y=t−s and find the range if 0≤s≤2.\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x+y=28,\\quad 14\\le x\\le16$",
+    "en": "The requested relation or conclusion is shown below.\n$x+y=28,\\quad 14\\le x\\le16$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x+y=28$",
+     "en": "Apply the stated relation and retain its conditions.\n$x+y=28$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$14\\le t+s\\le16$",
+     "en": "Apply the stated relation and retain its conditions.\n$14\\le t+s\\le16$"
+    },
+    {
+     "zh": "結果是線段，不是整條支撐直線。",
+     "en": "The result is a segment, not the entire supporting line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "把兩式相加，並轉換參數區間。",
+     "en": "Add equations and translate the parameter interval."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "參數曲線及範圍保留",
+    "en": "Parametric curves and preserved domains"
+   },
+   "body": {
+    "zh": "消去參數，同時保留範圍、缺點及軌跡的幾何意義。",
+    "en": "Eliminate parameters while retaining ranges, missing points and the geometry of the locus."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "模型或定義：消去參數，同時保留範圍、缺點及軌跡的幾何意義。\n適用條件：消元方程可能包含額外點；須保留參數定義域所帶來的全部限制。",
+    "en": "Model or definition: Eliminate parameters while retaining ranges, missing points and the geometry of the locus.\nConditions: An eliminated equation may contain extra points; retain every restriction implied by the parameter domain."
+   }
+  },
+  {
+   "title": {
+    "zh": "模型或定義",
+    "en": "Model or definition"
+   },
+   "body": {
+    "zh": "消去參數，同時保留範圍、缺點及軌跡的幾何意義。",
+    "en": "Eliminate parameters while retaining ranges, missing points and the geometry of the locus."
+   },
+   "steps": [
+    {
+     "zh": "$x=f(s),\\quad y=g(s)$",
+     "en": "$x=f(s),\\quad y=g(s)$"
+    }
+   ],
+   "notes": {
+    "zh": "相同的直角座標方程不一定表示相同的參數軌跡。",
+    "en": "The same Cartesian equation does not always define the same parametric locus."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "消元方程可能包含額外點；須保留參數定義域所帶來的全部限制。",
+    "en": "An eliminated equation may contain extra points; retain every restriction implied by the parameter domain."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "相同的直角座標方程不一定表示相同的參數軌跡。",
+    "en": "The same Cartesian equation does not always define the same parametric locus."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "x = t²，y = t，0 ≤ t ≤ 2。消去 t。",
+    "en": "Eliminate t for x = t², y = t, 0 ≤ t ≤ 2."
+   },
+   "steps": [
+    {
+     "zh": "直接代入得 x = y²，0 ≤ y ≤ 2。",
+     "en": "Substitute to get x = y² with 0 ≤ y ≤ 2."
+    },
+    {
+     "zh": "取非負根寫成 y = √x，0 ≤ x ≤ 4。",
+     "en": "Choose y = √x on 0 ≤ x ≤ 4."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n直接代入得 x = y²，0 ≤ y ≤ 2。\n取非負根寫成 y = √x，0 ≤ x ≤ 4。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nSubstitute to get x = y² with 0 ≤ y ≤ 2.\nChoose y = √x on 0 ≤ x ≤ 4."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-parameter-equations-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-parameter-equations-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-parameter-equations-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "x = t²，y = t，0 ≤ t ≤ 2。消去 t。\n只寫 x = y² 已完整描述軌跡。",
+    "en": "Eliminate t for x = t², y = t, 0 ≤ t ≤ 2.\nThe equation x = y² alone describes the locus exactly."
+   },
+   "steps": [
+    {
+     "zh": "它還包含 (1,−1)，此點不在原軌跡上。",
+     "en": "It includes (1,−1), which the parameter cannot reach."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n它還包含 (1,−1)，此點不在原軌跡上。\n相同的直角座標方程不一定表示相同的參數軌跡。",
+    "en": "False\nIt includes (1,−1), which the parameter cannot reach.\nThe same Cartesian equation does not always define the same parametric locus."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 它還包含 (1,−1)，此點不在原軌跡上。",
+      "en": "Recheck the conditions. It includes (1,−1), which the parameter cannot reach."
+     },
+     {
+      "zh": "答對了。 它還包含 (1,−1)，此點不在原軌跡上。",
+      "en": "Correct. It includes (1,−1), which the parameter cannot reach."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-parameter-equations-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-parameter-equations-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-parameter-equations-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-parameter-equations-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-parameter-equations-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-parameter-equations-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-parameter-equations-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-parameter-equations-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-parameter-equations-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "sup-parameter-equations-written-13"
+  }
+ ]
+}

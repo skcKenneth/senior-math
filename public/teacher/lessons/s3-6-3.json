@@ -1,0 +1,890 @@
+{
+ "id": "s3-6-3",
+ "chapter": "s3-6",
+ "kind": "lesson",
+ "title": {
+  "zh": "二項式定理",
+  "en": "Binomial theorem"
+ },
+ "path": "teaching/senior-math/lessons/s3-6-3/",
+ "count": 13,
+ "summary": {
+  "zh": "用通項找出係數、常數項及係數和。",
+  "en": "Use the general term to locate coefficients, constants and coefficient sums."
+ },
+ "questions": [
+  {
+   "id": "s3-6-3-example-1",
+   "number": 1,
+   "lessonId": "s3-6-3",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求 (1+x)^m 中 x 的係數。\n$m=6$",
+    "en": "Find the coefficient of x in (1+x)^m.\n$m=6$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$[x](1+x)^{6}=6$",
+     "en": "Apply the stated relation and retain its conditions.\n$[x](1+x)^{6}=6$"
+    },
+    {
+     "zh": "從恰好一個因子選出 x 得到此係數。",
+     "en": "Selecting x from exactly one factor gives the coefficient."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C_m^1=m$",
+     "en": "Use this intermediate relation.\n$C_m^1=m$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-3-example-2",
+   "number": 2,
+   "lessonId": "s3-6-3",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求 (x+1/x)^2m 的常數項。\n$m=7$",
+    "en": "Find the constant term in (x+1/x)^2m.\n$m=7$"
+   },
+   "answer": {
+    "zh": "所求值為 3432。",
+    "en": "The requested value is 3432."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$14-2r=0\\Rightarrow r=7$",
+     "en": "Apply the stated relation and retain its conditions.\n$14-2r=0\\Rightarrow r=7$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$T=C_{14}^{7}=3432$",
+     "en": "Apply the stated relation and retain its conditions.\n$T=C_{14}^{7}=3432$"
+    },
+    {
+     "zh": "先令指數為零找出常數項，再計算係數。",
+     "en": "A zero exponent locates the constant term; then evaluate its coefficient."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x^{2m-r}x^{-r}=x^{2m-2r}$",
+     "en": "Use this intermediate relation.\n$x^{2m-r}x^{-r}=x^{2m-2r}$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-3-example-3",
+   "number": 3,
+   "lessonId": "s3-6-3",
+   "chapter": "s3-6",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求 (1+10)^m 除以100的餘數。\n$m=8$",
+    "en": "Find the remainder when (1+10)^m is divided by 100.\n$m=8$"
+   },
+   "answer": {
+    "zh": "所求值為 81。",
+    "en": "The requested value is 81."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$11^{8}\\equiv1+10(8)\\pmod{100}$",
+     "en": "Apply the stated relation and retain its conditions.\n$11^{8}\\equiv1+10(8)\\pmod{100}$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$R=81$",
+     "en": "Apply the stated relation and retain its conditions.\n$R=81$"
+    },
+    {
+     "zh": "保留式子仍可大於99，須再取除以100的餘數。",
+     "en": "Reduce the surviving expression modulo 100; it may still exceed 99."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "r≥2 的各項均含因子100。",
+     "en": "Terms with r≥2 contain 100."
+    }
+   ]
+  },
+  {
+   "id": "s3-6-3-number-4",
+   "number": 4,
+   "lessonId": "s3-6-3",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 (1+x)^m 中 x 的係數。\n$m=9$",
+    "en": "Find the coefficient of x in (1+x)^m.\n$m=9$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$[x](1+x)^{9}=9$",
+     "en": "Apply the stated relation and retain its conditions.\n$[x](1+x)^{9}=9$"
+    },
+    {
+     "zh": "從恰好一個因子選出 x 得到此係數。",
+     "en": "Selecting x from exactly one factor gives the coefficient."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C_m^1=m$",
+     "en": "Use this intermediate relation.\n$C_m^1=m$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-3-number-5",
+   "number": 5,
+   "lessonId": "s3-6-3",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 (1+x)^m 中 x² 的係數。\n$m=10$",
+    "en": "Find the coefficient of x² in (1+x)^m.\n$m=10$"
+   },
+   "answer": {
+    "zh": "所求值為 45。",
+    "en": "The requested value is 45."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$[x^2]=45$",
+     "en": "Apply the stated relation and retain its conditions.\n$[x^2]=45$"
+    },
+    {
+     "zh": "所選兩個因子的無序組合決定此項。",
+     "en": "The unordered pair of chosen factors determines the term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C_m^2=m(m-1)/2$",
+     "en": "Use this intermediate relation.\n$C_m^2=m(m-1)/2$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-3-number-6",
+   "number": 6,
+   "lessonId": "s3-6-3",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 (2+x)^m 的所有係數之和。\n$m=11$",
+    "en": "Find the sum of all coefficients of (2+x)^m.\n$m=11$"
+   },
+   "answer": {
+    "zh": "所求值為 177147。",
+    "en": "The requested value is 177147."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(2+1)^{11}=177147$",
+     "en": "Apply the stated relation and retain its conditions.\n$(2+1)^{11}=177147$"
+    },
+    {
+     "zh": "完整係數和用 x=1；只有兩個基本係數都是一時才為2^m。",
+     "en": "Use x=1 for the full coefficient sum, not 2^m unless both base coefficients equal one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "代入 x=1。",
+     "en": "Substitute x=1."
+    }
+   ]
+  },
+  {
+   "id": "s3-6-3-number-7",
+   "number": 7,
+   "lessonId": "s3-6-3",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 (1−2x)^m 中 x² 的係數。\n$m=12$",
+    "en": "Find the coefficient of x² in (1−2x)^m.\n$m=12$"
+   },
+   "answer": {
+    "zh": "所求值為 264。",
+    "en": "The requested value is 264."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$[x^2]=4C_{12}^2=264$",
+     "en": "Apply the stated relation and retain its conditions.\n$[x^2]=4C_{12}^2=264$"
+    },
+    {
+     "zh": "選取下標為偶數，因此此係數為正。",
+     "en": "An even selection index makes this coefficient positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C_m^2(-2)^2$",
+     "en": "Use this intermediate relation.\n$C_m^2(-2)^2$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-3-number-8",
+   "number": 8,
+   "lessonId": "s3-6-3",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 (1−2x)^m 中 x² 的係數。\n$m=13$",
+    "en": "Find the coefficient of x² in (1−2x)^m.\n$m=13$"
+   },
+   "answer": {
+    "zh": "所求值為 312。",
+    "en": "The requested value is 312."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$[x^2]=4C_{13}^2=312$",
+     "en": "Apply the stated relation and retain its conditions.\n$[x^2]=4C_{13}^2=312$"
+    },
+    {
+     "zh": "選取下標為偶數，因此此係數為正。",
+     "en": "An even selection index makes this coefficient positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C_m^2(-2)^2$",
+     "en": "Use this intermediate relation.\n$C_m^2(-2)^2$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-3-number-9",
+   "number": 9,
+   "lessonId": "s3-6-3",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 (x+1/x)^2m 的常數項。\n$m=14$",
+    "en": "Find the constant term in (x+1/x)^2m.\n$m=14$"
+   },
+   "answer": {
+    "zh": "所求值為 40116600。",
+    "en": "The requested value is 40116600."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$28-2r=0\\Rightarrow r=14$",
+     "en": "Apply the stated relation and retain its conditions.\n$28-2r=0\\Rightarrow r=14$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$T=C_{28}^{14}=40116600$",
+     "en": "Apply the stated relation and retain its conditions.\n$T=C_{28}^{14}=40116600$"
+    },
+    {
+     "zh": "先令指數為零找出常數項，再計算係數。",
+     "en": "A zero exponent locates the constant term; then evaluate its coefficient."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x^{2m-r}x^{-r}=x^{2m-2r}$",
+     "en": "Use this intermediate relation.\n$x^{2m-r}x^{-r}=x^{2m-2r}$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-3-number-10",
+   "number": 10,
+   "lessonId": "s3-6-3",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "m≥1 時，求二項式係數的交替和。\n$\\sum_{r=0}^{4}(-1)^rC_{4}^r$",
+    "en": "Find the alternating sum of binomial coefficients for m≥1.\n$\\sum_{r=0}^{4}(-1)^rC_{4}^r$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(1-1)^{4}=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$(1-1)^{4}=0$"
+    },
+    {
+     "zh": "指數為正，因此此代入沒有歧義。",
+     "en": "The exponent is positive, so the substitution is unambiguous."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "在 (1+x)^m 中代入 x=−1。",
+     "en": "Substitute x=-1 in (1+x)^m."
+    }
+   ]
+  },
+  {
+   "id": "s3-6-3-number-11",
+   "number": 11,
+   "lessonId": "s3-6-3",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 (1+10)^m 除以100的餘數。\n$m=5$",
+    "en": "Find the remainder when (1+10)^m is divided by 100.\n$m=5$"
+   },
+   "answer": {
+    "zh": "所求值為 51。",
+    "en": "The requested value is 51."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$11^{5}\\equiv1+10(5)\\pmod{100}$",
+     "en": "Apply the stated relation and retain its conditions.\n$11^{5}\\equiv1+10(5)\\pmod{100}$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$R=51$",
+     "en": "Apply the stated relation and retain its conditions.\n$R=51$"
+    },
+    {
+     "zh": "保留式子仍可大於99，須再取除以100的餘數。",
+     "en": "Reduce the surviving expression modulo 100; it may still exceed 99."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "r≥2 的各項均含因子100。",
+     "en": "Terms with r≥2 contain 100."
+    }
+   ]
+  },
+  {
+   "id": "s3-6-3-number-12",
+   "number": 12,
+   "lessonId": "s3-6-3",
+   "chapter": "s3-6",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "m≥1 時，求二項式係數的交替和。\n$\\sum_{r=0}^{6}(-1)^rC_{6}^r$",
+    "en": "Find the alternating sum of binomial coefficients for m≥1.\n$\\sum_{r=0}^{6}(-1)^rC_{6}^r$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(1-1)^{6}=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$(1-1)^{6}=0$"
+    },
+    {
+     "zh": "指數為正，因此此代入沒有歧義。",
+     "en": "The exponent is positive, so the substitution is unambiguous."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "在 (1+x)^m 中代入 x=−1。",
+     "en": "Substitute x=-1 in (1+x)^m."
+    }
+   ]
+  },
+  {
+   "id": "s3-6-3-number-13",
+   "number": 13,
+   "lessonId": "s3-6-3",
+   "chapter": "s3-6",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求 (1+10)^m 除以100的餘數。\n$m=7$",
+    "en": "Find the remainder when (1+10)^m is divided by 100.\n$m=7$"
+   },
+   "answer": {
+    "zh": "所求值為 71。",
+    "en": "The requested value is 71."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$11^{7}\\equiv1+10(7)\\pmod{100}$",
+     "en": "Apply the stated relation and retain its conditions.\n$11^{7}\\equiv1+10(7)\\pmod{100}$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$R=71$",
+     "en": "Apply the stated relation and retain its conditions.\n$R=71$"
+    },
+    {
+     "zh": "保留式子仍可大於99，須再取除以100的餘數。",
+     "en": "Reduce the surviving expression modulo 100; it may still exceed 99."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "r≥2 的各項均含因子100。",
+     "en": "Terms with r≥2 contain 100."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "二項式定理",
+    "en": "Binomial theorem"
+   },
+   "body": {
+    "zh": "用通項找出係數、常數項及係數和。",
+    "en": "Use the general term to locate coefficients, constants and coefficient sums."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：用通項找出係數、常數項及係數和。\n適用條件：指數 n 為非負整數；第幾項為 r+1，不是 r。",
+    "en": "Defining relation: Use the general term to locate coefficients, constants and coefficient sums.\nConditions: The exponent n is a nonnegative integer; term number is r+1, not r."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "用通項找出係數、常數項及係數和。",
+    "en": "Use the general term to locate coefficients, constants and coefficient sums."
+   },
+   "steps": [
+    {
+     "zh": "$(a+b)^n=\\sum_{r=0}^nC_n^ra^{n-r}b^r$",
+     "en": "$(a+b)^n=\\sum_{r=0}^nC_n^ra^{n-r}b^r$"
+    }
+   ],
+   "notes": {
+    "zh": "二項式係數與某項的完整係數可能不同。",
+    "en": "A binomial coefficient and the full coefficient of a term may differ."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "指數 n 為非負整數；第幾項為 r+1，不是 r。",
+    "en": "The exponent n is a nonnegative integer; term number is r+1, not r."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "二項式係數與某項的完整係數可能不同。",
+    "en": "A binomial coefficient and the full coefficient of a term may differ."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 $(1+2x)^4$ 的二次項係數。",
+    "en": "Find the coefficient of x² in $(1+2x)^4$."
+   },
+   "steps": [
+    {
+     "zh": "選兩個括號提供 2x，共 6 × 4 = 24。",
+     "en": "Choose two factors to provide 2x. This gives 6 × 4 = 24."
+    },
+    {
+     "zh": "平方 $(1+4x+4x^2)$，二次項係數為 4 + 16 + 4。",
+     "en": "Square $(1+4x+4x^2)$ and collect 4 + 16 + 4."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n選兩個括號提供 2x，共 6 × 4 = 24。\n平方 $(1+4x+4x^2)$，二次項係數為 4 + 16 + 4。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nChoose two factors to provide 2x. This gives 6 × 4 = 24.\nSquare $(1+4x+4x^2)$ and collect 4 + 16 + 4."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-3-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-3-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-3-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 $(1+2x)^4$ 的二次項係數。\n把加號改成減號，二次項係數變負。",
+    "en": "Find the coefficient of x² in $(1+2x)^4$.\nChanging the plus to minus makes this coefficient negative."
+   },
+   "steps": [
+    {
+     "zh": "兩個負因數相乘為正。",
+     "en": "The two negative factors cancel."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n兩個負因數相乘為正。\n二項式係數與某項的完整係數可能不同。",
+    "en": "False\nThe two negative factors cancel.\nA binomial coefficient and the full coefficient of a term may differ."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 兩個負因數相乘為正。",
+      "en": "Recheck the conditions. The two negative factors cancel."
+     },
+     {
+      "zh": "答對了。 兩個負因數相乘為正。",
+      "en": "Correct. The two negative factors cancel."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-3-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-3-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-3-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-3-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-3-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-3-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-3-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-3-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s3-6-3-number-13"
+  }
+ ]
+}

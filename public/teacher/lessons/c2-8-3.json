@@ -1,0 +1,869 @@
+{
+ "id": "c2-8-3",
+ "chapter": "c2-8",
+ "kind": "lesson",
+ "title": {
+  "zh": "簡單幾何體的表面積與體積",
+  "en": "Surface areas and volumes of simple solids"
+ },
+ "path": "teaching/senior-math/lessons/c2-8-3/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握簡單幾何體的表面積與體積。",
+  "en": "Build understanding of surface areas and volumes of simple solids through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c2-8-3-example-1",
+   "number": 1,
+   "lessonId": "c2-8-3",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求棱柱體積。\n$S_{\\text{base}}=4,\\quad h=3$",
+    "en": "Find the volume of the prism.\n$S_{\\text{base}}=4,\\quad h=3$"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "$V=Sh=4\\cdot3=12$",
+     "en": "$V=Sh=4\\cdot3=12$"
+    },
+    {
+     "zh": "底面積乘垂直高為棱柱體積。",
+     "en": "Base area times perpendicular height gives prism volume."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "使用垂直高，不用斜棱。",
+     "en": "Use perpendicular height, not a slant edge."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-3-example-2",
+   "number": 2,
+   "lessonId": "c2-8-3",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "圓錐半徑 r、高 h，體積寫成 cπ，求 c。\n$r=2,\\quad h=3$",
+    "en": "A cone has radius r and height h. Write its volume as cπ and find c.\n$r=2,\\quad h=3$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "$V=\\frac13\\pi r^2h=4\\pi$",
+     "en": "$V=\\frac13\\pi r^2h=4\\pi$"
+    },
+    {
+     "zh": "不可漏去三分之一係數。",
+     "en": "Do not omit the factor one third."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "圓錐體積為相同底高圓柱的三分之一。",
+     "en": "A cone occupies one third of the corresponding cylinder volume."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-3-example-3",
+   "number": 3,
+   "lessonId": "c2-8-3",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "相似立體大對小的體積比為 64，求長度比例。",
+    "en": "Similar solids have volume ratio 64 from large to small. Find the linear scale factor."
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "$\\lambda^3=64\\Rightarrow\\lambda=4$",
+     "en": "$\\lambda^3=64\\Rightarrow\\lambda=4$"
+    },
+    {
+     "zh": "長度、面積、體積分別按一、二、三次方伸縮。",
+     "en": "Lengths, areas and volumes scale with powers one, two and three respectively."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "取正立方根。",
+     "en": "Take the positive cube root."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-3-number-4",
+   "number": 4,
+   "lessonId": "c2-8-3",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求棱柱體積。\n$S_{\\text{base}}=5,\\quad h=3$",
+    "en": "Find the volume of the prism.\n$S_{\\text{base}}=5,\\quad h=3$"
+   },
+   "answer": {
+    "zh": "所求值為 15。",
+    "en": "The requested value is 15."
+   },
+   "steps": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "$V=Sh=5\\cdot3=15$",
+     "en": "$V=Sh=5\\cdot3=15$"
+    },
+    {
+     "zh": "底面積乘垂直高為棱柱體積。",
+     "en": "Base area times perpendicular height gives prism volume."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "使用垂直高，不用斜棱。",
+     "en": "Use perpendicular height, not a slant edge."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-3-number-5",
+   "number": 5,
+   "lessonId": "c2-8-3",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "圓錐半徑 r、高 h，體積寫成 cπ，求 c。\n$r=3,\\quad h=3$",
+    "en": "A cone has radius r and height h. Write its volume as cπ and find c.\n$r=3,\\quad h=3$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "$V=\\frac13\\pi r^2h=9\\pi$",
+     "en": "$V=\\frac13\\pi r^2h=9\\pi$"
+    },
+    {
+     "zh": "不可漏去三分之一係數。",
+     "en": "Do not omit the factor one third."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "圓錐體積為相同底高圓柱的三分之一。",
+     "en": "A cone occupies one third of the corresponding cylinder volume."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-3-number-6",
+   "number": 6,
+   "lessonId": "c2-8-3",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "球半徑 r，體積寫成 cπ，求 c。\n$r=3$",
+    "en": "A sphere has radius r. Write its volume as cπ and find c.\n$r=3$"
+   },
+   "answer": {
+    "zh": "所求值為 36。",
+    "en": "The requested value is 36."
+   },
+   "steps": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "$V=\\frac43\\pi r^3=\\frac{108}3\\pi$",
+     "en": "$V=\\frac43\\pi r^3=\\frac{108}3\\pi$"
+    },
+    {
+     "zh": "若已知直徑，須先除二再代入。",
+     "en": "Diameter must be halved before substitution if it is the given measurement."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "使用半徑的三次方。",
+     "en": "Use the cube of the radius."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-3-number-7",
+   "number": 7,
+   "lessonId": "c2-8-3",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "封閉圓柱總表面積為 cπ，求 c。\n$r=3,\\quad h=4$",
+    "en": "Find c when the total surface area of this closed cylinder is cπ.\n$r=3,\\quad h=4$"
+   },
+   "answer": {
+    "zh": "所求值為 42。",
+    "en": "The requested value is 42."
+   },
+   "steps": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "$S=2\\pi r^2+2\\pi rh=42\\pi$",
+     "en": "$S=2\\pi r^2+2\\pi rh=42\\pi$"
+    },
+    {
+     "zh": "開口圓柱須另計邊界面積。",
+     "en": "An open cylinder would require a different boundary-area count."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "包括上下兩個圓面及側面。",
+     "en": "Include both circular ends and the curved side."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-3-number-8",
+   "number": 8,
+   "lessonId": "c2-8-3",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求上下底平行的棱台體積。\n$S_1=9,\\quad S_2=36,\\quad h=3$",
+    "en": "Find the volume of a pyramid frustum with parallel bases.\n$S_1=9,\\quad S_2=36,\\quad h=3$"
+   },
+   "answer": {
+    "zh": "所求值為 63。",
+    "en": "The requested value is 63."
+   },
+   "steps": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "$V=\\frac h3(S_1+S_2+\\sqrt{S_1S_2})=63$",
+     "en": "$V=\\frac h3(S_1+S_2+\\sqrt{S_1S_2})=63$"
+    },
+    {
+     "zh": "公式假設由平行截棱錐形成棱台。",
+     "en": "The formula assumes a frustum formed by parallel cutting of a pyramid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "幾何平均項連結兩相似底面。",
+     "en": "The geometric-mean term links the similar bases."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-3-number-9",
+   "number": 9,
+   "lessonId": "c2-8-3",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "相似立體由小至大的長度比例為 3，求表面積比。",
+    "en": "Similar solids have linear scale factor 3 from small to large. Find the surface-area ratio."
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "$S_{\\text{large}}/S_{\\text{small}}=3^2=9$",
+     "en": "$S_{\\text{large}}/S_{\\text{small}}=3^2=9$"
+    },
+    {
+     "zh": "體積比則為 27。",
+     "en": "The volume ratio would instead be 27."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "面積按二維比例伸縮。",
+     "en": "Area scales in two dimensions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-3-number-10",
+   "number": 10,
+   "lessonId": "c2-8-3",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "一球改成八個相似小球，總體積不變，求新總表面積對原面積之比。",
+    "en": "A sphere is replaced by eight similar smaller spheres with the same total volume. Find the ratio of total new surface area to the original area."
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "先用體積守恆求長度比例。",
+     "en": "Use volume conservation to find the linear scale first."
+    },
+    {
+     "zh": "$8r^3=R^3\\Rightarrow r=R/2;\\quad\\frac{8r^2}{R^2}=2$",
+     "en": "$8r^3=R^3\\Rightarrow r=R/2;\\quad\\frac{8r^2}{R^2}=2$"
+    },
+    {
+     "zh": "總體積相同不表示總表面積相同。",
+     "en": "Equal total volume does not imply equal total surface area."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先用體積守恆求長度比例。",
+     "en": "Use volume conservation to find the linear scale first."
+    },
+    {
+     "zh": "每個新半徑為原來一半。",
+     "en": "Each new radius is half the original radius."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-3-number-11",
+   "number": 11,
+   "lessonId": "c2-8-3",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求棱柱體積。\n$S_{\\text{base}}=6,\\quad h=3$",
+    "en": "Find the volume of the prism.\n$S_{\\text{base}}=6,\\quad h=3$"
+   },
+   "answer": {
+    "zh": "所求值為 18。",
+    "en": "The requested value is 18."
+   },
+   "steps": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "$V=Sh=6\\cdot3=18$",
+     "en": "$V=Sh=6\\cdot3=18$"
+    },
+    {
+     "zh": "底面積乘垂直高為棱柱體積。",
+     "en": "Base area times perpendicular height gives prism volume."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "使用垂直高，不用斜棱。",
+     "en": "Use perpendicular height, not a slant edge."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-3-number-12",
+   "number": 12,
+   "lessonId": "c2-8-3",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "圓錐半徑 r、高 h，體積寫成 cπ，求 c。\n$r=4,\\quad h=3$",
+    "en": "A cone has radius r and height h. Write its volume as cπ and find c.\n$r=4,\\quad h=3$"
+   },
+   "answer": {
+    "zh": "所求值為 16。",
+    "en": "The requested value is 16."
+   },
+   "steps": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "$V=\\frac13\\pi r^2h=16\\pi$",
+     "en": "$V=\\frac13\\pi r^2h=16\\pi$"
+    },
+    {
+     "zh": "不可漏去三分之一係數。",
+     "en": "Do not omit the factor one third."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "圓錐體積為相同底高圓柱的三分之一。",
+     "en": "A cone occupies one third of the corresponding cylinder volume."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-3-number-13",
+   "number": 13,
+   "lessonId": "c2-8-3",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "球半徑 r，體積寫成 cπ，求 c。\n$r=4$",
+    "en": "A sphere has radius r. Write its volume as cπ and find c.\n$r=4$"
+   },
+   "answer": {
+    "zh": "所求值為 85.33333333。",
+    "en": "The requested value is 85.33333333."
+   },
+   "steps": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "$V=\\frac43\\pi r^3=\\frac{256}3\\pi$",
+     "en": "$V=\\frac43\\pi r^3=\\frac{256}3\\pi$"
+    },
+    {
+     "zh": "若已知直徑，須先除二再代入。",
+     "en": "Diameter must be halved before substitution if it is the given measurement."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+     "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+    },
+    {
+     "zh": "使用半徑的三次方。",
+     "en": "Use the cube of the radius."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "簡單幾何體的表面積與體積",
+    "en": "Surface areas and volumes of simple solids"
+   },
+   "body": {
+    "zh": "以定義、有效空間推理及度量檢查處理簡單幾何體的表面積與體積。",
+    "en": "Use definitions, valid spatial reasoning and metric checks for surface areas and volumes of simple solids."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "以定義、有效空間推理及度量檢查處理簡單幾何體的表面積與體積。\n面積與體積：表面積須數實際邊界面，體積須用垂直高。\n相似比例：長度、面積、體積按長度比例的一、二、三次方變化。",
+    "en": "Use definitions, valid spatial reasoning and metric checks for surface areas and volumes of simple solids.\nArea and volume: Count actual boundary faces for surface area and use perpendicular heights for volume.\nSimilarity scales: Length, area and volume use first, second and third powers of the linear scale."
+   }
+  },
+  {
+   "title": {
+    "zh": "面積與體積",
+    "en": "Area and volume"
+   },
+   "body": {
+    "zh": "表面積須數實際邊界面，體積須用垂直高。",
+    "en": "Count actual boundary faces for surface area and use perpendicular heights for volume."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：表面積須數實際邊界面，體積須用垂直高。",
+    "en": "Expected reasoning: Count actual boundary faces for surface area and use perpendicular heights for volume."
+   }
+  },
+  {
+   "title": {
+    "zh": "相似比例",
+    "en": "Similarity scales"
+   },
+   "body": {
+    "zh": "長度、面積、體積按長度比例的一、二、三次方變化。",
+    "en": "Length, area and volume use first, second and third powers of the linear scale."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：表面積須數實際邊界面，體積須用垂直高。",
+    "en": "Expected reasoning: Count actual boundary faces for surface area and use perpendicular heights for volume."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "正方體邊長加倍，體積乘幾倍？",
+    "en": "What happens to a cube’s volume if its side doubles?"
+   },
+   "steps": [
+    {
+     "zh": "$(2a)^3=8a^3$。",
+     "en": "$(2a)^3=8a^3$."
+    },
+    {
+     "zh": "每個方向可排兩個原正方體，共 2 × 2 × 2 個。",
+     "en": "Fit two original cubes along each of three directions, giving eight."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n$(2a)^3=8a^3$。\n每個方向可排兩個原正方體，共 2 × 2 × 2 個。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\n$(2a)^3=8a^3$.\nFit two original cubes along each of three directions, giving eight."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+    "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+   },
+   "questionId": "c2-8-3-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+    "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+   },
+   "questionId": "c2-8-3-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+    "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+   },
+   "questionId": "c2-8-3-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "正方體邊長加倍，體積乘幾倍？\n表面積也乘 8。",
+    "en": "What happens to a cube’s volume if its side doubles?\nThe surface area also scales by 8."
+   },
+   "steps": [
+    {
+     "zh": "每個面的長、寬加倍，面積只乘 4。",
+     "en": "Each face doubles in two directions, multiplying area by 4."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n每個面的長、寬加倍，面積只乘 4。\n圓錐或棱錐須乘三分之一。",
+    "en": "False\nEach face doubles in two directions, multiplying area by 4.\nA cone or pyramid needs the factor one third."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 每個面的長、寬加倍，面積只乘 4。",
+      "en": "Recheck the conditions. Each face doubles in two directions, multiplying area by 4."
+     },
+     {
+      "zh": "答對了。 每個面的長、寬加倍，面積只乘 4。",
+      "en": "Correct. Each face doubles in two directions, multiplying area by 4."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+    "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+   },
+   "questionId": "c2-8-3-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+    "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+   },
+   "questionId": "c2-8-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+    "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+   },
+   "questionId": "c2-8-3-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+    "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+   },
+   "questionId": "c2-8-3-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+    "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+   },
+   "questionId": "c2-8-3-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+    "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+   },
+   "questionId": "c2-8-3-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先用體積守恆求長度比例。",
+    "en": "Use volume conservation to find the linear scale first."
+   },
+   "questionId": "c2-8-3-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+    "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+   },
+   "questionId": "c2-8-3-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選對表面積或體積公式，保持單位及相似次方一致。",
+    "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent."
+   },
+   "questionId": "c2-8-3-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選對表面積或體積公式，保持單位及相似次方一致。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Choose the correct surface or volume formula and keep units and similarity powers consistent.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c2-8-3-number-13"
+  }
+ ]
+}

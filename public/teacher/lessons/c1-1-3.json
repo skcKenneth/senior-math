@@ -1,0 +1,907 @@
+{
+ "id": "c1-1-3",
+ "chapter": "c1-1",
+ "kind": "lesson",
+ "title": {
+  "zh": "集合的基本運算",
+  "en": "Basic operations on sets"
+ },
+ "path": "teaching/senior-math/lessons/c1-1-3/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握集合的基本運算。",
+  "en": "Build understanding of basic operations on sets through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-1-3-example-1",
+   "number": 1,
+   "lessonId": "c1-1-3",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求交集的元素個數。\n$A=\\{1,\\ldots,4\\},\\ B=\\{2,\\ldots,6\\}$",
+    "en": "Find the cardinality of the intersection.\n$A=\\{1,\\ldots,4\\},\\ B=\\{2,\\ldots,6\\}$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "$A\\cap B=\\{2,3,4\\}$",
+     "en": "$A\\cap B=\\{2,3,4\\}$"
+    },
+    {
+     "zh": "交集要求兩條件同時成立。",
+     "en": "Intersection imposes both conditions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "保留兩集合皆有的元素。",
+     "en": "Keep members occurring in both sets."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-3-example-2",
+   "number": 2,
+   "lessonId": "c1-1-3",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求聯集的元素個數。\n$|A|=6,\\ |B|=5,\\ |A\\cap B|=2$",
+    "en": "Find the cardinality of the union.\n$|A|=6,\\ |B|=5,\\ |A\\cap B|=2$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "$|A\\cup B|=6+5-2=9$",
+     "en": "$|A\\cup B|=6+5-2=9$"
+    },
+    {
+     "zh": "聯集每個元素只計一次。",
+     "en": "Every union member must be counted once."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "扣除被重複計算的交集。",
+     "en": "Remove the overlap counted twice."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-3-example-3",
+   "number": 3,
+   "lessonId": "c1-1-3",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "多少個元素恰好只屬於 A、B 中之一？\n$|A|=7,\\ |B|=6,\\ |A\\cap B|=3$",
+    "en": "How many elements belong to exactly one of A and B?\n$|A|=7,\\ |B|=6,\\ |A\\cap B|=3$"
+   },
+   "answer": {
+    "zh": "所求值為 7。",
+    "en": "The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "$(|A|-3)+(|B|-3)=7$",
+     "en": "$(|A|-3)+(|B|-3)=7$"
+    },
+    {
+     "zh": "恰好一個與至少一個不同。",
+     "en": "Exactly one is different from at least one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "從兩集合各自刪去交集。",
+     "en": "Delete the intersection from each set."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-3-number-4",
+   "number": 4,
+   "lessonId": "c1-1-3",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求交集的元素個數。\n$A=\\{1,\\ldots,5\\},\\ B=\\{3,\\ldots,8\\}$",
+    "en": "Find the cardinality of the intersection.\n$A=\\{1,\\ldots,5\\},\\ B=\\{3,\\ldots,8\\}$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "$A\\cap B=\\{3,4,5\\}$",
+     "en": "$A\\cap B=\\{3,4,5\\}$"
+    },
+    {
+     "zh": "交集要求兩條件同時成立。",
+     "en": "Intersection imposes both conditions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "保留兩集合皆有的元素。",
+     "en": "Keep members occurring in both sets."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-3-number-5",
+   "number": 5,
+   "lessonId": "c1-1-3",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求聯集的元素個數。\n$|A|=7,\\ |B|=6,\\ |A\\cap B|=2$",
+    "en": "Find the cardinality of the union.\n$|A|=7,\\ |B|=6,\\ |A\\cap B|=2$"
+   },
+   "answer": {
+    "zh": "所求值為 11。",
+    "en": "The requested value is 11."
+   },
+   "steps": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "$|A\\cup B|=7+6-2=11$",
+     "en": "$|A\\cup B|=7+6-2=11$"
+    },
+    {
+     "zh": "聯集每個元素只計一次。",
+     "en": "Every union member must be counted once."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "扣除被重複計算的交集。",
+     "en": "Remove the overlap counted twice."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-3-number-6",
+   "number": 6,
+   "lessonId": "c1-1-3",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求補集的元素個數。\n$A\\subseteq U,\\ |U|=14,\\ |A|=5$",
+    "en": "Find the cardinality of the complement.\n$A\\subseteq U,\\ |U|=14,\\ |A|=5$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "$|U\\setminus A|=14-5=9$",
+     "en": "$|U\\setminus A|=14-5=9$"
+    },
+    {
+     "zh": "補集取決於指定全集。",
+     "en": "The complement depends on the specified universal set."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "把全集分為兩個互不相交部分。",
+     "en": "Partition the universal set into two disjoint parts."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-3-written-7",
+   "number": 7,
+   "lessonId": "c1-1-3",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "證明聯集補集的法則。\n$U\\setminus(A\\cup B)$",
+    "en": "Prove the complement-of-union rule.\n$U\\setminus(A\\cup B)$"
+   },
+   "answer": {
+    "zh": "等於 (U∖A)∩(U∖B)。",
+    "en": "It equals (U∖A)∩(U∖B)."
+   },
+   "steps": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "$x\\notin A\\cup B\\iff(x\\notin A)\\land(x\\notin B)$",
+     "en": "$x\\notin A\\cup B\\iff(x\\notin A)\\land(x\\notin B)$"
+    },
+    {
+     "zh": "否定「或」變成「且」。",
+     "en": "Negating “or” produces “and”."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "否定「屬於 A 或 B」。",
+     "en": "Negate “in A or in B”."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-3-number-8",
+   "number": 8,
+   "lessonId": "c1-1-3",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "22 人中，9 人學音樂、10 人學體育，3 人兩者皆學。多少人兩者皆不學？",
+    "en": "A group has 22 people; 9 take music, 10 sport, and 3 both. How many take neither?"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "$22-(9+10-3)=6$",
+     "en": "$22-(9+10-3)=6$"
+    },
+    {
+     "zh": "兩者皆不，表示在聯集之外。",
+     "en": "Neither means outside the union."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "先求聯集，再取補集。",
+     "en": "First find the union, then its complement."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-3-written-9",
+   "number": 9,
+   "lessonId": "c1-1-3",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求區間交集。\n$[-3,6)\\cap(3,10]$",
+    "en": "Find the interval intersection.\n$[-3,6)\\cap(3,10]$"
+   },
+   "answer": {
+    "zh": "交集為 (3,6)。",
+    "en": "The intersection is (3,6)."
+   },
+   "steps": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "$3<x<6$",
+     "en": "$3<x<6$"
+    },
+    {
+     "zh": "兩端點各違反至少一個原條件。",
+     "en": "Each endpoint fails at least one original condition."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "兩端各取較嚴格的界限。",
+     "en": "Use the tighter bound at each end."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-3-number-10",
+   "number": 10,
+   "lessonId": "c1-1-3",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "多少個元素恰好只屬於 A、B 中之一？\n$|A|=8,\\ |B|=7,\\ |A\\cap B|=3$",
+    "en": "How many elements belong to exactly one of A and B?\n$|A|=8,\\ |B|=7,\\ |A\\cap B|=3$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "$(|A|-3)+(|B|-3)=9$",
+     "en": "$(|A|-3)+(|B|-3)=9$"
+    },
+    {
+     "zh": "恰好一個與至少一個不同。",
+     "en": "Exactly one is different from at least one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "從兩集合各自刪去交集。",
+     "en": "Delete the intersection from each set."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-3-number-11",
+   "number": 11,
+   "lessonId": "c1-1-3",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求交集的元素個數。\n$A=\\{1,\\ldots,6\\},\\ B=\\{4,\\ldots,10\\}$",
+    "en": "Find the cardinality of the intersection.\n$A=\\{1,\\ldots,6\\},\\ B=\\{4,\\ldots,10\\}$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "$A\\cap B=\\{4,5,6\\}$",
+     "en": "$A\\cap B=\\{4,5,6\\}$"
+    },
+    {
+     "zh": "交集要求兩條件同時成立。",
+     "en": "Intersection imposes both conditions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "保留兩集合皆有的元素。",
+     "en": "Keep members occurring in both sets."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-3-number-12",
+   "number": 12,
+   "lessonId": "c1-1-3",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求聯集的元素個數。\n$|A|=8,\\ |B|=7,\\ |A\\cap B|=2$",
+    "en": "Find the cardinality of the union.\n$|A|=8,\\ |B|=7,\\ |A\\cap B|=2$"
+   },
+   "answer": {
+    "zh": "所求值為 13。",
+    "en": "The requested value is 13."
+   },
+   "steps": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "$|A\\cup B|=8+7-2=13$",
+     "en": "$|A\\cup B|=8+7-2=13$"
+    },
+    {
+     "zh": "聯集每個元素只計一次。",
+     "en": "Every union member must be counted once."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "扣除被重複計算的交集。",
+     "en": "Remove the overlap counted twice."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-3-number-13",
+   "number": 13,
+   "lessonId": "c1-1-3",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求補集的元素個數。\n$A\\subseteq U,\\ |U|=17,\\ |A|=6$",
+    "en": "Find the cardinality of the complement.\n$A\\subseteq U,\\ |U|=17,\\ |A|=6$"
+   },
+   "answer": {
+    "zh": "所求值為 11。",
+    "en": "The requested value is 11."
+   },
+   "steps": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "$|U\\setminus A|=17-6=11$",
+     "en": "$|U\\setminus A|=17-6=11$"
+    },
+    {
+     "zh": "補集取決於指定全集。",
+     "en": "The complement depends on the specified universal set."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把元素資格轉成「且」、「或」及「非」。",
+     "en": "Translate membership into “and”, “or”, or “not”."
+    },
+    {
+     "zh": "把全集分為兩個互不相交部分。",
+     "en": "Partition the universal set into two disjoint parts."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "集合的基本運算",
+    "en": "Basic operations on sets"
+   },
+   "body": {
+    "zh": "在明確條件下運用集合的基本運算。",
+    "en": "Apply basic operations on sets with explicit conditions."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "在明確條件下運用集合的基本運算。\n且／或：交集要求兩條件，聯集要求至少一個。\n補集：補集相對於指定全集。",
+    "en": "Apply basic operations on sets with explicit conditions.\nAnd / or: Intersection uses both conditions; union uses at least one.\nComplement: A complement is relative to a specified universal set."
+   }
+  },
+  {
+   "title": {
+    "zh": "且／或",
+    "en": "And / or"
+   },
+   "body": {
+    "zh": "交集要求兩條件，聯集要求至少一個。",
+    "en": "Intersection uses both conditions; union uses at least one."
+   },
+   "steps": [
+    {
+     "zh": "$A\\cap B,\\quad A\\cup B$",
+     "en": "$A\\cap B,\\quad A\\cup B$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：交集要求兩條件，聯集要求至少一個。",
+    "en": "Expected reasoning: Intersection uses both conditions; union uses at least one."
+   }
+  },
+  {
+   "title": {
+    "zh": "補集",
+    "en": "Complement"
+   },
+   "body": {
+    "zh": "補集相對於指定全集。",
+    "en": "A complement is relative to a specified universal set."
+   },
+   "steps": [
+    {
+     "zh": "$U\\setminus A$",
+     "en": "$U\\setminus A$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：交集要求兩條件，聯集要求至少一個。",
+    "en": "Expected reasoning: Intersection uses both conditions; union uses at least one."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "20 人中有 12 人學琴、9 人畫畫、4 人兩樣都學。多少人兩樣都沒學？",
+    "en": "Of 20 people, 12 learn piano, 9 paint and 4 do both. How many do neither?"
+   },
+   "steps": [
+    {
+     "zh": "聯集有 12 + 9 − 4 = 17 人，餘 3 人。",
+     "en": "Inclusion–exclusion gives 17 in the union, leaving 3."
+    },
+    {
+     "zh": "分區列出只學琴 8、只畫畫 5、兩樣都學 4，餘 3。",
+     "en": "Separate the regions into 8 piano only, 5 painting only and 4 both. That leaves 3."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n聯集有 12 + 9 − 4 = 17 人，餘 3 人。\n分區列出只學琴 8、只畫畫 5、兩樣都學 4，餘 3。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nInclusion–exclusion gives 17 in the union, leaving 3.\nSeparate the regions into 8 piano only, 5 painting only and 4 both. That leaves 3."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把元素資格轉成「且」、「或」及「非」。",
+    "en": "Translate membership into “and”, “or”, or “not”."
+   },
+   "questionId": "c1-1-3-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把元素資格轉成「且」、「或」及「非」。",
+    "en": "Translate membership into “and”, “or”, or “not”."
+   },
+   "questionId": "c1-1-3-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把元素資格轉成「且」、「或」及「非」。",
+    "en": "Translate membership into “and”, “or”, or “not”."
+   },
+   "questionId": "c1-1-3-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "20 人中有 12 人學琴、9 人畫畫、4 人兩樣都學。多少人兩樣都沒學？\n兩樣都學的人增加 1，兩個總數不變，兩樣都沒學的人也增加 1。",
+    "en": "Of 20 people, 12 learn piano, 9 paint and 4 do both. How many do neither?\nWith both totals fixed, one more in the overlap means one more in neither."
+   },
+   "steps": [
+    {
+     "zh": "重疊多一人，聯集就少一人。",
+     "en": "Increasing the overlap by one reduces the union by one."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n重疊多一人，聯集就少一人。\n不要重複計算交集。",
+    "en": "True\nIncreasing the overlap by one reduces the union by one.\nDo not count the overlap twice."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 重疊多一人，聯集就少一人。",
+      "en": "Correct. Increasing the overlap by one reduces the union by one."
+     },
+     {
+      "zh": "再檢查條件。 重疊多一人，聯集就少一人。",
+      "en": "Recheck the conditions. Increasing the overlap by one reduces the union by one."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把元素資格轉成「且」、「或」及「非」。",
+    "en": "Translate membership into “and”, “or”, or “not”."
+   },
+   "questionId": "c1-1-3-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把元素資格轉成「且」、「或」及「非」。",
+    "en": "Translate membership into “and”, “or”, or “not”."
+   },
+   "questionId": "c1-1-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把元素資格轉成「且」、「或」及「非」。",
+    "en": "Translate membership into “and”, “or”, or “not”."
+   },
+   "questionId": "c1-1-3-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把元素資格轉成「且」、「或」及「非」。",
+    "en": "Translate membership into “and”, “or”, or “not”."
+   },
+   "questionId": "c1-1-3-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把元素資格轉成「且」、「或」及「非」。",
+    "en": "Translate membership into “and”, “or”, or “not”."
+   },
+   "questionId": "c1-1-3-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把元素資格轉成「且」、「或」及「非」。",
+    "en": "Translate membership into “and”, “or”, or “not”."
+   },
+   "questionId": "c1-1-3-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把元素資格轉成「且」、「或」及「非」。",
+    "en": "Translate membership into “and”, “or”, or “not”."
+   },
+   "questionId": "c1-1-3-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把元素資格轉成「且」、「或」及「非」。",
+    "en": "Translate membership into “and”, “or”, or “not”."
+   },
+   "questionId": "c1-1-3-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把元素資格轉成「且」、「或」及「非」。",
+    "en": "Translate membership into “and”, “or”, or “not”."
+   },
+   "questionId": "c1-1-3-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把元素資格轉成「且」、「或」及「非」。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Translate membership into “and”, “or”, or “not”.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-1-3-number-13"
+  }
+ ]
+}

@@ -1,0 +1,925 @@
+{
+ "id": "c2-8-2",
+ "chapter": "c2-8",
+ "kind": "lesson",
+ "title": {
+  "zh": "立體圖形的直觀圖",
+  "en": "Oblique drawings of solids"
+ },
+ "path": "teaching/senior-math/lessons/c2-8-2/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握立體圖形的直觀圖。",
+  "en": "Build understanding of oblique drawings of solids through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c2-8-2-example-1",
+   "number": 1,
+   "lessonId": "c2-8-2",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "在 45°、深度折半的斜二測畫法中，原深度為 d，求圖上長度。\n$d=4$",
+    "en": "In the 45° half-depth oblique convention, an original depth is d. Find its drawn length.\n$d=4$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "$d'=4/2=2$",
+     "en": "$d'=4/2=2$"
+    },
+    {
+     "zh": "這是畫法約定，不是立體本身改變。",
+     "en": "This is a drawing convention, not a change in the solid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "退後軸的比例為二分之一。",
+     "en": "The receding-axis scale is one half."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-2-example-2",
+   "number": 2,
+   "lessonId": "c2-8-2",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "由折半的圖上深度求實際深度。\n$d'=3$",
+    "en": "Recover the actual depth from its half-scale drawn length.\n$d'=3$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "$d=2d'=6$",
+     "en": "$d=2d'=6$"
+    },
+    {
+     "zh": "不應對完整比例的軸作同樣復原。",
+     "en": "The same recovery is not applied to axes drawn at full scale."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "逆轉二分之一比例。",
+     "en": "Undo the one-half scale factor."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-2-example-3",
+   "number": 3,
+   "lessonId": "c2-8-2",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "能否在斜二測圖上用尺直接量得正方體真實體對角線？說明可靠替代方法。",
+    "en": "Can you read a cube’s true space-diagonal length directly with a ruler from an oblique drawing? Explain a reliable alternative."
+   },
+   "answer": {
+    "zh": "不能；應由三條真實互相垂直的棱長計算。",
+    "en": "No; compute from the true three perpendicular edge lengths."
+   },
+   "steps": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "$D=\\sqrt{a^2+a^2+a^2}=a\\sqrt3$",
+     "en": "$D=\\sqrt{a^2+a^2+a^2}=a\\sqrt3$"
+    },
+    {
+     "zh": "示意圖表示關係，通常不是度量完全相同的複本。",
+     "en": "A diagram represents relationships but is not generally a metric replica."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "圖使用不同方向比例及非直角的投影角。",
+     "en": "The drawing uses unequal directional scales and non-right projected angles."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-2-number-4",
+   "number": 4,
+   "lessonId": "c2-8-2",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "在 45°、深度折半的斜二測畫法中，原深度為 d，求圖上長度。\n$d=6$",
+    "en": "In the 45° half-depth oblique convention, an original depth is d. Find its drawn length.\n$d=6$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "$d'=6/2=3$",
+     "en": "$d'=6/2=3$"
+    },
+    {
+     "zh": "這是畫法約定，不是立體本身改變。",
+     "en": "This is a drawing convention, not a change in the solid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "退後軸的比例為二分之一。",
+     "en": "The receding-axis scale is one half."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-2-number-5",
+   "number": 5,
+   "lessonId": "c2-8-2",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "由折半的圖上深度求實際深度。\n$d'=4$",
+    "en": "Recover the actual depth from its half-scale drawn length.\n$d'=4$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "$d=2d'=8$",
+     "en": "$d=2d'=8$"
+    },
+    {
+     "zh": "不應對完整比例的軸作同樣復原。",
+     "en": "The same recovery is not applied to axes drawn at full scale."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "逆轉二分之一比例。",
+     "en": "Undo the one-half scale factor."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-2-number-6",
+   "number": 6,
+   "lessonId": "c2-8-2",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "水平長方形邊長 2、4，退後邊折半並畫成 45°，圖上面積為 c√2，求 c。",
+    "en": "A horizontal rectangle has side lengths 2 and 4. Its receding side is drawn at half length and 45°. The drawn area is c√2. Find c."
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "$S_{\\text{draw}}=2\\cdot(4/2)\\cdot\\sin45^{\\circ}=2\\sqrt2$",
+     "en": "$S_{\\text{draw}}=2\\cdot(4/2)\\cdot\\sin45^{\\circ}=2\\sqrt2$"
+    },
+    {
+     "zh": "圖上面積與實際底面積不同。",
+     "en": "The drawing area differs from the actual base area."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "把相鄰圖上邊長及圖上夾角正弦相乘。",
+     "en": "Multiply adjacent drawn lengths by sine of the drawn angle."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-2-written-7",
+   "number": 7,
+   "lessonId": "c2-8-2",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "空間直角在斜二測圖中必須畫成直角嗎？說明。",
+    "en": "Does a right angle in space have to appear as a right angle in an oblique drawing? Explain."
+   },
+   "answer": {
+    "zh": "不必。互相垂直的地面坐標軸刻意畫成 45°。",
+    "en": "No. The perpendicular ground axes are deliberately drawn at 45°."
+   },
+   "steps": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "$90^{\\circ}\\text{ in space }\\mapsto45^{\\circ}\\text{ in the sketch}$",
+     "en": "$90^{\\circ}\\text{ in space }\\mapsto45^{\\circ}\\text{ in the sketch}$"
+    },
+    {
+     "zh": "圖保留某些相交及平行關係，不保留所有角度。",
+     "en": "The sketch preserves selected incidences and parallel directions, not all angles."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "比較實際坐標軸及畫圖坐標軸。",
+     "en": "Compare the actual coordinate axes with the drawing axes."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-2-number-8",
+   "number": 8,
+   "lessonId": "c2-8-2",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "垂直棱實長 5，垂直比例為一，求圖上長度。",
+    "en": "A vertical edge has actual length 5 and vertical scale one. Find its drawn length."
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "$h'=1\\cdot5=5$",
+     "en": "$h'=1\\cdot5=5$"
+    },
+    {
+     "zh": "深度折半只適用於指定退後方向。",
+     "en": "The half-depth rule applies only to the specified receding direction."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "讀取垂直軸所用比例。",
+     "en": "Read the scale assigned to the vertical axis."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-2-written-9",
+   "number": 9,
+   "lessonId": "c2-8-2",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "一般立體示意圖如何區分隱藏棱？解釋用途。",
+    "en": "How should hidden edges be distinguished in a conventional solid sketch? Explain the purpose."
+   },
+   "answer": {
+    "zh": "隱藏棱用虛線，可見棱用實線，視點保持一致。",
+    "en": "Use dashed segments for hidden edges and solid segments for visible edges, with a consistent viewpoint."
+   },
+   "steps": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "先選視點，再判斷每條棱是否被面遮擋。",
+     "en": "Choose the viewpoint first, then decide which surfaces obstruct each edge."
+    },
+    {
+     "zh": "隱藏棱仍屬立體的一部分。",
+     "en": "A hidden edge still belongs to the solid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "是否可見取決於選定視點。",
+     "en": "Visibility depends on the chosen viewpoint."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-2-written-10",
+   "number": 10,
+   "lessonId": "c2-8-2",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "深度折半、45° 的斜二測中，水平面積比例為何是 √2/4？",
+    "en": "Under a half-depth 45° oblique drawing, why is the horizontal area scale √2/4?"
+   },
+   "answer": {
+    "zh": "深度比例提供 1/2，斜角提供 sin45°=√2/2。",
+    "en": "The depth scale contributes 1/2 and the oblique angle contributes sin45°=√2/2."
+   },
+   "steps": [
+    {
+     "zh": "比較原長方形面積及圖上平行四邊形面積。",
+     "en": "Compare a rectangular area with the corresponding drawn parallelogram."
+    },
+    {
+     "zh": "$\\frac{ab(1/2)\\sin45^{\\circ}}{ab}=\\sqrt2/4$",
+     "en": "$\\frac{ab(1/2)\\sin45^{\\circ}}{ab}=\\sqrt2/4$"
+    },
+    {
+     "zh": "此比例適用於所述水平斜二測約定。",
+     "en": "The ratio applies to the stated horizontal drawing convention."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較原長方形面積及圖上平行四邊形面積。",
+     "en": "Compare a rectangular area with the corresponding drawn parallelogram."
+    },
+    {
+     "zh": "面積取決於相鄰邊長及夾角。",
+     "en": "Area depends on both adjacent lengths and their included angle."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-2-number-11",
+   "number": 11,
+   "lessonId": "c2-8-2",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "在 45°、深度折半的斜二測畫法中，原深度為 d，求圖上長度。\n$d=8$",
+    "en": "In the 45° half-depth oblique convention, an original depth is d. Find its drawn length.\n$d=8$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "$d'=8/2=4$",
+     "en": "$d'=8/2=4$"
+    },
+    {
+     "zh": "這是畫法約定，不是立體本身改變。",
+     "en": "This is a drawing convention, not a change in the solid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "退後軸的比例為二分之一。",
+     "en": "The receding-axis scale is one half."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-2-number-12",
+   "number": 12,
+   "lessonId": "c2-8-2",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "由折半的圖上深度求實際深度。\n$d'=5$",
+    "en": "Recover the actual depth from its half-scale drawn length.\n$d'=5$"
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "$d=2d'=10$",
+     "en": "$d=2d'=10$"
+    },
+    {
+     "zh": "不應對完整比例的軸作同樣復原。",
+     "en": "The same recovery is not applied to axes drawn at full scale."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分真實空間物件與所用斜二測畫法。",
+     "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+    },
+    {
+     "zh": "逆轉二分之一比例。",
+     "en": "Undo the one-half scale factor."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-2-number-13",
+   "number": 13,
+   "lessonId": "c2-8-2",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "水平區域在深度折半、45° 斜二測的圖上面積為 9√2，求實際面積。",
+    "en": "A horizontal region has oblique drawn area 9√2 using the half-depth 45° convention. Find its true area."
+   },
+   "answer": {
+    "zh": "所求值為 36。",
+    "en": "The requested value is 36."
+   },
+   "steps": [
+    {
+     "zh": "逆轉面積比例，不只是深度比例。",
+     "en": "Undo the area scale, not just the depth scale."
+    },
+    {
+     "zh": "$S\\cdot\\sqrt2/4=9\\sqrt2\\Rightarrow S=36$",
+     "en": "$S\\cdot\\sqrt2/4=9\\sqrt2\\Rightarrow S=36$"
+    },
+    {
+     "zh": "二維比例包括夾角影響。",
+     "en": "Two-dimensional scaling includes the angle effect."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "逆轉面積比例，不只是深度比例。",
+     "en": "Undo the area scale, not just the depth scale."
+    },
+    {
+     "zh": "完整面積因數是 √2/4。",
+     "en": "The full area factor is √2/4."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "立體圖形的直觀圖",
+    "en": "Oblique drawings of solids"
+   },
+   "body": {
+    "zh": "以定義、有效空間推理及度量檢查處理立體圖形的直觀圖。",
+    "en": "Use definitions, valid spatial reasoning and metric checks for oblique drawings of solids."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "以定義、有效空間推理及度量檢查處理立體圖形的直觀圖。\n畫法約定：常用 45° 斜二測把退後方向長度折半，其餘方向按指定比例。\n表示限制：示意圖保留某些相交及平行關係，不保留全部角度或距離。",
+    "en": "Use definitions, valid spatial reasoning and metric checks for oblique drawings of solids.\nDrawing convention: The common 45° oblique convention halves receding lengths while retaining other stated scales.\nRepresentation limits: A sketch preserves selected incidence and parallel relations, but not all angles or distances."
+   }
+  },
+  {
+   "title": {
+    "zh": "畫法約定",
+    "en": "Drawing convention"
+   },
+   "body": {
+    "zh": "常用 45° 斜二測把退後方向長度折半，其餘方向按指定比例。",
+    "en": "The common 45° oblique convention halves receding lengths while retaining other stated scales."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：常用 45° 斜二測把退後方向長度折半，其餘方向按指定比例。",
+    "en": "Expected reasoning: The common 45° oblique convention halves receding lengths while retaining other stated scales."
+   }
+  },
+  {
+   "title": {
+    "zh": "表示限制",
+    "en": "Representation limits"
+   },
+   "body": {
+    "zh": "示意圖保留某些相交及平行關係，不保留全部角度或距離。",
+    "en": "A sketch preserves selected incidence and parallel relations, but not all angles or distances."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：常用 45° 斜二測把退後方向長度折半，其餘方向按指定比例。",
+    "en": "Expected reasoning: The common 45° oblique convention halves receding lengths while retaining other stated scales."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "正方體的斜畫圖中，兩條相鄰底棱畫成 45°。實際夾角是多少？",
+    "en": "In an oblique sketch of a cube, adjacent base edges appear 45° apart. Find their actual angle."
+   },
+   "steps": [
+    {
+     "zh": "底面是正方形，故為 90°。",
+     "en": "The square base guarantees 90°."
+    },
+    {
+     "zh": "用坐標軸方向 (1,0,0) 與 (0,1,0) 核對。",
+     "en": "Check with coordinate directions (1,0,0) and (0,1,0)."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n底面是正方形，故為 90°。\n用坐標軸方向 (1,0,0) 與 (0,1,0) 核對。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe square base guarantees 90°.\nCheck with coordinate directions (1,0,0) and (0,1,0)."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分真實空間物件與所用斜二測畫法。",
+    "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+   },
+   "questionId": "c2-8-2-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分真實空間物件與所用斜二測畫法。",
+    "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+   },
+   "questionId": "c2-8-2-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分真實空間物件與所用斜二測畫法。",
+    "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+   },
+   "questionId": "c2-8-2-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "正方體的斜畫圖中，兩條相鄰底棱畫成 45°。實際夾角是多少？\n可直接量斜畫圖確定實際角度。",
+    "en": "In an oblique sketch of a cube, adjacent base edges appear 45° apart. Find their actual angle.\nMeasuring an oblique sketch gives the actual angle."
+   },
+   "steps": [
+    {
+     "zh": "斜投影一般不保角。",
+     "en": "Oblique projection need not preserve angles."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n斜投影一般不保角。\n圖上量得長度不一定等於真實空間長度。",
+    "en": "False\nOblique projection need not preserve angles.\nA measured sketch length need not equal a true spatial length."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 斜投影一般不保角。",
+      "en": "Recheck the conditions. Oblique projection need not preserve angles."
+     },
+     {
+      "zh": "答對了。 斜投影一般不保角。",
+      "en": "Correct. Oblique projection need not preserve angles."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分真實空間物件與所用斜二測畫法。",
+    "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+   },
+   "questionId": "c2-8-2-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分真實空間物件與所用斜二測畫法。",
+    "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+   },
+   "questionId": "c2-8-2-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分真實空間物件與所用斜二測畫法。",
+    "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+   },
+   "questionId": "c2-8-2-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分真實空間物件與所用斜二測畫法。",
+    "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+   },
+   "questionId": "c2-8-2-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分真實空間物件與所用斜二測畫法。",
+    "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+   },
+   "questionId": "c2-8-2-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分真實空間物件與所用斜二測畫法。",
+    "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+   },
+   "questionId": "c2-8-2-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較原長方形面積及圖上平行四邊形面積。",
+    "en": "Compare a rectangular area with the corresponding drawn parallelogram."
+   },
+   "questionId": "c2-8-2-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分真實空間物件與所用斜二測畫法。",
+    "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+   },
+   "questionId": "c2-8-2-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分真實空間物件與所用斜二測畫法。",
+    "en": "Distinguish the actual spatial object from the stated oblique drawing convention."
+   },
+   "questionId": "c2-8-2-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "逆轉面積比例，不只是深度比例。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Undo the area scale, not just the depth scale.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c2-8-2-number-13"
+  }
+ ]
+}

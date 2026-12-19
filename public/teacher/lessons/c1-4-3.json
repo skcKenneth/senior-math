@@ -1,0 +1,902 @@
+{
+ "id": "c1-4-3",
+ "chapter": "c1-4",
+ "kind": "lesson",
+ "title": {
+  "zh": "對數",
+  "en": "Logarithms"
+ },
+ "path": "teaching/senior-math/lessons/c1-4-3/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握對數。",
+  "en": "Build understanding of logarithms through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-4-3-example-1",
+   "number": 1,
+   "lessonId": "c1-4-3",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "計算對數。\n$\\log_24$",
+    "en": "Evaluate the logarithm.\n$\\log_24$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "$2^{2}=4\\Rightarrow\\log_24=2$",
+     "en": "$2^{2}=4\\Rightarrow\\log_24=2$"
+    },
+    {
+     "zh": "對數本身就是指數。",
+     "en": "The logarithm is an exponent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "問底數的哪次冪得到真數。",
+     "en": "Ask which exponent produces the argument."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-3-example-2",
+   "number": 2,
+   "lessonId": "c1-4-3",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "用乘積法則化簡。\n$\\log_24+\\log_2 8$",
+    "en": "Simplify using the product rule.\n$\\log_24+\\log_2 8$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "$\\log_2(4\\cdot8)=\\log_232=5$",
+     "en": "$\\log_2(4\\cdot8)=\\log_232=5$"
+    },
+    {
+     "zh": "並不對應真數相加。",
+     "en": "It does not correspond to adding the arguments."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "對數相加對應正真數相乘。",
+     "en": "Adding logarithms multiplies positive arguments."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-3-example-3",
+   "number": 3,
+   "lessonId": "c1-4-3",
+   "chapter": "c1-4",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "解對數方程。\n$\\log_2(x+2)=3$",
+    "en": "Solve the logarithmic equation.\n$\\log_2(x+2)=3$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "$x+2=8\\Rightarrow x=6;\\quad x+2=8>0$",
+     "en": "$x+2=8\\Rightarrow x=6;\\quad x+2=8>0$"
+    },
+    {
+     "zh": "把結果代回真數為正的限制。",
+     "en": "Substitute the result into the positive-argument restriction."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "轉成指數方程。",
+     "en": "Convert to an exponential equation."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-3-number-4",
+   "number": 4,
+   "lessonId": "c1-4-3",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "計算對數。\n$\\log_28$",
+    "en": "Evaluate the logarithm.\n$\\log_28$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "$2^{3}=8\\Rightarrow\\log_28=3$",
+     "en": "$2^{3}=8\\Rightarrow\\log_28=3$"
+    },
+    {
+     "zh": "對數本身就是指數。",
+     "en": "The logarithm is an exponent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "問底數的哪次冪得到真數。",
+     "en": "Ask which exponent produces the argument."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-3-number-5",
+   "number": 5,
+   "lessonId": "c1-4-3",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "用乘積法則化簡。\n$\\log_28+\\log_2 8$",
+    "en": "Simplify using the product rule.\n$\\log_28+\\log_2 8$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "$\\log_2(8\\cdot8)=\\log_264=6$",
+     "en": "$\\log_2(8\\cdot8)=\\log_264=6$"
+    },
+    {
+     "zh": "並不對應真數相加。",
+     "en": "It does not correspond to adding the arguments."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "對數相加對應正真數相乘。",
+     "en": "Adding logarithms multiplies positive arguments."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-3-number-6",
+   "number": 6,
+   "lessonId": "c1-4-3",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "用換底公式計算。\n$\\log_{8}64$",
+    "en": "Evaluate by change of base.\n$\\log_{8}64$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "$\\frac{\\log_264}{\\log_28}=\\frac{6}{3}=2$",
+     "en": "$\\frac{\\log_264}{\\log_28}=\\frac{6}{3}=2$"
+    },
+    {
+     "zh": "換底要求分子分母使用相同新底數。",
+     "en": "A change of base needs the same new base in both places."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "分子分母均換成底二。",
+     "en": "Use base two in numerator and denominator."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-3-written-7",
+   "number": 7,
+   "lessonId": "c1-4-3",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求實數定義域。\n$\\log_3(x-4)$",
+    "en": "Find the real domain.\n$\\log_3(x-4)$"
+   },
+   "answer": {
+    "zh": "x>4。",
+    "en": "x>4."
+   },
+   "steps": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "$x-4>0$",
+     "en": "$x-4>0$"
+    },
+    {
+     "zh": "零不能作對數真數。",
+     "en": "Zero is not an admissible logarithm argument."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "真數須嚴格為正。",
+     "en": "The argument must be strictly positive."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-3-written-8",
+   "number": 8,
+   "lessonId": "c1-4-3",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "用正數反例否定所聲稱的加法法則。\n$\\log_2(a+b)=\\log_2a+\\log_2b$",
+    "en": "Disprove the claimed addition rule using positive numbers.\n$\\log_2(a+b)=\\log_2a+\\log_2b$"
+   },
+   "answer": {
+    "zh": "取 a=b=1：左邊為 1，右邊為 0。",
+    "en": "Take a=b=1: the left side is 1 and the right side is 0."
+   },
+   "steps": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "$\\log_2(1+1)=1\\ne0=\\log_2 1+\\log_2 1$",
+     "en": "$\\log_2(1+1)=1\\ne0=\\log_2 1+\\log_2 1$"
+    },
+    {
+     "zh": "對數不對加法作分配。",
+     "en": "A logarithm does not distribute over addition."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "正確法則在對數內使用乘積。",
+     "en": "The valid rule uses a product inside the logarithm."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-3-number-9",
+   "number": 9,
+   "lessonId": "c1-4-3",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "計算底數小於一的對數。\n$\\log_{1/3}9$",
+    "en": "Evaluate the logarithm with a base below one.\n$\\log_{1/3}9$"
+   },
+   "answer": {
+    "zh": "所求值為 -2。",
+    "en": "The requested value is -2."
+   },
+   "steps": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "$(1/3)^{-2}=9$",
+     "en": "$(1/3)^{-2}=9$"
+    },
+    {
+     "zh": "正真數可以有負對數。",
+     "en": "Positive arguments can have negative logarithms."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "負指數把小底數變成大數值。",
+     "en": "A negative exponent turns the small base into a large value."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-3-number-10",
+   "number": 10,
+   "lessonId": "c1-4-3",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "解對數方程。\n$\\log_2(x+3)=3$",
+    "en": "Solve the logarithmic equation.\n$\\log_2(x+3)=3$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "$x+3=8\\Rightarrow x=5;\\quad x+3=8>0$",
+     "en": "$x+3=8\\Rightarrow x=5;\\quad x+3=8>0$"
+    },
+    {
+     "zh": "把結果代回真數為正的限制。",
+     "en": "Substitute the result into the positive-argument restriction."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "轉成指數方程。",
+     "en": "Convert to an exponential equation."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-3-number-11",
+   "number": 11,
+   "lessonId": "c1-4-3",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "計算對數。\n$\\log_216$",
+    "en": "Evaluate the logarithm.\n$\\log_216$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "$2^{4}=16\\Rightarrow\\log_216=4$",
+     "en": "$2^{4}=16\\Rightarrow\\log_216=4$"
+    },
+    {
+     "zh": "對數本身就是指數。",
+     "en": "The logarithm is an exponent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "問底數的哪次冪得到真數。",
+     "en": "Ask which exponent produces the argument."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-3-number-12",
+   "number": 12,
+   "lessonId": "c1-4-3",
+   "chapter": "c1-4",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "用乘積法則化簡。\n$\\log_216+\\log_2 8$",
+    "en": "Simplify using the product rule.\n$\\log_216+\\log_2 8$"
+   },
+   "answer": {
+    "zh": "所求值為 7。",
+    "en": "The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "$\\log_2(16\\cdot8)=\\log_2128=7$",
+     "en": "$\\log_2(16\\cdot8)=\\log_2128=7$"
+    },
+    {
+     "zh": "並不對應真數相加。",
+     "en": "It does not correspond to adding the arguments."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "對數相加對應正真數相乘。",
+     "en": "Adding logarithms multiplies positive arguments."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-3-number-13",
+   "number": 13,
+   "lessonId": "c1-4-3",
+   "chapter": "c1-4",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "用換底公式計算。\n$\\log_{16}256$",
+    "en": "Evaluate by change of base.\n$\\log_{16}256$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "$\\frac{\\log_2256}{\\log_216}=\\frac{8}{4}=2$",
+     "en": "$\\frac{\\log_2256}{\\log_216}=\\frac{8}{4}=2$"
+    },
+    {
+     "zh": "換底要求分子分母使用相同新底數。",
+     "en": "A change of base needs the same new base in both places."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+     "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+    },
+    {
+     "zh": "分子分母均換成底二。",
+     "en": "Use base two in numerator and denominator."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "對數",
+    "en": "Logarithms"
+   },
+   "body": {
+    "zh": "解讀及運用對數，並檢查定義域。",
+    "en": "Interpret and use logarithms with domain checks."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "解讀及運用對數，並檢查定義域。\n逆運算定義：對數是使底數產生指定正真數的指數。\n運算法則：乘積變和、商變差；真數須為正。",
+    "en": "Interpret and use logarithms with domain checks.\nInverse definition: A logarithm is the exponent needed to produce a positive argument.\nLaws: Products become sums; quotients become differences; use only positive arguments."
+   }
+  },
+  {
+   "title": {
+    "zh": "逆運算定義",
+    "en": "Inverse definition"
+   },
+   "body": {
+    "zh": "對數是使底數產生指定正真數的指數。",
+    "en": "A logarithm is the exponent needed to produce a positive argument."
+   },
+   "steps": [
+    {
+     "zh": "$\\log_a b=c\\iff a^c=b$",
+     "en": "$\\log_a b=c\\iff a^c=b$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：對數是使底數產生指定正真數的指數。",
+    "en": "Expected reasoning: A logarithm is the exponent needed to produce a positive argument."
+   }
+  },
+  {
+   "title": {
+    "zh": "運算法則",
+    "en": "Laws"
+   },
+   "body": {
+    "zh": "乘積變和、商變差；真數須為正。",
+    "en": "Products become sums; quotients become differences; use only positive arguments."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：對數是使底數產生指定正真數的指數。",
+    "en": "Expected reasoning: A logarithm is the exponent needed to produce a positive argument."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "算 $\\log_2 8+\\log_2 4$。",
+    "en": "Evaluate $\\log_2 8+\\log_2 4$."
+   },
+   "steps": [
+    {
+     "zh": "直接用定義得 3 + 2 = 5。",
+     "en": "The definition gives 3 + 2 = 5."
+    },
+    {
+     "zh": "合併為 $\\log_2 32$，得 5。",
+     "en": "Combine to get $\\log_2 32$, equal to 5."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n直接用定義得 3 + 2 = 5。\n合併為 $\\log_2 32$，得 5。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe definition gives 3 + 2 = 5.\nCombine to get $\\log_2 32$, equal to 5."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+    "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+   },
+   "questionId": "c1-4-3-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+    "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+   },
+   "questionId": "c1-4-3-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+    "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+   },
+   "questionId": "c1-4-3-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "算 $\\log_2 8+\\log_2 4$。\n兩個真數都改成負數，乘積仍是 32，所以原和仍有定義。",
+    "en": "Evaluate $\\log_2 8+\\log_2 4$.\nNegate both arguments. Their product is still 32, so the sum is defined."
+   },
+   "steps": [
+    {
+     "zh": "每一個實對數的真數都須為正。",
+     "en": "Every real logarithm needs a positive argument."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n每一個實對數的真數都須為正。\n和的對數不能拆成對數之和。",
+    "en": "False\nEvery real logarithm needs a positive argument.\nThe logarithm of a sum does not split into a sum of logarithms."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 每一個實對數的真數都須為正。",
+      "en": "Recheck the conditions. Every real logarithm needs a positive argument."
+     },
+     {
+      "zh": "答對了。 每一個實對數的真數都須為正。",
+      "en": "Correct. Every real logarithm needs a positive argument."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+    "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+   },
+   "questionId": "c1-4-3-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+    "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+   },
+   "questionId": "c1-4-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+    "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+   },
+   "questionId": "c1-4-3-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+    "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+   },
+   "questionId": "c1-4-3-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+    "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+   },
+   "questionId": "c1-4-3-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+    "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+   },
+   "questionId": "c1-4-3-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+    "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+   },
+   "questionId": "c1-4-3-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+    "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+   },
+   "questionId": "c1-4-3-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把對數改寫成指數方程，並檢查底數及真數條件。",
+    "en": "Rewrite logarithms as exponent equations and check base and argument conditions."
+   },
+   "questionId": "c1-4-3-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把對數改寫成指數方程，並檢查底數及真數條件。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Rewrite logarithms as exponent equations and check base and argument conditions.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-4-3-number-13"
+  }
+ ]
+}

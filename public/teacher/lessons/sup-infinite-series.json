@@ -1,0 +1,896 @@
+{
+ "id": "sup-infinite-series",
+ "chapter": "supplement",
+ "kind": "lesson",
+ "title": {
+  "zh": "無窮等比級數及誤差控制",
+  "en": "Infinite geometric series and error control"
+ },
+ "path": "teaching/senior-math/lessons/sup-infinite-series/",
+ "count": 13,
+ "summary": {
+  "zh": "先檢查收斂，再求和，解釋循環小數及截斷誤差。",
+  "en": "Check convergence before summing and interpret recurring decimals and truncation errors."
+ },
+ "questions": [
+  {
+   "id": "sup-infinite-series-example-1",
+   "number": 1,
+   "lessonId": "sup-infinite-series",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求無窮等比和。\n$a_1=2,\\quad q=1/2$",
+    "en": "Find the infinite geometric sum.\n$a_1=2,\\quad q=1/2$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S=2/(1-1/2)=4$",
+     "en": "Apply the stated relation and retain its conditions.\n$S=2/(1-1/2)=4$"
+    },
+    {
+     "zh": "公比絕對值小於一。",
+     "en": "The ratio magnitude is less than one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S∞=a/(1−q)$",
+     "en": "Use this intermediate relation.\n$S∞=a/(1−q)$"
+    }
+   ]
+  },
+  {
+   "id": "sup-infinite-series-example-2",
+   "number": 2,
+   "lessonId": "sup-infinite-series",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求無窮等比級數取首3項後的餘項和。\n$a_1=3,\\quad q=1/2$",
+    "en": "Find the tail after the first 3 terms of a geometric series.\n$a_1=3,\\quad q=1/2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.75。",
+    "en": "The requested value is 0.75."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$R_3=3(1/8)/(1/2)=3/4$",
+     "en": "Apply the stated relation and retain its conditions.\n$R_3=3(1/8)/(1/2)=3/4$"
+    },
+    {
+     "zh": "餘項從第四項 aq³ 開始。",
+     "en": "The tail begins at the fourth term, aq³."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "餘項和為 aq³/(1−q)。",
+     "en": "Tail=a q³/(1−q)"
+    }
+   ]
+  },
+  {
+   "id": "sup-infinite-series-example-3",
+   "number": 3,
+   "lessonId": "sup-infinite-series",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "計算收斂的裂項級數。\n$\\sum_{n=1}^{\\infty}\\frac{4}{n(n+1)}$",
+    "en": "Evaluate the convergent telescoping series.\n$\\sum_{n=1}^{\\infty}\\frac{4}{n(n+1)}$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_N=4(1-1/(N+1))$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_N=4(1-1/(N+1))$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N\\to\\infty\\Rightarrow S=4$",
+     "en": "Apply the stated relation and retain its conditions.\n$N\\to\\infty\\Rightarrow S=4$"
+    },
+    {
+     "zh": "先建立有限裂項恆等式，再取極限。",
+     "en": "First justify a finite telescoping identity, then take its limit."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "有限部分和為 t(1−1/(N+1))。",
+     "en": "Finite partial sum=t(1−1/(N+1))."
+    }
+   ]
+  },
+  {
+   "id": "sup-infinite-series-number-4",
+   "number": 4,
+   "lessonId": "sup-infinite-series",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求無窮等比和。\n$a_1=5,\\quad q=1/2$",
+    "en": "Find the infinite geometric sum.\n$a_1=5,\\quad q=1/2$"
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S=5/(1-1/2)=10$",
+     "en": "Apply the stated relation and retain its conditions.\n$S=5/(1-1/2)=10$"
+    },
+    {
+     "zh": "公比絕對值小於一。",
+     "en": "The ratio magnitude is less than one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S∞=a/(1−q)$",
+     "en": "Use this intermediate relation.\n$S∞=a/(1−q)$"
+    }
+   ]
+  },
+  {
+   "id": "sup-infinite-series-number-5",
+   "number": 5,
+   "lessonId": "sup-infinite-series",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求正負交替的無窮和。\n$a_1=6,\\quad q=-1/2$",
+    "en": "Find the infinite sum with alternating signs.\n$a_1=6,\\quad q=-1/2$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S=6/(1+1/2)=12/3$",
+     "en": "Apply the stated relation and retain its conditions.\n$S=6/(1+1/2)=12/3$"
+    },
+    {
+     "zh": "公比為負亦可收斂，只須絕對值小於一。",
+     "en": "A negative ratio is permitted when its magnitude is below one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S∞=a/(1−q)$",
+     "en": "Use this intermediate relation.\n$S∞=a/(1−q)$"
+    }
+   ]
+  },
+  {
+   "id": "sup-infinite-series-written-6",
+   "number": 6,
+   "lessonId": "sup-infinite-series",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "此等比級數收斂嗎？說明。\n$a_1=7,\\quad q=-1$",
+    "en": "Does this geometric series converge? Explain.\n$a_1=7,\\quad q=-1$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{divergent}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{divergent}$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_{2m}=0,\\quad S_{2m+1}=7$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_{2m}=0,\\quad S_{2m+1}=7$"
+    },
+    {
+     "zh": "兩個不同的子列極限顯示不收斂。",
+     "en": "Two different subsequence limits show nonconvergence."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "比較偶數及奇數項的部分和。",
+     "en": "Inspect even and odd partial sums."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-infinite-series-number-7",
+   "number": 7,
+   "lessonId": "sup-infinite-series",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "把單一數字 d 循環的小數0.dddd…寫成分數值。\n$d=9$",
+    "en": "Express the repeating decimal 0.dddd… as a fraction value, where the single digit d repeats.\n$d=9$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=(9/10)/(1-1/10)=9/9$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=(9/10)/(1-1/10)=9/9$"
+    },
+    {
+     "zh": "一位數循環區塊的公比為1/10。",
+     "en": "A one-digit block repeats at ratio 1/10."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x=d/10+d/100+⋯$",
+     "en": "Use this intermediate relation.\n$x=d/10+d/100+⋯$"
+    }
+   ]
+  },
+  {
+   "id": "sup-infinite-series-number-8",
+   "number": 8,
+   "lessonId": "sup-infinite-series",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "把單一數字 d 循環的小數0.dddd…寫成分數值。\n$d=1$",
+    "en": "Express the repeating decimal 0.dddd… as a fraction value, where the single digit d repeats.\n$d=1$"
+   },
+   "answer": {
+    "zh": "所求值為 0.111111111111。",
+    "en": "The requested value is 0.111111111111."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=(1/10)/(1-1/10)=1/9$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=(1/10)/(1-1/10)=1/9$"
+    },
+    {
+     "zh": "一位數循環區塊的公比為1/10。",
+     "en": "A one-digit block repeats at ratio 1/10."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x=d/10+d/100+⋯$",
+     "en": "Use this intermediate relation.\n$x=d/10+d/100+⋯$"
+    }
+   ]
+  },
+  {
+   "id": "sup-infinite-series-number-9",
+   "number": 9,
+   "lessonId": "sup-infinite-series",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求無窮等比級數取首3項後的餘項和。\n$a_1=10,\\quad q=1/2$",
+    "en": "Find the tail after the first 3 terms of a geometric series.\n$a_1=10,\\quad q=1/2$"
+   },
+   "answer": {
+    "zh": "所求值為 2.5。",
+    "en": "The requested value is 2.5."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$R_3=10(1/8)/(1/2)=10/4$",
+     "en": "Apply the stated relation and retain its conditions.\n$R_3=10(1/8)/(1/2)=10/4$"
+    },
+    {
+     "zh": "餘項從第四項 aq³ 開始。",
+     "en": "The tail begins at the fourth term, aq³."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "餘項和為 aq³/(1−q)。",
+     "en": "Tail=a q³/(1−q)"
+    }
+   ]
+  },
+  {
+   "id": "sup-infinite-series-number-10",
+   "number": 10,
+   "lessonId": "sup-infinite-series",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "對1+1/2+1/4+…，求使餘項不大於2^(1−t) 的最小 n。\n$t=11$",
+    "en": "Find the least n so the tail of 1+1/2+1/4+… is at most 2^(1−t).\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求值為 11。",
+    "en": "The requested value is 11."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2^{1-n}\\le2^{1-11}\\Rightarrow n\\ge11$",
+     "en": "Apply the stated relation and retain its conditions.\n$2^{1-n}\\le2^{1-11}\\Rightarrow n\\ge11$"
+    },
+    {
+     "zh": "此餘項為正，因此等於絕對截斷誤差。",
+     "en": "The tail is positive, so it equals the absolute truncation error."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$R_n=2^{1−n}$",
+     "en": "Use this intermediate relation.\n$R_n=2^{1−n}$"
+    }
+   ]
+  },
+  {
+   "id": "sup-infinite-series-number-11",
+   "number": 11,
+   "lessonId": "sup-infinite-series",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "計算收斂的裂項級數。\n$\\sum_{n=1}^{\\infty}\\frac{12}{n(n+1)}$",
+    "en": "Evaluate the convergent telescoping series.\n$\\sum_{n=1}^{\\infty}\\frac{12}{n(n+1)}$"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_N=12(1-1/(N+1))$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_N=12(1-1/(N+1))$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N\\to\\infty\\Rightarrow S=12$",
+     "en": "Apply the stated relation and retain its conditions.\n$N\\to\\infty\\Rightarrow S=12$"
+    },
+    {
+     "zh": "先建立有限裂項恆等式，再取極限。",
+     "en": "First justify a finite telescoping identity, then take its limit."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "有限部分和為 t(1−1/(N+1))。",
+     "en": "Finite partial sum=t(1−1/(N+1))."
+    }
+   ]
+  },
+  {
+   "id": "sup-infinite-series-number-12",
+   "number": 12,
+   "lessonId": "sup-infinite-series",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "對1+1/2+1/4+…，求使餘項不大於2^(1−t) 的最小 n。\n$t=13$",
+    "en": "Find the least n so the tail of 1+1/2+1/4+… is at most 2^(1−t).\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求值為 13。",
+    "en": "The requested value is 13."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2^{1-n}\\le2^{1-13}\\Rightarrow n\\ge13$",
+     "en": "Apply the stated relation and retain its conditions.\n$2^{1-n}\\le2^{1-13}\\Rightarrow n\\ge13$"
+    },
+    {
+     "zh": "此餘項為正，因此等於絕對截斷誤差。",
+     "en": "The tail is positive, so it equals the absolute truncation error."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$R_n=2^{1−n}$",
+     "en": "Use this intermediate relation.\n$R_n=2^{1−n}$"
+    }
+   ]
+  },
+  {
+   "id": "sup-infinite-series-number-13",
+   "number": 13,
+   "lessonId": "sup-infinite-series",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "計算收斂的裂項級數。\n$\\sum_{n=1}^{\\infty}\\frac{14}{n(n+1)}$",
+    "en": "Evaluate the convergent telescoping series.\n$\\sum_{n=1}^{\\infty}\\frac{14}{n(n+1)}$"
+   },
+   "answer": {
+    "zh": "所求值為 14。",
+    "en": "The requested value is 14."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_N=14(1-1/(N+1))$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_N=14(1-1/(N+1))$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N\\to\\infty\\Rightarrow S=14$",
+     "en": "Apply the stated relation and retain its conditions.\n$N\\to\\infty\\Rightarrow S=14$"
+    },
+    {
+     "zh": "先建立有限裂項恆等式，再取極限。",
+     "en": "First justify a finite telescoping identity, then take its limit."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "有限部分和為 t(1−1/(N+1))。",
+     "en": "Finite partial sum=t(1−1/(N+1))."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "無窮等比級數及誤差控制",
+    "en": "Infinite geometric series and error control"
+   },
+   "body": {
+    "zh": "先檢查收斂，再求和，解釋循環小數及截斷誤差。",
+    "en": "Check convergence before summing and interpret recurring decimals and truncation errors."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "模型或定義：先檢查收斂，再求和，解釋循環小數及截斷誤差。\n適用條件：a 非零時，收斂要求 |q|<1；有限部分和公式本身不能保證無窮和存在。",
+    "en": "Model or definition: Check convergence before summing and interpret recurring decimals and truncation errors.\nConditions: For nonzero a, convergence requires |q|<1; a finite partial sum formula does not by itself establish an infinite sum."
+   }
+  },
+  {
+   "title": {
+    "zh": "模型或定義",
+    "en": "Model or definition"
+   },
+   "body": {
+    "zh": "先檢查收斂，再求和，解釋循環小數及截斷誤差。",
+    "en": "Check convergence before summing and interpret recurring decimals and truncation errors."
+   },
+   "steps": [
+    {
+     "zh": "$S_\\infty=a/(1-q)\\quad(|q|<1)$",
+     "en": "$S_\\infty=a/(1-q)\\quad(|q|<1)$"
+    }
+   ],
+   "notes": {
+    "zh": "q=−1 的部分和震盪而不收斂。",
+    "en": "An oscillating partial-sum sequence with q=−1 does not converge."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "a 非零時，收斂要求 |q|<1；有限部分和公式本身不能保證無窮和存在。",
+    "en": "For nonzero a, convergence requires |q|<1; a finite partial sum formula does not by itself establish an infinite sum."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "q=−1 的部分和震盪而不收斂。",
+    "en": "An oscillating partial-sum sequence with q=−1 does not converge."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 $1+1/2+1/4+\\cdots$。",
+    "en": "Sum $1+1/2+1/4+\\cdots$."
+   },
+   "steps": [
+    {
+     "zh": "公比絕對值小於 1，無窮和為 1/(1 − 1/2) = 2。",
+     "en": "The ratio has magnitude below 1. Sum to 1/(1 − 1/2) = 2."
+    },
+    {
+     "zh": "n 項和為 $2(1-2^{-n})$，餘項趨零。",
+     "en": "The nth partial sum $2(1-2^{-n})$ tends to 2."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n公比絕對值小於 1，無窮和為 1/(1 − 1/2) = 2。\nn 項和為 $2(1-2^{-n})$，餘項趨零。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe ratio has magnitude below 1. Sum to 1/(1 − 1/2) = 2.\nThe nth partial sum $2(1-2^{-n})$ tends to 2."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-infinite-series-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-infinite-series-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-infinite-series-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 $1+1/2+1/4+\\cdots$。\n有限次相加就能剛好得到 2。",
+    "en": "Sum $1+1/2+1/4+\\cdots$.\nA finite partial sum can equal 2."
+   },
+   "steps": [
+    {
+     "zh": "任意有限 n 仍有正的餘項。",
+     "en": "Each finite sum still has a positive remainder."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n任意有限 n 仍有正的餘項。\nq=−1 的部分和震盪而不收斂。",
+    "en": "False\nEach finite sum still has a positive remainder.\nAn oscillating partial-sum sequence with q=−1 does not converge."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 任意有限 n 仍有正的餘項。",
+      "en": "Recheck the conditions. Each finite sum still has a positive remainder."
+     },
+     {
+      "zh": "答對了。 任意有限 n 仍有正的餘項。",
+      "en": "Correct. Each finite sum still has a positive remainder."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-infinite-series-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-infinite-series-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-infinite-series-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-infinite-series-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-infinite-series-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-infinite-series-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-infinite-series-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-infinite-series-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-infinite-series-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "sup-infinite-series-number-13"
+  }
+ ]
+}

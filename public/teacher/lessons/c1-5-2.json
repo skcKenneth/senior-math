@@ -1,0 +1,935 @@
+{
+ "id": "c1-5-2",
+ "chapter": "c1-5",
+ "kind": "lesson",
+ "title": {
+  "zh": "三角函數的概念",
+  "en": "Concept of trigonometric functions"
+ },
+ "path": "teaching/senior-math/lessons/c1-5-2/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握三角函數的概念。",
+  "en": "Build understanding of concept of trigonometric functions through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-5-2-example-1",
+   "number": 1,
+   "lessonId": "c1-5-2",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "由終邊上一點求 sin θ。\n$P=(6,8)$",
+    "en": "Find sin θ from the terminal-ray point.\n$P=(6,8)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.8。",
+    "en": "The requested value is 0.8."
+   },
+   "steps": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "$r=\\sqrt{(6)^2+(8)^2}=10;\\quad\\sin\\theta=4/5$",
+     "en": "$r=\\sqrt{(6)^2+(8)^2}=10;\\quad\\sin\\theta=4/5$"
+    },
+    {
+     "zh": "沿終邊伸縮點的位置不改變比值。",
+     "en": "Scaling a point along the ray does not change the ratio."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "正弦為縱坐標除以半徑。",
+     "en": "Sine is vertical coordinate divided by radius."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-2-example-2",
+   "number": 2,
+   "lessonId": "c1-5-2",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "θ 在第二象限，求 cos θ。\n$\\sin\\theta=3/5$",
+    "en": "Find cos θ when θ is in quadrant II.\n$\\sin\\theta=3/5$"
+   },
+   "answer": {
+    "zh": "所求值為 -0.8。",
+    "en": "The requested value is -0.8."
+   },
+   "steps": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "$\\cos^2\\theta=1-9/25=16/25;\\quad\\cos\\theta=-4/5$",
+     "en": "$\\cos^2\\theta=1-9/25=16/25;\\quad\\cos\\theta=-4/5$"
+    },
+    {
+     "zh": "第二象限決定餘弦為負。",
+     "en": "The quadrant determines the negative cosine."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "先用恆等式，再選正負號。",
+     "en": "Use the identity and then select the sign."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-2-example-3",
+   "number": 3,
+   "lessonId": "c1-5-2",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求此終邊點距原點的半徑。\n$P=(-10,24)$",
+    "en": "Find the radius of this terminal-ray point.\n$P=(-10,24)$"
+   },
+   "answer": {
+    "zh": "所求值為 26。",
+    "en": "The requested value is 26."
+   },
+   "steps": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "$r=\\sqrt{100+576}=26$",
+     "en": "$r=\\sqrt{100+576}=26$"
+    },
+    {
+     "zh": "不論象限，半徑均為正。",
+     "en": "The radius is positive regardless of quadrant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "用距離公式，不用帶符號坐標之和。",
+     "en": "Use the distance formula, not the signed coordinate sum."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-2-number-4",
+   "number": 4,
+   "lessonId": "c1-5-2",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "由終邊上一點求 sin θ。\n$P=(9,12)$",
+    "en": "Find sin θ from the terminal-ray point.\n$P=(9,12)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.8。",
+    "en": "The requested value is 0.8."
+   },
+   "steps": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "$r=\\sqrt{(9)^2+(12)^2}=15;\\quad\\sin\\theta=4/5$",
+     "en": "$r=\\sqrt{(9)^2+(12)^2}=15;\\quad\\sin\\theta=4/5$"
+    },
+    {
+     "zh": "沿終邊伸縮點的位置不改變比值。",
+     "en": "Scaling a point along the ray does not change the ratio."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "正弦為縱坐標除以半徑。",
+     "en": "Sine is vertical coordinate divided by radius."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-2-number-5",
+   "number": 5,
+   "lessonId": "c1-5-2",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "θ 在第三象限，求 cos θ。\n$\\sin\\theta=-12/13$",
+    "en": "Find cos θ when θ is in quadrant III.\n$\\sin\\theta=-12/13$"
+   },
+   "answer": {
+    "zh": "所求值為 -0.38461538。",
+    "en": "The requested value is -0.38461538."
+   },
+   "steps": [
+    {
+     "zh": "使用平方和恆等式及象限。",
+     "en": "Use the Pythagorean identity and the quadrant."
+    },
+    {
+     "zh": "$\\cos^2\\theta=1-144/169=25/169;\\quad\\cos\\theta=-5/13$",
+     "en": "$\\cos^2\\theta=1-144/169=25/169;\\quad\\cos\\theta=-5/13$"
+    },
+    {
+     "zh": "平方根正負取決於象限，不是只看正弦正負。",
+     "en": "The square-root sign comes from the quadrant, not from the sign of sine alone."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用平方和恆等式及象限。",
+     "en": "Use the Pythagorean identity and the quadrant."
+    },
+    {
+     "zh": "第三象限餘弦為負。",
+     "en": "Cosine is negative in quadrant III."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-2-number-6",
+   "number": 6,
+   "lessonId": "c1-5-2",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "由終邊上一點求 tan θ。\n$P=(12,-9)$",
+    "en": "Find tan θ from the terminal-ray point.\n$P=(12,-9)$"
+   },
+   "answer": {
+    "zh": "所求值為 -0.75。",
+    "en": "The requested value is -0.75."
+   },
+   "steps": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "$\\tan\\theta=y/x=-3/4$",
+     "en": "$\\tan\\theta=y/x=-3/4$"
+    },
+    {
+     "zh": "分母必須非零。",
+     "en": "The denominator must be nonzero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "正切使用 y 除以 x。",
+     "en": "Tangent uses y divided by x."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-2-written-7",
+   "number": 7,
+   "lessonId": "c1-5-2",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "解釋 90° 的正切為何沒有定義。\n$\\tan\\theta=\\sin\\theta/\\cos\\theta$",
+    "en": "Explain why tangent is undefined at 90°.\n$\\tan\\theta=\\sin\\theta/\\cos\\theta$"
+   },
+   "answer": {
+    "zh": "cos 90° 為零，因此比值須除以零。",
+    "en": "cos 90° is zero, so the ratio divides by zero."
+   },
+   "steps": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "$\\sin90^{\\circ}=1,\\quad\\cos90^{\\circ}=0$",
+     "en": "$\\sin90^{\\circ}=1,\\quad\\cos90^{\\circ}=0$"
+    },
+    {
+     "zh": "沒有定義與一個極大的實數不同。",
+     "en": "Undefined is different from an extremely large real value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "找單位圓最高點。",
+     "en": "Locate the point at the top of the unit circle."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-2-written-8",
+   "number": 8,
+   "lessonId": "c1-5-2",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "判斷兩個聲稱的三角值能否同時成立。\n$\\sin\\theta=4/5,\\quad\\cos\\theta=4/5$",
+    "en": "Determine whether the two claimed trigonometric values can occur together.\n$\\sin\\theta=4/5,\\quad\\cos\\theta=4/5$"
+   },
+   "answer": {
+    "zh": "不能，因為平方和不為一。",
+    "en": "No, because their squared sum is not one."
+   },
+   "steps": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "$(4/5)^2+(4/5)^2=32/25\\ne1$",
+     "en": "$(4/5)^2+(4/5)^2=32/25\\ne1$"
+    },
+    {
+     "zh": "每個值分別在 −1 至 1 內仍不足以保證可行。",
+     "en": "Each value being individually between −1 and 1 is insufficient."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "使用單位圓方程。",
+     "en": "Apply the unit-circle equation."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-2-written-9",
+   "number": 9,
+   "lessonId": "c1-5-2",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "由兩個符號判斷角所在象限。\n$\\sin\\theta<0,\\quad\\cos\\theta>0$",
+    "en": "In which quadrant is the angle, given both signs?\n$\\sin\\theta<0,\\quad\\cos\\theta>0$"
+   },
+   "answer": {
+    "zh": "第四象限。",
+    "en": "Fourth quadrant."
+   },
+   "steps": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "$y<0,\\quad x>0$",
+     "en": "$y<0,\\quad x>0$"
+    },
+    {
+     "zh": "坐標軸上的角不可能同時符合兩個嚴格不等式。",
+     "en": "Angles on the axes cannot satisfy both strict inequalities."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "把正弦、餘弦視為有正負的坐標。",
+     "en": "Interpret sine and cosine as signed coordinates."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-2-number-10",
+   "number": 10,
+   "lessonId": "c1-5-2",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求此終邊點距原點的半徑。\n$P=(-15,36)$",
+    "en": "Find the radius of this terminal-ray point.\n$P=(-15,36)$"
+   },
+   "answer": {
+    "zh": "所求值為 39。",
+    "en": "The requested value is 39."
+   },
+   "steps": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "$r=\\sqrt{225+1296}=39$",
+     "en": "$r=\\sqrt{225+1296}=39$"
+    },
+    {
+     "zh": "不論象限，半徑均為正。",
+     "en": "The radius is positive regardless of quadrant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "用距離公式，不用帶符號坐標之和。",
+     "en": "Use the distance formula, not the signed coordinate sum."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-2-number-11",
+   "number": 11,
+   "lessonId": "c1-5-2",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "由終邊上一點求 sin θ。\n$P=(12,16)$",
+    "en": "Find sin θ from the terminal-ray point.\n$P=(12,16)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.8。",
+    "en": "The requested value is 0.8."
+   },
+   "steps": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "$r=\\sqrt{(12)^2+(16)^2}=20;\\quad\\sin\\theta=4/5$",
+     "en": "$r=\\sqrt{(12)^2+(16)^2}=20;\\quad\\sin\\theta=4/5$"
+    },
+    {
+     "zh": "沿終邊伸縮點的位置不改變比值。",
+     "en": "Scaling a point along the ray does not change the ratio."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "正弦為縱坐標除以半徑。",
+     "en": "Sine is vertical coordinate divided by radius."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-2-number-12",
+   "number": 12,
+   "lessonId": "c1-5-2",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "第四象限角可以有正弦 4/5 嗎？說明。\n$\\theta\\text{ in quadrant IV},\\quad\\sin\\theta=4/5$",
+    "en": "Can an angle in quadrant IV have sine 4/5? Explain.\n$\\theta\\text{ in quadrant IV},\\quad\\sin\\theta=4/5$"
+   },
+   "answer": {
+    "zh": "不能。",
+    "en": "No."
+   },
+   "steps": [
+    {
+     "zh": "使用單位圓有正負的坐標。",
+     "en": "Use the signed unit-circle coordinate."
+    },
+    {
+     "zh": "$y<0,\\ r>0\\Rightarrow\\sin\\theta=y/r<0$",
+     "en": "$y<0,\\ r>0\\Rightarrow\\sin\\theta=y/r<0$"
+    },
+    {
+     "zh": "未須進一步計算，已知條件已互相矛盾。",
+     "en": "The given assumptions contradict each other before any further calculation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用單位圓有正負的坐標。",
+     "en": "Use the signed unit-circle coordinate."
+    },
+    {
+     "zh": "第四象限縱坐標為負。",
+     "en": "The vertical coordinate is negative in quadrant IV."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-2-number-13",
+   "number": 13,
+   "lessonId": "c1-5-2",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "由終邊上一點求 tan θ。\n$P=(16,-12)$",
+    "en": "Find tan θ from the terminal-ray point.\n$P=(16,-12)$"
+   },
+   "answer": {
+    "zh": "所求值為 -0.75。",
+    "en": "The requested value is -0.75."
+   },
+   "steps": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "$\\tan\\theta=y/x=-3/4$",
+     "en": "$\\tan\\theta=y/x=-3/4$"
+    },
+    {
+     "zh": "分母必須非零。",
+     "en": "The denominator must be nonzero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "正切使用 y 除以 x。",
+     "en": "Tangent uses y divided by x."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "三角函數的概念",
+    "en": "Concept of trigonometric functions"
+   },
+   "body": {
+    "zh": "運用三角函數的概念，並明示角量單位及定義域。",
+    "en": "Use concept of trigonometric functions with explicit angle units and domains."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "運用三角函數的概念，並明示角量單位及定義域。\n坐標定義：使用正半徑及帶符號坐標。\n基本恆等式：單位圓方程給出正弦平方加餘弦平方等於一。",
+    "en": "Use concept of trigonometric functions with explicit angle units and domains.\nCoordinate definitions: Use a positive radius and signed coordinates.\nBasic identity: The unit-circle equation gives sine squared plus cosine squared equals one."
+   }
+  },
+  {
+   "title": {
+    "zh": "坐標定義",
+    "en": "Coordinate definitions"
+   },
+   "body": {
+    "zh": "使用正半徑及帶符號坐標。",
+    "en": "Use a positive radius and signed coordinates."
+   },
+   "steps": [
+    {
+     "zh": "$\\sin\\theta=y/r,\\quad\\cos\\theta=x/r$",
+     "en": "$\\sin\\theta=y/r,\\quad\\cos\\theta=x/r$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：使用正半徑及帶符號坐標。",
+    "en": "Expected reasoning: Use a positive radius and signed coordinates."
+   }
+  },
+  {
+   "title": {
+    "zh": "基本恆等式",
+    "en": "Basic identity"
+   },
+   "body": {
+    "zh": "單位圓方程給出正弦平方加餘弦平方等於一。",
+    "en": "The unit-circle equation gives sine squared plus cosine squared equals one."
+   },
+   "steps": [
+    {
+     "zh": "$\\sin^2\\theta+\\cos^2\\theta=1$",
+     "en": "$\\sin^2\\theta+\\cos^2\\theta=1$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：使用正半徑及帶符號坐標。",
+    "en": "Expected reasoning: Use a positive radius and signed coordinates."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "角的終邊通過 (−3,4)，求 sin θ 和 cos θ。",
+    "en": "The terminal ray passes through (−3,4). Find sin θ and cos θ."
+   },
+   "steps": [
+    {
+     "zh": "半徑 5，縱橫坐標各除以 5，得 4/5、−3/5。",
+     "en": "The radius is 5. Divide the coordinates by 5 to get 4/5 and −3/5."
+    },
+    {
+     "zh": "用 3、4、5 三角形取銳角比，再用第二象限修正符號。",
+     "en": "Use a 3–4–5 reference triangle and the signs in quadrant II."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n半徑 5，縱橫坐標各除以 5，得 4/5、−3/5。\n用 3、4、5 三角形取銳角比，再用第二象限修正符號。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe radius is 5. Divide the coordinates by 5 to get 4/5 and −3/5.\nUse a 3–4–5 reference triangle and the signs in quadrant II."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用終邊坐標及正的半徑。",
+    "en": "Use coordinates on the terminal ray and a positive radius."
+   },
+   "questionId": "c1-5-2-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用終邊坐標及正的半徑。",
+    "en": "Use coordinates on the terminal ray and a positive radius."
+   },
+   "questionId": "c1-5-2-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用終邊坐標及正的半徑。",
+    "en": "Use coordinates on the terminal ray and a positive radius."
+   },
+   "questionId": "c1-5-2-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "角的終邊通過 (−3,4)，求 sin θ 和 cos θ。\n改用 (−6,8) 會得到相同比值。",
+    "en": "The terminal ray passes through (−3,4). Find sin θ and cos θ.\nUsing (−6,8) gives the same ratios."
+   },
+   "steps": [
+    {
+     "zh": "坐標與半徑同時乘 2。",
+     "en": "Both coordinates and the radius double."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n坐標與半徑同時乘 2。\n取平方根後須由象限決定符號。",
+    "en": "True\nBoth coordinates and the radius double.\nSelect signs using the quadrant after taking a square root."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 坐標與半徑同時乘 2。",
+      "en": "Correct. Both coordinates and the radius double."
+     },
+     {
+      "zh": "再檢查條件。 坐標與半徑同時乘 2。",
+      "en": "Recheck the conditions. Both coordinates and the radius double."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用終邊坐標及正的半徑。",
+    "en": "Use coordinates on the terminal ray and a positive radius."
+   },
+   "questionId": "c1-5-2-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用平方和恆等式及象限。",
+    "en": "Use the Pythagorean identity and the quadrant."
+   },
+   "questionId": "c1-5-2-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用終邊坐標及正的半徑。",
+    "en": "Use coordinates on the terminal ray and a positive radius."
+   },
+   "questionId": "c1-5-2-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用終邊坐標及正的半徑。",
+    "en": "Use coordinates on the terminal ray and a positive radius."
+   },
+   "questionId": "c1-5-2-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用終邊坐標及正的半徑。",
+    "en": "Use coordinates on the terminal ray and a positive radius."
+   },
+   "questionId": "c1-5-2-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用終邊坐標及正的半徑。",
+    "en": "Use coordinates on the terminal ray and a positive radius."
+   },
+   "questionId": "c1-5-2-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用終邊坐標及正的半徑。",
+    "en": "Use coordinates on the terminal ray and a positive radius."
+   },
+   "questionId": "c1-5-2-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用終邊坐標及正的半徑。",
+    "en": "Use coordinates on the terminal ray and a positive radius."
+   },
+   "questionId": "c1-5-2-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用單位圓有正負的坐標。",
+    "en": "Use the signed unit-circle coordinate."
+   },
+   "questionId": "c1-5-2-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用終邊坐標及正的半徑。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Use coordinates on the terminal ray and a positive radius.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-5-2-number-13"
+  }
+ ]
+}

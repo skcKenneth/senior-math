@@ -1,0 +1,1222 @@
+{
+ "id": "calculus-tangent",
+ "chapter": "skills-calculus",
+ "kind": "skill",
+ "title": {
+  "zh": "變化率與切線意義",
+  "en": "Rates and tangent meaning"
+ },
+ "path": "teaching/senior-math/skills/calculus-tangent/",
+ "count": 15,
+ "summary": {
+  "zh": "由逐漸縮小的割線推導切線斜率，再連結斜率、切點及局部近似。",
+  "en": "Derive tangent slope from shrinking secants, then connect slope, point and local approximation."
+ },
+ "parents": [
+  "s2-5-1"
+ ],
+ "questions": [
+  {
+   "id": "skill-calculus-tangent-example-1",
+   "number": 1,
+   "lessonId": "calculus-tangent",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "f(x)=x² 在 x=1，h=1/2 時求割線斜率。\n$f(x)=x^2;\\ h=1/2$",
+    "en": "For f(x)=x² at x=1, calculate the secant slope when h=1/2.\n$f(x)=x^2;\\ h=1/2$"
+   },
+   "answer": {
+    "zh": "所求值為 2.5。",
+    "en": "The requested value is 2.5."
+   },
+   "steps": [
+    {
+     "zh": "先把兩個函數值相減，再除以 h。",
+     "en": "Subtract the two function values before dividing by h."
+    },
+    {
+     "zh": "$m_h=[(1+h)^2-1]/h=2+h$",
+     "en": "$m_h=[(1+h)^2-1]/h=2+h$"
+    },
+    {
+     "zh": "$m_{1/2}=5/2$",
+     "en": "$m_{1/2}=5/2$"
+    },
+    {
+     "zh": "分母是自變量改變量，不是最後的自變量。",
+     "en": "The denominator is the input change, not the final input."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先把兩個函數值相減，再除以 h。",
+     "en": "Subtract the two function values before dividing by h."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$m_h=[(1+h)^2-1]/h=2+h$",
+     "en": "Start from this intermediate relation.\n$m_h=[(1+h)^2-1]/h=2+h$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-tangent-example-2",
+   "number": 2,
+   "lessonId": "calculus-tangent",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求 y=x² 在 x=2 的切線。\n$y=x^2;\\ a=2$",
+    "en": "Find the tangent line to y=x² at x=2.\n$y=x^2;\\ a=2$"
+   },
+   "answer": {
+    "zh": "y=4x−4。",
+    "en": "y=4x−4."
+   },
+   "steps": [
+    {
+     "zh": "分別求斜率及切點。",
+     "en": "Find the slope and the point independently."
+    },
+    {
+     "zh": "$f'(2)=4;\\ f(2)=4$",
+     "en": "$f'(2)=4;\\ f(2)=4$"
+    },
+    {
+     "zh": "$y-4=4(x-2)$",
+     "en": "$y-4=4(x-2)$"
+    },
+    {
+     "zh": "只有斜率不能確定一條直線。",
+     "en": "Slope alone does not determine a line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分別求斜率及切點。",
+     "en": "Find the slope and the point independently."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'(2)=4;\\ f(2)=4$",
+     "en": "Start from this intermediate relation.\n$f'(2)=4;\\ f(2)=4$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "分別求斜率及切點。",
+     "en": "Find the slope and the point independently."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "只有斜率不能確定一條直線。",
+     "en": "Slope alone does not determine a line."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-tangent-example-3",
+   "number": 3,
+   "lessonId": "calculus-tangent",
+   "chapter": "skills-calculus",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "感應器記錄 s=t²，t>0。在 t=2 求 dt/ds，說明為何與 ds/dt 互為倒數。\n$s=t^2;\\ t=2$",
+    "en": "A sensor records s=t² and t>0. At t=2, find dt/ds and explain why it is the reciprocal of ds/dt.\n$s=t^2;\\ t=2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.25。",
+    "en": "The requested value is 0.25."
+   },
+   "steps": [
+    {
+     "zh": "先限制在可逆分支，再對 t=√s 求導。",
+     "en": "Restrict to an invertible branch and differentiate t=√s."
+    },
+    {
+     "zh": "$ds/dt=2t=4$",
+     "en": "$ds/dt=2t=4$"
+    },
+    {
+     "zh": "$dt/ds=1/(2\\sqrt{s})=1/4$",
+     "en": "$dt/ds=1/(2\\sqrt{s})=1/4$"
+    },
+    {
+     "zh": "倒數關係要求導數非零及局部反函數。",
+     "en": "A reciprocal derivative needs a nonzero derivative and a local inverse."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先限制在可逆分支，再對 t=√s 求導。",
+     "en": "Restrict to an invertible branch and differentiate t=√s."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$ds/dt=2t=4$",
+     "en": "Start from this intermediate relation.\n$ds/dt=2t=4$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-tangent-practice-4",
+   "number": 4,
+   "lessonId": "calculus-tangent",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "f(x)=x²，求 f′(−2)。\n$f(x)=x^2;\\ a=-2$",
+    "en": "Find f′(−2) for f(x)=x².\n$f(x)=x^2;\\ a=-2$"
+   },
+   "answer": {
+    "zh": "所求值為 -4。",
+    "en": "The requested value is -4."
+   },
+   "steps": [
+    {
+     "zh": "取差商的極限。",
+     "en": "Take the limit of the difference quotient."
+    },
+    {
+     "zh": "$[(-2+h)^2-4]/h=-4+h$",
+     "en": "$[(-2+h)^2-4]/h=-4+h$"
+    },
+    {
+     "zh": "$f'(-2)=-4$",
+     "en": "$f'(-2)=-4$"
+    },
+    {
+     "zh": "負斜率描述方向，不是負距離。",
+     "en": "A negative slope is a direction, not a negative distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "取差商的極限。",
+     "en": "Take the limit of the difference quotient."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$[(-2+h)^2-4]/h=-4+h$",
+     "en": "Start from this intermediate relation.\n$[(-2+h)^2-4]/h=-4+h$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-tangent-practice-5",
+   "number": 5,
+   "lessonId": "calculus-tangent",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "位置 s(t)=t²，求 t=1 至 t=3 的平均速度。\n$s(t)=t^2;\\ 1\\le t\\le3$",
+    "en": "Position is s(t)=t². Find the average velocity from t=1 to t=3.\n$s(t)=t^2;\\ 1\\le t\\le3$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "位置改變量除以時間改變量。",
+     "en": "Divide the position change by the time change."
+    },
+    {
+     "zh": "$v_{avg}=(9-1)/(3-1)$",
+     "en": "$v_{avg}=(9-1)/(3-1)$"
+    },
+    {
+     "zh": "$v_{avg}=4$",
+     "en": "$v_{avg}=4$"
+    },
+    {
+     "zh": "區間平均速度不必等於起點瞬時速度。",
+     "en": "Average velocity over an interval is not automatically the velocity at its first endpoint."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "位置改變量除以時間改變量。",
+     "en": "Divide the position change by the time change."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$v_{avg}=(9-1)/(3-1)$",
+     "en": "Start from this intermediate relation.\n$v_{avg}=(9-1)/(3-1)$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-tangent-practice-6",
+   "number": 6,
+   "lessonId": "calculus-tangent",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "f(x)=x³ 在 x=2，求切線斜率而非高度。\n$f(x)=x^3;\\ a=2$",
+    "en": "For f(x)=x³ at x=2, find the tangent slope rather than the height.\n$f(x)=x^3;\\ a=2$"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "先求導，再代入。",
+     "en": "Differentiate before substituting."
+    },
+    {
+     "zh": "$f'(x)=3x^2$",
+     "en": "$f'(x)=3x^2$"
+    },
+    {
+     "zh": "$f'(2)=12;\\ f(2)=8$",
+     "en": "$f'(2)=12;\\ f(2)=8$"
+    },
+    {
+     "zh": "函數值及導數值回答不同問題。",
+     "en": "Function value and derivative value answer different questions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先求導，再代入。",
+     "en": "Differentiate before substituting."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'(x)=3x^2$",
+     "en": "Start from this intermediate relation.\n$f'(x)=3x^2$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-tangent-practice-7",
+   "number": 7,
+   "lessonId": "calculus-tangent",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "|x| 在零是否有有限導數？用左右差商說明。\n$f(x)=|x|;\\ a=0$",
+    "en": "Does |x| have a finite derivative at zero? Justify with one-sided quotients.\n$f(x)=|x|;\\ a=0$"
+   },
+   "answer": {
+    "zh": "沒有；左右斜率為 −1 及 1。",
+    "en": "No: the one-sided slopes are −1 and 1."
+   },
+   "steps": [
+    {
+     "zh": "去除絕對值時保留 h 的符號。",
+     "en": "Keep the sign of h when removing the absolute value."
+    },
+    {
+     "zh": "$|h|/h=-1\\ (h<0)$",
+     "en": "$|h|/h=-1\\ (h<0)$"
+    },
+    {
+     "zh": "$|h|/h=1\\ (h>0)$",
+     "en": "$|h|/h=1\\ (h>0)$"
+    },
+    {
+     "zh": "連續不能保證左右導數相同。",
+     "en": "Continuity does not supply a common two-sided derivative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "去除絕對值時保留 h 的符號。",
+     "en": "Keep the sign of h when removing the absolute value."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$|h|/h=-1\\ (h<0)$",
+     "en": "Start from this intermediate relation.\n$|h|/h=-1\\ (h<0)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "去除絕對值時保留 h 的符號。",
+     "en": "Keep the sign of h when removing the absolute value."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "連續不能保證左右導數相同。",
+     "en": "Continuity does not supply a common two-sided derivative."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-tangent-practice-8",
+   "number": 8,
+   "lessonId": "calculus-tangent",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "y=x² 在 x=1，求法線斜率。\n$y=x^2;\\ a=1$",
+    "en": "For y=x² at x=1, find the slope of the normal.\n$y=x^2;\\ a=1$"
+   },
+   "answer": {
+    "zh": "所求值為 -0.5。",
+    "en": "The requested value is -0.5."
+   },
+   "steps": [
+    {
+     "zh": "先求切線斜率，再使用垂直直線的斜率關係。",
+     "en": "Use the perpendicular-line slope relation after finding the tangent slope."
+    },
+    {
+     "zh": "$m_T=f'(1)=2$",
+     "en": "$m_T=f'(1)=2$"
+    },
+    {
+     "zh": "$m_N=-1/m_T=-1/2$",
+     "en": "$m_N=-1/m_T=-1/2$"
+    },
+    {
+     "zh": "只取相反數不能使斜率互相垂直。",
+     "en": "Taking only the negative does not make the slopes perpendicular."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先求切線斜率，再使用垂直直線的斜率關係。",
+     "en": "Use the perpendicular-line slope relation after finding the tangent slope."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$m_T=f'(1)=2$",
+     "en": "Start from this intermediate relation.\n$m_T=f'(1)=2$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-tangent-practice-9",
+   "number": 9,
+   "lessonId": "calculus-tangent",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求經過 (0,−4) 且與 y=x² 相切的所有直線。\n$y=x^2;\\ P=(0,-4)$",
+    "en": "Find all tangents to y=x² that pass through (0,−4).\n$y=x^2;\\ P=(0,-4)$"
+   },
+   "answer": {
+    "zh": "y=4x−4 及 y=−4x−4。",
+    "en": "y=4x−4 and y=−4x−4."
+   },
+   "steps": [
+    {
+     "zh": "用 a 表示未知切點，不是外部點。",
+     "en": "Let a denote the unknown contact point, not the external point."
+    },
+    {
+     "zh": "$y=2ax-a^2;\\ -4=-a^2$",
+     "en": "$y=2ax-a^2;\\ -4=-a^2$"
+    },
+    {
+     "zh": "$a=\\pm2;\\ y=\\pm4x-4$",
+     "en": "$a=\\pm2;\\ y=\\pm4x-4$"
+    },
+    {
+     "zh": "給定點不必位於曲線上。",
+     "en": "The given point need not lie on the curve."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用 a 表示未知切點，不是外部點。",
+     "en": "Let a denote the unknown contact point, not the external point."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$y=2ax-a^2;\\ -4=-a^2$",
+     "en": "Start from this intermediate relation.\n$y=2ax-a^2;\\ -4=-a^2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "用 a 表示未知切點，不是外部點。",
+     "en": "Let a denote the unknown contact point, not the external point."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "給定點不必位於曲線上。",
+     "en": "The given point need not lie on the curve."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-tangent-practice-10",
+   "number": 10,
+   "lessonId": "calculus-tangent",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "描述 y=x² 在零的切線及法線。\n$y=x^2;\\ a=0$",
+    "en": "Describe the tangent and normal to y=x² at zero.\n$y=x^2;\\ a=0$"
+   },
+   "answer": {
+    "zh": "切線 y=0；法線 x=0。",
+    "en": "Tangent y=0; normal x=0."
+   },
+   "steps": [
+    {
+     "zh": "用方程表示垂直法線，不要指定有限斜率。",
+     "en": "Treat a vertical normal with its equation, not a finite slope."
+    },
+    {
+     "zh": "$f'(0)=0$",
+     "en": "$f'(0)=0$"
+    },
+    {
+     "zh": "$T:y=0;\\ N:x=0$",
+     "en": "$T:y=0;\\ N:x=0$"
+    },
+    {
+     "zh": "−1/0 未定義，但法線仍是有效的垂直直線。",
+     "en": "The expression −1/0 is undefined; the normal is still a valid vertical line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用方程表示垂直法線，不要指定有限斜率。",
+     "en": "Treat a vertical normal with its equation, not a finite slope."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'(0)=0$",
+     "en": "Start from this intermediate relation.\n$f'(0)=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "用方程表示垂直法線，不要指定有限斜率。",
+     "en": "Treat a vertical normal with its equation, not a finite slope."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "−1/0 未定義，但法線仍是有效的垂直直線。",
+     "en": "The expression −1/0 is undefined; the normal is still a valid vertical line."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-tangent-practice-11",
+   "number": 11,
+   "lessonId": "calculus-tangent",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "已知 f(2)=7、f′(2)=−3，用切線近似 f(2.04)。\n$f(2)=7;\\ f'(2)=-3$",
+    "en": "For f(2)=7 and f′(2)=−3, use a tangent approximation for f(2.04).\n$f(2)=7;\\ f'(2)=-3$"
+   },
+   "answer": {
+    "zh": "所求值為 6.88。",
+    "en": "The requested value is 6.88."
+   },
+   "steps": [
+    {
+     "zh": "使用小的自變量增量，保留導數正負號。",
+     "en": "Use the small input increment, retaining the derivative sign."
+    },
+    {
+     "zh": "$\\Delta x=0.04$",
+     "en": "$\\Delta x=0.04$"
+    },
+    {
+     "zh": "$f(2.04)\\approx7-3(0.04)=6.88$",
+     "en": "$f(2.04)\\approx7-3(0.04)=6.88$"
+    },
+    {
+     "zh": "此為局部近似；沒有額外資料時不是精確值。",
+     "en": "The approximation is local and is not an exact value without further information."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用小的自變量增量，保留導數正負號。",
+     "en": "Use the small input increment, retaining the derivative sign."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\Delta x=0.04$",
+     "en": "Start from this intermediate relation.\n$\\Delta x=0.04$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-tangent-practice-12",
+   "number": 12,
+   "lessonId": "calculus-tangent",
+   "chapter": "skills-calculus",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "哪些 c 使 y=x+c 與 y=x² 相切？說明為何唯一。\n$x^2=x+c$",
+    "en": "Which values of c make y=x+c tangent to y=x²? Explain uniqueness.\n$x^2=x+c$"
+   },
+   "answer": {
+    "zh": "c=−1/4，切點橫坐標為 1/2。",
+    "en": "c=−1/4, with contact at x=1/2."
+   },
+   "steps": [
+    {
+     "zh": "把相切轉成重複交點根。",
+     "en": "Translate tangency into a repeated intersection root."
+    },
+    {
+     "zh": "$x^2-x-c=0;\\ \\Delta=1+4c$",
+     "en": "$x^2-x-c=0;\\ \\Delta=1+4c$"
+    },
+    {
+     "zh": "$\\Delta=0\\implies c=-1/4;\\ x=1/2$",
+     "en": "$\\Delta=0\\implies c=-1/4;\\ x=1/2$"
+    },
+    {
+     "zh": "附近斜率相同不代表相切，仍須符合接觸條件。",
+     "en": "A line can cross a curve while sharing some nearby slope; the contact condition is essential."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把相切轉成重複交點根。",
+     "en": "Translate tangency into a repeated intersection root."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$x^2-x-c=0;\\ \\Delta=1+4c$",
+     "en": "Start from this intermediate relation.\n$x^2-x-c=0;\\ \\Delta=1+4c$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "把相切轉成重複交點根。",
+     "en": "Translate tangency into a repeated intersection root."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "附近斜率相同不代表相切，仍須符合接觸條件。",
+     "en": "A line can cross a curve while sharing some nearby slope; the contact condition is essential."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-tangent-practice-13",
+   "number": 13,
+   "lessonId": "calculus-tangent",
+   "chapter": "skills-calculus",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "對 y=x²，證明在 a 的切線近似總不高估 f(a+h)，並求 h=−0.2 時的誤差。\n$f(x)=x^2;\\ h=-0.2$",
+    "en": "For y=x², prove the tangent approximation at a never overestimates f(a+h), and find the error at h=−0.2.\n$f(x)=x^2;\\ h=-0.2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.04。",
+    "en": "The requested value is 0.04."
+   },
+   "steps": [
+    {
+     "zh": "用精確函數值減去切線預測。",
+     "en": "Subtract the tangent prediction from the exact function value."
+    },
+    {
+     "zh": "$(a+h)^2-[a^2+2ah]=h^2\\ge0$",
+     "en": "$(a+h)^2-[a^2+2ah]=h^2\\ge0$"
+    },
+    {
+     "zh": "$h=-0.2\\implies h^2=0.04$",
+     "en": "$h=-0.2\\implies h^2=0.04$"
+    },
+    {
+     "zh": "h 正負兩種情況的誤差均非負；一次項相消。",
+     "en": "The error is nonnegative for both signs of h; its first-order term cancels."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用精確函數值減去切線預測。",
+     "en": "Subtract the tangent prediction from the exact function value."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$(a+h)^2-[a^2+2ah]=h^2\\ge0$",
+     "en": "Start from this intermediate relation.\n$(a+h)^2-[a^2+2ah]=h^2\\ge0$"
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-calculus-tangent-1",
+   "number": 14,
+   "lessonId": "calculus-tangent",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "y=x² 在 x=3 的切線斜率是多少？\n$y=x^2;\\ a=3$\nA. 9\nB. 6\nC. 3\nD. 0",
+    "en": "For y=x² at x=3, what is the tangent slope?\n$y=x^2;\\ a=3$\nA. 9\nB. 6\nC. 3\nD. 0"
+   },
+   "answer": {
+    "zh": "B. 6",
+    "en": "B. 6"
+   },
+   "steps": [
+    {
+     "zh": "先求導數，再代入。",
+     "en": "Differentiate the function, then evaluate its derivative."
+    },
+    {
+     "zh": "$f'(x)=2x$",
+     "en": "$f'(x)=2x$"
+    },
+    {
+     "zh": "$f'(3)=6$",
+     "en": "$f'(3)=6$"
+    },
+    {
+     "zh": "高度為 9，但斜率為 6。",
+     "en": "The height is 9 but the slope is 6."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先求導數，再代入。",
+     "en": "Differentiate the function, then evaluate its derivative."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'(x)=2x$",
+     "en": "Start from this intermediate relation.\n$f'(x)=2x$"
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 以函數高度代替導數。",
+     "en": "A · Substitutes the function height for its derivative."
+    },
+    {
+     "zh": "C · 把自變量坐標當成變化率。",
+     "en": "C · Uses the input coordinate as the rate."
+    },
+    {
+     "zh": "D · 假設所有切線均水平。",
+     "en": "D · Assumes every tangent is horizontal."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-calculus-tangent-2",
+   "number": 15,
+   "lessonId": "calculus-tangent",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "關於 |x| 在零，哪項正確？\n$f(x)=|x|$\nA. 導數為 0。\nB. 導數為 1。\nC. 連續但不可微。\nD. 不連續。",
+    "en": "Which statement about |x| at zero is correct?\n$f(x)=|x|$\nA. Derivative is 0.\nB. Derivative is 1.\nC. Continuous, but not differentiable.\nD. Not continuous."
+   },
+   "answer": {
+    "zh": "C. 連續但不可微。",
+    "en": "C. Continuous, but not differentiable."
+   },
+   "steps": [
+    {
+     "zh": "比較左右差商。",
+     "en": "Compare left and right difference quotients."
+    },
+    {
+     "zh": "$\\lim_{h\\to0^{-}}|h|/h=-1$",
+     "en": "$\\lim_{h\\to0^{-}}|h|/h=-1$"
+    },
+    {
+     "zh": "$\\lim_{h\\to0^{+}}|h|/h=1$",
+     "en": "$\\lim_{h\\to0^{+}}|h|/h=1$"
+    },
+    {
+     "zh": "尖角與跳躍不同。",
+     "en": "A corner differs from a jump."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較左右差商。",
+     "en": "Compare left and right difference quotients."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\lim_{h\\to0^{-}}|h|/h=-1$",
+     "en": "Start from this intermediate relation.\n$\\lim_{h\\to0^{-}}|h|/h=-1$"
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 把可微內部極小值定理套在尖角。",
+     "en": "A · Applies a differentiable interior-minimum theorem to a corner."
+    },
+    {
+     "zh": "B · 只檢查右導數。",
+     "en": "B · Checks only the right derivative."
+    },
+    {
+     "zh": "D · 混淆尖角及不連續。",
+     "en": "D · Confuses a corner with a discontinuity."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "變化率與切線意義",
+    "en": "Rates and tangent meaning"
+   },
+   "body": {
+    "zh": "由逐漸縮小的割線推導切線斜率，再連結斜率、切點及局部近似。",
+    "en": "Derive tangent slope from shrinking secants, then connect slope, point and local approximation."
+   },
+   "steps": [
+    {
+     "zh": "區分平均率、瞬時率、高度、法線及反向變化率。",
+     "en": "Distinguish average rate, instantaneous rate, height, normal and inverse rate."
+    }
+   ],
+   "notes": {
+    "zh": "由割線到切線",
+    "en": "From secant to tangent"
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 以函數高度代替導數。\nC · 把自變量坐標當成變化率。\nD · 假設所有切線均水平。",
+    "en": "A · Substitutes the function height for its derivative.\nC · Uses the input coordinate as the rate.\nD · Assumes every tangent is horizontal."
+   },
+   "questionId": "diagnostic-calculus-tangent-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 把可微內部極小值定理套在尖角。\nB · 只檢查右導數。\nD · 混淆尖角及不連續。",
+    "en": "A · Applies a differentiable interior-minimum theorem to a corner.\nB · Checks only the right derivative.\nD · Confuses a corner with a discontinuity."
+   },
+   "questionId": "diagnostic-calculus-tangent-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "對 y=x²，預測 h 從兩側趨零時割線斜率如何改變。",
+    "en": "For y=x², predict how secant slope changes as h approaches zero from either side."
+   },
+   "steps": [
+    {
+     "zh": "比較 2a+h 及切線斜率 2a，保留 h=0 時割線未定義的例外。",
+     "en": "Compare 2a+h with tangent slope 2a; keep the h=0 secant exception visible."
+    }
+   ],
+   "notes": {
+    "zh": "示例回答：差商 2+h 趨向 2，最初 h 不可為零。\n返回首個例題，找出遺漏條件，再不看解答完成一道新題。",
+    "en": "Sample response: quotient 2+h tends to 2; h cannot initially be zero.\nReturn to the first example, identify the missing condition, then solve one fresh task without viewing its solution."
+   }
+  },
+  {
+   "title": {
+    "zh": "由割線到切線",
+    "en": "From secant to tangent"
+   },
+   "body": {
+    "zh": "旅程平均速度不能描述每個瞬間的變化率。",
+    "en": "A journey’s average speed does not describe its rate at each instant."
+   },
+   "steps": [
+    {
+     "zh": "割線量度有限增量，切線斜率是其左右相同且有限的極限。",
+     "en": "The secant measures a finite input change; the tangent slope is its finite common limit."
+    },
+    {
+     "zh": "$[(a+h)^2-a^2]/h=2a+h$",
+     "en": "$[(a+h)^2-a^2]/h=2a+h$"
+    },
+    {
+     "zh": "$\\lim_{h\\to0}(2a+h)=2a$",
+     "en": "$\\lim_{h\\to0}(2a+h)=2a$"
+    }
+   ],
+   "notes": {
+    "zh": "割線斜率表、切點圖、切線方程及近似誤差。",
+    "en": "Table of secant slopes, curve with a contact point, tangent equation and approximation error."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$f\\prime(a)=\\lim_{h\\to0}[f(a+h)-f(a)]/h$",
+    "en": "$f\\prime(a)=\\lim_{h\\to0}[f(a+h)-f(a)]/h$"
+   },
+   "steps": [
+    {
+     "zh": "取極限前 h≠0，f 須在 a 附近有定義。",
+     "en": "h≠0 before taking the limit; f must be defined near a."
+    },
+    {
+     "zh": "|x| 在零連續，但左右斜率為 −1 及 1。",
+     "en": "|x| is continuous at zero but has slopes −1 and 1 from opposite sides."
+    }
+   ],
+   "notes": {
+    "zh": "追問：先求導數，再代入。 再解釋 9 為何不成立。\n追問：比較左右差商。 再解釋 導數為 0。 為何不成立。",
+    "en": "Follow-up: Differentiate the function, then evaluate its derivative. Then explain why 9 fails.\nFollow-up: Compare left and right difference quotients. Then explain why Derivative is 0. fails."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 x² 在 x = 2 的切線。",
+    "en": "Find the tangent to x² at x = 2."
+   },
+   "steps": [
+    {
+     "zh": "導數為 4，過 (2,4)，得 y = 4x − 4。",
+     "en": "Slope 4 through (2,4) gives y = 4x − 4."
+    },
+    {
+     "zh": "令 x² − (mx + b) = (x − 2)²，比較係數。",
+     "en": "Compare coefficients in x² − (mx + b) = (x − 2)²."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n導數為 4，過 (2,4)，得 y = 4x − 4。\n令 x² − (mx + b) = (x − 2)²，比較係數。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nSlope 4 through (2,4) gives y = 4x − 4.\nCompare coefficients in x² − (mx + b) = (x − 2)²."
+   }
+  },
+  {
+   "title": {
+    "zh": "同一高度",
+    "en": "Same height"
+   },
+   "body": {
+    "zh": "選取一點。附近是否還有另一個輸入，給出同一個函數值？",
+    "en": "Choose a point. Is there another nearby input with the same function value?"
+   },
+   "steps": [
+    {
+     "zh": "沿水平方向檢查其他交點，再以代數核對。",
+     "en": "Look along the horizontal line for other intersections. Verify algebraically."
+    }
+   ],
+   "notes": {
+    "zh": "比較局部與整個定義域。有限視窗不足以證明單調性。",
+    "en": "Compare local and global behaviour. A finite plot alone cannot prove monotonicity."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "x^2",
+    "params": [],
+    "probe": true,
+    "x": 2
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先把兩個函數值相減，再除以 h。",
+    "en": "Subtract the two function values before dividing by h."
+   },
+   "questionId": "skill-calculus-tangent-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分別求斜率及切點。",
+    "en": "Find the slope and the point independently."
+   },
+   "questionId": "skill-calculus-tangent-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先限制在可逆分支，再對 t=√s 求導。",
+    "en": "Restrict to an invertible branch and differentiate t=√s."
+   },
+   "questionId": "skill-calculus-tangent-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 x² 在 x = 2 的切線。\n橫坐標為 2 和 2 + h 的兩點所定的割線，當 h ≠ 0 時斜率為 4 + h。",
+    "en": "Find the tangent to x² at x = 2.\nFor points at x = 2 and x = 2 + h with h ≠ 0, the secant slope is 4 + h."
+   },
+   "steps": [
+    {
+     "zh": "展開 (2 + h)²，減 4 後除以 h。",
+     "en": "Expand (2 + h)², subtract 4 and divide by h."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n展開 (2 + h)²，減 4 後除以 h。\n混淆 f(a) 及 f′(a)。\n把尖角當成水平切線。",
+    "en": "True\nExpand (2 + h)², subtract 4 and divide by h.\nConfusing f(a) with f′(a).\nTreating a corner as a horizontal tangent."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 展開 (2 + h)²，減 4 後除以 h。",
+      "en": "Correct. Expand (2 + h)², subtract 4 and divide by h."
+     },
+     {
+      "zh": "再檢查條件。 展開 (2 + h)²，減 4 後除以 h。",
+      "en": "Recheck the conditions. Expand (2 + h)², subtract 4 and divide by h."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "取差商的極限。",
+    "en": "Take the limit of the difference quotient."
+   },
+   "questionId": "skill-calculus-tangent-practice-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "位置改變量除以時間改變量。",
+    "en": "Divide the position change by the time change."
+   },
+   "questionId": "skill-calculus-tangent-practice-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先求導，再代入。",
+    "en": "Differentiate before substituting."
+   },
+   "questionId": "skill-calculus-tangent-practice-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "去除絕對值時保留 h 的符號。",
+    "en": "Keep the sign of h when removing the absolute value."
+   },
+   "questionId": "skill-calculus-tangent-practice-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先求切線斜率，再使用垂直直線的斜率關係。",
+    "en": "Use the perpendicular-line slope relation after finding the tangent slope."
+   },
+   "questionId": "skill-calculus-tangent-practice-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用 a 表示未知切點，不是外部點。",
+    "en": "Let a denote the unknown contact point, not the external point."
+   },
+   "questionId": "skill-calculus-tangent-practice-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用方程表示垂直法線，不要指定有限斜率。",
+    "en": "Treat a vertical normal with its equation, not a finite slope."
+   },
+   "questionId": "skill-calculus-tangent-practice-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用小的自變量增量，保留導數正負號。",
+    "en": "Use the small input increment, retaining the derivative sign."
+   },
+   "questionId": "skill-calculus-tangent-practice-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把相切轉成重複交點根。",
+    "en": "Translate tangency into a repeated intersection root."
+   },
+   "questionId": "skill-calculus-tangent-practice-12"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "把垂直差 h² 與局部近似精確度連結。",
+    "en": "Relate the vertical gap h² to the accuracy of the local approximation."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "課末：解釋 f(3)=9 但 f′(3)=6，以及法線何時垂直。",
+    "en": "Exit: explain why f(3)=9 but f′(3)=6, and when a normal is vertical."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用精確函數值減去切線預測。\n表示法及條件\n連貫數學推理",
+    "en": "Subtract the tangent prediction from the exact function value.\nRepresentation and conditions\nConnected mathematical reasoning"
+   },
+   "questionId": "skill-calculus-tangent-practice-13"
+  }
+ ]
+}

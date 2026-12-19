@@ -1,0 +1,1064 @@
+{
+ "id": "sup-absolute-inequalities",
+ "chapter": "supplement",
+ "kind": "lesson",
+ "title": {
+  "zh": "絕對值與解集",
+  "en": "Absolute values and solution sets"
+ },
+ "path": "teaching/senior-math/lessons/sup-absolute-inequalities/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握絕對值與解集。",
+  "en": "Build understanding of absolute values and solution sets through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "sup-absolute-inequalities-example-1",
+   "number": 1,
+   "lessonId": "sup-absolute-inequalities",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "解嚴格絕對值不等式。\n$|x-2|<3$",
+    "en": "Solve the strict absolute-value inequality.\n$|x-2|<3$"
+   },
+   "answer": {
+    "zh": "(-1,5)。",
+    "en": "(-1,5)."
+   },
+   "steps": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "$-3<x-2<3$",
+     "en": "$-3<x-2<3$"
+    },
+    {
+     "zh": "嚴格不等號排除端點。",
+     "en": "Strict bounds exclude endpoints."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "距離小於 3，位於兩端點之間。",
+     "en": "A distance less than 3 stays inside the two bounds."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-absolute-inequalities-example-2",
+   "number": 2,
+   "lessonId": "sup-absolute-inequalities",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "解外側距離不等式。\n$|x-2|\\ge2$",
+    "en": "Solve the exterior distance inequality.\n$|x-2|\\ge2$"
+   },
+   "answer": {
+    "zh": "x≤0 或 x≥4。",
+    "en": "x≤0 or x≥4."
+   },
+   "steps": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "$x-2\\le-2\\quad\\text{or}\\quad x-2\\ge2$",
+     "en": "$x-2\\le-2\\quad\\text{or}\\quad x-2\\ge2$"
+    },
+    {
+     "zh": "使用聯集，因為不需要同時滿足兩個不等式。",
+     "en": "Use a union, since a point need not satisfy both inequalities."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "可位於任一外側。",
+     "en": "The point may lie on either exterior side."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-absolute-inequalities-example-3",
+   "number": 3,
+   "lessonId": "sup-absolute-inequalities",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "比較至 0 與 2 的距離求解。\n$|x|<|x-2|$",
+    "en": "Solve by comparing distances to 0 and 2.\n$|x|<|x-2|$"
+   },
+   "answer": {
+    "zh": "x<2/2。",
+    "en": "x<2/2."
+   },
+   "steps": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "$x^2<(x-2)^2\\iff 4x<4$",
+     "en": "$x^2<(x-2)^2\\iff 4x<4$"
+    },
+    {
+     "zh": "比較嚴格，因此排除中點。",
+     "en": "The midpoint is excluded because the comparison is strict."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "兩邊均非負，因此本題平方可逆。",
+     "en": "Both sides are nonnegative, so squaring is reversible here."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-absolute-inequalities-written-4",
+   "number": 4,
+   "lessonId": "sup-absolute-inequalities",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "解嚴格絕對值不等式。\n$|x-3|<3$",
+    "en": "Solve the strict absolute-value inequality.\n$|x-3|<3$"
+   },
+   "answer": {
+    "zh": "(0,6)。",
+    "en": "(0,6)."
+   },
+   "steps": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "$-3<x-3<3$",
+     "en": "$-3<x-3<3$"
+    },
+    {
+     "zh": "嚴格不等號排除端點。",
+     "en": "Strict bounds exclude endpoints."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "距離小於 3，位於兩端點之間。",
+     "en": "A distance less than 3 stays inside the two bounds."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-absolute-inequalities-written-5",
+   "number": 5,
+   "lessonId": "sup-absolute-inequalities",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "解外側距離不等式。\n$|x-3|\\ge2$",
+    "en": "Solve the exterior distance inequality.\n$|x-3|\\ge2$"
+   },
+   "answer": {
+    "zh": "x≤1 或 x≥5。",
+    "en": "x≤1 or x≥5."
+   },
+   "steps": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "$x-3\\le-2\\quad\\text{or}\\quad x-3\\ge2$",
+     "en": "$x-3\\le-2\\quad\\text{or}\\quad x-3\\ge2$"
+    },
+    {
+     "zh": "使用聯集，因為不需要同時滿足兩個不等式。",
+     "en": "Use a union, since a point need not satisfy both inequalities."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "可位於任一外側。",
+     "en": "The point may lie on either exterior side."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-absolute-inequalities-written-6",
+   "number": 6,
+   "lessonId": "sup-absolute-inequalities",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "解聯立不等式。\n$|x-3|\\le3;\\quad x>3$",
+    "en": "Solve the simultaneous inequalities.\n$|x-3|\\le3;\\quad x>3$"
+   },
+   "answer": {
+    "zh": "(3,6]。",
+    "en": "(3,6]."
+   },
+   "steps": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "$[0,6]\\cap(3,\\infty)=(3,6]$",
+     "en": "$[0,6]\\cap(3,\\infty)=(3,6]$"
+    },
+    {
+     "zh": "聯立要求使用交集。",
+     "en": "Use intersection for simultaneous requirements."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "保留同時滿足兩限制的點。",
+     "en": "Keep points satisfying both constraints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-absolute-inequalities-number-7",
+   "number": 7,
+   "lessonId": "sup-absolute-inequalities",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求整數解的數目。\n$|x-3|<2;\\quad x\\in\\mathbb Z$",
+    "en": "Count the integer solutions.\n$|x-3|<2;\\quad x\\in\\mathbb Z$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "$x\\in\\{2,3,4\\}$",
+     "en": "$x\\in\\{2,3,4\\}$"
+    },
+    {
+     "zh": "連續區間長度不是整數點數。",
+     "en": "Continuous interval length is not the number of integer points."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "列出嚴格位於兩端點之間的整數。",
+     "en": "List the integers strictly between the endpoints."
+    }
+   ]
+  },
+  {
+   "id": "sup-absolute-inequalities-written-8",
+   "number": 8,
+   "lessonId": "sup-absolute-inequalities",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "解右邊為負數的不等式。\n$|x-3|\\le-1$",
+    "en": "Solve the inequality with a negative right side.\n$|x-3|\\le-1$"
+   },
+   "answer": {
+    "zh": "無解。",
+    "en": "No solution."
+   },
+   "steps": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "$|x-3|\\ge0>-1$",
+     "en": "$|x-3|\\ge0>-1$"
+    },
+    {
+     "zh": "平方會抹去關鍵符號條件。",
+     "en": "Squaring would erase the crucial sign condition."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "絕對值永遠非負。",
+     "en": "Absolute value is always nonnegative."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-absolute-inequalities-written-9",
+   "number": 9,
+   "lessonId": "sup-absolute-inequalities",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求距離和的最小值，並列出所有取到最小值的位置。\n$|x|+|x-3|$",
+    "en": "Find the minimum of the sum of distances and every point attaining it.\n$|x|+|x-3|$"
+   },
+   "answer": {
+    "zh": "最小值 3，在 [0,3] 取到。",
+    "en": "Minimum 3, attained on [0,3]."
+   },
+   "steps": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "$|x|+|x-3|\\ge|x-(x-3)|=3$",
+     "en": "$|x|+|x-3|\\ge|x-(x-3)|=3$"
+    },
+    {
+     "zh": "最小值在整段區間取到，並非只有中點。",
+     "en": "There is an interval of minimisers, rather than only its midpoint."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "先用三角不等式，再看兩中心之間的點。",
+     "en": "Use the triangle inequality, then inspect points between the centres."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-absolute-inequalities-written-10",
+   "number": 10,
+   "lessonId": "sup-absolute-inequalities",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "比較至 0 與 3 的距離求解。\n$|x|<|x-3|$",
+    "en": "Solve by comparing distances to 0 and 3.\n$|x|<|x-3|$"
+   },
+   "answer": {
+    "zh": "x<3/2。",
+    "en": "x<3/2."
+   },
+   "steps": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "$x^2<(x-3)^2\\iff 6x<9$",
+     "en": "$x^2<(x-3)^2\\iff 6x<9$"
+    },
+    {
+     "zh": "比較嚴格，因此排除中點。",
+     "en": "The midpoint is excluded because the comparison is strict."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "兩邊均非負，因此本題平方可逆。",
+     "en": "Both sides are nonnegative, so squaring is reversible here."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-absolute-inequalities-written-11",
+   "number": 11,
+   "lessonId": "sup-absolute-inequalities",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "解嚴格絕對值不等式。\n$|x-4|<3$",
+    "en": "Solve the strict absolute-value inequality.\n$|x-4|<3$"
+   },
+   "answer": {
+    "zh": "(1,7)。",
+    "en": "(1,7)."
+   },
+   "steps": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "$-3<x-4<3$",
+     "en": "$-3<x-4<3$"
+    },
+    {
+     "zh": "嚴格不等號排除端點。",
+     "en": "Strict bounds exclude endpoints."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "距離小於 3，位於兩端點之間。",
+     "en": "A distance less than 3 stays inside the two bounds."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-absolute-inequalities-written-12",
+   "number": 12,
+   "lessonId": "sup-absolute-inequalities",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "解外側距離不等式。\n$|x-4|\\ge2$",
+    "en": "Solve the exterior distance inequality.\n$|x-4|\\ge2$"
+   },
+   "answer": {
+    "zh": "x≤2 或 x≥6。",
+    "en": "x≤2 or x≥6."
+   },
+   "steps": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "$x-4\\le-2\\quad\\text{or}\\quad x-4\\ge2$",
+     "en": "$x-4\\le-2\\quad\\text{or}\\quad x-4\\ge2$"
+    },
+    {
+     "zh": "使用聯集，因為不需要同時滿足兩個不等式。",
+     "en": "Use a union, since a point need not satisfy both inequalities."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "可位於任一外側。",
+     "en": "The point may lie on either exterior side."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-absolute-inequalities-written-13",
+   "number": 13,
+   "lessonId": "sup-absolute-inequalities",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "解聯立不等式。\n$|x-4|\\le3;\\quad x>4$",
+    "en": "Solve the simultaneous inequalities.\n$|x-4|\\le3;\\quad x>4$"
+   },
+   "answer": {
+    "zh": "(4,7]。",
+    "en": "(4,7]."
+   },
+   "steps": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "$[1,7]\\cap(4,\\infty)=(4,7]$",
+     "en": "$[1,7]\\cap(4,\\infty)=(4,7]$"
+    },
+    {
+     "zh": "聯立要求使用交集。",
+     "en": "Use intersection for simultaneous requirements."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+     "en": "Interpret absolute value as distance and use intersections or unions correctly."
+    },
+    {
+     "zh": "保留同時滿足兩限制的點。",
+     "en": "Keep points satisfying both constraints."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "絕對值與解集",
+    "en": "Absolute values and solution sets"
+   },
+   "body": {
+    "zh": "計算前選取等價方法並交代排除條件。",
+    "en": "Choose an equivalent method and explain exclusions before calculating."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "計算前選取等價方法並交代排除條件。\n距離：|x−a| 表示實數軸上 x 與 a 的距離。\n限制的邏輯：同時要求使用交集，任一成立的情況使用聯集。",
+    "en": "Choose an equivalent method and explain exclusions before calculating.\nDistance: |x−a| measures the distance between x and a on the real line.\nLogic of constraints: Simultaneous constraints use intersection; alternative cases use union."
+   }
+  },
+  {
+   "title": {
+    "zh": "距離",
+    "en": "Distance"
+   },
+   "body": {
+    "zh": "|x−a| 表示實數軸上 x 與 a 的距離。",
+    "en": "|x−a| measures the distance between x and a on the real line."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：|x−a| 表示實數軸上 x 與 a 的距離。",
+    "en": "Expected reasoning: |x−a| measures the distance between x and a on the real line."
+   }
+  },
+  {
+   "title": {
+    "zh": "限制的邏輯",
+    "en": "Logic of constraints"
+   },
+   "body": {
+    "zh": "同時要求使用交集，任一成立的情況使用聯集。",
+    "en": "Simultaneous constraints use intersection; alternative cases use union."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：|x−a| 表示實數軸上 x 與 a 的距離。",
+    "en": "Expected reasoning: |x−a| measures the distance between x and a on the real line."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "解絕對值不等式 $\\lvert x-2\\rvert\\le 3$。",
+    "en": "Solve $\\lvert x-2\\rvert\\le 3$."
+   },
+   "steps": [
+    {
+     "zh": "距離 2 不超過 3，得 [−1,5]。",
+     "en": "Points within 3 of 2 form [−1,5]."
+    },
+    {
+     "zh": "把 −3 ≤ x − 2 ≤ 3 每邊加 2。",
+     "en": "Add 2 throughout −3 ≤ x − 2 ≤ 3."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n距離 2 不超過 3，得 [−1,5]。\n把 −3 ≤ x − 2 ≤ 3 每邊加 2。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nPoints within 3 of 2 form [−1,5].\nAdd 2 throughout −3 ≤ x − 2 ≤ 3."
+   }
+  },
+  {
+   "title": {
+    "zh": "同一高度",
+    "en": "Same height"
+   },
+   "body": {
+    "zh": "選取一點。附近是否還有另一個輸入，給出同一個函數值？",
+    "en": "Choose a point. Is there another nearby input with the same function value?"
+   },
+   "steps": [
+    {
+     "zh": "沿水平方向檢查其他交點，再以代數核對。",
+     "en": "Look along the horizontal line for other intersections. Verify algebraically."
+    }
+   ],
+   "notes": {
+    "zh": "比較局部與整個定義域。有限視窗不足以證明單調性。",
+    "en": "Compare local and global behaviour. A finite plot alone cannot prove monotonicity."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "abs(x-2)",
+    "params": [],
+    "probe": true,
+    "x": 2
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+    "en": "Interpret absolute value as distance and use intersections or unions correctly."
+   },
+   "questionId": "sup-absolute-inequalities-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+    "en": "Interpret absolute value as distance and use intersections or unions correctly."
+   },
+   "questionId": "sup-absolute-inequalities-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+    "en": "Interpret absolute value as distance and use intersections or unions correctly."
+   },
+   "questionId": "sup-absolute-inequalities-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "解絕對值不等式 $\\lvert x-2\\rvert\\le 3$。\n改成嚴格大於 3，解為 x < −1 或 x > 5。",
+    "en": "Solve $\\lvert x-2\\rvert\\le 3$.\nStrictly greater than 3 gives x < −1 or x > 5."
+   },
+   "steps": [
+    {
+     "zh": "這是原解集的補集。",
+     "en": "This is the complement of the original set."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n這是原解集的補集。\n代數產生的候選解可能違反原定義域或符號條件。",
+    "en": "True\nThis is the complement of the original set.\nA candidate produced by algebra may violate the original domain or sign condition."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 這是原解集的補集。",
+      "en": "Correct. This is the complement of the original set."
+     },
+     {
+      "zh": "再檢查條件。 這是原解集的補集。",
+      "en": "Recheck the conditions. This is the complement of the original set."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+    "en": "Interpret absolute value as distance and use intersections or unions correctly."
+   },
+   "questionId": "sup-absolute-inequalities-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+    "en": "Interpret absolute value as distance and use intersections or unions correctly."
+   },
+   "questionId": "sup-absolute-inequalities-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+    "en": "Interpret absolute value as distance and use intersections or unions correctly."
+   },
+   "questionId": "sup-absolute-inequalities-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+    "en": "Interpret absolute value as distance and use intersections or unions correctly."
+   },
+   "questionId": "sup-absolute-inequalities-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+    "en": "Interpret absolute value as distance and use intersections or unions correctly."
+   },
+   "questionId": "sup-absolute-inequalities-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+    "en": "Interpret absolute value as distance and use intersections or unions correctly."
+   },
+   "questionId": "sup-absolute-inequalities-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+    "en": "Interpret absolute value as distance and use intersections or unions correctly."
+   },
+   "questionId": "sup-absolute-inequalities-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+    "en": "Interpret absolute value as distance and use intersections or unions correctly."
+   },
+   "questionId": "sup-absolute-inequalities-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把絕對值理解為距離，正確使用交集或聯集。",
+    "en": "Interpret absolute value as distance and use intersections or unions correctly."
+   },
+   "questionId": "sup-absolute-inequalities-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把絕對值理解為距離，正確使用交集或聯集。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Interpret absolute value as distance and use intersections or unions correctly.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "sup-absolute-inequalities-written-13"
+  }
+ ]
+}

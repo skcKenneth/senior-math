@@ -1,0 +1,906 @@
+{
+ "id": "c1-2-2",
+ "chapter": "c1-2",
+ "kind": "lesson",
+ "title": {
+  "zh": "基本不等式",
+  "en": "Basic inequality: AM–GM"
+ },
+ "path": "teaching/senior-math/lessons/c1-2-2/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握基本不等式。",
+  "en": "Build understanding of basic inequality: am–gm through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-2-2-example-1",
+   "number": 1,
+   "lessonId": "c1-2-2",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "x>0，求最小值。\n$x+\\frac{4}x$",
+    "en": "Find the minimum for x>0.\n$x+\\frac{4}x$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "$x+\\frac{4}x\\ge2\\sqrt{4}=4;\\quad x=2$",
+     "en": "$x+\\frac{4}x\\ge2\\sqrt{4}=4;\\quad x=2$"
+    },
+    {
+     "zh": "兩項相等給出合適等號情況。",
+     "en": "Equal terms give an admissible equality case."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "兩正項的乘積固定。",
+     "en": "The two positive terms have constant product."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-2-example-2",
+   "number": 2,
+   "lessonId": "c1-2-2",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "正數 a、b 的和為 4，求乘積最大值。",
+    "en": "Positive a,b have sum 4; maximize their product."
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "$ab\\le((a+b)/2)^2=4;\\quad a=b=2$",
+     "en": "$ab\\le((a+b)/2)^2=4;\\quad a=b=2$"
+    },
+    {
+     "zh": "相等的一對數符合指定總和。",
+     "en": "The equal pair satisfies the required sum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "固定算術平均。",
+     "en": "Fix the arithmetic mean."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-2-example-3",
+   "number": 3,
+   "lessonId": "c1-2-2",
+   "chapter": "c1-2",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "兩正數乘積如下，求其和的最小值。\n$ab=9$",
+    "en": "Minimize the sum of two positive numbers with this product.\n$ab=9$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "$a+b\\ge2\\sqrt{ab}=6;\\quad a=b=3$",
+     "en": "$a+b\\ge2\\sqrt{ab}=6;\\quad a=b=3$"
+    },
+    {
+     "zh": "給出等號的一對數以證明可取得。",
+     "en": "Give an equality pair to prove attainment."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "乘積固定時，基本不等式給出和的下界。",
+     "en": "With fixed product, AM–GM gives a lower sum bound."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-2-number-4",
+   "number": 4,
+   "lessonId": "c1-2-2",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "x>0，求最小值。\n$x+\\frac{9}x$",
+    "en": "Find the minimum for x>0.\n$x+\\frac{9}x$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "$x+\\frac{9}x\\ge2\\sqrt{9}=6;\\quad x=3$",
+     "en": "$x+\\frac{9}x\\ge2\\sqrt{9}=6;\\quad x=3$"
+    },
+    {
+     "zh": "兩項相等給出合適等號情況。",
+     "en": "Equal terms give an admissible equality case."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "兩正項的乘積固定。",
+     "en": "The two positive terms have constant product."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-2-number-5",
+   "number": 5,
+   "lessonId": "c1-2-2",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "正數 a、b 的和為 6，求乘積最大值。",
+    "en": "Positive a,b have sum 6; maximize their product."
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "$ab\\le((a+b)/2)^2=9;\\quad a=b=3$",
+     "en": "$ab\\le((a+b)/2)^2=9;\\quad a=b=3$"
+    },
+    {
+     "zh": "相等的一對數符合指定總和。",
+     "en": "The equal pair satisfies the required sum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "固定算術平均。",
+     "en": "Fix the arithmetic mean."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-2-number-6",
+   "number": 6,
+   "lessonId": "c1-2-2",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "長方形周長 12，求最大面積。",
+    "en": "A rectangle has perimeter 12. Find its largest area."
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "$x+y=6;\\quad xy\\le9$",
+     "en": "$x+y=6;\\quad xy\\le9$"
+    },
+    {
+     "zh": "正方形取得最大值。",
+     "en": "The maximum occurs for a square."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "把周長轉成正邊長的固定和。",
+     "en": "Convert perimeter into a fixed sum of positive sides."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-2-number-7",
+   "number": 7,
+   "lessonId": "c1-2-2",
+   "chapter": "c1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "在 x>0 求式子的最小值。\n$2x+\\frac{18}x$",
+    "en": "Minimize the expression over positive x.\n$2x+\\frac{18}x$"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "$2x+\\frac{18}x\\ge2\\sqrt{36}=12;\\quad x=3$",
+     "en": "$2x+\\frac{18}x\\ge2\\sqrt{36}=12;\\quad x=3$"
+    },
+    {
+     "zh": "等號比較完整兩項，不只是 x 及 1/x。",
+     "en": "Equality concerns the complete two terms, not just x and 1/x."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "計算乘積時包含係數二。",
+     "en": "Include the coefficient two in the product."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-2-written-8",
+   "number": 8,
+   "lessonId": "c1-2-2",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "函數在此定義域能否取得最小值？\n$x+\\frac{9}x,\\quad x>3$",
+    "en": "Does the function attain a minimum on this domain?\n$x+\\frac{9}x,\\quad x>3$"
+   },
+   "answer": {
+    "zh": "不能；下確界為 6，可逼近但不能取得。",
+    "en": "No; its infimum is 6, approached but not attained."
+   },
+   "steps": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "$x+\\frac{9}x-6=\\frac{(x-3)^2}{x}>0$",
+     "en": "$x+\\frac{9}x-6=\\frac{(x-3)^2}{x}>0$"
+    },
+    {
+     "zh": "$x\\to3^{+}\\Rightarrow x+\\frac{9}x\\to6$",
+     "en": "$x\\to3^{+}\\Rightarrow x+\\frac{9}x\\to6$"
+    },
+    {
+     "zh": "下確界不一定是最小值。",
+     "en": "An infimum need not be a minimum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "等號點被排除。",
+     "en": "The equality point is excluded."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-2-written-9",
+   "number": 9,
+   "lessonId": "c1-2-2",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "證明非負 a、b 的基本不等式。\n$a+b\\ge2\\sqrt{ab}$",
+    "en": "Prove AM–GM for nonnegative a,b.\n$a+b\\ge2\\sqrt{ab}$"
+   },
+   "answer": {
+    "zh": "等號當且僅當 a=b。",
+    "en": "Equality holds exactly when a=b."
+   },
+   "steps": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "$(\\sqrt a-\\sqrt b)^2=a+b-2\\sqrt{ab}\\ge0$",
+     "en": "$(\\sqrt a-\\sqrt b)^2=a+b-2\\sqrt{ab}\\ge0$"
+    },
+    {
+     "zh": "實數平方根要求非負假設。",
+     "en": "Real square roots require the nonnegative assumptions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "由不可能為負的平方出發。",
+     "en": "Start from a square that cannot be negative."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-2-number-10",
+   "number": 10,
+   "lessonId": "c1-2-2",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "兩正數乘積如下，求其和的最小值。\n$ab=16$",
+    "en": "Minimize the sum of two positive numbers with this product.\n$ab=16$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "$a+b\\ge2\\sqrt{ab}=8;\\quad a=b=4$",
+     "en": "$a+b\\ge2\\sqrt{ab}=8;\\quad a=b=4$"
+    },
+    {
+     "zh": "給出等號的一對數以證明可取得。",
+     "en": "Give an equality pair to prove attainment."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "乘積固定時，基本不等式給出和的下界。",
+     "en": "With fixed product, AM–GM gives a lower sum bound."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-2-number-11",
+   "number": 11,
+   "lessonId": "c1-2-2",
+   "chapter": "c1-2",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "x>0，求最小值。\n$x+\\frac{16}x$",
+    "en": "Find the minimum for x>0.\n$x+\\frac{16}x$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "$x+\\frac{16}x\\ge2\\sqrt{16}=8;\\quad x=4$",
+     "en": "$x+\\frac{16}x\\ge2\\sqrt{16}=8;\\quad x=4$"
+    },
+    {
+     "zh": "兩項相等給出合適等號情況。",
+     "en": "Equal terms give an admissible equality case."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "兩正項的乘積固定。",
+     "en": "The two positive terms have constant product."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-2-number-12",
+   "number": 12,
+   "lessonId": "c1-2-2",
+   "chapter": "c1-2",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "正數 a、b 的和為 8，求乘積最大值。",
+    "en": "Positive a,b have sum 8; maximize their product."
+   },
+   "answer": {
+    "zh": "所求值為 16。",
+    "en": "The requested value is 16."
+   },
+   "steps": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "$ab\\le((a+b)/2)^2=16;\\quad a=b=4$",
+     "en": "$ab\\le((a+b)/2)^2=16;\\quad a=b=4$"
+    },
+    {
+     "zh": "相等的一對數符合指定總和。",
+     "en": "The equal pair satisfies the required sum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "固定算術平均。",
+     "en": "Fix the arithmetic mean."
+    }
+   ]
+  },
+  {
+   "id": "c1-2-2-number-13",
+   "number": 13,
+   "lessonId": "c1-2-2",
+   "chapter": "c1-2",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "長方形周長 16，求最大面積。",
+    "en": "A rectangle has perimeter 16. Find its largest area."
+   },
+   "answer": {
+    "zh": "所求值為 16。",
+    "en": "The requested value is 16."
+   },
+   "steps": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "$x+y=8;\\quad xy\\le16$",
+     "en": "$x+y=8;\\quad xy\\le16$"
+    },
+    {
+     "zh": "正方形取得最大值。",
+     "en": "The maximum occurs for a square."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+     "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+    },
+    {
+     "zh": "把周長轉成正邊長的固定和。",
+     "en": "Convert perimeter into a fixed sum of positive sides."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "基本不等式",
+    "en": "Basic inequality: AM–GM"
+   },
+   "body": {
+    "zh": "在明確條件下運用基本不等式。",
+    "en": "Apply basic inequality: am–gm with explicit conditions."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "在明確條件下運用基本不等式。\n算術幾何平均：非負數的算術平均不小於幾何平均。\n等號：兩項須相等，且符合定義域。",
+    "en": "Apply basic inequality: am–gm with explicit conditions.\nAM–GM: For nonnegative terms, arithmetic mean is at least geometric mean.\nEquality: The terms must be equal and allowed by the domain."
+   }
+  },
+  {
+   "title": {
+    "zh": "算術幾何平均",
+    "en": "AM–GM"
+   },
+   "body": {
+    "zh": "非負數的算術平均不小於幾何平均。",
+    "en": "For nonnegative terms, arithmetic mean is at least geometric mean."
+   },
+   "steps": [
+    {
+     "zh": "$(a+b)/2\\ge\\sqrt{ab}$",
+     "en": "$(a+b)/2\\ge\\sqrt{ab}$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：非負數的算術平均不小於幾何平均。",
+    "en": "Expected reasoning: For nonnegative terms, arithmetic mean is at least geometric mean."
+   }
+  },
+  {
+   "title": {
+    "zh": "等號",
+    "en": "Equality"
+   },
+   "body": {
+    "zh": "兩項須相等，且符合定義域。",
+    "en": "The terms must be equal and allowed by the domain."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：非負數的算術平均不小於幾何平均。",
+    "en": "Expected reasoning: For nonnegative terms, arithmetic mean is at least geometric mean."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "x > 0 時，求 x + 4/x 的最小值。",
+    "en": "Minimise x + 4/x for x > 0."
+   },
+   "steps": [
+    {
+     "zh": "由算術幾何平均得下界 4，x = 4/x 時取等號，故 x = 2。",
+     "en": "AM–GM gives 4, with equality at x = 4/x, hence x = 2."
+    },
+    {
+     "zh": "減 4 後化成 $(x-2)^2/x$，非負且可為零。",
+     "en": "Subtract 4 to get $(x-2)^2/x$, nonnegative and zero at 2."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n由算術幾何平均得下界 4，x = 4/x 時取等號，故 x = 2。\n減 4 後化成 $(x-2)^2/x$，非負且可為零。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nAM–GM gives 4, with equality at x = 4/x, hence x = 2.\nSubtract 4 to get $(x-2)^2/x$, nonnegative and zero at 2."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+    "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+   },
+   "questionId": "c1-2-2-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+    "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+   },
+   "questionId": "c1-2-2-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+    "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+   },
+   "questionId": "c1-2-2-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "x > 0 時，求 x + 4/x 的最小值。\n改成 x ≥ 3，最小值仍為 4。",
+    "en": "Minimise x + 4/x for x > 0.\nOn x ≥ 3 the minimum remains 4."
+   },
+   "steps": [
+    {
+     "zh": "唯一等號點 2 已被排除。",
+     "en": "The only equality point, 2, is excluded."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n唯一等號點 2 已被排除。\n下界可能不能取得。",
+    "en": "False\nThe only equality point, 2, is excluded.\nA lower bound may be unattainable."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 唯一等號點 2 已被排除。",
+      "en": "Recheck the conditions. The only equality point, 2, is excluded."
+     },
+     {
+      "zh": "答對了。 唯一等號點 2 已被排除。",
+      "en": "Correct. The only equality point, 2, is excluded."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+    "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+   },
+   "questionId": "c1-2-2-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+    "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+   },
+   "questionId": "c1-2-2-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+    "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+   },
+   "questionId": "c1-2-2-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+    "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+   },
+   "questionId": "c1-2-2-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+    "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+   },
+   "questionId": "c1-2-2-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+    "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+   },
+   "questionId": "c1-2-2-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+    "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+   },
+   "questionId": "c1-2-2-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+    "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+   },
+   "questionId": "c1-2-2-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。",
+    "en": "Check nonnegativity, apply AM–GM and verify attainable equality."
+   },
+   "questionId": "c1-2-2-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查非負條件，使用基本不等式，再核對等號可取得。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Check nonnegativity, apply AM–GM and verify attainable equality.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-2-2-number-13"
+  }
+ ]
+}

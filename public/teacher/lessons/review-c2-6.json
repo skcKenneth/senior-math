@@ -1,0 +1,1084 @@
+{
+ "id": "review-c2-6",
+ "chapter": "c2-6",
+ "kind": "lesson",
+ "title": {
+  "zh": "平面向量及其應用：綜合評估",
+  "en": "Plane vectors and applications: mixed assessment"
+ },
+ "path": "teaching/senior-math/lessons/review-c2-6/",
+ "count": 15,
+ "summary": {
+  "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+  "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+ },
+ "questions": [
+  {
+   "id": "review-c2-6-number-1",
+   "number": 1,
+   "lessonId": "review-c2-6",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求向量的模。\n$\\mathbf a=(21,28)$",
+    "en": "Find the vector magnitude.\n$\\mathbf a=(21,28)$"
+   },
+   "answer": {
+    "zh": "所求值為 35。",
+    "en": "The requested value is 35."
+   },
+   "steps": [
+    {
+     "zh": "分清長度、方向及位置，以位移比較向量。",
+     "en": "Separate magnitude, direction and position; compare vectors by displacement."
+    },
+    {
+     "zh": "$|\\mathbf a|=\\sqrt{(21)^2+(28)^2}=35$",
+     "en": "$|\\mathbf a|=\\sqrt{(21)^2+(28)^2}=35$"
+    },
+    {
+     "zh": "模是非負標量。",
+     "en": "The magnitude is a nonnegative scalar."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清長度、方向及位置，以位移比較向量。",
+     "en": "Separate magnitude, direction and position; compare vectors by displacement."
+    },
+    {
+     "zh": "用坐標空間中到原點的距離。",
+     "en": "Use the distance from the origin in coordinate space."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-6-number-2",
+   "number": 2,
+   "lessonId": "review-c2-6",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "計算數量積。\n$\\mathbf a=(7,2),\\quad\\mathbf b=(3,7)$",
+    "en": "Calculate the dot product.\n$\\mathbf a=(7,2),\\quad\\mathbf b=(3,7)$"
+   },
+   "answer": {
+    "zh": "所求值為 35。",
+    "en": "The requested value is 35."
+   },
+   "steps": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "$\\mathbf a\\cdot\\mathbf b=3(7)+2(7)=35$",
+     "en": "$\\mathbf a\\cdot\\mathbf b=3(7)+2(7)=35$"
+    },
+    {
+     "zh": "結果為標量，不是向量。",
+     "en": "The result is a scalar, not a vector."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "對應坐標相乘後相加。",
+     "en": "Multiply corresponding coordinates and add."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-6-number-3",
+   "number": 3,
+   "lessonId": "review-c2-6",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 m 使兩向量平行。\n$\\mathbf a=(2,3),\\quad\\mathbf b=(14,m)$",
+    "en": "Find m for the two vectors to be parallel.\n$\\mathbf a=(2,3),\\quad\\mathbf b=(14,m)$"
+   },
+   "answer": {
+    "zh": "所求值為 21。",
+    "en": "The requested value is 21."
+   },
+   "steps": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "$\\mathbf b=7\\mathbf a\\Rightarrow m=21$",
+     "en": "$\\mathbf b=7\\mathbf a\\Rightarrow m=21$"
+    },
+    {
+     "zh": "第二坐標須使用同一倍數。",
+     "en": "The second coordinate must use the same multiplier."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "用第一坐標求倍數。",
+     "en": "Compare the first coordinate to find the scalar multiple."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-6-number-4",
+   "number": 4,
+   "lessonId": "review-c2-6",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求重心的 x 坐標。\n$A=(0,0),\\quad B=(21,0),\\quad C=(0,3)$",
+    "en": "Find the x-coordinate of the centroid.\n$A=(0,0),\\quad B=(21,0),\\quad C=(0,3)$"
+   },
+   "answer": {
+    "zh": "所求值為 7。",
+    "en": "The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "$G=(A+B+C)/3=(7,1)$",
+     "en": "$G=(A+B+C)/3=(7,1)$"
+    },
+    {
+     "zh": "重心在由頂點起的中線三分之二處。",
+     "en": "The centroid lies two-thirds along each median from the vertex."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "三個頂點的位置向量取平均。",
+     "en": "Average the three vertex position vectors."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-6-written-5",
+   "number": 5,
+   "lessonId": "review-c2-6",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "給出同方向的單位向量。\n$\\mathbf a=(24,32)$",
+    "en": "Give a unit vector in the same direction.\n$\\mathbf a=(24,32)$"
+   },
+   "answer": {
+    "zh": "(3/5,4/5)。",
+    "en": "(3/5,4/5)."
+   },
+   "steps": [
+    {
+     "zh": "分清長度、方向及位置，以位移比較向量。",
+     "en": "Separate magnitude, direction and position; compare vectors by displacement."
+    },
+    {
+     "zh": "$\\frac{\\mathbf a}{|\\mathbf a|}=(3/5,4/5)$",
+     "en": "$\\frac{\\mathbf a}{|\\mathbf a|}=(3/5,4/5)$"
+    },
+    {
+     "zh": "零向量不能用此方式單位化。",
+     "en": "Normalizing a zero vector would be undefined."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清長度、方向及位置，以位移比較向量。",
+     "en": "Separate magnitude, direction and position; compare vectors by displacement."
+    },
+    {
+     "zh": "除以正的模。",
+     "en": "Divide by the positive magnitude."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-6-number-6",
+   "number": 6,
+   "lessonId": "review-c2-6",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求兩個非零向量的夾角，單位為度。\n$\\mathbf a=(8,0),\\quad\\mathbf b=(0,9)$",
+    "en": "Find the angle in degrees between these nonzero vectors.\n$\\mathbf a=(8,0),\\quad\\mathbf b=(0,9)$"
+   },
+   "answer": {
+    "zh": "所求值為 90。",
+    "en": "The requested value is 90."
+   },
+   "steps": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "$\\mathbf a\\cdot\\mathbf b=0\\Rightarrow\\cos\\theta=0$",
+     "en": "$\\mathbf a\\cdot\\mathbf b=0\\Rightarrow\\cos\\theta=0$"
+    },
+    {
+     "zh": "定義夾角要求兩向量非零。",
+     "en": "Nonzero assumptions are required to define the angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "非零向量數量積零表示垂直。",
+     "en": "A zero dot product gives perpendicular nonzero vectors."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-6-number-7",
+   "number": 7,
+   "lessonId": "review-c2-6",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求在 x 正向的帶符號標量投影。\n$\\mathbf a=(-8,3)$",
+    "en": "Find the signed scalar projection on the positive x-axis.\n$\\mathbf a=(-8,3)$"
+   },
+   "answer": {
+    "zh": "所求值為 -8。",
+    "en": "The requested value is -8."
+   },
+   "steps": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "$\\mathbf a\\cdot(1,0)=-8$",
+     "en": "$\\mathbf a\\cdot(1,0)=-8$"
+    },
+    {
+     "zh": "帶符號投影可為負，長度則非負。",
+     "en": "A signed projection may be negative even though a length is nonnegative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "與目標方向的單位向量作數量積。",
+     "en": "Dot with a unit vector along the target direction."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-6-written-8",
+   "number": 8,
+   "lessonId": "review-c2-6",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：解釋邊邊角問題使用正弦定理為何可能得兩個三角形。 乙：模相等能否保證向量相等？給出反例。\n$\\begin{gathered}\\text{A: }\\sin B=s,\\quad0<s<1\\\\\\text{B: }|\\mathbf a|=|\\mathbf b|=10\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Explain why the sine rule in an SSA problem may give two triangles. Part B: Do equal magnitudes guarantee equal vectors? Give a counterexample.\n$\\begin{gathered}\\text{A: }\\sin B=s,\\quad0<s<1\\\\\\text{B: }|\\mathbf a|=|\\mathbf b|=10\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：B 與 180°−B 正弦相同；兩者均須檢查餘角及邊長條件。 乙：不能：(10,0) 與 (0,10) 方向不同。",
+    "en": "A: Both B and 180°−B have the same sine; each must be checked against the remaining angle and side conditions. B: No: (10,0) and (0,10) have different directions."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "$\\sin B=\\sin(180^{\\circ}-B)$",
+     "en": "$\\sin B=\\sin(180^{\\circ}-B)$"
+    },
+    {
+     "zh": "若補角候選導致角和不可能，才把它刪除。",
+     "en": "A supplementary candidate is discarded if the angle sum makes it impossible."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "分清長度、方向及位置，以位移比較向量。",
+     "en": "Separate magnitude, direction and position; compare vectors by displacement."
+    },
+    {
+     "zh": "$|(10,0)|=|(0,10)|=10$",
+     "en": "$|(10,0)|=|(0,10)|=10$"
+    },
+    {
+     "zh": "兩個非零垂直向量不可能相等。",
+     "en": "The two perpendicular nonzero vectors cannot be equal."
+    },
+    {
+     "zh": "若補角候選導致角和不可能，才把它刪除。 兩個非零垂直向量不可能相等。",
+     "en": "A supplementary candidate is discarded if the angle sum makes it impossible. The two perpendicular nonzero vectors cannot be equal."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "A: Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "乙：分清長度、方向及位置，以位移比較向量。",
+     "en": "B: Separate magnitude, direction and position; compare vectors by displacement."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-6-number-9",
+   "number": 9,
+   "lessonId": "review-c2-6",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "行人先向東走 9 米，再向西走 9 米，求位移的模。",
+    "en": "A walker travels 9 m east then 9 m west. Find the magnitude of displacement."
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "分清長度、方向及位置，以位移比較向量。",
+     "en": "Separate magnitude, direction and position; compare vectors by displacement."
+    },
+    {
+     "zh": "$(9,0)+(-9,0)=(0,0)$",
+     "en": "$(9,0)+(-9,0)=(0,0)$"
+    },
+    {
+     "zh": "路程為 18 米，位移卻為零。",
+     "en": "The distance travelled is 18 m, although displacement is zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清長度、方向及位置，以位移比較向量。",
+     "en": "Separate magnitude, direction and position; compare vectors by displacement."
+    },
+    {
+     "zh": "位移只取決於起點終點。",
+     "en": "Displacement depends only on start and finish."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-6-number-10",
+   "number": 10,
+   "lessonId": "review-c2-6",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 a+b 的 x 坐標。\n$\\mathbf a=(9,2),\\quad\\mathbf b=(3,-1)$",
+    "en": "Find the x-coordinate of a+b.\n$\\mathbf a=(9,2),\\quad\\mathbf b=(3,-1)$"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "$\\mathbf a+\\mathbf b=(12,1)$",
+     "en": "$\\mathbf a+\\mathbf b=(12,1)$"
+    },
+    {
+     "zh": "向量相加逐分量合併位移。",
+     "en": "Vector addition combines displacements component by component."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "把對應坐標相加。",
+     "en": "Add corresponding coordinates."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-6-number-11",
+   "number": 11,
+   "lessonId": "review-c2-6",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求中點的 x 坐標。\n$A=(9,1),\\quad B=(13,5)$",
+    "en": "Find the midpoint x-coordinate.\n$A=(9,1),\\quad B=(13,5)$"
+   },
+   "answer": {
+    "zh": "所求值為 11。",
+    "en": "The requested value is 11."
+   },
+   "steps": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "$M=\\frac{A+B}{2}=(11,3)$",
+     "en": "$M=\\frac{A+B}{2}=(11,3)$"
+    },
+    {
+     "zh": "中點為係數和等於一的仿射組合。",
+     "en": "A midpoint is an affine combination with coefficients summing to one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "對應端點坐標取平均。",
+     "en": "Average the corresponding endpoint coordinates."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-6-number-12",
+   "number": 12,
+   "lessonId": "review-c2-6",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求三角形面積。\n$a=18,\\quad b=3,\\quad C=30^{\\circ}$",
+    "en": "Find the triangle area.\n$a=18,\\quad b=3,\\quad C=30^{\\circ}$"
+   },
+   "answer": {
+    "zh": "所求值為 13.5。",
+    "en": "The requested value is 13.5."
+   },
+   "steps": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "$S=\\frac12ab\\sin C=\\frac12(18)(3)(1/2)=13.5$",
+     "en": "$S=\\frac12ab\\sin C=\\frac12(18)(3)(1/2)=13.5$"
+    },
+    {
+     "zh": "須使用兩邊夾角，不可任用其他角。",
+     "en": "The angle must be the included angle, not an arbitrary triangle angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "用兩邊乘積及夾角正弦的一半。",
+     "en": "Use half the product of two sides and sine of their included angle."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-6-written-13",
+   "number": 13,
+   "lessonId": "review-c2-6",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "模相等能否保證向量相等？給出反例。\n$|\\mathbf a|=|\\mathbf b|=10$",
+    "en": "Do equal magnitudes guarantee equal vectors? Give a counterexample.\n$|\\mathbf a|=|\\mathbf b|=10$"
+   },
+   "answer": {
+    "zh": "不能：(10,0) 與 (0,10) 方向不同。",
+    "en": "No: (10,0) and (0,10) have different directions."
+   },
+   "steps": [
+    {
+     "zh": "分清長度、方向及位置，以位移比較向量。",
+     "en": "Separate magnitude, direction and position; compare vectors by displacement."
+    },
+    {
+     "zh": "$|(10,0)|=|(0,10)|=10$",
+     "en": "$|(10,0)|=|(0,10)|=10$"
+    },
+    {
+     "zh": "兩個非零垂直向量不可能相等。",
+     "en": "The two perpendicular nonzero vectors cannot be equal."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清長度、方向及位置，以位移比較向量。",
+     "en": "Separate magnitude, direction and position; compare vectors by displacement."
+    },
+    {
+     "zh": "相等要求長度與方向均相同。",
+     "en": "Equality requires both length and direction."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-6-written-14",
+   "number": 14,
+   "lessonId": "review-c2-6",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：用三角形法則化簡。 乙：求重心的 x 坐標。\n$\\begin{gathered}\\text{A: }\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CA}\\\\\\text{B: }A=(0,0),\\quad B=(21,0),\\quad C=(0,3)\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Simplify using the triangle rule. Part B: Find the x-coordinate of the centroid.\n$\\begin{gathered}\\text{A: }\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CA}\\\\\\text{B: }A=(0,0),\\quad B=(21,0),\\quad C=(0,3)\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：零向量。 乙：所求值為 7。",
+    "en": "A: The zero vector. B: The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "使用向量運算法則，並區分向量與標量。",
+     "en": "Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "$\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC};\\quad\\overrightarrow{AC}+\\overrightarrow{CA}=\\mathbf0$",
+     "en": "$\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC};\\quad\\overrightarrow{AC}+\\overrightarrow{CA}=\\mathbf0$"
+    },
+    {
+     "zh": "回到起點表示總位移為零。",
+     "en": "Returning to the start gives zero total displacement."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+    },
+    {
+     "zh": "$G=(A+B+C)/3=(7,1)$",
+     "en": "$G=(A+B+C)/3=(7,1)$"
+    },
+    {
+     "zh": "重心在由頂點起的中線三分之二處。",
+     "en": "The centroid lies two-thirds along each median from the vertex."
+    },
+    {
+     "zh": "回到起點表示總位移為零。 重心在由頂點起的中線三分之二處。",
+     "en": "Returning to the start gives zero total displacement. The centroid lies two-thirds along each median from the vertex."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：使用向量運算法則，並區分向量與標量。",
+     "en": "A: Use the vector operation law and preserve vector versus scalar types."
+    },
+    {
+     "zh": "乙：把幾何或物理量轉成向量，並檢查角度約定。",
+     "en": "B: Translate the geometry or physical quantity into vectors and check angle conventions."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-6-written-15",
+   "number": 15,
+   "lessonId": "review-c2-6",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：解釋平行向量為何不能作平面的基底。 乙：給出同方向的單位向量。\n$\\begin{gathered}\\text{A: }\\mathbf e_2=2\\mathbf e_1\\\\\\text{B: }\\mathbf a=(24,32)\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Explain why parallel vectors cannot form a basis for the plane. Part B: Give a unit vector in the same direction.\n$\\begin{gathered}\\text{A: }\\mathbf e_2=2\\mathbf e_1\\\\\\text{B: }\\mathbf a=(24,32)\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：所有線性組合仍在同一直線上。 乙：(3/5,4/5)。",
+    "en": "A: All their linear combinations stay on one line. B: (3/5,4/5)."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "使用不平行基底或直角坐標，解分量方程。",
+     "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "$a\\mathbf e_1+b\\mathbf e_2=(a+2b)\\mathbf e_1$",
+     "en": "$a\\mathbf e_1+b\\mathbf e_2=(a+2b)\\mathbf e_1$"
+    },
+    {
+     "zh": "它們不能表示該線以外的向量。",
+     "en": "They cannot represent a vector outside that line."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "分清長度、方向及位置，以位移比較向量。",
+     "en": "Separate magnitude, direction and position; compare vectors by displacement."
+    },
+    {
+     "zh": "$\\frac{\\mathbf a}{|\\mathbf a|}=(3/5,4/5)$",
+     "en": "$\\frac{\\mathbf a}{|\\mathbf a|}=(3/5,4/5)$"
+    },
+    {
+     "zh": "零向量不能用此方式單位化。",
+     "en": "Normalizing a zero vector would be undefined."
+    },
+    {
+     "zh": "它們不能表示該線以外的向量。 零向量不能用此方式單位化。",
+     "en": "They cannot represent a vector outside that line. Normalizing a zero vector would be undefined."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：使用不平行基底或直角坐標，解分量方程。",
+     "en": "A: Use a nonparallel basis or Cartesian coordinates and solve component equations."
+    },
+    {
+     "zh": "乙：分清長度、方向及位置，以位移比較向量。",
+     "en": "B: Separate magnitude, direction and position; compare vectors by displacement."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "平面向量及其應用：綜合評估",
+    "en": "Plane vectors and applications: mixed assessment"
+   },
+   "body": {
+    "zh": "不依賴題目排列提示，綜合運用本章知識。",
+    "en": "Connect the chapter skills without relying on the order of the exercises."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較成立的方法，並標示各自條件。",
+    "en": "Compare valid methods and annotate their conditions."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "a = (2,−1)，b = (−2,1)，求合向量。",
+    "en": "Add a = (2,−1) and b = (−2,1)."
+   },
+   "steps": [
+    {
+     "zh": "兩分量分別相加都得零。",
+     "en": "Both component sums are zero."
+    },
+    {
+     "zh": "把兩箭頭首尾相接，終點回到起點。",
+     "en": "The head-to-tail path returns to its start."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n兩分量分別相加都得零。\n把兩箭頭首尾相接，終點回到起點。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nBoth component sums are zero.\nThe head-to-tail path returns to its start."
+   }
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "a = (2,−1)，b = (−2,1)，求合向量。\n合向量的模等於兩個模的和。",
+    "en": "Add a = (2,−1) and b = (−2,1).\nThe norm of the sum equals the sum of the norms."
+   },
+   "steps": [
+    {
+     "zh": "方向相反，合向量的模為零。",
+     "en": "Opposite directions cancel to zero."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n方向相反，合向量的模為零。",
+    "en": "False\nOpposite directions cancel to zero."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 方向相反，合向量的模為零。",
+      "en": "Recheck the conditions. Opposite directions cancel to zero."
+     },
+     {
+      "zh": "答對了。 方向相反，合向量的模為零。",
+      "en": "Correct. Opposite directions cancel to zero."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 1",
+    "en": "Foundation · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清長度、方向及位置，以位移比較向量。",
+    "en": "Separate magnitude, direction and position; compare vectors by displacement."
+   },
+   "questionId": "review-c2-6-number-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 2",
+    "en": "Foundation · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量運算法則，並區分向量與標量。",
+    "en": "Use the vector operation law and preserve vector versus scalar types."
+   },
+   "questionId": "review-c2-6-number-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 3",
+    "en": "Foundation · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用不平行基底或直角坐標，解分量方程。",
+    "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+   },
+   "questionId": "review-c2-6-number-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+    "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+   },
+   "questionId": "review-c2-6-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清長度、方向及位置，以位移比較向量。",
+    "en": "Separate magnitude, direction and position; compare vectors by displacement."
+   },
+   "questionId": "review-c2-6-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量運算法則，並區分向量與標量。",
+    "en": "Use the vector operation law and preserve vector versus scalar types."
+   },
+   "questionId": "review-c2-6-number-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 7",
+    "en": "Practice · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用不平行基底或直角坐標，解分量方程。",
+    "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+   },
+   "questionId": "review-c2-6-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：把幾何或物理量轉成向量，並檢查角度約定。",
+    "en": "A: Translate the geometry or physical quantity into vectors and check angle conventions."
+   },
+   "questionId": "review-c2-6-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清長度、方向及位置，以位移比較向量。",
+    "en": "Separate magnitude, direction and position; compare vectors by displacement."
+   },
+   "questionId": "review-c2-6-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量運算法則，並區分向量與標量。",
+    "en": "Use the vector operation law and preserve vector versus scalar types."
+   },
+   "questionId": "review-c2-6-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用不平行基底或直角坐標，解分量方程。",
+    "en": "Use a nonparallel basis or Cartesian coordinates and solve component equations."
+   },
+   "questionId": "review-c2-6-number-11"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 12",
+    "en": "Practice · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何或物理量轉成向量，並檢查角度約定。",
+    "en": "Translate the geometry or physical quantity into vectors and check angle conventions."
+   },
+   "questionId": "review-c2-6-number-12"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 13",
+    "en": "Transfer · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清長度、方向及位置，以位移比較向量。",
+    "en": "Separate magnitude, direction and position; compare vectors by displacement."
+   },
+   "questionId": "review-c2-6-written-13"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 14",
+    "en": "Transfer · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：使用向量運算法則，並區分向量與標量。",
+    "en": "A: Use the vector operation law and preserve vector versus scalar types."
+   },
+   "questionId": "review-c2-6-written-14"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 15",
+    "en": "Exit check · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：使用不平行基底或直角坐標，解分量方程。\n分別檢核方法、條件、推理與結果解釋。",
+    "en": "A: Use a nonparallel basis or Cartesian coordinates and solve component equations.\nCheck the method, conditions, reasoning and interpretation separately."
+   },
+   "questionId": "review-c2-6-written-15"
+  }
+ ]
+}

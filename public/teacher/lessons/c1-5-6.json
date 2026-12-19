@@ -1,0 +1,962 @@
+{
+ "id": "c1-5-6",
+ "chapter": "c1-5",
+ "kind": "lesson",
+ "title": {
+  "zh": "函數 y=A sin(ωx+φ)",
+  "en": "The function y=A sin(ωx+φ)"
+ },
+ "path": "teaching/senior-math/lessons/c1-5-6/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握函數 y=A sin(ωx+φ)。",
+  "en": "Build understanding of the function y=a sin(ωx+φ) through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-5-6-example-1",
+   "number": 1,
+   "lessonId": "c1-5-6",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求振幅。\n$y=-2\\sin(2x)+3$",
+    "en": "Find the amplitude.\n$y=-2\\sin(2x)+3$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "$A=|-2|=2$",
+     "en": "$A=|-2|=2$"
+    },
+    {
+     "zh": "負乘數反射圖像，但振幅不會為負。",
+     "en": "A negative multiplier reflects the graph but cannot make amplitude negative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "振幅為乘數的絕對值。",
+     "en": "Amplitude is the absolute multiplier."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-6-example-2",
+   "number": 2,
+   "lessonId": "c1-5-6",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "把最小正周期寫成 cπ，求 c。\n$y=3\\sin(2x+\\pi/4)$",
+    "en": "Write the least positive period as cπ; find c.\n$y=3\\sin(2x+\\pi/4)$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "$T=2\\pi/2$",
+     "en": "$T=2\\pi/2$"
+    },
+    {
+     "zh": "非零振幅與頻率保證不是常數函數。",
+     "en": "The nonzero amplitude and frequency guarantee a nonconstant sinusoid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "相位不改變周期長度。",
+     "en": "Phase does not change the cycle length."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-6-example-3",
+   "number": 3,
+   "lessonId": "c1-5-6",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "以正振幅的形式表示同一圖像。\n$y=-2\\sin x$",
+    "en": "Give a positive-amplitude expression for the same graph.\n$y=-2\\sin x$"
+   },
+   "answer": {
+    "zh": "y=2sin(x+π)。",
+    "en": "y=2sin(x+π)."
+   },
+   "steps": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "$\\sin(x+\\pi)=-\\sin x$",
+     "en": "$\\sin(x+\\pi)=-\\sin x$"
+    },
+    {
+     "zh": "不同參數可以描述同一圖像。",
+     "en": "Different parameters can describe the same graph."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "半周期平移使正弦變號。",
+     "en": "A half-cycle shift reverses sine."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-6-number-4",
+   "number": 4,
+   "lessonId": "c1-5-6",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求振幅。\n$y=-3\\sin(2x)+3$",
+    "en": "Find the amplitude.\n$y=-3\\sin(2x)+3$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "$A=|-3|=3$",
+     "en": "$A=|-3|=3$"
+    },
+    {
+     "zh": "負乘數反射圖像，但振幅不會為負。",
+     "en": "A negative multiplier reflects the graph but cannot make amplitude negative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "振幅為乘數的絕對值。",
+     "en": "Amplitude is the absolute multiplier."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-6-number-5",
+   "number": 5,
+   "lessonId": "c1-5-6",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "把最小正周期寫成 cπ，求 c。\n$y=3\\sin(3x+\\pi/4)$",
+    "en": "Write the least positive period as cπ; find c.\n$y=3\\sin(3x+\\pi/4)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.66666667。",
+    "en": "The requested value is 0.66666667."
+   },
+   "steps": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "$T=2\\pi/3$",
+     "en": "$T=2\\pi/3$"
+    },
+    {
+     "zh": "非零振幅與頻率保證不是常數函數。",
+     "en": "The nonzero amplitude and frequency guarantee a nonconstant sinusoid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "相位不改變周期長度。",
+     "en": "Phase does not change the cycle length."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-6-written-6",
+   "number": 6,
+   "lessonId": "c1-5-6",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "相對 y=sin(3x)，寫出此圖像的水平平移。\n$y=\\sin(3x+\\pi/2)$",
+    "en": "State the horizontal shift of this graph relative to y=sin(3x).\n$y=\\sin(3x+\\pi/2)$"
+   },
+   "answer": {
+    "zh": "向左移 π/6。",
+    "en": "Left by π/6."
+   },
+   "steps": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "$3x+\\pi/2=3(x+\\pi/6)$",
+     "en": "$3x+\\pi/2=3(x+\\pi/6)$"
+    },
+    {
+     "zh": "水平位移為相位除以頻率，再取反號。",
+     "en": "The horizontal shift is phase divided by frequency, with opposite sign."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "讀取位移前先提出頻率。",
+     "en": "Factor out the frequency before reading the shift."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-6-number-7",
+   "number": 7,
+   "lessonId": "c1-5-6",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 x=0 時的值。\n$y=3\\sin(2x+\\pi/2)+1$",
+    "en": "Find the value at x=0.\n$y=3\\sin(2x+\\pi/2)+1$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "$y(0)=3\\sin(\\pi/2)+1=4$",
+     "en": "$y(0)=3\\sin(\\pi/2)+1=4$"
+    },
+    {
+     "zh": "縱向平移在正弦乘倍數後才相加。",
+     "en": "The vertical shift is added after multiplying sine."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "代入完整內部角。",
+     "en": "Substitute into the whole internal angle."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-6-number-8",
+   "number": 8,
+   "lessonId": "c1-5-6",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "由最大及最小值求 A>0。\n$y=A\\sin x+c,\\quad y_{\\max}=7,\\quad y_{\\min}=1$",
+    "en": "Find A>0 from the maximum and minimum.\n$y=A\\sin x+c,\\quad y_{\\max}=7,\\quad y_{\\min}=1$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "$A=\\frac{(7)-1}2=3$",
+     "en": "$A=\\frac{(7)-1}2=3$"
+    },
+    {
+     "zh": "中線是兩極值的平均。",
+     "en": "The midline is the average of the two extreme values."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "振幅為峰谷差的一半。",
+     "en": "Amplitude is half the peak-to-trough distance."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-6-written-9",
+   "number": 9,
+   "lessonId": "c1-5-6",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "頻率為零後成為甚麼函數？有最小正周期嗎？\n$y=3\\sin(0x+\\pi/2)$",
+    "en": "What function remains when the frequency is zero? Does it have a least positive period?\n$y=3\\sin(0x+\\pi/2)$"
+   },
+   "answer": {
+    "zh": "常數 3；沒有最小正周期。",
+    "en": "The constant 3; it has no least positive period."
+   },
+   "steps": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "$y=3;\\quad f(x+T)=f(x)\\ (T>0)$",
+     "en": "$y=3;\\quad f(x+T)=f(x)\\ (T>0)$"
+    },
+    {
+     "zh": "任意小正平移均有效，因此沒有最小者。",
+     "en": "Because arbitrarily small positive shifts work, there is no least one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "任何正平移均保持常數函數。",
+     "en": "Every positive shift preserves a constant function."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-6-written-10",
+   "number": 10,
+   "lessonId": "c1-5-6",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "以正振幅的形式表示同一圖像。\n$y=-3\\sin x$",
+    "en": "Give a positive-amplitude expression for the same graph.\n$y=-3\\sin x$"
+   },
+   "answer": {
+    "zh": "y=3sin(x+π)。",
+    "en": "y=3sin(x+π)."
+   },
+   "steps": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "$\\sin(x+\\pi)=-\\sin x$",
+     "en": "$\\sin(x+\\pi)=-\\sin x$"
+    },
+    {
+     "zh": "不同參數可以描述同一圖像。",
+     "en": "Different parameters can describe the same graph."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "半周期平移使正弦變號。",
+     "en": "A half-cycle shift reverses sine."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-6-number-11",
+   "number": 11,
+   "lessonId": "c1-5-6",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求振幅。\n$y=-4\\sin(2x)+3$",
+    "en": "Find the amplitude.\n$y=-4\\sin(2x)+3$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "$A=|-4|=4$",
+     "en": "$A=|-4|=4$"
+    },
+    {
+     "zh": "負乘數反射圖像，但振幅不會為負。",
+     "en": "A negative multiplier reflects the graph but cannot make amplitude negative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "振幅為乘數的絕對值。",
+     "en": "Amplitude is the absolute multiplier."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-6-number-12",
+   "number": 12,
+   "lessonId": "c1-5-6",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "把最小正周期寫成 cπ，求 c。\n$y=3\\sin(4x+\\pi/4)$",
+    "en": "Write the least positive period as cπ; find c.\n$y=3\\sin(4x+\\pi/4)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "$T=2\\pi/4$",
+     "en": "$T=2\\pi/4$"
+    },
+    {
+     "zh": "非零振幅與頻率保證不是常數函數。",
+     "en": "The nonzero amplitude and frequency guarantee a nonconstant sinusoid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "相位不改變周期長度。",
+     "en": "Phase does not change the cycle length."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-6-written-13",
+   "number": 13,
+   "lessonId": "c1-5-6",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "相對 y=sin(4x)，寫出此圖像的水平平移。\n$y=\\sin(4x+\\pi/2)$",
+    "en": "State the horizontal shift of this graph relative to y=sin(4x).\n$y=\\sin(4x+\\pi/2)$"
+   },
+   "answer": {
+    "zh": "向左移 π/8。",
+    "en": "Left by π/8."
+   },
+   "steps": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "$4x+\\pi/2=4(x+\\pi/8)$",
+     "en": "$4x+\\pi/2=4(x+\\pi/8)$"
+    },
+    {
+     "zh": "水平位移為相位除以頻率，再取反號。",
+     "en": "The horizontal shift is phase divided by frequency, with opposite sign."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "讀取位移前先提出頻率。",
+     "en": "Factor out the frequency before reading the shift."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "函數 y=A sin(ωx+φ)",
+    "en": "The function y=A sin(ωx+φ)"
+   },
+   "body": {
+    "zh": "運用函數 y=A sin(ωx+φ)，並明示角量單位及定義域。",
+    "en": "Use the function y=a sin(ωx+φ) with explicit angle units and domains."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "運用函數 y=A sin(ωx+φ)，並明示角量單位及定義域。\n伸縮與周期：振幅為 |A|；非恆定圖像的最小正周期為 2π/|ω|。\n相位平移：提出 ω 後，水平位移為 −φ/ω。",
+    "en": "Use the function y=a sin(ωx+φ) with explicit angle units and domains.\nScale and cycle: Amplitude is |A|; for a nonconstant graph the least positive period is 2π/|ω|.\nPhase shift: Factor ω to read the horizontal shift −φ/ω."
+   }
+  },
+  {
+   "title": {
+    "zh": "伸縮與周期",
+    "en": "Scale and cycle"
+   },
+   "body": {
+    "zh": "振幅為 |A|；非恆定圖像的最小正周期為 2π/|ω|。",
+    "en": "Amplitude is |A|; for a nonconstant graph the least positive period is 2π/|ω|."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：振幅為 |A|；非恆定圖像的最小正周期為 2π/|ω|。",
+    "en": "Expected reasoning: Amplitude is |A|; for a nonconstant graph the least positive period is 2π/|ω|."
+   }
+  },
+  {
+   "title": {
+    "zh": "相位平移",
+    "en": "Phase shift"
+   },
+   "body": {
+    "zh": "提出 ω 後，水平位移為 −φ/ω。",
+    "en": "Factor ω to read the horizontal shift −φ/ω."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：振幅為 |A|；非恆定圖像的最小正周期為 2π/|ω|。",
+    "en": "Expected reasoning: Amplitude is |A|; for a nonconstant graph the least positive period is 2π/|ω|."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 $2\\sin(3x+\\pi)$ 的周期與一個相移。",
+    "en": "Find the period and one phase shift of $2\\sin(3x+\\pi)$."
+   },
+   "steps": [
+    {
+     "zh": "提出 3，寫成 $2\\sin(3(x+\\pi/3))$，向左 π/3，周期 2π/3。",
+     "en": "Factor out 3. The shift is π/3 left and the period is 2π/3."
+    },
+    {
+     "zh": "令內角分別為 0 和 2π，得 x = −π/3、π/3，兩者相差一周期。",
+     "en": "Set the argument to 0 and 2π. The resulting −π/3 and π/3 are one period apart."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n提出 3，寫成 $2\\sin(3(x+\\pi/3))$，向左 π/3，周期 2π/3。\n令內角分別為 0 和 2π，得 x = −π/3、π/3，兩者相差一周期。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nFactor out 3. The shift is π/3 left and the period is 2π/3.\nSet the argument to 0 and 2π. The resulting −π/3 and π/3 are one period apart."
+   }
+  },
+  {
+   "title": {
+    "zh": "每隔多久重複？",
+    "en": "How often does it repeat?"
+   },
+   "body": {
+    "zh": "先固定 b = 1，改變振幅。再把 b 改為 2。對比相鄰兩個最高點的橫距。",
+    "en": "With b = 1 vary the amplitude. Then set b = 2. Compare the spacing of consecutive peaks."
+   },
+   "steps": [
+    {
+     "zh": "振幅非零時，橫距由 2π 減至 π。",
+     "en": "With nonzero amplitude, the spacing falls from 2π to π."
+    }
+   ],
+   "notes": {
+    "zh": "比較振幅為零時為何不能用最高點間距。",
+    "en": "Ask why measuring between peaks fails at zero amplitude."
+   },
+   "interactive": {
+    "type": "trig"
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清振幅、內部頻率、相位與縱向平移。",
+    "en": "Separate amplitude, internal frequency, phase and vertical shift."
+   },
+   "questionId": "c1-5-6-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清振幅、內部頻率、相位與縱向平移。",
+    "en": "Separate amplitude, internal frequency, phase and vertical shift."
+   },
+   "questionId": "c1-5-6-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清振幅、內部頻率、相位與縱向平移。",
+    "en": "Separate amplitude, internal frequency, phase and vertical shift."
+   },
+   "questionId": "c1-5-6-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 $2\\sin(3x+\\pi)$ 的周期與一個相移。\n只把振幅改成 5，周期不變。",
+    "en": "Find the period and one phase shift of $2\\sin(3x+\\pi)$.\nChanging only the amplitude to 5 preserves the period."
+   },
+   "steps": [
+    {
+     "zh": "內角每增加 2π，函數就重複。",
+     "en": "The argument still advances by 2π per cycle."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n內角每增加 2π，函數就重複。\n常數圖像沒有最小正周期。",
+    "en": "True\nThe argument still advances by 2π per cycle.\nA constant graph has no least positive period."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 內角每增加 2π，函數就重複。",
+      "en": "Correct. The argument still advances by 2π per cycle."
+     },
+     {
+      "zh": "再檢查條件。 內角每增加 2π，函數就重複。",
+      "en": "Recheck the conditions. The argument still advances by 2π per cycle."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清振幅、內部頻率、相位與縱向平移。",
+    "en": "Separate amplitude, internal frequency, phase and vertical shift."
+   },
+   "questionId": "c1-5-6-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清振幅、內部頻率、相位與縱向平移。",
+    "en": "Separate amplitude, internal frequency, phase and vertical shift."
+   },
+   "questionId": "c1-5-6-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清振幅、內部頻率、相位與縱向平移。",
+    "en": "Separate amplitude, internal frequency, phase and vertical shift."
+   },
+   "questionId": "c1-5-6-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清振幅、內部頻率、相位與縱向平移。",
+    "en": "Separate amplitude, internal frequency, phase and vertical shift."
+   },
+   "questionId": "c1-5-6-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清振幅、內部頻率、相位與縱向平移。",
+    "en": "Separate amplitude, internal frequency, phase and vertical shift."
+   },
+   "questionId": "c1-5-6-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清振幅、內部頻率、相位與縱向平移。",
+    "en": "Separate amplitude, internal frequency, phase and vertical shift."
+   },
+   "questionId": "c1-5-6-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清振幅、內部頻率、相位與縱向平移。",
+    "en": "Separate amplitude, internal frequency, phase and vertical shift."
+   },
+   "questionId": "c1-5-6-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清振幅、內部頻率、相位與縱向平移。",
+    "en": "Separate amplitude, internal frequency, phase and vertical shift."
+   },
+   "questionId": "c1-5-6-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清振幅、內部頻率、相位與縱向平移。",
+    "en": "Separate amplitude, internal frequency, phase and vertical shift."
+   },
+   "questionId": "c1-5-6-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清振幅、內部頻率、相位與縱向平移。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Separate amplitude, internal frequency, phase and vertical shift.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-5-6-written-13"
+  }
+ ]
+}

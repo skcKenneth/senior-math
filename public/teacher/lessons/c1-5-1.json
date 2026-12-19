@@ -1,0 +1,888 @@
+{
+ "id": "c1-5-1",
+ "chapter": "c1-5",
+ "kind": "lesson",
+ "title": {
+  "zh": "任意角和弧度制",
+  "en": "General angles and radian measure"
+ },
+ "path": "teaching/senior-math/lessons/c1-5-1/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握任意角和弧度制。",
+  "en": "Build understanding of general angles and radian measure through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-5-1-example-1",
+   "number": 1,
+   "lessonId": "c1-5-1",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "把角寫成 cπ 弧度，求 c。\n$60^{\\circ}$",
+    "en": "Write the angle as cπ radians; find c.\n$60^{\\circ}$"
+   },
+   "answer": {
+    "zh": "所求值為 0.33333333。",
+    "en": "The requested value is 0.33333333."
+   },
+   "steps": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$60^{\\circ}\\cdot\\frac{\\pi}{180^{\\circ}}=\\frac{2}6\\pi$",
+     "en": "$60^{\\circ}\\cdot\\frac{\\pi}{180^{\\circ}}=\\frac{2}6\\pi$"
+    },
+    {
+     "zh": "單位改變會改變數值係數，但不改變幾何角。",
+     "en": "The numerical coefficient changes with the unit, but the geometric angle does not."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "平角為 π 弧度。",
+     "en": "One straight angle is π radians."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-1-example-2",
+   "number": 2,
+   "lessonId": "c1-5-1",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "轉成角度。\n$\\frac{2\\pi}{4}$",
+    "en": "Convert to degrees.\n$\\frac{2\\pi}{4}$"
+   },
+   "answer": {
+    "zh": "所求值為 90。",
+    "en": "The requested value is 90."
+   },
+   "steps": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$\\frac{2\\pi}4\\cdot\\frac{180^{\\circ}}{\\pi}=90^{\\circ}$",
+     "en": "$\\frac{2\\pi}4\\cdot\\frac{180^{\\circ}}{\\pi}=90^{\\circ}$"
+    },
+    {
+     "zh": "結果須交代角度單位。",
+     "en": "State degrees in the result."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "弧度數乘 180/π。",
+     "en": "Multiply the radian measure by 180/π."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-1-example-3",
+   "number": 3,
+   "lessonId": "c1-5-1",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "30° 在此閉區間有多少個同終邊代表？\n$[-720^{\\circ},720^{\\circ}]$",
+    "en": "How many coterminal representatives of 30° lie in this closed interval?\n$[-720^{\\circ},720^{\\circ}]$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$-720\\le30+360n\\le720\\Rightarrow -2\\le n\\le1$",
+     "en": "$-720\\le30+360n\\le720\\Rightarrow -2\\le n\\le1$"
+    },
+    {
+     "zh": "整數 n 須同時符合兩端限制。",
+     "en": "Integer n must satisfy both bounds."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "把每個同終邊角寫成 30°+360°n。",
+     "en": "Write every coterminal angle as 30°+360°n."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-1-number-4",
+   "number": 4,
+   "lessonId": "c1-5-1",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "把角寫成 cπ 弧度，求 c。\n$90^{\\circ}$",
+    "en": "Write the angle as cπ radians; find c.\n$90^{\\circ}$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$90^{\\circ}\\cdot\\frac{\\pi}{180^{\\circ}}=\\frac{3}6\\pi$",
+     "en": "$90^{\\circ}\\cdot\\frac{\\pi}{180^{\\circ}}=\\frac{3}6\\pi$"
+    },
+    {
+     "zh": "單位改變會改變數值係數，但不改變幾何角。",
+     "en": "The numerical coefficient changes with the unit, but the geometric angle does not."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "平角為 π 弧度。",
+     "en": "One straight angle is π radians."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-1-number-5",
+   "number": 5,
+   "lessonId": "c1-5-1",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "轉成角度。\n$\\frac{3\\pi}{4}$",
+    "en": "Convert to degrees.\n$\\frac{3\\pi}{4}$"
+   },
+   "answer": {
+    "zh": "所求值為 135。",
+    "en": "The requested value is 135."
+   },
+   "steps": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$\\frac{3\\pi}4\\cdot\\frac{180^{\\circ}}{\\pi}=135^{\\circ}$",
+     "en": "$\\frac{3\\pi}4\\cdot\\frac{180^{\\circ}}{\\pi}=135^{\\circ}$"
+    },
+    {
+     "zh": "結果須交代角度單位。",
+     "en": "State degrees in the result."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "弧度數乘 180/π。",
+     "en": "Multiply the radian measure by 180/π."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-1-number-6",
+   "number": 6,
+   "lessonId": "c1-5-1",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "圓半徑為 r、圓心角 θ 弧度，求以下數值的弧長。\n$r=3,\\quad\\theta=2$",
+    "en": "A circle has radius r and angle θ radians. Find the arc length for these values.\n$r=3,\\quad\\theta=2$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$s=r\\theta=3\\cdot2=6$",
+     "en": "$s=r\\theta=3\\cdot2=6$"
+    },
+    {
+     "zh": "弧長與半徑使用相同長度單位。",
+     "en": "Arc length has the same length unit as the radius."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "s=rθ 要求弧度。",
+     "en": "The formula s=rθ requires radians."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-1-number-7",
+   "number": 7,
+   "lessonId": "c1-5-1",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求指定弧度角的扇形面積。\n$r=3,\\quad\\theta=1$",
+    "en": "Find the sector area for the stated radian angle.\n$r=3,\\quad\\theta=1$"
+   },
+   "answer": {
+    "zh": "所求值為 4.5。",
+    "en": "The requested value is 4.5."
+   },
+   "steps": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$S=\\frac12r^2\\theta=\\frac{9}2$",
+     "en": "$S=\\frac12r^2\\theta=\\frac{9}2$"
+    },
+    {
+     "zh": "面積單位為半徑單位的平方。",
+     "en": "The area unit is the square of the radius unit."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "扇形佔圓面積 θ/(2π)。",
+     "en": "A sector takes θ/(2π) of the circle area."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-1-number-8",
+   "number": 8,
+   "lessonId": "c1-5-1",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 [0°,360°) 內的同終邊角。\n$1125^{\\circ}$",
+    "en": "Give the coterminal angle in [0°,360°).\n$1125^{\\circ}$"
+   },
+   "answer": {
+    "zh": "所求值為 45。",
+    "en": "The requested value is 45."
+   },
+   "steps": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$1125^{\\circ}-3\\cdot360^{\\circ}=45^{\\circ}$",
+     "en": "$1125^{\\circ}-3\\cdot360^{\\circ}=45^{\\circ}$"
+    },
+    {
+     "zh": "同終邊角可有不同數值，但終邊相同。",
+     "en": "Coterminal angles can differ as real numbers while sharing a terminal ray."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "減去整周。",
+     "en": "Subtract complete turns."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-1-written-9",
+   "number": 9,
+   "lessonId": "c1-5-1",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "終邊位於哪個象限？說明。\n$-150^{\\circ}$",
+    "en": "Which quadrant contains the terminal ray? Explain.\n$-150^{\\circ}$"
+   },
+   "answer": {
+    "zh": "第三象限。",
+    "en": "Third quadrant."
+   },
+   "steps": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$-150^{\\circ}+360^{\\circ}=210^{\\circ}$",
+     "en": "$-150^{\\circ}+360^{\\circ}=210^{\\circ}$"
+    },
+    {
+     "zh": "負角表示順時針轉動，不是負的象限。",
+     "en": "A negative angle indicates clockwise rotation, not a negative quadrant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "換成一周內的同終邊角。",
+     "en": "Replace the angle by a coterminal angle between zero and one turn."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-1-number-10",
+   "number": 10,
+   "lessonId": "c1-5-1",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "30° 在此閉區間有多少個同終邊代表？\n$[-1080^{\\circ},1080^{\\circ}]$",
+    "en": "How many coterminal representatives of 30° lie in this closed interval?\n$[-1080^{\\circ},1080^{\\circ}]$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$-1080\\le30+360n\\le1080\\Rightarrow -3\\le n\\le2$",
+     "en": "$-1080\\le30+360n\\le1080\\Rightarrow -3\\le n\\le2$"
+    },
+    {
+     "zh": "整數 n 須同時符合兩端限制。",
+     "en": "Integer n must satisfy both bounds."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "把每個同終邊角寫成 30°+360°n。",
+     "en": "Write every coterminal angle as 30°+360°n."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-1-number-11",
+   "number": 11,
+   "lessonId": "c1-5-1",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "把角寫成 cπ 弧度，求 c。\n$120^{\\circ}$",
+    "en": "Write the angle as cπ radians; find c.\n$120^{\\circ}$"
+   },
+   "answer": {
+    "zh": "所求值為 0.66666667。",
+    "en": "The requested value is 0.66666667."
+   },
+   "steps": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$120^{\\circ}\\cdot\\frac{\\pi}{180^{\\circ}}=\\frac{4}6\\pi$",
+     "en": "$120^{\\circ}\\cdot\\frac{\\pi}{180^{\\circ}}=\\frac{4}6\\pi$"
+    },
+    {
+     "zh": "單位改變會改變數值係數，但不改變幾何角。",
+     "en": "The numerical coefficient changes with the unit, but the geometric angle does not."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "平角為 π 弧度。",
+     "en": "One straight angle is π radians."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-1-number-12",
+   "number": 12,
+   "lessonId": "c1-5-1",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "轉成角度。\n$\\frac{4\\pi}{4}$",
+    "en": "Convert to degrees.\n$\\frac{4\\pi}{4}$"
+   },
+   "answer": {
+    "zh": "所求值為 180。",
+    "en": "The requested value is 180."
+   },
+   "steps": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$\\frac{4\\pi}4\\cdot\\frac{180^{\\circ}}{\\pi}=180^{\\circ}$",
+     "en": "$\\frac{4\\pi}4\\cdot\\frac{180^{\\circ}}{\\pi}=180^{\\circ}$"
+    },
+    {
+     "zh": "結果須交代角度單位。",
+     "en": "State degrees in the result."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "弧度數乘 180/π。",
+     "en": "Multiply the radian measure by 180/π."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-1-number-13",
+   "number": 13,
+   "lessonId": "c1-5-1",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "圓半徑為 r、圓心角 θ 弧度，求以下數值的弧長。\n$r=4,\\quad\\theta=2$",
+    "en": "A circle has radius r and angle θ radians. Find the arc length for these values.\n$r=4,\\quad\\theta=2$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$s=r\\theta=4\\cdot2=8$",
+     "en": "$s=r\\theta=4\\cdot2=8$"
+    },
+    {
+     "zh": "弧長與半徑使用相同長度單位。",
+     "en": "Arc length has the same length unit as the radius."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "s=rθ 要求弧度。",
+     "en": "The formula s=rθ requires radians."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "任意角和弧度制",
+    "en": "General angles and radian measure"
+   },
+   "body": {
+    "zh": "運用任意角和弧度制，並明示角量單位及定義域。",
+    "en": "Use general angles and radian measure with explicit angle units and domains."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "運用任意角和弧度制，並明示角量單位及定義域。\n有向角：逆時針為正；整周轉動保持終邊。\n弧度定義：弧度數為弧長除以半徑。",
+    "en": "Use general angles and radian measure with explicit angle units and domains.\nDirected angles: Positive rotation is anticlockwise; full turns preserve the terminal ray.\nRadian definition: Radian measure is arc length divided by radius."
+   }
+  },
+  {
+   "title": {
+    "zh": "有向角",
+    "en": "Directed angles"
+   },
+   "body": {
+    "zh": "逆時針為正；整周轉動保持終邊。",
+    "en": "Positive rotation is anticlockwise; full turns preserve the terminal ray."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：逆時針為正；整周轉動保持終邊。",
+    "en": "Expected reasoning: Positive rotation is anticlockwise; full turns preserve the terminal ray."
+   }
+  },
+  {
+   "title": {
+    "zh": "弧度定義",
+    "en": "Radian definition"
+   },
+   "body": {
+    "zh": "弧度數為弧長除以半徑。",
+    "en": "Radian measure is arc length divided by radius."
+   },
+   "steps": [
+    {
+     "zh": "$\\theta=s/r$",
+     "en": "$\\theta=s/r$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：逆時針為正；整周轉動保持終邊。",
+    "en": "Expected reasoning: Positive rotation is anticlockwise; full turns preserve the terminal ray."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "半徑 6、圓心角 150° 的弧長是多少？",
+    "en": "Find the arc length for radius 6 and a central angle of 150°."
+   },
+   "steps": [
+    {
+     "zh": "化成 5π/6 弧度，乘半徑得 5π。",
+     "en": "Convert to 5π/6 radians. Multiplying by 6 gives 5π."
+    },
+    {
+     "zh": "圓周 12π 的 150/360 也是 5π。",
+     "en": "Take 150/360 of the circumference 12π to obtain 5π."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n化成 5π/6 弧度，乘半徑得 5π。\n圓周 12π 的 150/360 也是 5π。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nConvert to 5π/6 radians. Multiplying by 6 gives 5π.\nTake 150/360 of the circumference 12π to obtain 5π."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分角度與弧度，並使用角量的定義。",
+    "en": "Keep degrees and radians distinct and use the definition of angular measure."
+   },
+   "questionId": "c1-5-1-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分角度與弧度，並使用角量的定義。",
+    "en": "Keep degrees and radians distinct and use the definition of angular measure."
+   },
+   "questionId": "c1-5-1-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分角度與弧度，並使用角量的定義。",
+    "en": "Keep degrees and radians distinct and use the definition of angular measure."
+   },
+   "questionId": "c1-5-1-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "半徑 6、圓心角 150° 的弧長是多少？\n半徑加倍，角度不變，弧長也加倍。",
+    "en": "Find the arc length for radius 6 and a central angle of 150°.\nDoubling the radius at fixed angle doubles the arc length."
+   },
+   "steps": [
+    {
+     "zh": "弧長等於半徑乘弧度數。",
+     "en": "Length equals radius times angle in radians."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n弧長等於半徑乘弧度數。\n弧長與扇形公式要求弧度。",
+    "en": "True\nLength equals radius times angle in radians.\nThe arc and sector formulas require radians."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 弧長等於半徑乘弧度數。",
+      "en": "Correct. Length equals radius times angle in radians."
+     },
+     {
+      "zh": "再檢查條件。 弧長等於半徑乘弧度數。",
+      "en": "Recheck the conditions. Length equals radius times angle in radians."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分角度與弧度，並使用角量的定義。",
+    "en": "Keep degrees and radians distinct and use the definition of angular measure."
+   },
+   "questionId": "c1-5-1-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分角度與弧度，並使用角量的定義。",
+    "en": "Keep degrees and radians distinct and use the definition of angular measure."
+   },
+   "questionId": "c1-5-1-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分角度與弧度，並使用角量的定義。",
+    "en": "Keep degrees and radians distinct and use the definition of angular measure."
+   },
+   "questionId": "c1-5-1-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分角度與弧度，並使用角量的定義。",
+    "en": "Keep degrees and radians distinct and use the definition of angular measure."
+   },
+   "questionId": "c1-5-1-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分角度與弧度，並使用角量的定義。",
+    "en": "Keep degrees and radians distinct and use the definition of angular measure."
+   },
+   "questionId": "c1-5-1-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分角度與弧度，並使用角量的定義。",
+    "en": "Keep degrees and radians distinct and use the definition of angular measure."
+   },
+   "questionId": "c1-5-1-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分角度與弧度，並使用角量的定義。",
+    "en": "Keep degrees and radians distinct and use the definition of angular measure."
+   },
+   "questionId": "c1-5-1-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分角度與弧度，並使用角量的定義。",
+    "en": "Keep degrees and radians distinct and use the definition of angular measure."
+   },
+   "questionId": "c1-5-1-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分角度與弧度，並使用角量的定義。",
+    "en": "Keep degrees and radians distinct and use the definition of angular measure."
+   },
+   "questionId": "c1-5-1-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分角度與弧度，並使用角量的定義。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Keep degrees and radians distinct and use the definition of angular measure.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-5-1-number-13"
+  }
+ ]
+}

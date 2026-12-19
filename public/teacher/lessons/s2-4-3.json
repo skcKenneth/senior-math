@@ -1,0 +1,918 @@
+{
+ "id": "s2-4-3",
+ "chapter": "s2-4",
+ "kind": "lesson",
+ "title": {
+  "zh": "等比數列",
+  "en": "Geometric sequences"
+ },
+ "path": "teaching/senior-math/lessons/s2-4-3/",
+ "count": 13,
+ "summary": {
+  "zh": "連結公比、下標次方及有限等比和。",
+  "en": "Connect ratios, indexed powers and finite geometric sums."
+ },
+ "questions": [
+  {
+   "id": "s2-4-3-example-1",
+   "number": 1,
+   "lessonId": "s2-4-3",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求 a4。\n$a_1=2,\\quad q=2$",
+    "en": "Find a4.\n$a_1=2,\\quad q=2$"
+   },
+   "answer": {
+    "zh": "所求值為 16。",
+    "en": "The requested value is 16."
+   },
+   "steps": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_4=2\\cdot8=16$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_4=2\\cdot8=16$"
+    },
+    {
+     "zh": "指數使用 n−1。",
+     "en": "Use n−1 in the exponent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a_4=a_1q^3$",
+     "en": "Use this intermediate relation.\n$a_4=a_1q^3$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-3-example-2",
+   "number": 2,
+   "lessonId": "s2-4-3",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "已知 a5=t，求 a3a7。\n$t=3$",
+    "en": "Find a3a7 given a5=t.\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_3a_7=a_1^2q^8=a_5^2=9$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_3a_7=a_1^2q^8=a_5^2=9$"
+    },
+    {
+     "zh": "非零等比數列中，下標和相同的兩項乘積相同。",
+     "en": "Equal index sums give equal products in a nonzero geometric sequence."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a_3a_7=a_5^2$",
+     "en": "Use this intermediate relation.\n$a_3a_7=a_5^2$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-3-example-3",
+   "number": 3,
+   "lessonId": "s2-4-3",
+   "chapter": "s2-4",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "等比數列有 S2=t、S4=5t。求 q²。\n$t=4$",
+    "en": "A geometric sequence has S2=t and S4=5t. Find q².\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$5=1+q^2$",
+     "en": "Apply the stated relation and retain its conditions.\n$5=1+q^2$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$q^2=4$",
+     "en": "Apply the stated relation and retain its conditions.\n$q^2=4$"
+    },
+    {
+     "zh": "因 S2 非零可相除；方程只確定 q²，未確定 q 的正負。",
+     "en": "Divide by the known nonzero S2; the equation determines q² rather than the sign of q."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_4=S_2(1+q^2)$",
+     "en": "Use this intermediate relation.\n$S_4=S_2(1+q^2)$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-3-number-4",
+   "number": 4,
+   "lessonId": "s2-4-3",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 a4。\n$a_1=5,\\quad q=2$",
+    "en": "Find a4.\n$a_1=5,\\quad q=2$"
+   },
+   "answer": {
+    "zh": "所求值為 40。",
+    "en": "The requested value is 40."
+   },
+   "steps": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_4=5\\cdot8=40$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_4=5\\cdot8=40$"
+    },
+    {
+     "zh": "指數使用 n−1。",
+     "en": "Use n−1 in the exponent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a_4=a_1q^3$",
+     "en": "Use this intermediate relation.\n$a_4=a_1q^3$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-3-number-5",
+   "number": 5,
+   "lessonId": "s2-4-3",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求公比 q。\n$a_2=6,\\quad a_3=-12$",
+    "en": "Find q.\n$a_2=6,\\quad a_3=-12$"
+   },
+   "answer": {
+    "zh": "所求值為 -2。",
+    "en": "The requested value is -2."
+   },
+   "steps": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$q=-2$",
+     "en": "Apply the stated relation and retain its conditions.\n$q=-2$"
+    },
+    {
+     "zh": "公比的正負控制各項是否交替正負。",
+     "en": "The sign of the ratio controls alternating signs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "使用此中間關係式。\n$q=a_3/a_2$",
+     "en": "Use this intermediate relation.\n$q=a_3/a_2$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-3-number-6",
+   "number": 6,
+   "lessonId": "s2-4-3",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 S3。\n$a_1=7,\\quad q=3$",
+    "en": "Find S3.\n$a_1=7,\\quad q=3$"
+   },
+   "answer": {
+    "zh": "所求值為 91。",
+    "en": "The requested value is 91."
+   },
+   "steps": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_3=7(1+3+9)=91$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_3=7(1+3+9)=91$"
+    },
+    {
+     "zh": "直接逐項相加可獨立檢查有限和公式。",
+     "en": "Direct expansion is an independent check on the finite-sum formula."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_3=a_1(1+q+q^2)$",
+     "en": "Use this intermediate relation.\n$S_3=a_1(1+q+q^2)$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-3-number-7",
+   "number": 7,
+   "lessonId": "s2-4-3",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "公比 q=1 時，求 S5。\n$a_1=8$",
+    "en": "Find S5 when q=1.\n$a_1=8$"
+   },
+   "answer": {
+    "zh": "所求值為 40。",
+    "en": "The requested value is 40."
+   },
+   "steps": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_5=5(8)=40$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_5=5(8)=40$"
+    },
+    {
+     "zh": "各項相等；商式求和公式的分母會為零。",
+     "en": "All terms are equal; the quotient formula would have zero denominator."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_5=5a_1$",
+     "en": "Use this intermediate relation.\n$S_5=5a_1$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-3-number-8",
+   "number": 8,
+   "lessonId": "s2-4-3",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "公比 q=1 時，求 S5。\n$a_1=9$",
+    "en": "Find S5 when q=1.\n$a_1=9$"
+   },
+   "answer": {
+    "zh": "所求值為 45。",
+    "en": "The requested value is 45."
+   },
+   "steps": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_5=5(9)=45$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_5=5(9)=45$"
+    },
+    {
+     "zh": "各項相等；商式求和公式的分母會為零。",
+     "en": "All terms are equal; the quotient formula would have zero denominator."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_5=5a_1$",
+     "en": "Use this intermediate relation.\n$S_5=5a_1$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-3-number-9",
+   "number": 9,
+   "lessonId": "s2-4-3",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "已知 a5=t，求 a3a7。\n$t=10$",
+    "en": "Find a3a7 given a5=t.\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求值為 100。",
+    "en": "The requested value is 100."
+   },
+   "steps": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_3a_7=a_1^2q^8=a_5^2=100$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_3a_7=a_1^2q^8=a_5^2=100$"
+    },
+    {
+     "zh": "非零等比數列中，下標和相同的兩項乘積相同。",
+     "en": "Equal index sums give equal products in a nonzero geometric sequence."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a_3a_7=a_5^2$",
+     "en": "Use this intermediate relation.\n$a_3a_7=a_5^2$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-3-written-10",
+   "number": 10,
+   "lessonId": "s2-4-3",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求 t 與4t 之間所有實數等比中項。\n$t=11$",
+    "en": "Find all real geometric means between t and 4t.\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$b=\\pm22$",
+    "en": "The requested relation or conclusion is shown below.\n$b=\\pm22$"
+   },
+   "steps": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$b^2=11\\cdot44=484$",
+     "en": "Apply the stated relation and retain its conditions.\n$b^2=11\\cdot44=484$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$b=\\pm22$",
+     "en": "Apply the stated relation and retain its conditions.\n$b=\\pm22$"
+    },
+    {
+     "zh": "未限制中項為正時，正負兩值均可能。",
+     "en": "Without a positivity condition, both signs are possible."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "使用此中間關係式。\n$b^2=ac$",
+     "en": "Use this intermediate relation.\n$b^2=ac$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-4-3-number-11",
+   "number": 11,
+   "lessonId": "s2-4-3",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "等比數列有 S2=t、S4=5t。求 q²。\n$t=12$",
+    "en": "A geometric sequence has S2=t and S4=5t. Find q².\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$5=1+q^2$",
+     "en": "Apply the stated relation and retain its conditions.\n$5=1+q^2$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$q^2=4$",
+     "en": "Apply the stated relation and retain its conditions.\n$q^2=4$"
+    },
+    {
+     "zh": "因 S2 非零可相除；方程只確定 q²，未確定 q 的正負。",
+     "en": "Divide by the known nonzero S2; the equation determines q² rather than the sign of q."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_4=S_2(1+q^2)$",
+     "en": "Use this intermediate relation.\n$S_4=S_2(1+q^2)$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-3-written-12",
+   "number": 12,
+   "lessonId": "s2-4-3",
+   "chapter": "s2-4",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求 t 與4t 之間所有實數等比中項。\n$t=13$",
+    "en": "Find all real geometric means between t and 4t.\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$b=\\pm26$",
+    "en": "The requested relation or conclusion is shown below.\n$b=\\pm26$"
+   },
+   "steps": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$b^2=13\\cdot52=676$",
+     "en": "Apply the stated relation and retain its conditions.\n$b^2=13\\cdot52=676$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$b=\\pm26$",
+     "en": "Apply the stated relation and retain its conditions.\n$b=\\pm26$"
+    },
+    {
+     "zh": "未限制中項為正時，正負兩值均可能。",
+     "en": "Without a positivity condition, both signs are possible."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "使用此中間關係式。\n$b^2=ac$",
+     "en": "Use this intermediate relation.\n$b^2=ac$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-4-3-number-13",
+   "number": 13,
+   "lessonId": "s2-4-3",
+   "chapter": "s2-4",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "等比數列有 S2=t、S4=5t。求 q²。\n$t=14$",
+    "en": "A geometric sequence has S2=t and S4=5t. Find q².\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$5=1+q^2$",
+     "en": "Apply the stated relation and retain its conditions.\n$5=1+q^2$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$q^2=4$",
+     "en": "Apply the stated relation and retain its conditions.\n$q^2=4$"
+    },
+    {
+     "zh": "因 S2 非零可相除；方程只確定 q²，未確定 q 的正負。",
+     "en": "Divide by the known nonzero S2; the equation determines q² rather than the sign of q."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公比，並檢查特殊情況。",
+     "en": "Use the common ratio and check its special cases."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_4=S_2(1+q^2)$",
+     "en": "Use this intermediate relation.\n$S_4=S_2(1+q^2)$"
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "等比數列",
+    "en": "Geometric sequences"
+   },
+   "body": {
+    "zh": "連結公比、下標次方及有限等比和。",
+    "en": "Connect ratios, indexed powers and finite geometric sums."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：連結公比、下標次方及有限等比和。\n適用條件：等比數列公比以非零項定義；q=1 時使用 Sn=na1。",
+    "en": "Defining relation: Connect ratios, indexed powers and finite geometric sums.\nConditions: The geometric ratio is defined for nonzero terms; q=1 uses Sn=na1."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "連結公比、下標次方及有限等比和。",
+    "en": "Connect ratios, indexed powers and finite geometric sums."
+   },
+   "steps": [
+    {
+     "zh": "$a_n=a_1q^{n-1};\\quad S_n=a_1(1-q^n)/(1-q)$",
+     "en": "$a_n=a_1q^{n-1};\\quad S_n=a_1(1-q^n)/(1-q)$"
+    }
+   ],
+   "notes": {
+    "zh": "分母為1−q 的求和公式不能直接用於 q=1。",
+    "en": "The sum formula with denominator 1−q cannot be used directly at q=1."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "等比數列公比以非零項定義；q=1 時使用 Sn=na1。",
+    "en": "The geometric ratio is defined for nonzero terms; q=1 uses Sn=na1."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分母為1−q 的求和公式不能直接用於 q=1。",
+    "en": "The sum formula with denominator 1−q cannot be used directly at q=1."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 3 + 6 + 12 + 24。",
+    "en": "Sum 3 + 6 + 12 + 24."
+   },
+   "steps": [
+    {
+     "zh": "直接相加得 45。",
+     "en": "Direct addition gives 45."
+    },
+    {
+     "zh": "令和為 S，計 2S − S = 48 − 3。",
+     "en": "Write the sum as S and subtract to get 2S − S = 48 − 3."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n直接相加得 45。\n令和為 S，計 2S − S = 48 − 3。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nDirect addition gives 45.\nWrite the sum as S and subtract to get 2S − S = 48 − 3."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公比，並檢查特殊情況。",
+    "en": "Use the common ratio and check its special cases."
+   },
+   "questionId": "s2-4-3-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公比，並檢查特殊情況。",
+    "en": "Use the common ratio and check its special cases."
+   },
+   "questionId": "s2-4-3-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公比，並檢查特殊情況。",
+    "en": "Use the common ratio and check its special cases."
+   },
+   "questionId": "s2-4-3-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 3 + 6 + 12 + 24。\n把公比改為 1，仍可直接用含分母 1 − q 的公式。",
+    "en": "Sum 3 + 6 + 12 + 24.\nThe formula with denominator 1 − q still works directly at q = 1."
+   },
+   "steps": [
+    {
+     "zh": "分母為零。四項都等於 3，總和為 12。",
+     "en": "The denominator vanishes. Four terms of 3 give 12."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n分母為零。四項都等於 3，總和為 12。\n分母為1−q 的求和公式不能直接用於 q=1。",
+    "en": "False\nThe denominator vanishes. Four terms of 3 give 12.\nThe sum formula with denominator 1−q cannot be used directly at q=1."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 分母為零。四項都等於 3，總和為 12。",
+      "en": "Recheck the conditions. The denominator vanishes. Four terms of 3 give 12."
+     },
+     {
+      "zh": "答對了。 分母為零。四項都等於 3，總和為 12。",
+      "en": "Correct. The denominator vanishes. Four terms of 3 give 12."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公比，並檢查特殊情況。",
+    "en": "Use the common ratio and check its special cases."
+   },
+   "questionId": "s2-4-3-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公比，並檢查特殊情況。",
+    "en": "Use the common ratio and check its special cases."
+   },
+   "questionId": "s2-4-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公比，並檢查特殊情況。",
+    "en": "Use the common ratio and check its special cases."
+   },
+   "questionId": "s2-4-3-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公比，並檢查特殊情況。",
+    "en": "Use the common ratio and check its special cases."
+   },
+   "questionId": "s2-4-3-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公比，並檢查特殊情況。",
+    "en": "Use the common ratio and check its special cases."
+   },
+   "questionId": "s2-4-3-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公比，並檢查特殊情況。",
+    "en": "Use the common ratio and check its special cases."
+   },
+   "questionId": "s2-4-3-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公比，並檢查特殊情況。",
+    "en": "Use the common ratio and check its special cases."
+   },
+   "questionId": "s2-4-3-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公比，並檢查特殊情況。",
+    "en": "Use the common ratio and check its special cases."
+   },
+   "questionId": "s2-4-3-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公比，並檢查特殊情況。",
+    "en": "Use the common ratio and check its special cases."
+   },
+   "questionId": "s2-4-3-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公比，並檢查特殊情況。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Use the common ratio and check its special cases.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s2-4-3-number-13"
+  }
+ ]
+}

@@ -1,0 +1,874 @@
+{
+ "id": "s2-5-2",
+ "chapter": "s2-5",
+ "kind": "lesson",
+ "title": {
+  "zh": "導數的運算",
+  "en": "Derivative operations"
+ },
+ "path": "teaching/senior-math/lessons/s2-5-2/",
+ "count": 13,
+ "summary": {
+  "zh": "配合基本函數導數，運用冪、乘積、商及鏈式法則。",
+  "en": "Apply power, product, quotient and chain rules with elementary derivatives."
+ },
+ "questions": [
+  {
+   "id": "s2-5-2-example-1",
+   "number": 1,
+   "lessonId": "s2-5-2",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求 f′(1)。\n$f(x)=x^3+2x$",
+    "en": "Find f′(1).\n$f(x)=x^3+2x$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(1)=3+2=5$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(1)=3+2=5$"
+    },
+    {
+     "zh": "逐項求導。",
+     "en": "Differentiate term by term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=3x^2+t$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=3x^2+t$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-2-example-2",
+   "number": 2,
+   "lessonId": "s2-5-2",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求 f′(0)。\n$f(x)=e^{3x}$",
+    "en": "Find f′(0).\n$f(x)=e^{3x}$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(0)=3e^0=3$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(0)=3e^0=3$"
+    },
+    {
+     "zh": "自然指數函數求導後仍保留本身。",
+     "en": "The natural exponential reproduces itself under differentiation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=te^{tx}$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=te^{tx}$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-2-example-3",
+   "number": 3,
+   "lessonId": "s2-5-2",
+   "chapter": "s2-5",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "使用弧度，求 f′(0)。\n$f(x)=\\sin(4x)+\\cos x$",
+    "en": "Find f′(0), using radians.\n$f(x)=\\sin(4x)+\\cos x$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(0)=4\\cdot1-0=4$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(0)=4\\cdot1-0=4$"
+    },
+    {
+     "zh": "常用正弦導數公式必須使用弧度。",
+     "en": "A radian argument is essential for the familiar sine derivative formula."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=t\\cos(tx)-\\sin x$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=t\\cos(tx)-\\sin x$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-2-number-4",
+   "number": 4,
+   "lessonId": "s2-5-2",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 f′(1)。\n$f(x)=x^3+5x$",
+    "en": "Find f′(1).\n$f(x)=x^3+5x$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(1)=3+5=8$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(1)=3+5=8$"
+    },
+    {
+     "zh": "逐項求導。",
+     "en": "Differentiate term by term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=3x^2+t$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=3x^2+t$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-2-number-5",
+   "number": 5,
+   "lessonId": "s2-5-2",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "用乘積法則求 f′(1)。\n$f(x)=x^2(x+6)$",
+    "en": "Find f′(1) using the product rule.\n$f(x)=x^2(x+6)$"
+   },
+   "answer": {
+    "zh": "所求值為 15。",
+    "en": "The requested value is 15."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(1)=2(1+6)+1=15$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(1)=2(1+6)+1=15$"
+    },
+    {
+     "zh": "兩個因子均對導數有貢獻。",
+     "en": "Both factors contribute to the derivative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime=2x(x+t)+x^2$",
+     "en": "Use this intermediate relation.\n$f\\prime=2x(x+t)+x^2$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-2-number-6",
+   "number": 6,
+   "lessonId": "s2-5-2",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 f′(0)。\n$f(x)=\\frac{x+7}{x+1}$",
+    "en": "Find f′(0).\n$f(x)=\\frac{x+7}{x+1}$"
+   },
+   "answer": {
+    "zh": "所求值為 -6。",
+    "en": "The requested value is -6."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(x)=(1-7)/(x+1)^2$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(x)=(1-7)/(x+1)^2$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(0)=-6$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(0)=-6$"
+    },
+    {
+     "zh": "定義域排除 x=−1；零可代入。",
+     "en": "The domain excludes x=−1, and zero is admissible."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime=[(x+1)-(x+t)]/(x+1)^2$",
+     "en": "Use this intermediate relation.\n$f\\prime=[(x+1)-(x+t)]/(x+1)^2$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-2-number-7",
+   "number": 7,
+   "lessonId": "s2-5-2",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "用鏈式法則求 f′(0)。\n$f(x)=(2x+8)^3$",
+    "en": "Find f′(0) using the chain rule.\n$f(x)=(2x+8)^3$"
+   },
+   "answer": {
+    "zh": "所求值為 384。",
+    "en": "The requested value is 384."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(0)=6(8)^2=384$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(0)=6(8)^2=384$"
+    },
+    {
+     "zh": "內層導數提供因子2。",
+     "en": "The inner derivative contributes a factor of two."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime=3(2x+t)^2\\cdot2$",
+     "en": "Use this intermediate relation.\n$f\\prime=3(2x+t)^2\\cdot2$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-2-number-8",
+   "number": 8,
+   "lessonId": "s2-5-2",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "用鏈式法則求 f′(0)。\n$f(x)=(2x+9)^3$",
+    "en": "Find f′(0) using the chain rule.\n$f(x)=(2x+9)^3$"
+   },
+   "answer": {
+    "zh": "所求值為 486。",
+    "en": "The requested value is 486."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(0)=6(9)^2=486$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(0)=6(9)^2=486$"
+    },
+    {
+     "zh": "內層導數提供因子2。",
+     "en": "The inner derivative contributes a factor of two."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime=3(2x+t)^2\\cdot2$",
+     "en": "Use this intermediate relation.\n$f\\prime=3(2x+t)^2\\cdot2$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-2-number-9",
+   "number": 9,
+   "lessonId": "s2-5-2",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 f′(0)。\n$f(x)=e^{10x}$",
+    "en": "Find f′(0).\n$f(x)=e^{10x}$"
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(0)=10e^0=10$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(0)=10e^0=10$"
+    },
+    {
+     "zh": "自然指數函數求導後仍保留本身。",
+     "en": "The natural exponential reproduces itself under differentiation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=te^{tx}$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=te^{tx}$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-2-number-10",
+   "number": 10,
+   "lessonId": "s2-5-2",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 f′(1)。\n$f(x)=\\ln(11x)$",
+    "en": "Find f′(1).\n$f(x)=\\ln(11x)$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f\\prime(1)=1$",
+     "en": "Apply the stated relation and retain its conditions.\n$f\\prime(1)=1$"
+    },
+    {
+     "zh": "對數內的比例因子約去，但實數定義域仍為 x>0。",
+     "en": "The scale inside the logarithm cancels, but the real domain remains x>0."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=t/(tx)=1/x$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=t/(tx)=1/x$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-2-number-11",
+   "number": 11,
+   "lessonId": "s2-5-2",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "使用弧度，求 f′(0)。\n$f(x)=\\sin(12x)+\\cos x$",
+    "en": "Find f′(0), using radians.\n$f(x)=\\sin(12x)+\\cos x$"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(0)=12\\cdot1-0=12$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(0)=12\\cdot1-0=12$"
+    },
+    {
+     "zh": "常用正弦導數公式必須使用弧度。",
+     "en": "A radian argument is essential for the familiar sine derivative formula."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=t\\cos(tx)-\\sin x$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=t\\cos(tx)-\\sin x$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-2-number-12",
+   "number": 12,
+   "lessonId": "s2-5-2",
+   "chapter": "s2-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求 f′(1)。\n$f(x)=\\ln(13x)$",
+    "en": "Find f′(1).\n$f(x)=\\ln(13x)$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f\\prime(1)=1$",
+     "en": "Apply the stated relation and retain its conditions.\n$f\\prime(1)=1$"
+    },
+    {
+     "zh": "對數內的比例因子約去，但實數定義域仍為 x>0。",
+     "en": "The scale inside the logarithm cancels, but the real domain remains x>0."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=t/(tx)=1/x$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=t/(tx)=1/x$"
+    }
+   ]
+  },
+  {
+   "id": "s2-5-2-number-13",
+   "number": 13,
+   "lessonId": "s2-5-2",
+   "chapter": "s2-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "使用弧度，求 f′(0)。\n$f(x)=\\sin(14x)+\\cos x$",
+    "en": "Find f′(0), using radians.\n$f(x)=\\sin(14x)+\\cos x$"
+   },
+   "answer": {
+    "zh": "所求值為 14。",
+    "en": "The requested value is 14."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(0)=14\\cdot1-0=14$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(0)=14\\cdot1-0=14$"
+    },
+    {
+     "zh": "常用正弦導數公式必須使用弧度。",
+     "en": "A radian argument is essential for the familiar sine derivative formula."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=t\\cos(tx)-\\sin x$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=t\\cos(tx)-\\sin x$"
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "導數的運算",
+    "en": "Derivative operations"
+   },
+   "body": {
+    "zh": "配合基本函數導數，運用冪、乘積、商及鏈式法則。",
+    "en": "Apply power, product, quotient and chain rules with elementary derivatives."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：配合基本函數導數，運用冪、乘積、商及鏈式法則。\n適用條件：商的分母須非零；實對數的真數須為正，三角函數求導使用弧度。",
+    "en": "Defining relation: Apply power, product, quotient and chain rules with elementary derivatives.\nConditions: Quotient denominators stay nonzero; logarithms have positive real arguments and trigonometric derivatives use radians."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "配合基本函數導數，運用冪、乘積、商及鏈式法則。",
+    "en": "Apply power, product, quotient and chain rules with elementary derivatives."
+   },
+   "steps": [
+    {
+     "zh": "$(uv)\\prime=u\\prime v+uv\\prime;\\quad [f(g)]\\prime=f\\prime(g)g\\prime$",
+     "en": "$(uv)\\prime=u\\prime v+uv\\prime;\\quad [f(g)]\\prime=f\\prime(g)g\\prime$"
+    }
+   ],
+   "notes": {
+    "zh": "乘積的導數不是各導數的乘積。",
+    "en": "The derivative of a product is not the product of the derivatives."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "商的分母須非零；實對數的真數須為正，三角函數求導使用弧度。",
+    "en": "Quotient denominators stay nonzero; logarithms have positive real arguments and trigonometric derivatives use radians."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "乘積的導數不是各導數的乘積。",
+    "en": "The derivative of a product is not the product of the derivatives."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 $x^2(x+1)$ 的導數。",
+    "en": "Differentiate $x^2(x+1)$."
+   },
+   "steps": [
+    {
+     "zh": "先展開為 x³ + x²，得 3x² + 2x。",
+     "en": "Expand to x³ + x², giving 3x² + 2x."
+    },
+    {
+     "zh": "乘積法則給 2x(x+1) + x²。",
+     "en": "The product rule yields 2x(x+1) + x²."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n先展開為 x³ + x²，得 3x² + 2x。\n乘積法則給 2x(x+1) + x²。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nExpand to x³ + x², giving 3x² + 2x.\nThe product rule yields 2x(x+1) + x²."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-2-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-2-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-2-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 $x^2(x+1)$ 的導數。\n兩個導數相乘也可得同一結果。",
+    "en": "Differentiate $x^2(x+1)$.\nMultiplying the two derivatives gives the same result."
+   },
+   "steps": [
+    {
+     "zh": "在 1，正確值是 5，導數相乘只得 2。",
+     "en": "At 1 the derivative is 5 while the product gives 2."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n在 1，正確值是 5，導數相乘只得 2。\n乘積的導數不是各導數的乘積。",
+    "en": "False\nAt 1 the derivative is 5 while the product gives 2.\nThe derivative of a product is not the product of the derivatives."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 在 1，正確值是 5，導數相乘只得 2。",
+      "en": "Recheck the conditions. At 1 the derivative is 5 while the product gives 2."
+     },
+     {
+      "zh": "答對了。 在 1，正確值是 5，導數相乘只得 2。",
+      "en": "Correct. At 1 the derivative is 5 while the product gives 2."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-2-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-2-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-2-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-2-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-2-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-2-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-2-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-2-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "s2-5-2-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Differentiate the specified function and substitute only after differentiating.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s2-5-2-number-13"
+  }
+ ]
+}

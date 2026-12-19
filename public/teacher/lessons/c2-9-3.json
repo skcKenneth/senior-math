@@ -1,0 +1,953 @@
+{
+ "id": "c2-9-3",
+ "chapter": "c2-9",
+ "kind": "lesson",
+ "title": {
+  "zh": "統計案例",
+  "en": "Statistical case study"
+ },
+ "path": "teaching/senior-math/lessons/c2-9-3/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握統計案例。",
+  "en": "Build understanding of statistical case study through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c2-9-3-example-1",
+   "number": 1,
+   "lessonId": "c2-9-3",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "匿名上學交通調查有20k人，12k通勤不超過30分鐘。求樣本比例。\n$k=2$",
+    "en": "An anonymous commute survey records 20k students; 12k travel at most 30 minutes. Find the sample proportion.\n$k=2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.6。",
+    "en": "The requested value is 0.6."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$\\hat p=24/40=0.6$",
+     "en": "$\\hat p=24/40=0.6$"
+    },
+    {
+     "zh": "所量度為時間，不是距離。",
+     "en": "The measured outcome is duration, not distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "計入符合非嚴格門檻的人數。",
+     "en": "Count the students meeting the stated inclusive threshold."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-3-example-2",
+   "number": 2,
+   "lessonId": "c2-9-3",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "兩層平均通勤時間20及40分鐘，人數3k及k。求總平均。\n$k=2$",
+    "en": "Two strata have mean commute times 20 and 40 minutes and sizes 3k and k. Find the overall mean.\n$k=2$"
+   },
+   "answer": {
+    "zh": "所求值為 25。",
+    "en": "The requested value is 25."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$\\bar x=[20(6)+40(2)]/8=25$",
+     "en": "$\\bar x=[20(6)+40(2)]/8=25$"
+    },
+    {
+     "zh": "直接平均兩個平均數會忽略不同人數。",
+     "en": "A simple average of the two means would incorrectly ignore the unequal sizes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "按各層人數加權平均。",
+     "en": "Weight stratum means by their sizes."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-3-example-3",
+   "number": 3,
+   "lessonId": "c2-9-3",
+   "chapter": "c2-9",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "報告只給估計比例k/(k+2)。寫出兩項評估它所需的額外資訊。\n$k=2$",
+    "en": "A report gives only the estimated proportion k/(k+2). Name two additional pieces of information needed to judge it.\n$k=2$"
+   },
+   "answer": {
+    "zh": "抽樣方法及樣本量；目標母體及回覆率亦相關。",
+    "en": "Sampling method and sample size, with the target population and response rate also relevant."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$\\text{estimate} + \\text{design} + \\text{sample size}$",
+     "en": "$\\text{estimate} + \\text{design} + \\text{sample size}$"
+    },
+    {
+     "zh": "只有百分比不能顯示代表性或精確度。",
+     "en": "A percentage alone does not reveal representativeness or precision."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "問觀察如何選取，以及有多少份有效資料。",
+     "en": "Ask how the observations were selected and how many contributed."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-3-number-4",
+   "number": 4,
+   "lessonId": "c2-9-3",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "匿名上學交通調查有20k人，12k通勤不超過30分鐘。求樣本比例。\n$k=3$",
+    "en": "An anonymous commute survey records 20k students; 12k travel at most 30 minutes. Find the sample proportion.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.6。",
+    "en": "The requested value is 0.6."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$\\hat p=36/60=0.6$",
+     "en": "$\\hat p=36/60=0.6$"
+    },
+    {
+     "zh": "所量度為時間，不是距離。",
+     "en": "The measured outcome is duration, not distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "計入符合非嚴格門檻的人數。",
+     "en": "Count the students meeting the stated inclusive threshold."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-3-number-5",
+   "number": 5,
+   "lessonId": "c2-9-3",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "兩層平均通勤時間20及40分鐘，人數3k及k。求總平均。\n$k=3$",
+    "en": "Two strata have mean commute times 20 and 40 minutes and sizes 3k and k. Find the overall mean.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 25。",
+    "en": "The requested value is 25."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$\\bar x=[20(9)+40(3)]/12=25$",
+     "en": "$\\bar x=[20(9)+40(3)]/12=25$"
+    },
+    {
+     "zh": "直接平均兩個平均數會忽略不同人數。",
+     "en": "A simple average of the two means would incorrectly ignore the unequal sizes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "按各層人數加權平均。",
+     "en": "Weight stratum means by their sizes."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-3-written-6",
+   "number": 6,
+   "lessonId": "c2-9-3",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "只訪問8時前到校的同學，估計全校通勤時間時有何涵蓋問題？\n$n=30$",
+    "en": "A questionnaire asks only classmates arriving before 8 am. Explain a coverage issue when estimating the whole school’s commute time.\n$n=30$"
+   },
+   "answer": {
+    "zh": "遲到校學生被排除，通勤時間可能有系統差異。",
+    "en": "Late-arriving students are excluded and may have systematically different commutes."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$\\text{sampling frame}\\subsetneq\\text{target population}$",
+     "en": "$\\text{sampling frame}\\subsetneq\\text{target population}$"
+    },
+    {
+     "zh": "在相同受限抽樣框增加回覆不能修補排除。",
+     "en": "More responses within the same restricted frame do not repair that exclusion."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "比較抽樣框及目標母體。",
+     "en": "Compare the sampling frame with the target population."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-3-number-7",
+   "number": 7,
+   "lessonId": "c2-9-3",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "通勤時間<20、20–40、>40分鐘的頻數為k、2k、k。求超過40分鐘的比例。\n$k=3$",
+    "en": "The class counts for commute time <20,20–40,>40 minutes are k,2k,k. Find the fraction above 40.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.25。",
+    "en": "The requested value is 0.25."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$p=3/12=1/4$",
+     "en": "$p=3/12=1/4$"
+    },
+    {
+     "zh": "門檻不要求時，不應合併中間組。",
+     "en": "Do not merge the middle class unless the threshold requires it."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "使用相關組別及總數。",
+     "en": "Use the relevant class and the total count."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-3-written-8",
+   "number": 8,
+   "lessonId": "c2-9-3",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "5k份回覆中2k用秒作答，但問題要求分鐘。可直接合併嗎？\n$k=3$",
+    "en": "Survey responses 5k contain 2k reports in seconds although the question asked minutes. Is direct pooling valid?\n$k=3$"
+   },
+   "answer": {
+    "zh": "不能。先轉換相容單位，並標示含糊回覆。",
+    "en": "No. Convert compatible units and flag ambiguous responses before analysis."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$1\\text{ minute}=60\\text{ seconds}$",
+     "en": "$1\\text{ minute}=60\\text{ seconds}$"
+    },
+    {
+     "zh": "清理決定須有紀錄，不能默默刪去困難個案。",
+     "en": "Cleaning decisions should remain documented, not silently delete difficult cases."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "摘要統計前先檢查定義及單位。",
+     "en": "Check definitions and units before summary statistics."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-3-written-9",
+   "number": 9,
+   "lessonId": "c2-9-3",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "調查發現通勤較長與出席率較低有關。能證明通勤造成該出席模式嗎？\n$n=60$",
+    "en": "A survey finds longer commute is associated with lower attendance. Does the survey prove that commute caused the attendance pattern?\n$n=60$"
+   },
+   "answer": {
+    "zh": "不能。學校位置、交通可靠度或其他因素可能混雜關係。",
+    "en": "No. School location, transport reliability or other factors may confound the relation."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$\\text{association}\\not\\Rightarrow\\text{causation}$",
+     "en": "$\\text{association}\\not\\Rightarrow\\text{causation}$"
+    },
+    {
+     "zh": "結論須與調查設計相稱。",
+     "en": "Use a conclusion proportional to the survey design."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "區分觀察及因果聲稱。",
+     "en": "Distinguish the observation from a causal claim."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-3-written-10",
+   "number": 10,
+   "lessonId": "c2-9-3",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "報告只給估計比例k/(k+2)。寫出兩項評估它所需的額外資訊。\n$k=3$",
+    "en": "A report gives only the estimated proportion k/(k+2). Name two additional pieces of information needed to judge it.\n$k=3$"
+   },
+   "answer": {
+    "zh": "抽樣方法及樣本量；目標母體及回覆率亦相關。",
+    "en": "Sampling method and sample size, with the target population and response rate also relevant."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$\\text{estimate} + \\text{design} + \\text{sample size}$",
+     "en": "$\\text{estimate} + \\text{design} + \\text{sample size}$"
+    },
+    {
+     "zh": "只有百分比不能顯示代表性或精確度。",
+     "en": "A percentage alone does not reveal representativeness or precision."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "問觀察如何選取，以及有多少份有效資料。",
+     "en": "Ask how the observations were selected and how many contributed."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-3-number-11",
+   "number": 11,
+   "lessonId": "c2-9-3",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "匿名上學交通調查有20k人，12k通勤不超過30分鐘。求樣本比例。\n$k=4$",
+    "en": "An anonymous commute survey records 20k students; 12k travel at most 30 minutes. Find the sample proportion.\n$k=4$"
+   },
+   "answer": {
+    "zh": "所求值為 0.6。",
+    "en": "The requested value is 0.6."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$\\hat p=48/80=0.6$",
+     "en": "$\\hat p=48/80=0.6$"
+    },
+    {
+     "zh": "所量度為時間，不是距離。",
+     "en": "The measured outcome is duration, not distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "計入符合非嚴格門檻的人數。",
+     "en": "Count the students meeting the stated inclusive threshold."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-3-number-12",
+   "number": 12,
+   "lessonId": "c2-9-3",
+   "chapter": "c2-9",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "兩層平均通勤時間20及40分鐘，人數3k及k。求總平均。\n$k=4$",
+    "en": "Two strata have mean commute times 20 and 40 minutes and sizes 3k and k. Find the overall mean.\n$k=4$"
+   },
+   "answer": {
+    "zh": "所求值為 25。",
+    "en": "The requested value is 25."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$\\bar x=[20(12)+40(4)]/16=25$",
+     "en": "$\\bar x=[20(12)+40(4)]/16=25$"
+    },
+    {
+     "zh": "直接平均兩個平均數會忽略不同人數。",
+     "en": "A simple average of the two means would incorrectly ignore the unequal sizes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "按各層人數加權平均。",
+     "en": "Weight stratum means by their sizes."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-3-written-13",
+   "number": 13,
+   "lessonId": "c2-9-3",
+   "chapter": "c2-9",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "只訪問8時前到校的同學，估計全校通勤時間時有何涵蓋問題？\n$n=40$",
+    "en": "A questionnaire asks only classmates arriving before 8 am. Explain a coverage issue when estimating the whole school’s commute time.\n$n=40$"
+   },
+   "answer": {
+    "zh": "遲到校學生被排除，通勤時間可能有系統差異。",
+    "en": "Late-arriving students are excluded and may have systematically different commutes."
+   },
+   "steps": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "$\\text{sampling frame}\\subsetneq\\text{target population}$",
+     "en": "$\\text{sampling frame}\\subsetneq\\text{target population}$"
+    },
+    {
+     "zh": "在相同受限抽樣框增加回覆不能修補排除。",
+     "en": "More responses within the same restricted frame do not repair that exclusion."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+     "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+    },
+    {
+     "zh": "比較抽樣框及目標母體。",
+     "en": "Compare the sampling frame with the target population."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "統計案例",
+    "en": "Statistical case study"
+   },
+   "body": {
+    "zh": "運用統計案例，作有理據的結論。",
+    "en": "Use statistical case study to state a justified conclusion."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "運用統計案例，作有理據的結論。\n完整調查：定義目標、收集相容數據、分析並報告限制。\n適當報告：使用匿名課堂數據，保留不確定性及排除紀錄。",
+    "en": "Use statistical case study to state a justified conclusion.\nFull investigation: Define the target, collect compatible data, analyze and report limitations.\nEthical reporting: Use anonymous classroom data and preserve uncertainty and exclusions."
+   }
+  },
+  {
+   "title": {
+    "zh": "完整調查",
+    "en": "Full investigation"
+   },
+   "body": {
+    "zh": "定義目標、收集相容數據、分析並報告限制。",
+    "en": "Define the target, collect compatible data, analyze and report limitations."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：定義目標、收集相容數據、分析並報告限制。",
+    "en": "Expected reasoning: Define the target, collect compatible data, analyze and report limitations."
+   }
+  },
+  {
+   "title": {
+    "zh": "適當報告",
+    "en": "Ethical reporting"
+   },
+   "body": {
+    "zh": "使用匿名課堂數據，保留不確定性及排除紀錄。",
+    "en": "Use anonymous classroom data and preserve uncertainty and exclusions."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：定義目標、收集相容數據、分析並報告限制。",
+    "en": "Expected reasoning: Define the target, collect compatible data, analyze and report limitations."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "甲班 10 人平均 80，乙班 30 人平均 60。合班平均是多少？",
+    "en": "Groups of 10 and 30 average 80 and 60. Find the pooled mean."
+   },
+   "steps": [
+    {
+     "zh": "總分 800 + 1800 = 2600，除以 40 得 65。",
+     "en": "Pool totals 800 + 1800 and divide by 40 for 65."
+    },
+    {
+     "zh": "以 60 為基準，四分之一的人高出 20 的平均差貢獻 5。",
+     "en": "Start at 60. A quarter of the group averages 20 more, adding 5 overall."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n總分 800 + 1800 = 2600，除以 40 得 65。\n以 60 為基準，四分之一的人高出 20 的平均差貢獻 5。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nPool totals 800 + 1800 and divide by 40 for 65.\nStart at 60. A quarter of the group averages 20 more, adding 5 overall."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+   },
+   "questionId": "c2-9-3-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+   },
+   "questionId": "c2-9-3-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+   },
+   "questionId": "c2-9-3-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "甲班 10 人平均 80，乙班 30 人平均 60。合班平均是多少？\n簡單平均兩班的平均分也得 65。",
+    "en": "Groups of 10 and 30 average 80 and 60. Find the pooled mean.\nA simple average of the two means also gives 65."
+   },
+   "steps": [
+    {
+     "zh": "簡單平均是 70，沒有反映班級人數。",
+     "en": "It gives 70 and ignores group sizes."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n簡單平均是 70，沒有反映班級人數。\n統計關聯本身不是因果結論。",
+    "en": "False\nIt gives 70 and ignores group sizes.\nA statistical association alone is not a causal conclusion."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 簡單平均是 70，沒有反映班級人數。",
+      "en": "Recheck the conditions. It gives 70 and ignores group sizes."
+     },
+     {
+      "zh": "答對了。 簡單平均是 70，沒有反映班級人數。",
+      "en": "Correct. It gives 70 and ignores group sizes."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+   },
+   "questionId": "c2-9-3-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+   },
+   "questionId": "c2-9-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+   },
+   "questionId": "c2-9-3-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+   },
+   "questionId": "c2-9-3-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+   },
+   "questionId": "c2-9-3-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+   },
+   "questionId": "c2-9-3-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+   },
+   "questionId": "c2-9-3-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+   },
+   "questionId": "c2-9-3-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion."
+   },
+   "questionId": "c2-9-3-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "推論前先說明調查問題、母體、抽樣及測量規則。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "State the survey question, population, sampling and measurement rules before drawing a conclusion.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c2-9-3-written-13"
+  }
+ ]
+}

@@ -1,0 +1,1205 @@
+{
+ "id": "probability-models",
+ "chapter": "skills-probability-statistics",
+ "kind": "skill",
+ "title": {
+  "zh": "選擇二項、超幾何與正態模型",
+  "en": "Choosing binomial, hypergeometric and normal models"
+ },
+ "path": "teaching/senior-math/skills/probability-models/",
+ "count": 15,
+ "summary": {
+  "zh": "先按假設及可能值選模型，再計概率或數字特徵。",
+  "en": "Choose a model from its assumptions and support before computing its probability or moments."
+ },
+ "parents": [
+  "s3-7-4",
+  "s3-7-5"
+ ],
+ "questions": [
+  {
+   "id": "skill-probability-models-example-1",
+   "number": 1,
+   "lessonId": "probability-models",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "三次獨立試驗成功概率同為 1/2，求恰好兩次成功概率。\n$n=3;\\ p=1/2$",
+    "en": "Three independent trials share success probability 1/2. Find the probability of exactly two successes.\n$n=3;\\ p=1/2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.375。",
+    "en": "The requested value is 0.375."
+   },
+   "steps": [
+    {
+     "zh": "計算兩次成功的位置組合。",
+     "en": "Count positions of the two successes."
+    },
+    {
+     "zh": "$P(X=2)=\\binom32(1/2)^2(1/2)$",
+     "en": "$P(X=2)=\\binom32(1/2)^2(1/2)$"
+    },
+    {
+     "zh": "$P(X=2)=3/8$",
+     "en": "$P(X=2)=3/8$"
+    },
+    {
+     "zh": "組合係數計算不同排列位置。",
+     "en": "The combination coefficient counts distinct arrangements."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "計算兩次成功的位置組合。",
+     "en": "Count positions of the two successes."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(X=2)=\\binom32(1/2)^2(1/2)$",
+     "en": "Start from this intermediate relation.\n$P(X=2)=\\binom32(1/2)^2(1/2)$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-models-example-2",
+   "number": 2,
+   "lessonId": "probability-models",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "袋有 3 紅 2 藍，不放回抽兩球，求兩紅概率。\n$N=5;\\ K=3;\\ n=2$",
+    "en": "A bag has 3 red and 2 blue. Draw two without replacement. Find the probability of two red.\n$N=5;\\ K=3;\\ n=2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.3。",
+    "en": "The requested value is 0.3."
+   },
+   "steps": [
+    {
+     "zh": "符合條件的二球組合除以全部二球組合。",
+     "en": "Count favorable pairs over all pairs."
+    },
+    {
+     "zh": "$P(X=2)=\\binom32/\\binom52$",
+     "en": "$P(X=2)=\\binom32/\\binom52$"
+    },
+    {
+     "zh": "$P(X=2)=3/10$",
+     "en": "$P(X=2)=3/10$"
+    },
+    {
+     "zh": "不放回會改變第二次概率。",
+     "en": "Without replacement changes the second probability."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "符合條件的二球組合除以全部二球組合。",
+     "en": "Count favorable pairs over all pairs."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(X=2)=\\binom32/\\binom52$",
+     "en": "Start from this intermediate relation.\n$P(X=2)=\\binom32/\\binom52$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-models-example-3",
+   "number": 3,
+   "lessonId": "probability-models",
+   "chapter": "skills-probability-statistics",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "由 3 紅 2 藍抽兩球，比較放回及不放回兩紅概率，解釋差異。\n$N=5;\\ K=3;\\ n=2$",
+    "en": "From 3 red and 2 blue, compare two-red probability with replacement and without replacement. Explain the gap.\n$N=5;\\ K=3;\\ n=2$"
+   },
+   "answer": {
+    "zh": "放回 9/25；不放回 3/10。",
+    "en": "With replacement 9/25; without replacement 3/10."
+   },
+   "steps": [
+    {
+     "zh": "檢查首次成功是否降低之後成功比例。",
+     "en": "Inspect whether the first success reduces the success fraction."
+    },
+    {
+     "zh": "$P_{with}=(3/5)^2=9/25$",
+     "en": "$P_{with}=(3/5)^2=9/25$"
+    },
+    {
+     "zh": "$P_{without}=(3/5)(2/4)=3/10$",
+     "en": "$P_{without}=(3/5)(2/4)=3/10$"
+    },
+    {
+     "zh": "首抽邊際概率相同，但相依性改變聯合概率。",
+     "en": "The marginal first-draw rate is identical but dependence changes the joint rate."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查首次成功是否降低之後成功比例。",
+     "en": "Inspect whether the first success reduces the success fraction."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P_{with}=(3/5)^2=9/25$",
+     "en": "Start from this intermediate relation.\n$P_{with}=(3/5)^2=9/25$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "檢查首次成功是否降低之後成功比例。",
+     "en": "Inspect whether the first success reduces the success fraction."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "首抽邊際概率相同，但相依性改變聯合概率。",
+     "en": "The marginal first-draw rate is identical but dependence changes the joint rate."
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-models-practice-4",
+   "number": 4,
+   "lessonId": "probability-models",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "X~Bin(5,0.2)，求 E(X)。\n$X\\sim\\operatorname{Bin}(5,0.2)$",
+    "en": "X~Bin(5,0.2). Find E(X).\n$X\\sim\\operatorname{Bin}(5,0.2)$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "把五個成功指示變量的期望相加。",
+     "en": "Add the expectations of five success indicators."
+    },
+    {
+     "zh": "$E(X)=np$",
+     "en": "$E(X)=np$"
+    },
+    {
+     "zh": "$E(X)=5(0.2)=1$",
+     "en": "$E(X)=5(0.2)=1$"
+    },
+    {
+     "zh": "預期次數不表示每次實際結果。",
+     "en": "The expected count need not describe every realization."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把五個成功指示變量的期望相加。",
+     "en": "Add the expectations of five success indicators."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$E(X)=np$",
+     "en": "Start from this intermediate relation.\n$E(X)=np$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-models-practice-5",
+   "number": 5,
+   "lessonId": "probability-models",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "進行四次獨立公平試驗，求零次成功概率。\n$n=4;\\ p=1/2$",
+    "en": "Four independent fair trials are made. Find the probability of no success.\n$n=4;\\ p=1/2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.0625。",
+    "en": "The requested value is 0.0625."
+   },
+   "steps": [
+    {
+     "zh": "每次試驗都須失敗。",
+     "en": "Every trial must fail."
+    },
+    {
+     "zh": "$P(X=0)=(1-p)^n$",
+     "en": "$P(X=0)=(1-p)^n$"
+    },
+    {
+     "zh": "$P(X=0)=1/16$",
+     "en": "$P(X=0)=1/16$"
+    },
+    {
+     "zh": "全失敗序列只有一個，不是四個。",
+     "en": "There is one all-failure sequence, not four."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "每次試驗都須失敗。",
+     "en": "Every trial must fail."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(X=0)=(1-p)^n$",
+     "en": "Start from this intermediate relation.\n$P(X=0)=(1-p)^n$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-models-practice-6",
+   "number": 6,
+   "lessonId": "probability-models",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "從小型有限袋不放回抽十次，成功次數必為二項分佈嗎？\n$\\text{finite population; no replacement}$",
+    "en": "Ten draws are without replacement from a small finite bag. Must their success count be binomial?\n$\\text{finite population; no replacement}$"
+   },
+   "answer": {
+    "zh": "不必；各抽取通常相依，條件成功概率也改變。",
+    "en": "No; draws are generally dependent and their conditional success probabilities change."
+   },
+   "steps": [
+    {
+     "zh": "不只檢查固定次數，也須檢查獨立性及共同概率。",
+     "en": "Check independence and common probability, not only fixed trial count."
+    },
+    {
+     "zh": "$P(R_2|R_1)=(K-1)/(N-1)$",
+     "en": "$P(R_2|R_1)=(K-1)/(N-1)$"
+    },
+    {
+     "zh": "$P(R_1)=K/N$",
+     "en": "$P(R_1)=K/N$"
+    },
+    {
+     "zh": "大母體近似須另有理據。",
+     "en": "A large-population approximation needs separate justification."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "不只檢查固定次數，也須檢查獨立性及共同概率。",
+     "en": "Check independence and common probability, not only fixed trial count."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(R_2|R_1)=(K-1)/(N-1)$",
+     "en": "Start from this intermediate relation.\n$P(R_2|R_1)=(K-1)/(N-1)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "不只檢查固定次數，也須檢查獨立性及共同概率。",
+     "en": "Check independence and common probability, not only fixed trial count."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "大母體近似須另有理據。",
+     "en": "A large-population approximation needs separate justification."
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-models-practice-7",
+   "number": 7,
+   "lessonId": "probability-models",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "X~Bin(4,1/4)，求 Var(X)。\n$X\\sim\\operatorname{Bin}(4,1/4)$",
+    "en": "X~Bin(4,1/4). Find Var(X).\n$X\\sim\\operatorname{Bin}(4,1/4)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.75。",
+    "en": "The requested value is 0.75."
+   },
+   "steps": [
+    {
+     "zh": "使用每個獨立伯努利試驗的方差。",
+     "en": "Use the Bernoulli variance for each independent trial."
+    },
+    {
+     "zh": "$\\operatorname{Var}(X)=np(1-p)$",
+     "en": "$\\operatorname{Var}(X)=np(1-p)$"
+    },
+    {
+     "zh": "$\\operatorname{Var}(X)=4(1/4)(3/4)=3/4$",
+     "en": "$\\operatorname{Var}(X)=4(1/4)(3/4)=3/4$"
+    },
+    {
+     "zh": "須保留因子 1−p。",
+     "en": "The factor 1−p must be retained."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用每個獨立伯努利試驗的方差。",
+     "en": "Use the Bernoulli variance for each independent trial."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\operatorname{Var}(X)=np(1-p)$",
+     "en": "Start from this intermediate relation.\n$\\operatorname{Var}(X)=np(1-p)$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-models-practice-8",
+   "number": 8,
+   "lessonId": "probability-models",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "由 4 紅 1 藍不放回選 3 球，紅球數可取哪些值？\n$N=5;\\ K=4;\\ n=3$",
+    "en": "From 4 red and 1 blue, choose 3 without replacement. What values can the red count take?\n$N=5;\\ K=4;\\ n=3$"
+   },
+   "answer": {
+    "zh": "只有 2 或 3。",
+    "en": "Only 2 or 3."
+   },
+   "steps": [
+    {
+     "zh": "同時考慮可用失敗物件及抽取數目。",
+     "en": "Respect available failures and the draw size."
+    },
+    {
+     "zh": "$\\max(0,n-(N-K))=2$",
+     "en": "$\\max(0,n-(N-K))=2$"
+    },
+    {
+     "zh": "$\\min(n,K)=3$",
+     "en": "$\\min(n,K)=3$"
+    },
+    {
+     "zh": "形式上的 0 至 n 範圍包含此袋不可能的結果。",
+     "en": "The formal range 0,…,n includes impossible counts in this bag."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "同時考慮可用失敗物件及抽取數目。",
+     "en": "Respect available failures and the draw size."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\max(0,n-(N-K))=2$",
+     "en": "Start from this intermediate relation.\n$\\max(0,n-(N-K))=2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "同時考慮可用失敗物件及抽取數目。",
+     "en": "Respect available failures and the draw size."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "形式上的 0 至 n 範圍包含此袋不可能的結果。",
+     "en": "The formal range 0,…,n includes impossible counts in this bag."
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-models-practice-9",
+   "number": 9,
+   "lessonId": "probability-models",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "X~N(10,4)，x=14 時求 z。\n$X\\sim N(10,4);\\ x=14$",
+    "en": "X~N(10,4). Find z for x=14.\n$X\\sim N(10,4);\\ x=14$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "先把方差開平方。",
+     "en": "Take the square root of the variance."
+    },
+    {
+     "zh": "$\\sigma=2$",
+     "en": "$\\sigma=2$"
+    },
+    {
+     "zh": "$z=(14-10)/2=2$",
+     "en": "$z=(14-10)/2=2$"
+    },
+    {
+     "zh": "正態分佈第二參數是方差，不是標準差。",
+     "en": "The second normal parameter is variance, not standard deviation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先把方差開平方。",
+     "en": "Take the square root of the variance."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\sigma=2$",
+     "en": "Start from this intermediate relation.\n$\\sigma=2$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-models-practice-10",
+   "number": 10,
+   "lessonId": "probability-models",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "對連續正態分佈，求 P(X=μ)。\n$X\\sim N(\\mu,\\sigma^2);\\ \\sigma>0$",
+    "en": "For a continuous normal distribution, find P(X=μ).\n$X\\sim N(\\mu,\\sigma^2);\\ \\sigma>0$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "區分密度高度及單點概率。",
+     "en": "Distinguish density height from point probability."
+    },
+    {
+     "zh": "$P(X=\\mu)=\\int_{\\mu}^{\\mu}f(x)\\,dx$",
+     "en": "$P(X=\\mu)=\\int_{\\mu}^{\\mu}f(x)\\,dx$"
+    },
+    {
+     "zh": "$P(X=\\mu)=0$",
+     "en": "$P(X=\\mu)=0$"
+    },
+    {
+     "zh": "最高密度不代表該單點有正概率。",
+     "en": "The peak density does not give positive mass at one point."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分密度高度及單點概率。",
+     "en": "Distinguish density height from point probability."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(X=\\mu)=\\int_{\\mu}^{\\mu}f(x)\\,dx$",
+     "en": "Start from this intermediate relation.\n$P(X=\\mu)=\\int_{\\mu}^{\\mu}f(x)\\,dx$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-models-practice-11",
+   "number": 11,
+   "lessonId": "probability-models",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "X~N(10,4)，Φ(1)=0.8413，求 P(X≤12)。\n$X\\sim N(10,4);\\ \\Phi(1)=0.8413$",
+    "en": "X~N(10,4), Φ(1)=0.8413. Find P(X≤12).\n$X\\sim N(10,4);\\ \\Phi(1)=0.8413$"
+   },
+   "answer": {
+    "zh": "所求值為 0.8413。",
+    "en": "The requested value is 0.8413."
+   },
+   "steps": [
+    {
+     "zh": "把門檻轉成標準分數。",
+     "en": "Convert the threshold to a standard score."
+    },
+    {
+     "zh": "$(12-10)/2=1$",
+     "en": "$(12-10)/2=1$"
+    },
+    {
+     "zh": "$P(X\\le12)=\\Phi(1)=0.8413$",
+     "en": "$P(X\\le12)=\\Phi(1)=0.8413$"
+    },
+    {
+     "zh": "使用所提供表值，不應自行增加精確位數。",
+     "en": "Use the provided table value rather than inventing extra precision."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把門檻轉成標準分數。",
+     "en": "Convert the threshold to a standard score."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$(12-10)/2=1$",
+     "en": "Start from this intermediate relation.\n$(12-10)/2=1$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-models-practice-12",
+   "number": 12,
+   "lessonId": "probability-models",
+   "chapter": "skills-probability-statistics",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "獨立嘗試成功概率為 1/2，求使至少一次成功概率≥0.95 的最小 n。\n$p=1/2;\\ P(X\\ge1)\\ge0.95$",
+    "en": "Independent attempts succeed with probability 1/2. Find the least n making at least one success probability ≥0.95.\n$p=1/2;\\ P(X\\ge1)\\ge0.95$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "使用補事件，並檢查相鄰整數。",
+     "en": "Use the complement and check neighboring integer values."
+    },
+    {
+     "zh": "$1-2^{-n}\\ge0.95$",
+     "en": "$1-2^{-n}\\ge0.95$"
+    },
+    {
+     "zh": "$n=4:15/16<0.95;\\ n=5:31/32\\ge0.95$",
+     "en": "$n=4:15/16<0.95;\\ n=5:31/32\\ge0.95$"
+    },
+    {
+     "zh": "實數下界須向上取整並檢查。",
+     "en": "A real-valued bound must be rounded up and checked."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用補事件，並檢查相鄰整數。",
+     "en": "Use the complement and check neighboring integer values."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$1-2^{-n}\\ge0.95$",
+     "en": "Start from this intermediate relation.\n$1-2^{-n}\\ge0.95$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-models-practice-13",
+   "number": 13,
+   "lessonId": "probability-models",
+   "chapter": "skills-probability-statistics",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "6 個物件恰有 2 紅，不放回抽取全部 6 個，紅球數的平均值及方差為何？\n$N=6;\\ K=2;\\ n=6$",
+    "en": "All 6 objects contain exactly 2 red; draw all 6 without replacement. What are the red-count mean and variance?\n$N=6;\\ K=2;\\ n=6$"
+   },
+   "answer": {
+    "zh": "平均值 2，方差 0；數目已固定。",
+    "en": "Mean 2, variance 0: the count is fixed."
+   },
+   "steps": [
+    {
+     "zh": "抽取全部物件的邊界不再有數目不確定性。",
+     "en": "At a census boundary, no uncertainty about the count remains."
+    },
+    {
+     "zh": "$P(X=2)=1$",
+     "en": "$P(X=2)=1$"
+    },
+    {
+     "zh": "$E(X)=2;\\ \\operatorname{Var}(X)=0$",
+     "en": "$E(X)=2;\\ \\operatorname{Var}(X)=0$"
+    },
+    {
+     "zh": "二項方差會為正，屬錯誤模型。",
+     "en": "The binomial variance would be positive and is the wrong model."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "抽取全部物件的邊界不再有數目不確定性。",
+     "en": "At a census boundary, no uncertainty about the count remains."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(X=2)=1$",
+     "en": "Start from this intermediate relation.\n$P(X=2)=1$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "抽取全部物件的邊界不再有數目不確定性。",
+     "en": "At a census boundary, no uncertainty about the count remains."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "二項方差會為正，屬錯誤模型。",
+     "en": "The binomial variance would be positive and is the wrong model."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-probability-models-1",
+   "number": 14,
+   "lessonId": "probability-models",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "由有限袋不放回抽兩次，哪個精確計數模型適用？\nA. 不檢查條件便用二項\nB. 超幾何\nC. 精確正態\nD. 各數目必定均勻",
+    "en": "Two draws from a finite bag are made without replacement. Which exact count model is appropriate?\nA. Binomial without checking conditions\nB. Hypergeometric\nC. Normal exactly\nD. Always uniform over counts"
+   },
+   "answer": {
+    "zh": "B. 超幾何",
+    "en": "B. Hypergeometric"
+   },
+   "steps": [
+    {
+     "zh": "追蹤有限母體的不放回抽樣。",
+     "en": "Track the finite population without replacement."
+    },
+    {
+     "zh": "$P(X=k)=\\binom Kk\\binom{N-K}{n-k}/\\binom Nn$",
+     "en": "$P(X=k)=\\binom Kk\\binom{N-K}{n-k}/\\binom Nn$"
+    },
+    {
+     "zh": "$\\max(0,n-N+K)\\le k\\le\\min(n,K)$",
+     "en": "$\\max(0,n-N+K)\\le k\\le\\min(n,K)$"
+    },
+    {
+     "zh": "每個樣本等可能不表示各成功數等可能。",
+     "en": "Individual samples may be equally likely while success counts are not."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "追蹤有限母體的不放回抽樣。",
+     "en": "Track the finite population without replacement."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(X=k)=\\binom Kk\\binom{N-K}{n-k}/\\binom Nn$",
+     "en": "Start from this intermediate relation.\n$P(X=k)=\\binom Kk\\binom{N-K}{n-k}/\\binom Nn$"
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 只因試驗次數固定便認為可用二項模型。",
+     "en": "A · Uses fixed trial count alone to justify a binomial model."
+    },
+    {
+     "zh": "C · 對有限計數使用精確連續正態模型。",
+     "en": "C · Uses an exact continuous normal model for finite counts."
+    },
+    {
+     "zh": "D · 假設樣本等可能便表示計數等可能。",
+     "en": "D · Assumes equally likely samples produce equally likely counts."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-probability-models-2",
+   "number": 15,
+   "lessonId": "probability-models",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "X~N(5,9)，標準差是多少？\n$X\\sim N(5,9)$\nA. 9\nB. 81\nC. 3\nD. 5",
+    "en": "X~N(5,9). What is its standard deviation?\n$X\\sim N(5,9)$\nA. 9\nB. 81\nC. 3\nD. 5"
+   },
+   "answer": {
+    "zh": "C. 3",
+    "en": "C. 3"
+   },
+   "steps": [
+    {
+     "zh": "第二參數讀作方差。",
+     "en": "Read the second parameter as variance."
+    },
+    {
+     "zh": "$\\sigma^2=9$",
+     "en": "$\\sigma^2=9$"
+    },
+    {
+     "zh": "$\\sigma=3$",
+     "en": "$\\sigma=3$"
+    },
+    {
+     "zh": "標準差為正平方根。",
+     "en": "Standard deviation is the positive square root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "第二參數讀作方差。",
+     "en": "Read the second parameter as variance."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\sigma^2=9$",
+     "en": "Start from this intermediate relation.\n$\\sigma^2=9$"
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 把正態方差參數當成標準差。",
+     "en": "A · Reads the normal variance parameter as standard deviation."
+    },
+    {
+     "zh": "B · 把方差平方，而非取正平方根。",
+     "en": "B · Squares variance instead of taking its positive square root."
+    },
+    {
+     "zh": "D · 混淆平均值及標準差。",
+     "en": "D · Confuses the mean with the standard deviation."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "選擇二項、超幾何與正態模型",
+    "en": "Choosing binomial, hypergeometric and normal models"
+   },
+   "body": {
+    "zh": "先按假設及可能值選模型，再計概率或數字特徵。",
+    "en": "Choose a model from its assumptions and support before computing its probability or moments."
+   },
+   "steps": [
+    {
+     "zh": "處理抽取全體及確定性邊界，標準化連續正態變量。",
+     "en": "Handle census and deterministic endpoints; standardize continuous normal variables."
+    }
+   ],
+   "notes": {
+    "zh": "機制決定模型",
+    "en": "Mechanism determines model"
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 只因試驗次數固定便認為可用二項模型。\nC · 對有限計數使用精確連續正態模型。\nD · 假設樣本等可能便表示計數等可能。",
+    "en": "A · Uses fixed trial count alone to justify a binomial model.\nC · Uses an exact continuous normal model for finite counts.\nD · Assumes equally likely samples produce equally likely counts."
+   },
+   "questionId": "diagnostic-probability-models-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 把正態方差參數當成標準差。\nB · 把方差平方，而非取正平方根。\nD · 混淆平均值及標準差。",
+    "en": "A · Reads the normal variance parameter as standard deviation.\nB · Squares variance instead of taking its positive square root.\nD · Confuses the mean with the standard deviation."
+   },
+   "questionId": "diagnostic-probability-models-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "對同一有限袋，預測放回及不放回成功次數分佈的差異。",
+    "en": "For the same finite bag, predict how success-count distributions differ with and without replacement."
+   },
+   "steps": [
+    {
+     "zh": "比較抽取 n 個的精確概率，留意有限母體使方差減少。",
+     "en": "Compare exact probabilities for n draws and note the finite-population variance reduction."
+    }
+   ],
+   "notes": {
+    "zh": "示例回答：不放回時，抽紅後成功比例下降。\n返回首個例題，找出遺漏條件，再不看解答完成一道新題。",
+    "en": "Sample response: without replacement the success fraction drops after a red draw.\nReturn to the first example, identify the missing condition, then solve one fresh task without viewing its solution."
+   }
+  },
+  {
+   "title": {
+    "zh": "機制決定模型",
+    "en": "Mechanism determines model"
+   },
+   "body": {
+    "zh": "模型是關於資料產生機制的聲稱，不只是熟悉公式。",
+    "en": "A model is a claim about how data are produced, not just a familiar formula."
+   },
+   "steps": [
+    {
+     "zh": "固定次數、獨立且共同概率的試驗不同於有限不放回抽樣。",
+     "en": "Fixed independent common-probability trials differ from finite sampling without replacement."
+    },
+    {
+     "zh": "$P_{HG}(X=k)=\\binom Kk\\binom{N-K}{n-k}/\\binom Nn$",
+     "en": "$P_{HG}(X=k)=\\binom Kk\\binom{N-K}{n-k}/\\binom Nn$"
+    },
+    {
+     "zh": "$E_{HG}(X)=nK/N;\\ \\operatorname{Var}_{HG}(X)=n(K/N)(1-K/N)(N-n)/(N-1)$",
+     "en": "$E_{HG}(X)=nK/N;\\ \\operatorname{Var}_{HG}(X)=n(K/N)(1-K/N)(N-n)/(N-1)$"
+    }
+   ],
+   "notes": {
+    "zh": "機制圖、精確概率表、可能值界及標準分數表示。",
+    "en": "Mechanism diagram, exact mass table, support bounds and standard-score representation."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$P(X=k)=\\binom nkp^k(1-p)^{n-k}$",
+    "en": "$P(X=k)=\\binom nkp^k(1-p)^{n-k}$"
+   },
+   "steps": [
+    {
+     "zh": "有限抽樣大小為整數，0≤K,n≤N；正態 σ>0，第二參數為方差。",
+     "en": "Finite-sampling sizes are integers with 0≤K,n≤N; normal σ>0 and its second parameter is variance."
+    },
+    {
+     "zh": "抽取全部物件時數目固定且方差為零，二項替代會錯失此邊界。",
+     "en": "Drawing every object gives a fixed count and zero variance; a binomial substitute would miss this boundary."
+    }
+   ],
+   "notes": {
+    "zh": "追問：追蹤有限母體的不放回抽樣。 再解釋 不檢查條件便用二項 為何不成立。\n追問：第二參數讀作方差。 再解釋 9 為何不成立。",
+    "en": "Follow-up: Track the finite population without replacement. Then explain why Binomial without checking conditions fails.\nFollow-up: Read the second parameter as variance. Then explain why 9 fails."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "袋中 2 紅 2 藍，不放回取 2 球。恰有 1 紅的概率？",
+    "en": "Draw two without replacement from two red and two blue. Find P(one red)."
+   },
+   "steps": [
+    {
+     "zh": "無序配對共 6 種，其中紅藍配對有 4 種，得 2/3。",
+     "en": "Four of six unordered pairs mix colours, giving 2/3."
+    },
+    {
+     "zh": "分紅藍與藍紅兩種順序，各有 (1/2)(2/3)。",
+     "en": "Add red–blue and blue–red, each of probability (1/2)(2/3)."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n無序配對共 6 種，其中紅藍配對有 4 種，得 2/3。\n分紅藍與藍紅兩種順序，各有 (1/2)(2/3)。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nFour of six unordered pairs mix colours, giving 2/3.\nAdd red–blue and blue–red, each of probability (1/2)(2/3)."
+   }
+  },
+  {
+   "title": {
+    "zh": "兩批樣本",
+    "en": "Two samples"
+   },
+   "body": {
+    "zh": "固定成功概率。先試 10 次，再增加 100 次。相對頻率一定更近理論值嗎？",
+    "en": "Fix the success probability. Try 10 trials and add 100. Must the relative frequency get closer?"
+   },
+   "steps": [
+    {
+     "zh": "有限樣本仍會有波動，個別一步沒有保證。",
+     "en": "Finite samples fluctuate. No single update guarantees improvement."
+    }
+   ],
+   "notes": {
+    "zh": "使用示範中的實際頻數，分開記錄次數和比例。",
+    "en": "Record the actual counts and proportions separately."
+   },
+   "interactive": {
+    "type": "probability"
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "計算兩次成功的位置組合。",
+    "en": "Count positions of the two successes."
+   },
+   "questionId": "skill-probability-models-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "符合條件的二球組合除以全部二球組合。",
+    "en": "Count favorable pairs over all pairs."
+   },
+   "questionId": "skill-probability-models-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查首次成功是否降低之後成功比例。",
+    "en": "Inspect whether the first success reduces the success fraction."
+   },
+   "questionId": "skill-probability-models-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "袋中 2 紅 2 藍，不放回取 2 球。恰有 1 紅的概率？\n放回抽樣後仍是 2/3。",
+    "en": "Draw two without replacement from two red and two blue. Find P(one red).\nWith replacement it is still 2/3."
+   },
+   "steps": [
+    {
+     "zh": "兩次獨立，兩個順序各佔 1/4。",
+     "en": "With independence the two orders each have probability 1/4."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n兩次獨立，兩個順序各佔 1/4。\n只因次數固定便選二項。\n把正態方差當成標準差。",
+    "en": "False\nWith independence the two orders each have probability 1/4.\nChoosing binomial from fixed n alone.\nUsing normal variance as its standard deviation."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 兩次獨立，兩個順序各佔 1/4。",
+      "en": "Recheck the conditions. With independence the two orders each have probability 1/4."
+     },
+     {
+      "zh": "答對了。 兩次獨立，兩個順序各佔 1/4。",
+      "en": "Correct. With independence the two orders each have probability 1/4."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把五個成功指示變量的期望相加。",
+    "en": "Add the expectations of five success indicators."
+   },
+   "questionId": "skill-probability-models-practice-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "每次試驗都須失敗。",
+    "en": "Every trial must fail."
+   },
+   "questionId": "skill-probability-models-practice-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "不只檢查固定次數，也須檢查獨立性及共同概率。",
+    "en": "Check independence and common probability, not only fixed trial count."
+   },
+   "questionId": "skill-probability-models-practice-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用每個獨立伯努利試驗的方差。",
+    "en": "Use the Bernoulli variance for each independent trial."
+   },
+   "questionId": "skill-probability-models-practice-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "同時考慮可用失敗物件及抽取數目。",
+    "en": "Respect available failures and the draw size."
+   },
+   "questionId": "skill-probability-models-practice-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先把方差開平方。",
+    "en": "Take the square root of the variance."
+   },
+   "questionId": "skill-probability-models-practice-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分密度高度及單點概率。",
+    "en": "Distinguish density height from point probability."
+   },
+   "questionId": "skill-probability-models-practice-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把門檻轉成標準分數。",
+    "en": "Convert the threshold to a standard score."
+   },
+   "questionId": "skill-probability-models-practice-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用補事件，並檢查相鄰整數。",
+    "en": "Use the complement and check neighboring integer values."
+   },
+   "questionId": "skill-probability-models-practice-12"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "令 n=N，解釋不放回時為何只可能有 K 次成功。",
+    "en": "Set n=N and explain why only K successes are possible without replacement."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "課末：全抽六個物件且其中兩紅時，X 必為 2，方差為零。",
+    "en": "Exit: when drawing all six objects with two reds, X=2 surely and variance is zero."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "抽取全部物件的邊界不再有數目不確定性。\n表示法及條件\n連貫數學推理",
+    "en": "At a census boundary, no uncertainty about the count remains.\nRepresentation and conditions\nConnected mathematical reasoning"
+   },
+   "questionId": "skill-probability-models-practice-13"
+  }
+ ]
+}

@@ -1,0 +1,1100 @@
+{
+ "id": "s2-4-4",
+ "chapter": "s2-4",
+ "kind": "lesson",
+ "title": {
+  "zh": "數學歸納法",
+  "en": "Mathematical induction"
+ },
+ "path": "teaching/senior-math/lessons/s2-4-4/",
+ "count": 13,
+ "summary": {
+  "zh": "用已驗證的起點、明確歸納假設及有效歸納步驟建立證明。",
+  "en": "Build proofs with a verified base, an explicit induction hypothesis and a valid step."
+ },
+ "questions": [
+  {
+   "id": "s2-4-4-example-1",
+   "number": 1,
+   "lessonId": "s2-4-4",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "用歸納法證明平移整數求和式。\n$\\sum_{j=1}^n(j+2)=n(2)+n(n+1)/2$",
+    "en": "Prove the shifted-integer sum by induction.\n$\\sum_{j=1}^n(j+2)=n(2)+n(n+1)/2$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$S_n=2n+n(n+1)/2$",
+    "en": "The requested relation or conclusion is shown below.\n$S_n=2n+n(n+1)/2$"
+   },
+   "steps": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n=1:1+2=2+1$",
+     "en": "Apply the stated relation and retain its conditions.\n$n=1:1+2=2+1$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_{k+1}=2k+k(k+1)/2+k+1+2$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_{k+1}=2k+k(k+1)/2+k+1+2$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_{k+1}=2(k+1)+(k+1)(k+2)/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_{k+1}=2(k+1)+(k+1)(k+2)/2$"
+    },
+    {
+     "zh": "新增的平移項須包含固定常數。",
+     "en": "The next shifted term includes the fixed constant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S(k+1)=S(k)+k+1+t$",
+     "en": "Use this intermediate relation.\n$S(k+1)=S(k)+k+1+t$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-4-4-example-2",
+   "number": 2,
+   "lessonId": "s2-4-4",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "以 t 為起點，證明所有整數 n≥t，2ⁿ≥n+1。\n$t=3$",
+    "en": "Prove 2ⁿ≥n+1 for every integer n≥t, using t as the base.\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$2^n\\ge n+1\\quad(n\\ge3)$",
+    "en": "The requested relation or conclusion is shown below.\n$2^n\\ge n+1\\quad(n\\ge3)$"
+   },
+   "steps": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n=3:2^{3}=8≥4$",
+     "en": "Apply the stated relation and retain its conditions.\n$n=3:2^{3}=8≥4$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2^{k+1}≥2(k+1)≥k+2$",
+     "en": "Apply the stated relation and retain its conditions.\n$2^{k+1}≥2(k+1)≥k+2$"
+    },
+    {
+     "zh": "明確起始驗證及歸納步驟只涵蓋指定範圍。",
+     "en": "The explicit base check and the induction step cover only the stated domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "使用此中間關係式。\n$2^{k+1}=2·2^k$",
+     "en": "Use this intermediate relation.\n$2^{k+1}=2·2^k$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-4-4-example-3",
+   "number": 3,
+   "lessonId": "s2-4-4",
+   "chapter": "s2-4",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "反證所有非負整數 n，n²+n+t 都是質數的命題。\n$t=4$",
+    "en": "Disprove the claim that n²+n+t is prime for every nonnegative integer n.\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$n=4:n^2+n+t=4·6$",
+    "en": "The requested relation or conclusion is shown below.\n$n=4:n^2+n+t=4·6$"
+   },
+   "steps": [
+    {
+     "zh": "找一個符合範圍的反例。",
+     "en": "Find one valid counterexample."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n=4 ⇒ n^2+n+t=4(6)$",
+     "en": "Apply the stated relation and retain its conditions.\n$n=4 ⇒ n^2+n+t=4(6)$"
+    },
+    {
+     "zh": "兩因子均大於一，因此此值為合數。",
+     "en": "Both factors exceed one, so the expression is composite."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找一個符合範圍的反例。",
+     "en": "Find one valid counterexample."
+    },
+    {
+     "zh": "嘗試 n=t。",
+     "en": "Try n=t."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-4-4-written-4",
+   "number": 4,
+   "lessonId": "s2-4-4",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "用歸納法證明平移整數求和式。\n$\\sum_{j=1}^n(j+5)=n(5)+n(n+1)/2$",
+    "en": "Prove the shifted-integer sum by induction.\n$\\sum_{j=1}^n(j+5)=n(5)+n(n+1)/2$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$S_n=5n+n(n+1)/2$",
+    "en": "The requested relation or conclusion is shown below.\n$S_n=5n+n(n+1)/2$"
+   },
+   "steps": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n=1:1+5=5+1$",
+     "en": "Apply the stated relation and retain its conditions.\n$n=1:1+5=5+1$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_{k+1}=5k+k(k+1)/2+k+1+5$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_{k+1}=5k+k(k+1)/2+k+1+5$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_{k+1}=5(k+1)+(k+1)(k+2)/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_{k+1}=5(k+1)+(k+1)(k+2)/2$"
+    },
+    {
+     "zh": "新增的平移項須包含固定常數。",
+     "en": "The next shifted term includes the fixed constant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S(k+1)=S(k)+k+1+t$",
+     "en": "Use this intermediate relation.\n$S(k+1)=S(k)+k+1+t$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-4-4-written-5",
+   "number": 5,
+   "lessonId": "s2-4-4",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "證明奇數求和公式。\n$1+3+\\cdots+(2n-1)=n^2$",
+    "en": "Prove the odd-number sum identity.\n$1+3+\\cdots+(2n-1)=n^2$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$S_n=n^2$",
+    "en": "The requested relation or conclusion is shown below.\n$S_n=n^2$"
+   },
+   "steps": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n=1:\\ 1=1$",
+     "en": "Apply the stated relation and retain its conditions.\n$n=1:\\ 1=1$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_{k+1}=k^2+2k+1=(k+1)^2$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_{k+1}=k^2+2k+1=(k+1)^2$"
+    },
+    {
+     "zh": "新增的奇數項是2k+1，不是2k−1。",
+     "en": "The newly added odd term is 2k+1, not 2k−1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_{k+1}=S_k+2k+1$",
+     "en": "Use this intermediate relation.\n$S_{k+1}=S_k+2k+1$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-4-4-written-6",
+   "number": 6,
+   "lessonId": "s2-4-4",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "證明有限二次冪求和公式。\n$1+2+\\cdots+2^{n-1}=2^n-1$",
+    "en": "Prove the finite power-of-two identity.\n$1+2+\\cdots+2^{n-1}=2^n-1$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$S_n=2^n-1$",
+    "en": "The requested relation or conclusion is shown below.\n$S_n=2^n-1$"
+   },
+   "steps": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n=1:\\ 1=2-1$",
+     "en": "Apply the stated relation and retain its conditions.\n$n=1:\\ 1=2-1$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_{k+1}=2^k-1+2^k=2^{k+1}-1$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_{k+1}=2^k-1+2^k=2^{k+1}-1$"
+    },
+    {
+     "zh": "n 項和的最高指數是 n−1。",
+     "en": "At n terms the highest exponent is n−1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_{k+1}=S_k+2^k$",
+     "en": "Use this intermediate relation.\n$S_{k+1}=S_k+2^k$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-4-4-written-7",
+   "number": 7,
+   "lessonId": "s2-4-4",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "證明所有 n≥1，n³−n+3tn 可被3整除。\n$t=8$",
+    "en": "Prove n³−n+3tn is divisible by 3 for all n≥1.\n$t=8$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$3 | (n^3−n+3tn)$",
+    "en": "The requested relation or conclusion is shown below.\n$3 | (n^3−n+3tn)$"
+   },
+   "steps": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f(1)=3(8)$",
+     "en": "Apply the stated relation and retain its conditions.\n$f(1)=3(8)$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f(k+1)=f(k)+3k(k+1)+3(8)$",
+     "en": "Apply the stated relation and retain its conditions.\n$f(k+1)=f(k)+3k(k+1)+3(8)$"
+    },
+    {
+     "zh": "起始值及增量均為3的倍數。",
+     "en": "Both the base and the increment are multiples of three."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f(k+1)−f(k)=3k(k+1)+3t$",
+     "en": "Use this intermediate relation.\n$f(k+1)−f(k)=3k(k+1)+3t$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-4-4-written-8",
+   "number": 8,
+   "lessonId": "s2-4-4",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "證明所有 n≥1，n³−n+3tn 可被3整除。\n$t=9$",
+    "en": "Prove n³−n+3tn is divisible by 3 for all n≥1.\n$t=9$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$3 | (n^3−n+3tn)$",
+    "en": "The requested relation or conclusion is shown below.\n$3 | (n^3−n+3tn)$"
+   },
+   "steps": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f(1)=3(9)$",
+     "en": "Apply the stated relation and retain its conditions.\n$f(1)=3(9)$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f(k+1)=f(k)+3k(k+1)+3(9)$",
+     "en": "Apply the stated relation and retain its conditions.\n$f(k+1)=f(k)+3k(k+1)+3(9)$"
+    },
+    {
+     "zh": "起始值及增量均為3的倍數。",
+     "en": "Both the base and the increment are multiples of three."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f(k+1)−f(k)=3k(k+1)+3t$",
+     "en": "Use this intermediate relation.\n$f(k+1)−f(k)=3k(k+1)+3t$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-4-4-written-9",
+   "number": 9,
+   "lessonId": "s2-4-4",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "以 t 為起點，證明所有整數 n≥t，2ⁿ≥n+1。\n$t=10$",
+    "en": "Prove 2ⁿ≥n+1 for every integer n≥t, using t as the base.\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$2^n\\ge n+1\\quad(n\\ge10)$",
+    "en": "The requested relation or conclusion is shown below.\n$2^n\\ge n+1\\quad(n\\ge10)$"
+   },
+   "steps": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n=10:2^{10}=1024≥11$",
+     "en": "Apply the stated relation and retain its conditions.\n$n=10:2^{10}=1024≥11$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2^{k+1}≥2(k+1)≥k+2$",
+     "en": "Apply the stated relation and retain its conditions.\n$2^{k+1}≥2(k+1)≥k+2$"
+    },
+    {
+     "zh": "明確起始驗證及歸納步驟只涵蓋指定範圍。",
+     "en": "The explicit base check and the induction step cover only the stated domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "使用此中間關係式。\n$2^{k+1}=2·2^k$",
+     "en": "Use this intermediate relation.\n$2^{k+1}=2·2^k$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-4-4-written-10",
+   "number": 10,
+   "lessonId": "s2-4-4",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "用歸納法證明此縮放裂項公式。\n$\\sum_{j=1}^n11/[j(j+1)]=11n/(n+1)$",
+    "en": "Prove the scaled telescoping identity by induction.\n$\\sum_{j=1}^n11/[j(j+1)]=11n/(n+1)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$S_n=11n/(n+1)$",
+    "en": "The requested relation or conclusion is shown below.\n$S_n=11n/(n+1)$"
+   },
+   "steps": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n=1:11/2=11/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$n=1:11/2=11/2$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_{k+1}=11k/(k+1)+11/[(k+1)(k+2)]=11(k+1)/(k+2)$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_{k+1}=11k/(k+1)+11/[(k+1)(k+2)]=11(k+1)/(k+2)$"
+    },
+    {
+     "zh": "固定因子須保留在新增項及目標式。",
+     "en": "The constant factor remains in the added term and target."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S(k+1)=S(k)+t/[(k+1)(k+2)]$",
+     "en": "Use this intermediate relation.\n$S(k+1)=S(k)+t/[(k+1)(k+2)]$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-4-4-written-11",
+   "number": 11,
+   "lessonId": "s2-4-4",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "反證所有非負整數 n，n²+n+t 都是質數的命題。\n$t=12$",
+    "en": "Disprove the claim that n²+n+t is prime for every nonnegative integer n.\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$n=12:n^2+n+t=12·14$",
+    "en": "The requested relation or conclusion is shown below.\n$n=12:n^2+n+t=12·14$"
+   },
+   "steps": [
+    {
+     "zh": "找一個符合範圍的反例。",
+     "en": "Find one valid counterexample."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n=12 ⇒ n^2+n+t=12(14)$",
+     "en": "Apply the stated relation and retain its conditions.\n$n=12 ⇒ n^2+n+t=12(14)$"
+    },
+    {
+     "zh": "兩因子均大於一，因此此值為合數。",
+     "en": "Both factors exceed one, so the expression is composite."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找一個符合範圍的反例。",
+     "en": "Find one valid counterexample."
+    },
+    {
+     "zh": "嘗試 n=t。",
+     "en": "Try n=t."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-4-4-written-12",
+   "number": 12,
+   "lessonId": "s2-4-4",
+   "chapter": "s2-4",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "用歸納法證明此縮放裂項公式。\n$\\sum_{j=1}^n13/[j(j+1)]=13n/(n+1)$",
+    "en": "Prove the scaled telescoping identity by induction.\n$\\sum_{j=1}^n13/[j(j+1)]=13n/(n+1)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$S_n=13n/(n+1)$",
+    "en": "The requested relation or conclusion is shown below.\n$S_n=13n/(n+1)$"
+   },
+   "steps": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n=1:13/2=13/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$n=1:13/2=13/2$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_{k+1}=13k/(k+1)+13/[(k+1)(k+2)]=13(k+1)/(k+2)$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_{k+1}=13k/(k+1)+13/[(k+1)(k+2)]=13(k+1)/(k+2)$"
+    },
+    {
+     "zh": "固定因子須保留在新增項及目標式。",
+     "en": "The constant factor remains in the added term and target."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+     "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S(k+1)=S(k)+t/[(k+1)(k+2)]$",
+     "en": "Use this intermediate relation.\n$S(k+1)=S(k)+t/[(k+1)(k+2)]$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s2-4-4-written-13",
+   "number": 13,
+   "lessonId": "s2-4-4",
+   "chapter": "s2-4",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "反證所有非負整數 n，n²+n+t 都是質數的命題。\n$t=14$",
+    "en": "Disprove the claim that n²+n+t is prime for every nonnegative integer n.\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$n=14:n^2+n+t=14·16$",
+    "en": "The requested relation or conclusion is shown below.\n$n=14:n^2+n+t=14·16$"
+   },
+   "steps": [
+    {
+     "zh": "找一個符合範圍的反例。",
+     "en": "Find one valid counterexample."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n=14 ⇒ n^2+n+t=14(16)$",
+     "en": "Apply the stated relation and retain its conditions.\n$n=14 ⇒ n^2+n+t=14(16)$"
+    },
+    {
+     "zh": "兩因子均大於一，因此此值為合數。",
+     "en": "Both factors exceed one, so the expression is composite."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找一個符合範圍的反例。",
+     "en": "Find one valid counterexample."
+    },
+    {
+     "zh": "嘗試 n=t。",
+     "en": "Try n=t."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "數學歸納法",
+    "en": "Mathematical induction"
+   },
+   "body": {
+    "zh": "用已驗證的起點、明確歸納假設及有效歸納步驟建立證明。",
+    "en": "Build proofs with a verified base, an explicit induction hypothesis and a valid step."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：用已驗證的起點、明確歸納假設及有效歸納步驟建立證明。\n適用條件：歸納法只證明從起點開始、指定整數範圍內的命題。",
+    "en": "Defining relation: Build proofs with a verified base, an explicit induction hypothesis and a valid step.\nConditions: Induction proves a statement only for the specified integer domain starting at the base case."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "用已驗證的起點、明確歸納假設及有效歸納步驟建立證明。",
+    "en": "Build proofs with a verified base, an explicit induction hypothesis and a valid step."
+   },
+   "steps": [
+    {
+     "zh": "$P(n_0)\\land[P(k)\\Rightarrow P(k+1)]$",
+     "en": "$P(n_0)\\land[P(k)\\Rightarrow P(k+1)]$"
+    }
+   ],
+   "notes": {
+    "zh": "驗算很多例子不能代替歸納步驟。",
+    "en": "Checking many examples does not establish the induction step."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "歸納法只證明從起點開始、指定整數範圍內的命題。",
+    "en": "Induction proves a statement only for the specified integer domain starting at the base case."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "驗算很多例子不能代替歸納步驟。",
+    "en": "Checking many examples does not establish the induction step."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "證明首 n 個正奇數的和是 n²。",
+    "en": "Prove that the first n positive odd numbers sum to n²."
+   },
+   "steps": [
+    {
+     "zh": "首項成立。若和為 k²，加 2k + 1 就得 (k + 1)²。",
+     "en": "Start at 1. From a sum of k² add 2k + 1 to obtain (k + 1)²."
+    },
+    {
+     "zh": "等差數列的平均是 [1 + (2n − 1)]/2 = n，共 n 項。",
+     "en": "The arithmetic mean is [1 + (2n − 1)]/2 = n across n terms."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n首項成立。若和為 k²，加 2k + 1 就得 (k + 1)²。\n等差數列的平均是 [1 + (2n − 1)]/2 = n，共 n 項。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nStart at 1. From a sum of k² add 2k + 1 to obtain (k + 1)².\nThe arithmetic mean is [1 + (2n − 1)]/2 = n across n terms."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+    "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+   },
+   "questionId": "s2-4-4-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+    "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+   },
+   "questionId": "s2-4-4-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找一個符合範圍的反例。",
+    "en": "Find one valid counterexample."
+   },
+   "questionId": "s2-4-4-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "證明首 n 個正奇數的和是 n²。\n只證明由 k 推出 k + 1 已足夠。",
+    "en": "Prove that the first n positive odd numbers sum to n².\nThe implication from k to k + 1 alone suffices."
+   },
+   "steps": [
+    {
+     "zh": "還要有起始成立的一項。",
+     "en": "The induction still needs a valid base case."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n還要有起始成立的一項。\n驗算很多例子不能代替歸納步驟。",
+    "en": "False\nThe induction still needs a valid base case.\nChecking many examples does not establish the induction step."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 還要有起始成立的一項。",
+      "en": "Recheck the conditions. The induction still needs a valid base case."
+     },
+     {
+      "zh": "答對了。 還要有起始成立的一項。",
+      "en": "Correct. The induction still needs a valid base case."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+    "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+   },
+   "questionId": "s2-4-4-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+    "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+   },
+   "questionId": "s2-4-4-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+    "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+   },
+   "questionId": "s2-4-4-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+    "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+   },
+   "questionId": "s2-4-4-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+    "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+   },
+   "questionId": "s2-4-4-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+    "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+   },
+   "questionId": "s2-4-4-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+    "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+   },
+   "questionId": "s2-4-4-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找一個符合範圍的反例。",
+    "en": "Find one valid counterexample."
+   },
+   "questionId": "s2-4-4-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "驗證起始情況，假設 k 時成立，再證明 k+1 時成立。",
+    "en": "Verify the base case, assume the claim at k, and prove it at k+1."
+   },
+   "questionId": "s2-4-4-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找一個符合範圍的反例。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Find one valid counterexample.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s2-4-4-written-13"
+  }
+ ]
+}

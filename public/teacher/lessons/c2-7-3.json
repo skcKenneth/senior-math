@@ -1,0 +1,972 @@
+{
+ "id": "c2-7-3",
+ "chapter": "c2-7",
+ "kind": "lesson",
+ "title": {
+  "zh": "複數的三角表示（星號選學）",
+  "en": "Trigonometric representation of complex numbers (starred)"
+ },
+ "path": "teaching/senior-math/lessons/c2-7-3/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握複數的三角表示（星號選學）。",
+  "en": "Build understanding of trigonometric representation of complex numbers (starred) through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c2-7-3-example-1",
+   "number": 1,
+   "lessonId": "c2-7-3",
+   "chapter": "c2-7",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "寫出三角表示。\n$z=2i$",
+    "en": "Give a polar representation.\n$z=2i$"
+   },
+   "answer": {
+    "zh": "2(cos(π/2)+i sin(π/2))。",
+    "en": "2(cos(π/2)+i sin(π/2))."
+   },
+   "steps": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "$|z|=2,\\quad\\arg z=\\pi/2+2n\\pi$",
+     "en": "$|z|=2,\\quad\\arg z=\\pi/2+2n\\pi$"
+    },
+    {
+     "zh": "所選幅角是無限多個代表之一。",
+     "en": "A chosen argument is one representative from infinitely many."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "點在正虛軸。",
+     "en": "The point lies on the positive imaginary axis."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-3-example-2",
+   "number": 2,
+   "lessonId": "c2-7-3",
+   "chapter": "c2-7",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求乘積的模。\n$|z_1|=2,\\quad|z_2|=3$",
+    "en": "Find the modulus of the product.\n$|z_1|=2,\\quad|z_2|=3$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "$|z_1z_2|=|z_1||z_2|=6$",
+     "en": "$|z_1z_2|=|z_1||z_2|=6$"
+    },
+    {
+     "zh": "幅角相加，長度相乘。",
+     "en": "Arguments add, but lengths multiply."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "相乘會把模相乘。",
+     "en": "Multiplication multiplies moduli."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-3-example-3",
+   "number": 3,
+   "lessonId": "c2-7-3",
+   "chapter": "c2-7",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "為何零沒有唯一決定的幅角？\n$0=0(\\cos\\theta+i\\sin\\theta)$",
+    "en": "Why does zero have no uniquely defined argument?\n$0=0(\\cos\\theta+i\\sin\\theta)$"
+   },
+   "answer": {
+    "zh": "模為零，任何 θ 均得到零。",
+    "en": "Every θ gives zero because the modulus is zero."
+   },
+   "steps": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "$0\\cos\\theta=0,\\quad0\\sin\\theta=0$",
+     "en": "$0\\cos\\theta=0,\\quad0\\sin\\theta=0$"
+    },
+    {
+     "zh": "幅角描述方向，要求複數非零。",
+     "en": "Argument describes a direction and requires a nonzero complex number."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "考慮原點與不同射線的位置。",
+     "en": "Look at the position of the origin relative to rays."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-3-written-4",
+   "number": 4,
+   "lessonId": "c2-7-3",
+   "chapter": "c2-7",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "寫出三角表示。\n$z=3i$",
+    "en": "Give a polar representation.\n$z=3i$"
+   },
+   "answer": {
+    "zh": "3(cos(π/2)+i sin(π/2))。",
+    "en": "3(cos(π/2)+i sin(π/2))."
+   },
+   "steps": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "$|z|=3,\\quad\\arg z=\\pi/2+2n\\pi$",
+     "en": "$|z|=3,\\quad\\arg z=\\pi/2+2n\\pi$"
+    },
+    {
+     "zh": "所選幅角是無限多個代表之一。",
+     "en": "A chosen argument is one representative from infinitely many."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "點在正虛軸。",
+     "en": "The point lies on the positive imaginary axis."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-3-number-5",
+   "number": 5,
+   "lessonId": "c2-7-3",
+   "chapter": "c2-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求乘積的模。\n$|z_1|=3,\\quad|z_2|=3$",
+    "en": "Find the modulus of the product.\n$|z_1|=3,\\quad|z_2|=3$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "$|z_1z_2|=|z_1||z_2|=9$",
+     "en": "$|z_1z_2|=|z_1||z_2|=9$"
+    },
+    {
+     "zh": "幅角相加，長度相乘。",
+     "en": "Arguments add, but lengths multiply."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "相乘會把模相乘。",
+     "en": "Multiplication multiplies moduli."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-3-number-6",
+   "number": 6,
+   "lessonId": "c2-7-3",
+   "chapter": "c2-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "用棣美弗公式求實部。\n$[3(\\cos(\\pi/3)+i\\sin(\\pi/3))]^3$",
+    "en": "Find the real part using de Moivre’s formula.\n$[3(\\cos(\\pi/3)+i\\sin(\\pi/3))]^3$"
+   },
+   "answer": {
+    "zh": "所求值為 -27。",
+    "en": "The requested value is -27."
+   },
+   "steps": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "$27(\\cos\\pi+i\\sin\\pi)=-27$",
+     "en": "$27(\\cos\\pi+i\\sin\\pi)=-27$"
+    },
+    {
+     "zh": "模乘方時必須同時把角乘相應倍數。",
+     "en": "The angle multiplication must accompany the modulus power."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "模取三次方，角乘三。",
+     "en": "Cube the modulus and triple the angle."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-3-written-7",
+   "number": 7,
+   "lessonId": "c2-7-3",
+   "chapter": "c2-7",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "以三角或代數形式列出 1 的兩個平方根。\n$z^2=1$",
+    "en": "List the two square roots of 1 in polar or algebraic form.\n$z^2=1$"
+   },
+   "answer": {
+    "zh": "1 及 −1。",
+    "en": "1 and −1."
+   },
+   "steps": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "$|z|=1,\\quad2\\theta=2n\\pi\\Rightarrow\\theta=n\\pi$",
+     "en": "$|z|=1,\\quad2\\theta=2n\\pi\\Rightarrow\\theta=n\\pi$"
+    },
+    {
+     "zh": "只用幅角零會漏掉一根。",
+     "en": "Using only argument zero would miss one root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "把不同整周代表的幅角一併除以二。",
+     "en": "Halve the arguments, including different full-turn representatives."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-3-number-8",
+   "number": 8,
+   "lessonId": "c2-7-3",
+   "chapter": "c2-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求商的模。\n$|z_1|=9,\\quad|z_2|=3$",
+    "en": "Find the modulus of the quotient.\n$|z_1|=9,\\quad|z_2|=3$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "$|z_1/z_2|=|z_1|/|z_2|=3$",
+     "en": "$|z_1/z_2|=|z_1|/|z_2|=3$"
+    },
+    {
+     "zh": "相除時幅角相減。",
+     "en": "Arguments subtract under division."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "除數必須非零。",
+     "en": "The divisor must be nonzero."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-3-written-9",
+   "number": 9,
+   "lessonId": "c2-7-3",
+   "chapter": "c2-7",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "同一正模下，幅角 θ 與 θ+2π 代表不同複數嗎？說明。",
+    "en": "Are arguments θ and θ+2π different complex numbers at the same positive modulus? Explain."
+   },
+   "answer": {
+    "zh": "不是；一整周不改變正弦與餘弦。",
+    "en": "No; sine and cosine are unchanged by one full turn."
+   },
+   "steps": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "$r(\\cos(\\theta+2\\pi)+i\\sin(\\theta+2\\pi))=r(\\cos\\theta+i\\sin\\theta)$",
+     "en": "$r(\\cos(\\theta+2\\pi)+i\\sin(\\theta+2\\pi))=r(\\cos\\theta+i\\sin\\theta)$"
+    },
+    {
+     "zh": "複數固定，但表示法不唯一。",
+     "en": "A representation is not unique even though the complex number is fixed."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "比較實部與虛部。",
+     "en": "Compare both real and imaginary parts."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-3-written-10",
+   "number": 10,
+   "lessonId": "c2-7-3",
+   "chapter": "c2-7",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "列出一的所有立方根。\n$z^3=1$",
+    "en": "List all cube roots of unity.\n$z^3=1$"
+   },
+   "answer": {
+    "zh": "1、−1/2+i√3/2、−1/2−i√3/2。",
+    "en": "1, −1/2+i√3/2, −1/2−i√3/2."
+   },
+   "steps": [
+    {
+     "zh": "取模一，把三個不同整周幅角除三。",
+     "en": "Use modulus one and divide three distinct full-turn arguments by three."
+    },
+    {
+     "zh": "$|z|=1;\\quad\\theta=0,2\\pi/3,4\\pi/3$",
+     "en": "$|z|=1;\\quad\\theta=0,2\\pi/3,4\\pi/3$"
+    },
+    {
+     "zh": "三點互異，並涵蓋三次方程的全部根。",
+     "en": "The three resulting points are distinct and exhaust the degree-three equation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "取模一，把三個不同整周幅角除三。",
+     "en": "Use modulus one and divide three distinct full-turn arguments by three."
+    },
+    {
+     "zh": "幅角以 2π 為模重複。",
+     "en": "Arguments repeat modulo 2π."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-3-written-11",
+   "number": 11,
+   "lessonId": "c2-7-3",
+   "chapter": "c2-7",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "寫出三角表示。\n$z=4i$",
+    "en": "Give a polar representation.\n$z=4i$"
+   },
+   "answer": {
+    "zh": "4(cos(π/2)+i sin(π/2))。",
+    "en": "4(cos(π/2)+i sin(π/2))."
+   },
+   "steps": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "$|z|=4,\\quad\\arg z=\\pi/2+2n\\pi$",
+     "en": "$|z|=4,\\quad\\arg z=\\pi/2+2n\\pi$"
+    },
+    {
+     "zh": "所選幅角是無限多個代表之一。",
+     "en": "A chosen argument is one representative from infinitely many."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "點在正虛軸。",
+     "en": "The point lies on the positive imaginary axis."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-3-number-12",
+   "number": 12,
+   "lessonId": "c2-7-3",
+   "chapter": "c2-7",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求乘積的模。\n$|z_1|=4,\\quad|z_2|=3$",
+    "en": "Find the modulus of the product.\n$|z_1|=4,\\quad|z_2|=3$"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "$|z_1z_2|=|z_1||z_2|=12$",
+     "en": "$|z_1z_2|=|z_1||z_2|=12$"
+    },
+    {
+     "zh": "幅角相加，長度相乘。",
+     "en": "Arguments add, but lengths multiply."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "相乘會把模相乘。",
+     "en": "Multiplication multiplies moduli."
+    }
+   ]
+  },
+  {
+   "id": "c2-7-3-number-13",
+   "number": 13,
+   "lessonId": "c2-7-3",
+   "chapter": "c2-7",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "用棣美弗公式求實部。\n$[4(\\cos(\\pi/3)+i\\sin(\\pi/3))]^3$",
+    "en": "Find the real part using de Moivre’s formula.\n$[4(\\cos(\\pi/3)+i\\sin(\\pi/3))]^3$"
+   },
+   "answer": {
+    "zh": "所求值為 -64。",
+    "en": "The requested value is -64."
+   },
+   "steps": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "$64(\\cos\\pi+i\\sin\\pi)=-64$",
+     "en": "$64(\\cos\\pi+i\\sin\\pi)=-64$"
+    },
+    {
+     "zh": "模乘方時必須同時把角乘相應倍數。",
+     "en": "The angle multiplication must accompany the modulus power."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "模取三次方，角乘三。",
+     "en": "Cube the modulus and triple the angle."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "複數的三角表示（星號選學）",
+    "en": "Trigonometric representation of complex numbers (starred)"
+   },
+   "body": {
+    "zh": "連結複數的三角表示（星號選學）的幾何與代數表示。",
+    "en": "Connect geometric and algebraic forms of trigonometric representation of complex numbers (starred)."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "連結複數的三角表示（星號選學）的幾何與代數表示。\n三角形式：非零複數由正模及模 2π 的幅角表示。\n乘積與冪：乘積把模相乘、幅角相加；乘方把幅角乘相應倍數。",
+    "en": "Connect geometric and algebraic forms of trigonometric representation of complex numbers (starred).\nPolar form: A nonzero complex number combines positive modulus with an argument modulo 2π.\nProducts and powers: Multiply moduli and add arguments; powers multiply arguments."
+   }
+  },
+  {
+   "title": {
+    "zh": "三角形式",
+    "en": "Polar form"
+   },
+   "body": {
+    "zh": "非零複數由正模及模 2π 的幅角表示。",
+    "en": "A nonzero complex number combines positive modulus with an argument modulo 2π."
+   },
+   "steps": [
+    {
+     "zh": "$z=r(\\cos\\theta+i\\sin\\theta)$",
+     "en": "$z=r(\\cos\\theta+i\\sin\\theta)$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：非零複數由正模及模 2π 的幅角表示。",
+    "en": "Expected reasoning: A nonzero complex number combines positive modulus with an argument modulo 2π."
+   }
+  },
+  {
+   "title": {
+    "zh": "乘積與冪",
+    "en": "Products and powers"
+   },
+   "body": {
+    "zh": "乘積把模相乘、幅角相加；乘方把幅角乘相應倍數。",
+    "en": "Multiply moduli and add arguments; powers multiply arguments."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：非零複數由正模及模 2π 的幅角表示。",
+    "en": "Expected reasoning: A nonzero complex number combines positive modulus with an argument modulo 2π."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 $(1+i)^4$。",
+    "en": "Evaluate $(1+i)^4$."
+   },
+   "steps": [
+    {
+     "zh": "平方得 2i，再平方得 −4。",
+     "en": "Square to get 2i, then square again for −4."
+    },
+    {
+     "zh": "模為 √2，幅角 π/4。四次方的模為 4，幅角 π。",
+     "en": "Modulus √2 and argument π/4 become modulus 4 and argument π."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n平方得 2i，再平方得 −4。\n模為 √2，幅角 π/4。四次方的模為 4，幅角 π。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nSquare to get 2i, then square again for −4.\nModulus √2 and argument π/4 become modulus 4 and argument π."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用模與幅角，並記得幅角可相差整周。",
+    "en": "Use modulus and argument, remembering that arguments differ by full turns."
+   },
+   "questionId": "c2-7-3-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用模與幅角，並記得幅角可相差整周。",
+    "en": "Use modulus and argument, remembering that arguments differ by full turns."
+   },
+   "questionId": "c2-7-3-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用模與幅角，並記得幅角可相差整周。",
+    "en": "Use modulus and argument, remembering that arguments differ by full turns."
+   },
+   "questionId": "c2-7-3-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 $(1+i)^4$。\n把 1 + i 換成 1 − i，四次方不變。",
+    "en": "Evaluate $(1+i)^4$.\nReplacing 1 + i by 1 − i leaves the fourth power unchanged."
+   },
+   "steps": [
+    {
+     "zh": "幅角變為 −π，仍在負實軸。",
+     "en": "Argument −π still lies on the negative real axis."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n幅角變為 −π，仍在負實軸。\n幅角不唯一，而零沒有唯一方向。",
+    "en": "True\nArgument −π still lies on the negative real axis.\nArgument is not unique, and zero has no unique direction."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 幅角變為 −π，仍在負實軸。",
+      "en": "Correct. Argument −π still lies on the negative real axis."
+     },
+     {
+      "zh": "再檢查條件。 幅角變為 −π，仍在負實軸。",
+      "en": "Recheck the conditions. Argument −π still lies on the negative real axis."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用模與幅角，並記得幅角可相差整周。",
+    "en": "Use modulus and argument, remembering that arguments differ by full turns."
+   },
+   "questionId": "c2-7-3-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用模與幅角，並記得幅角可相差整周。",
+    "en": "Use modulus and argument, remembering that arguments differ by full turns."
+   },
+   "questionId": "c2-7-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用模與幅角，並記得幅角可相差整周。",
+    "en": "Use modulus and argument, remembering that arguments differ by full turns."
+   },
+   "questionId": "c2-7-3-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用模與幅角，並記得幅角可相差整周。",
+    "en": "Use modulus and argument, remembering that arguments differ by full turns."
+   },
+   "questionId": "c2-7-3-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用模與幅角，並記得幅角可相差整周。",
+    "en": "Use modulus and argument, remembering that arguments differ by full turns."
+   },
+   "questionId": "c2-7-3-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用模與幅角，並記得幅角可相差整周。",
+    "en": "Use modulus and argument, remembering that arguments differ by full turns."
+   },
+   "questionId": "c2-7-3-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "取模一，把三個不同整周幅角除三。",
+    "en": "Use modulus one and divide three distinct full-turn arguments by three."
+   },
+   "questionId": "c2-7-3-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用模與幅角，並記得幅角可相差整周。",
+    "en": "Use modulus and argument, remembering that arguments differ by full turns."
+   },
+   "questionId": "c2-7-3-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用模與幅角，並記得幅角可相差整周。",
+    "en": "Use modulus and argument, remembering that arguments differ by full turns."
+   },
+   "questionId": "c2-7-3-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用模與幅角，並記得幅角可相差整周。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Use modulus and argument, remembering that arguments differ by full turns.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c2-7-3-number-13"
+  }
+ ]
+}

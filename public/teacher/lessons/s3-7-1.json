@@ -1,0 +1,918 @@
+{
+ "id": "s3-7-1",
+ "chapter": "s3-7",
+ "kind": "lesson",
+ "title": {
+  "zh": "條件概率與全概率公式",
+  "en": "Conditional and total probability"
+ },
+ "path": "teaching/senior-math/lessons/s3-7-1/",
+ "count": 13,
+ "summary": {
+  "zh": "使用條件分母、互斥分割及貝葉斯反向推論。",
+  "en": "Use conditional denominators, disjoint partitions and Bayes inversion."
+ },
+ "questions": [
+  {
+   "id": "s3-7-1-example-1",
+   "number": 1,
+   "lessonId": "s3-7-1",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "由已知概率求 P(A|B)。\n$P(A\\cap B)=1/6,\\quad P(B)=2/6$",
+    "en": "Find P(A|B) from the given probabilities.\n$P(A\\cap B)=1/6,\\quad P(B)=2/6$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(A|B)=(1/u)/(2/u)=1/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(A|B)=(1/u)/(2/u)=1/2$"
+    },
+    {
+     "zh": "把樣本空間限制到 B。",
+     "en": "Restrict the sample space to B."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P(A|B)=P(A\\cap B)/P(B)$",
+     "en": "Use this intermediate relation.\n$P(A|B)=P(A\\cap B)/P(B)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-1-example-2",
+   "number": 2,
+   "lessonId": "s3-7-1",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "以1/(t+2)概率選機器1，否則選機器2；失敗率為1/10及1/5。已知失敗，求使用機器1的概率。\n$t=3$",
+    "en": "Choose machine 1 with probability 1/(t+2), otherwise machine 2; their failure rates are 1/10 and 1/5. Given failure, find P(machine 1).\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.111111111111。",
+    "en": "The requested value is 0.111111111111."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(F)=9/[10(5)]$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(F)=9/[10(5)]$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(M_1|F)=\\frac{1/[10(5)]}{9/[10(5)]}=1/9$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(M_1|F)=\\frac{1/[10(5)]}{9/[10(5)]}=1/9$"
+    },
+    {
+     "zh": "後驗概率的分母包含兩台機器的失敗情況。",
+     "en": "The posterior denominator includes failures from both machines."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P(M_1|F)=P(M_1\\cap F)/P(F)$",
+     "en": "Use this intermediate relation.\n$P(M_1|F)=P(M_1\\cap F)/P(F)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-1-example-3",
+   "number": 3,
+   "lessonId": "s3-7-1",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "公平硬幣選袋：袋1有 t 紅1藍；袋2有1紅 t 藍。已知抽到紅球，求選袋1的概率。\n$t=4$",
+    "en": "A fair coin selects a bag: bag 1 has t red and 1 blue; bag 2 has 1 red and t blue. Given a red draw, find the probability bag 1 was chosen.\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求值為 0.8。",
+    "en": "The requested value is 0.8."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(R)=\\tfrac12[t/(5)+1/(5)]=1/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(R)=\\tfrac12[t/(5)+1/(5)]=1/2$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(B_1|R)=t/5$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(B_1|R)=t/5$"
+    },
+    {
+     "zh": "觀察顏色後，原本相等的選袋先驗概率不再相等。",
+     "en": "Equal bag-selection priors do not remain equal after observing the color."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "以 P(紅)=1/2 運用貝葉斯公式。",
+     "en": "Use Bayes with P(red)=1/2."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-1-number-4",
+   "number": 4,
+   "lessonId": "s3-7-1",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "由已知概率求 P(A|B)。\n$P(A\\cap B)=1/9,\\quad P(B)=2/9$",
+    "en": "Find P(A|B) from the given probabilities.\n$P(A\\cap B)=1/9,\\quad P(B)=2/9$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(A|B)=(1/u)/(2/u)=1/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(A|B)=(1/u)/(2/u)=1/2$"
+    },
+    {
+     "zh": "把樣本空間限制到 B。",
+     "en": "Restrict the sample space to B."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P(A|B)=P(A\\cap B)/P(B)$",
+     "en": "Use this intermediate relation.\n$P(A|B)=P(A\\cap B)/P(B)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-1-number-5",
+   "number": 5,
+   "lessonId": "s3-7-1",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "袋有 t 個紅球及2個藍球，不放回抽兩球。已知首球紅色，求第二球藍色的概率。\n$t=6$",
+    "en": "From a bag of t red and 2 blue balls, two are drawn without replacement. Given the first is red, find the probability the second is blue.\n$t=6$"
+   },
+   "answer": {
+    "zh": "所求值為 0.285714285714。",
+    "en": "The requested value is 0.285714285714."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P=2/7$",
+     "en": "Apply the stated relation and retain its conditions.\n$P=2/7$"
+    },
+    {
+     "zh": "顏色數及分母須反映已知資訊。",
+     "en": "The color count and denominator must reflect the information already given."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "抽出紅球後，總數為 t+1，藍球仍為2。",
+     "en": "After a red draw, total=t+1 and blue=2."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-1-number-6",
+   "number": 6,
+   "lessonId": "s3-7-1",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "A、B 獨立，P(A)=1/3、P(B)=t/(t+1)。求 P(A∩B)。\n$t=7$",
+    "en": "Events A,B are independent with P(A)=1/3 and P(B)=t/(t+1). Find P(A∩B).\n$t=7$"
+   },
+   "answer": {
+    "zh": "所求值為 0.291666666667。",
+    "en": "The requested value is 0.291666666667."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P=7/[3(8)]$",
+     "en": "Apply the stated relation and retain its conditions.\n$P=7/[3(8)]$"
+    },
+    {
+     "zh": "此處相乘由已指定的獨立性支持。",
+     "en": "Multiplication here is justified by the stated independence."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P(A\\cap B)=P(A)P(B)$",
+     "en": "Use this intermediate relation.\n$P(A\\cap B)=P(A)P(B)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-1-number-7",
+   "number": 7,
+   "lessonId": "s3-7-1",
+   "chapter": "s3-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "以1/(t+2)概率選機器1，否則選機器2；失敗率分別為1/10及1/5。求總失敗概率。\n$t=8$",
+    "en": "Choose machine 1 with probability 1/(t+2) and machine 2 otherwise. Failure rates are 1/10 and 1/5. Find total failure probability.\n$t=8$"
+   },
+   "answer": {
+    "zh": "所求值為 0.19。",
+    "en": "The requested value is 0.19."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(F)=\\frac1{10}\\frac1{10}+\\frac{9}{10}\\frac15=\\frac{19}{100}$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(F)=\\frac1{10}\\frac1{10}+\\frac{9}{10}\\frac15=\\frac{19}{100}$"
+    },
+    {
+     "zh": "機器選擇構成互斥且完備的分割。",
+     "en": "The machine cases form a disjoint exhaustive partition."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P(F)=P(M_1)P(F|M_1)+P(M_2)P(F|M_2)$",
+     "en": "Use this intermediate relation.\n$P(F)=P(M_1)P(F|M_1)+P(M_2)P(F|M_2)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-1-number-8",
+   "number": 8,
+   "lessonId": "s3-7-1",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "以1/(t+2)概率選機器1，否則選機器2；失敗率分別為1/10及1/5。求總失敗概率。\n$t=9$",
+    "en": "Choose machine 1 with probability 1/(t+2) and machine 2 otherwise. Failure rates are 1/10 and 1/5. Find total failure probability.\n$t=9$"
+   },
+   "answer": {
+    "zh": "所求值為 0.190909090909。",
+    "en": "The requested value is 0.190909090909."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(F)=\\frac1{11}\\frac1{10}+\\frac{10}{11}\\frac15=\\frac{21}{110}$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(F)=\\frac1{11}\\frac1{10}+\\frac{10}{11}\\frac15=\\frac{21}{110}$"
+    },
+    {
+     "zh": "機器選擇構成互斥且完備的分割。",
+     "en": "The machine cases form a disjoint exhaustive partition."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P(F)=P(M_1)P(F|M_1)+P(M_2)P(F|M_2)$",
+     "en": "Use this intermediate relation.\n$P(F)=P(M_1)P(F|M_1)+P(M_2)P(F|M_2)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-1-number-9",
+   "number": 9,
+   "lessonId": "s3-7-1",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "以1/(t+2)概率選機器1，否則選機器2；失敗率為1/10及1/5。已知失敗，求使用機器1的概率。\n$t=10$",
+    "en": "Choose machine 1 with probability 1/(t+2), otherwise machine 2; their failure rates are 1/10 and 1/5. Given failure, find P(machine 1).\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求值為 0.0434782608696。",
+    "en": "The requested value is 0.0434782608696."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(F)=23/[10(12)]$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(F)=23/[10(12)]$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(M_1|F)=\\frac{1/[10(12)]}{23/[10(12)]}=1/23$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(M_1|F)=\\frac{1/[10(12)]}{23/[10(12)]}=1/23$"
+    },
+    {
+     "zh": "後驗概率的分母包含兩台機器的失敗情況。",
+     "en": "The posterior denominator includes failures from both machines."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P(M_1|F)=P(M_1\\cap F)/P(F)$",
+     "en": "Use this intermediate relation.\n$P(M_1|F)=P(M_1\\cap F)/P(F)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-7-1-written-10",
+   "number": 10,
+   "lessonId": "s3-7-1",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "A、B 互斥且兩者概率都為正。它們可獨立嗎？\n$P(A)=1/15,\\quad P(B)=1/15$",
+    "en": "A and B are disjoint and both have positive probability. Can they be independent?\n$P(A)=1/15,\\quad P(B)=1/15$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$P(A\\cap B)=0\\ne P(A)P(B)$",
+    "en": "The requested relation or conclusion is shown below.\n$P(A\\cap B)=0\\ne P(A)P(B)$"
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(A)P(B)=1/225>0$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(A)P(B)=1/225>0$"
+    },
+    {
+     "zh": "概率均為正的互斥事件並不獨立。",
+     "en": "Disjoint positive-probability events are dependent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "比較交集概率與兩概率的乘積。",
+     "en": "Compare the intersection with the product."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-1-number-11",
+   "number": 11,
+   "lessonId": "s3-7-1",
+   "chapter": "s3-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "公平硬幣選袋：袋1有 t 紅1藍；袋2有1紅 t 藍。已知抽到紅球，求選袋1的概率。\n$t=12$",
+    "en": "A fair coin selects a bag: bag 1 has t red and 1 blue; bag 2 has 1 red and t blue. Given a red draw, find the probability bag 1 was chosen.\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求值為 0.923076923077。",
+    "en": "The requested value is 0.923076923077."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(R)=\\tfrac12[t/(13)+1/(13)]=1/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(R)=\\tfrac12[t/(13)+1/(13)]=1/2$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(B_1|R)=t/13$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(B_1|R)=t/13$"
+    },
+    {
+     "zh": "觀察顏色後，原本相等的選袋先驗概率不再相等。",
+     "en": "Equal bag-selection priors do not remain equal after observing the color."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "以 P(紅)=1/2 運用貝葉斯公式。",
+     "en": "Use Bayes with P(red)=1/2."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-1-written-12",
+   "number": 12,
+   "lessonId": "s3-7-1",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "A、B 互斥且兩者概率都為正。它們可獨立嗎？\n$P(A)=1/17,\\quad P(B)=1/17$",
+    "en": "A and B are disjoint and both have positive probability. Can they be independent?\n$P(A)=1/17,\\quad P(B)=1/17$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$P(A\\cap B)=0\\ne P(A)P(B)$",
+    "en": "The requested relation or conclusion is shown below.\n$P(A\\cap B)=0\\ne P(A)P(B)$"
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(A)P(B)=1/289>0$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(A)P(B)=1/289>0$"
+    },
+    {
+     "zh": "概率均為正的互斥事件並不獨立。",
+     "en": "Disjoint positive-probability events are dependent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "比較交集概率與兩概率的乘積。",
+     "en": "Compare the intersection with the product."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-7-1-number-13",
+   "number": 13,
+   "lessonId": "s3-7-1",
+   "chapter": "s3-7",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "公平硬幣選袋：袋1有 t 紅1藍；袋2有1紅 t 藍。已知抽到紅球，求選袋1的概率。\n$t=14$",
+    "en": "A fair coin selects a bag: bag 1 has t red and 1 blue; bag 2 has 1 red and t blue. Given a red draw, find the probability bag 1 was chosen.\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求值為 0.933333333333。",
+    "en": "The requested value is 0.933333333333."
+   },
+   "steps": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(R)=\\tfrac12[t/(15)+1/(15)]=1/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(R)=\\tfrac12[t/(15)+1/(15)]=1/2$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P(B_1|R)=t/15$",
+     "en": "Apply the stated relation and retain its conditions.\n$P(B_1|R)=t/15$"
+    },
+    {
+     "zh": "觀察顏色後，原本相等的選袋先驗概率不再相等。",
+     "en": "Equal bag-selection priors do not remain equal after observing the color."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以條件概率或互斥分割表示事件。",
+     "en": "Express the event with a conditional probability or a disjoint partition."
+    },
+    {
+     "zh": "以 P(紅)=1/2 運用貝葉斯公式。",
+     "en": "Use Bayes with P(red)=1/2."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "條件概率與全概率公式",
+    "en": "Conditional and total probability"
+   },
+   "body": {
+    "zh": "使用條件分母、互斥分割及貝葉斯反向推論。",
+    "en": "Use conditional denominators, disjoint partitions and Bayes inversion."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：使用條件分母、互斥分割及貝葉斯反向推論。\n適用條件：條件事件概率須為正；全概率分割須互斥且涵蓋全部樣本。",
+    "en": "Defining relation: Use conditional denominators, disjoint partitions and Bayes inversion.\nConditions: The conditioning event must have positive probability; a total-probability partition is exhaustive and disjoint."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "使用條件分母、互斥分割及貝葉斯反向推論。",
+    "en": "Use conditional denominators, disjoint partitions and Bayes inversion."
+   },
+   "steps": [
+    {
+     "zh": "$P(A|B)=P(A\\cap B)/P(B)$",
+     "en": "$P(A|B)=P(A\\cap B)/P(B)$"
+    }
+   ],
+   "notes": {
+    "zh": "P(A|B) 不一定等於 P(B|A)；獨立與互斥不同。",
+    "en": "P(A|B) need not equal P(B|A), and independence differs from mutual exclusivity."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "條件事件概率須為正；全概率分割須互斥且涵蓋全部樣本。",
+    "en": "The conditioning event must have positive probability; a total-probability partition is exhaustive and disjoint."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "P(A|B) 不一定等於 P(B|A)；獨立與互斥不同。",
+    "en": "P(A|B) need not equal P(B|A), and independence differs from mutual exclusivity."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "20 人中 8 人戴眼鏡，當中 3 人游泳。已知戴眼鏡，游泳概率是多少？",
+    "en": "Of 20 people, 8 wear glasses and 3 of those swim. Given glasses, find the chance of swimming."
+   },
+   "steps": [
+    {
+     "zh": "限縮至 8 人，直接得 3/8。",
+     "en": "Restrict to the 8 eligible people and count 3/8."
+    },
+    {
+     "zh": "用條件概率公式計 (3/20)/(8/20)。",
+     "en": "Use conditional probability to obtain (3/20)/(8/20)."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n限縮至 8 人，直接得 3/8。\n用條件概率公式計 (3/20)/(8/20)。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nRestrict to the 8 eligible people and count 3/8.\nUse conditional probability to obtain (3/20)/(8/20)."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-1-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-1-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-1-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "20 人中 8 人戴眼鏡，當中 3 人游泳。已知戴眼鏡，游泳概率是多少？\n已知游泳，戴眼鏡概率也必為 3/8。",
+    "en": "Of 20 people, 8 wear glasses and 3 of those swim. Given glasses, find the chance of swimming.\nThe reverse conditional probability must also be 3/8."
+   },
+   "steps": [
+    {
+     "zh": "未給所有游泳者人數。",
+     "en": "The total number who swim is unknown."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n未給所有游泳者人數。\nP(A|B) 不一定等於 P(B|A)；獨立與互斥不同。",
+    "en": "False\nThe total number who swim is unknown.\nP(A|B) need not equal P(B|A), and independence differs from mutual exclusivity."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 未給所有游泳者人數。",
+      "en": "Recheck the conditions. The total number who swim is unknown."
+     },
+     {
+      "zh": "答對了。 未給所有游泳者人數。",
+      "en": "Correct. The total number who swim is unknown."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-1-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-1-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-1-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-1-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-1-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-1-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-1-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-1-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。",
+    "en": "Express the event with a conditional probability or a disjoint partition."
+   },
+   "questionId": "s3-7-1-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以條件概率或互斥分割表示事件。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Express the event with a conditional probability or a disjoint partition.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s3-7-1-number-13"
+  }
+ ]
+}

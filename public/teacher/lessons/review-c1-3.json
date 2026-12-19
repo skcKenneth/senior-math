@@ -1,0 +1,1092 @@
+{
+ "id": "review-c1-3",
+ "chapter": "c1-3",
+ "kind": "lesson",
+ "title": {
+  "zh": "函數的概念與性質：綜合評估",
+  "en": "Functions: concept and properties: mixed assessment"
+ },
+ "path": "teaching/senior-math/lessons/review-c1-3/",
+ "count": 15,
+ "summary": {
+  "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+  "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+ },
+ "questions": [
+  {
+   "id": "review-c1-3-number-1",
+   "number": 1,
+   "lessonId": "review-c1-3",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求指定輸入的函數值。\n$f(x)=x^2-7x+1;\\quad f(8)$",
+    "en": "Evaluate the function at the stated input.\n$f(x)=x^2-7x+1;\\quad f(8)$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "代入前先辨識輸入範圍、對應法則與所求輸出。",
+     "en": "Identify the input domain, rule and requested output before substituting."
+    },
+    {
+     "zh": "$f(8)=(8)^2-7(8)+1=9$",
+     "en": "$f(8)=(8)^2-7(8)+1=9$"
+    },
+    {
+     "zh": "求函數值與解 f(x)=0 不同。",
+     "en": "Function evaluation is different from solving f(x)=0."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "代入前先辨識輸入範圍、對應法則與所求輸出。",
+     "en": "Identify the input domain, rule and requested output before substituting."
+    },
+    {
+     "zh": "每個 x 均代入完整輸入。",
+     "en": "Substitute the whole input into every occurrence of x."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-3-written-2",
+   "number": 2,
+   "lessonId": "review-c1-3",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "判斷在實數上的奇偶性。\n$f(x)=x^3+7x$",
+    "en": "Classify parity on the real line.\n$f(x)=x^3+7x$"
+   },
+   "answer": {
+    "zh": "奇函數。",
+    "en": "Odd."
+   },
+   "steps": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "$f(-x)=-x^3-7x=-f(x)$",
+     "en": "$f(-x)=-x^3-7x=-f(x)$"
+    },
+    {
+     "zh": "定義域關於零對稱。",
+     "en": "The domain is symmetric about zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "把每個 x 改為 −x。",
+     "en": "Replace every x by −x."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-3-number-3",
+   "number": 3,
+   "lessonId": "review-c1-3",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "計算實數立方根。\n$(-343)^{1/3}$",
+    "en": "Evaluate the real cube root.\n$(-343)^{1/3}$"
+   },
+   "answer": {
+    "zh": "所求值為 -7。",
+    "en": "The requested value is -7."
+   },
+   "steps": [
+    {
+     "zh": "辨識指數、實數定義域及大小次序的變化。",
+     "en": "Identify the exponent, its real domain and how it changes order."
+    },
+    {
+     "zh": "$(-7)^3=-343$",
+     "en": "$(-7)^3=-343$"
+    },
+    {
+     "zh": "與偶次根不同，實數奇次根允許負輸入。",
+     "en": "Unlike an even root, a real odd root allows negative inputs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識指數、實數定義域及大小次序的變化。",
+     "en": "Identify the exponent, its real domain and how it changes order."
+    },
+    {
+     "zh": "奇次根保留正負號。",
+     "en": "An odd root preserves the sign."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-3-number-4",
+   "number": 4,
+   "lessonId": "review-c1-3",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "服務費 C=7+4n，n 是件數；帳單為 27 元，求 n。",
+    "en": "A service costs C=7+4n for n whole items. A bill is 27. Find n."
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "$4n=(27)-7=20\\Rightarrow n=5$",
+     "en": "$4n=(27)-7=20\\Rightarrow n=5$"
+    },
+    {
+     "zh": "答案必須為非負整數。",
+     "en": "The answer must be a nonnegative integer."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "先扣除固定費用再相除。",
+     "en": "Subtract the fixed charge before dividing."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-3-number-5",
+   "number": 5,
+   "lessonId": "review-c1-3",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求分段函數在分界點的值。\n$f(x)=\\begin{cases}x+1&x<8\\\\2x&x\\ge8\\end{cases};\\quad f(8)$",
+    "en": "Evaluate the piecewise rule at the breakpoint.\n$f(x)=\\begin{cases}x+1&x<8\\\\2x&x\\ge8\\end{cases};\\quad f(8)$"
+   },
+   "answer": {
+    "zh": "所求值為 16。",
+    "en": "The requested value is 16."
+   },
+   "steps": [
+    {
+     "zh": "代入前先辨識輸入範圍、對應法則與所求輸出。",
+     "en": "Identify the input domain, rule and requested output before substituting."
+    },
+    {
+     "zh": "$f(8)=2(8)=16$",
+     "en": "$f(8)=2(8)=16$"
+    },
+    {
+     "zh": "分界點只屬於第二段。",
+     "en": "The boundary belongs to exactly the second branch."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "代入前先辨識輸入範圍、對應法則與所求輸出。",
+     "en": "Identify the input domain, rule and requested output before substituting."
+    },
+    {
+     "zh": "看哪一段包含等號。",
+     "en": "Read which branch includes equality."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-3-written-6",
+   "number": 6,
+   "lessonId": "review-c1-3",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "加上一個常數如何影響單調性？請證明。\n$g(x)=f(x)+8$",
+    "en": "How does adding a constant affect monotonicity? Prove your answer.\n$g(x)=f(x)+8$"
+   },
+   "answer": {
+    "zh": "保持遞增或遞減性。",
+    "en": "It preserves increasing or decreasing behaviour."
+   },
+   "steps": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "$g(x_2)-g(x_1)=f(x_2)-f(x_1)$",
+     "en": "$g(x_2)-g(x_1)=f(x_2)-f(x_1)$"
+    },
+    {
+     "zh": "常數在每個輸出差中均被約去。",
+     "en": "The constant cancels from every output difference."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "以相減比較兩個輸出。",
+     "en": "Compare two outputs by subtraction."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-3-number-7",
+   "number": 7,
+   "lessonId": "review-c1-3",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 m，使此式成為係數為一的冪函數。\n$f(x)=(m-8)x^3$",
+    "en": "Find m so that this is a power function with coefficient one.\n$f(x)=(m-8)x^3$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "辨識指數、實數定義域及大小次序的變化。",
+     "en": "Identify the exponent, its real domain and how it changes order."
+    },
+    {
+     "zh": "$m-8=1\\Rightarrow m=9$",
+     "en": "$m-8=1\\Rightarrow m=9$"
+    },
+    {
+     "zh": "倍數函數不一定符合所述係數為一的冪函數形式。",
+     "en": "A scalar multiple is not the stated coefficient-one power-function form."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識指數、實數定義域及大小次序的變化。",
+     "en": "Identify the exponent, its real domain and how it changes order."
+    },
+    {
+     "zh": "標準形式是 x 的固定實數次冪。",
+     "en": "The standard form is x raised to a fixed real power."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-3-written-8",
+   "number": 8,
+   "lessonId": "review-c1-3",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：學生用兩個觀測值配一直線，並聲稱模型永遠有效。評價此說法。 乙：求指定閉區間的最大值。\n$\\begin{gathered}\\text{B: }f(x)=(x-10)^2;\\quad x\\in[9,13]\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: A learner fits a straight line through two observations and claims the model is valid forever. Evaluate the claim. Part B: Find the greatest value on the stated closed interval.\n$\\begin{gathered}\\text{B: }f(x)=(x-10)^2;\\quad x\\in[9,13]\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：兩個觀測值可決定直線，但不能驗證無限外推。 乙：所求值為 9。",
+    "en": "A: Two observations determine a line but do not validate unlimited extrapolation. B: The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "檢查更多觀測及產生數據的機制，並交代有理據的使用範圍。",
+     "en": "Check further observations and the mechanism generating the data; state a justified range of use."
+    },
+    {
+     "zh": "模型依賴假設與證據。",
+     "en": "A model is conditional on assumptions and evidence."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "代入前先辨識輸入範圍、對應法則與所求輸出。",
+     "en": "Identify the input domain, rule and requested output before substituting."
+    },
+    {
+     "zh": "$f(9)=1,\\quad f(10)=0,\\quad f(13)=9$",
+     "en": "$f(9)=1,\\quad f(10)=0,\\quad f(13)=9$"
+    },
+    {
+     "zh": "本題距頂點最遠的位置決定最大值。",
+     "en": "The greatest distance from the vertex determines the maximum here."
+    },
+    {
+     "zh": "模型依賴假設與證據。 本題距頂點最遠的位置決定最大值。",
+     "en": "A model is conditional on assumptions and evidence. The greatest distance from the vertex determines the maximum here."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "A: Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "乙：代入前先辨識輸入範圍、對應法則與所求輸出。",
+     "en": "B: Identify the input domain, rule and requested output before substituting."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-3-written-9",
+   "number": 9,
+   "lessonId": "review-c1-3",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "由平移輸入的恆等式求 f(x)。\n$f(x+9)=2x+3$",
+    "en": "Recover f(x) from the shifted-input identity.\n$f(x+9)=2x+3$"
+   },
+   "answer": {
+    "zh": "f(x)=2x−15。",
+    "en": "f(x)=2x−15."
+   },
+   "steps": [
+    {
+     "zh": "代入前先辨識輸入範圍、對應法則與所求輸出。",
+     "en": "Identify the input domain, rule and requested output before substituting."
+    },
+    {
+     "zh": "$t=x+9;\\quad f(t)=2(t-9)+3$",
+     "en": "$t=x+9;\\quad f(t)=2(t-9)+3$"
+    },
+    {
+     "zh": "更改虛變數名稱不改變函數。",
+     "en": "Renaming the dummy variable does not change the function."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "代入前先辨識輸入範圍、對應法則與所求輸出。",
+     "en": "Identify the input domain, rule and requested output before substituting."
+    },
+    {
+     "zh": "以新變數表示完整輸入。",
+     "en": "Introduce a new variable for the complete input."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-3-written-10",
+   "number": 10,
+   "lessonId": "review-c1-3",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "說明在實數上的單調性並證明。\n$f(x)=-9x+2$",
+    "en": "State the monotonicity on the real line and justify it.\n$f(x)=-9x+2$"
+   },
+   "answer": {
+    "zh": "嚴格遞減。",
+    "en": "Strictly decreasing."
+   },
+   "steps": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "$x_1<x_2\\Rightarrow f(x_2)-f(x_1)=-9(x_2-x_1)<0$",
+     "en": "$x_1<x_2\\Rightarrow f(x_2)-f(x_1)=-9(x_2-x_1)<0$"
+    },
+    {
+     "zh": "定義比較按大小排列的輸入所對應輸出。",
+     "en": "The definition compares the outputs at ordered inputs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "斜率為負。",
+     "en": "The slope is negative."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-3-written-11",
+   "number": 11,
+   "lessonId": "review-c1-3",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：寫出實數定義域和值域。 乙：求指定輸入的函數值。\n$\\begin{gathered}\\text{A: }f(x)=x^{-2}\\\\\\text{B: }f(x)=x^2-7x+1;\\quad f(8)\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Give the real domain and range. Part B: Evaluate the function at the stated input.\n$\\begin{gathered}\\text{A: }f(x)=x^{-2}\\\\\\text{B: }f(x)=x^2-7x+1;\\quad f(8)\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：定義域 x≠0；值域 y>0。 乙：所求值為 9。",
+    "en": "A: Domain: x≠0; range: y>0. B: The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "辨識指數、實數定義域及大小次序的變化。",
+     "en": "Identify the exponent, its real domain and how it changes order."
+    },
+    {
+     "zh": "$x^{-2}=1/x^2>0\\quad(x\\ne0)$",
+     "en": "$x^{-2}=1/x^2>0\\quad(x\\ne0)$"
+    },
+    {
+     "zh": "$y>0\\Rightarrow x=1/\\sqrt y\\ne0,\\quad f(x)=y$",
+     "en": "$y>0\\Rightarrow x=1/\\sqrt y\\ne0,\\quad f(x)=y$"
+    },
+    {
+     "zh": "所示非零輸入可取到每個正輸出；零既不是可取輸入，也不是可取輸出。",
+     "en": "Every positive output is attained by the displayed nonzero input; zero is excluded as both input and output."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "代入前先辨識輸入範圍、對應法則與所求輸出。",
+     "en": "Identify the input domain, rule and requested output before substituting."
+    },
+    {
+     "zh": "$f(8)=(8)^2-7(8)+1=9$",
+     "en": "$f(8)=(8)^2-7(8)+1=9$"
+    },
+    {
+     "zh": "求函數值與解 f(x)=0 不同。",
+     "en": "Function evaluation is different from solving f(x)=0."
+    },
+    {
+     "zh": "所示非零輸入可取到每個正輸出；零既不是可取輸入，也不是可取輸出。 求函數值與解 f(x)=0 不同。",
+     "en": "Every positive output is attained by the displayed nonzero input; zero is excluded as both input and output. Function evaluation is different from solving f(x)=0."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：辨識指數、實數定義域及大小次序的變化。",
+     "en": "A: Identify the exponent, its real domain and how it changes order."
+    },
+    {
+     "zh": "乙：代入前先辨識輸入範圍、對應法則與所求輸出。",
+     "en": "B: Identify the input domain, rule and requested output before substituting."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-3-number-12",
+   "number": 12,
+   "lessonId": "review-c1-3",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "一段旅程的前後兩等距段，速度分別 18 與 54，求平均速度。",
+    "en": "A journey covers equal distances at speeds 18 and 54. Find its average speed."
+   },
+   "answer": {
+    "zh": "所求值為 27。",
+    "en": "The requested value is 27."
+   },
+   "steps": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "$v=\\frac{2d}{d/18+d/54}=27$",
+     "en": "$v=\\frac{2d}{d/18+d/54}=27$"
+    },
+    {
+     "zh": "等距不表示行程時間相同。",
+     "en": "Equal distances do not imply equal travel times."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "平均速度為總路程除以總時間。",
+     "en": "Average speed is total distance divided by total time."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-3-number-13",
+   "number": 13,
+   "lessonId": "review-c1-3",
+   "chapter": "c1-3",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求指定閉區間的最大值。\n$f(x)=(x-10)^2;\\quad x\\in[9,13]$",
+    "en": "Find the greatest value on the stated closed interval.\n$f(x)=(x-10)^2;\\quad x\\in[9,13]$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "代入前先辨識輸入範圍、對應法則與所求輸出。",
+     "en": "Identify the input domain, rule and requested output before substituting."
+    },
+    {
+     "zh": "$f(9)=1,\\quad f(10)=0,\\quad f(13)=9$",
+     "en": "$f(9)=1,\\quad f(10)=0,\\quad f(13)=9$"
+    },
+    {
+     "zh": "本題距頂點最遠的位置決定最大值。",
+     "en": "The greatest distance from the vertex determines the maximum here."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "代入前先辨識輸入範圍、對應法則與所求輸出。",
+     "en": "Identify the input domain, rule and requested output before substituting."
+    },
+    {
+     "zh": "比較頂點及兩端點。",
+     "en": "Compare the vertex and both endpoints."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-3-number-14",
+   "number": 14,
+   "lessonId": "review-c1-3",
+   "chapter": "c1-3",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求指定區間的最小值。\n$f(x)=(x-10)^2+2;\\quad x\\in[11,13]$",
+    "en": "Find the minimum on the stated interval.\n$f(x)=(x-10)^2+2;\\quad x\\in[11,13]$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "$x-10\\in[1,3];\\quad f(x)\\ge1^2+2=3$",
+     "en": "$x-10\\in[1,3];\\quad f(x)\\ge1^2+2=3$"
+    },
+    {
+     "zh": "不可把無限制的頂點值當成有限範圍的最小值。",
+     "en": "The unrestricted vertex value cannot be used as the constrained minimum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用性質的定義，並保持定義域清楚。",
+     "en": "Use the definition of the property and keep the domain in view."
+    },
+    {
+     "zh": "頂點不在此區間內。",
+     "en": "The vertex lies outside this interval."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-3-written-15",
+   "number": 15,
+   "lessonId": "review-c1-3",
+   "chapter": "c1-3",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "判斷此冪函數在實數上的奇偶性。\n$f(x)=x^{20}$",
+    "en": "Classify the parity of this power function on the reals.\n$f(x)=x^{20}$"
+   },
+   "answer": {
+    "zh": "偶函數。",
+    "en": "Even."
+   },
+   "steps": [
+    {
+     "zh": "辨識指數、實數定義域及大小次序的變化。",
+     "en": "Identify the exponent, its real domain and how it changes order."
+    },
+    {
+     "zh": "$f(-x)=(-x)^{20}=x^{20}=f(x)$",
+     "en": "$f(-x)=(-x)^{20}=x^{20}=f(x)$"
+    },
+    {
+     "zh": "指數為偶整數，定義域亦對稱。",
+     "en": "The exponent is an even integer and the domain is symmetric."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識指數、實數定義域及大小次序的變化。",
+     "en": "Identify the exponent, its real domain and how it changes order."
+    },
+    {
+     "zh": "偶數個負因數相乘為正。",
+     "en": "An even number of negative factors gives a positive product."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "函數的概念與性質：綜合評估",
+    "en": "Functions: concept and properties: mixed assessment"
+   },
+   "body": {
+    "zh": "不依賴題目排列提示，綜合運用本章知識。",
+    "en": "Connect the chapter skills without relying on the order of the exercises."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較成立的方法，並標示各自條件。",
+    "en": "Compare valid methods and annotate their conditions."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 f(x) = x² 在 [−2,1] 的值域。",
+    "en": "Find the range of x² on [−2,1]."
+   },
+   "steps": [
+    {
+     "zh": "絕對值取遍 [0,2]，平方得 [0,4]。",
+     "en": "Absolute values cover [0,2]. Square for [0,4]."
+    },
+    {
+     "zh": "從圖像讀取頂點與兩端點的高度，覆蓋 0 至 4。",
+     "en": "Read the vertex and endpoint heights. The graph covers 0 through 4."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n絕對值取遍 [0,2]，平方得 [0,4]。\n從圖像讀取頂點與兩端點的高度，覆蓋 0 至 4。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nAbsolute values cover [0,2]. Square for [0,4].\nRead the vertex and endpoint heights. The graph covers 0 through 4."
+   }
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 f(x) = x² 在 [−2,1] 的值域。\n只比較兩端便能找到最小值。",
+    "en": "Find the range of x² on [−2,1].\nThe endpoints alone reveal the minimum."
+   },
+   "steps": [
+    {
+     "zh": "最小值在內點 x = 0。",
+     "en": "The minimum occurs at the interior point 0."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n最小值在內點 x = 0。",
+    "en": "False\nThe minimum occurs at the interior point 0."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 最小值在內點 x = 0。",
+      "en": "Recheck the conditions. The minimum occurs at the interior point 0."
+     },
+     {
+      "zh": "答對了。 最小值在內點 x = 0。",
+      "en": "Correct. The minimum occurs at the interior point 0."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 1",
+    "en": "Foundation · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "代入前先辨識輸入範圍、對應法則與所求輸出。",
+    "en": "Identify the input domain, rule and requested output before substituting."
+   },
+   "questionId": "review-c1-3-number-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 2",
+    "en": "Foundation · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用性質的定義，並保持定義域清楚。",
+    "en": "Use the definition of the property and keep the domain in view."
+   },
+   "questionId": "review-c1-3-written-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 3",
+    "en": "Foundation · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識指數、實數定義域及大小次序的變化。",
+    "en": "Identify the exponent, its real domain and how it changes order."
+   },
+   "questionId": "review-c1-3-number-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+    "en": "Define the variable and its units, form a model, and check feasible inputs."
+   },
+   "questionId": "review-c1-3-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "代入前先辨識輸入範圍、對應法則與所求輸出。",
+    "en": "Identify the input domain, rule and requested output before substituting."
+   },
+   "questionId": "review-c1-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用性質的定義，並保持定義域清楚。",
+    "en": "Use the definition of the property and keep the domain in view."
+   },
+   "questionId": "review-c1-3-written-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 7",
+    "en": "Practice · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識指數、實數定義域及大小次序的變化。",
+    "en": "Identify the exponent, its real domain and how it changes order."
+   },
+   "questionId": "review-c1-3-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：定義變數與單位，建立模型並檢查可行輸入。",
+    "en": "A: Define the variable and its units, form a model, and check feasible inputs."
+   },
+   "questionId": "review-c1-3-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "代入前先辨識輸入範圍、對應法則與所求輸出。",
+    "en": "Identify the input domain, rule and requested output before substituting."
+   },
+   "questionId": "review-c1-3-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用性質的定義，並保持定義域清楚。",
+    "en": "Use the definition of the property and keep the domain in view."
+   },
+   "questionId": "review-c1-3-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：辨識指數、實數定義域及大小次序的變化。",
+    "en": "A: Identify the exponent, its real domain and how it changes order."
+   },
+   "questionId": "review-c1-3-written-11"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 12",
+    "en": "Practice · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+    "en": "Define the variable and its units, form a model, and check feasible inputs."
+   },
+   "questionId": "review-c1-3-number-12"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 13",
+    "en": "Transfer · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "代入前先辨識輸入範圍、對應法則與所求輸出。",
+    "en": "Identify the input domain, rule and requested output before substituting."
+   },
+   "questionId": "review-c1-3-number-13"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 14",
+    "en": "Transfer · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用性質的定義，並保持定義域清楚。",
+    "en": "Use the definition of the property and keep the domain in view."
+   },
+   "questionId": "review-c1-3-number-14"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 15",
+    "en": "Exit check · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識指數、實數定義域及大小次序的變化。\n分別檢核方法、條件、推理與結果解釋。",
+    "en": "Identify the exponent, its real domain and how it changes order.\nCheck the method, conditions, reasoning and interpretation separately."
+   },
+   "questionId": "review-c1-3-written-15"
+  }
+ ]
+}

@@ -1,0 +1,897 @@
+{
+ "id": "c1-3-4",
+ "chapter": "c1-3",
+ "kind": "lesson",
+ "title": {
+  "zh": "函數的應用（一）",
+  "en": "Applications of functions I"
+ },
+ "path": "teaching/senior-math/lessons/c1-3-4/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握函數的應用（一）。",
+  "en": "Build understanding of applications of functions i through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-3-4-example-1",
+   "number": 1,
+   "lessonId": "c1-3-4",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "的士起錶 2 元，其後每公里 3 元，求 4 公里的車資。",
+    "en": "A taxi charges 2 units initially and 3 per kilometre. Find the charge for 4 km."
+   },
+   "answer": {
+    "zh": "所求值為 14。",
+    "en": "The requested value is 14."
+   },
+   "steps": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "$C=2+3(4)=14$",
+     "en": "$C=2+3(4)=14$"
+    },
+    {
+     "zh": "模型假設沒有附加費及進位收費。",
+     "en": "The model assumes no extra surcharges or rounding."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "把固定費用與按程費用相加。",
+     "en": "Add the fixed charge and the variable charge."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-4-example-2",
+   "number": 2,
+   "lessonId": "c1-3-4",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "按連續模型求最大利潤。\n$P(q)=-(q-5)^2+25,\\quad q\\ge0$",
+    "en": "Find the maximum profit under the continuous model.\n$P(q)=-(q-5)^2+25,\\quad q\\ge0$"
+   },
+   "answer": {
+    "zh": "所求值為 25。",
+    "en": "The requested value is 25."
+   },
+   "steps": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "$P(q)\\le25;\\quad q=5$",
+     "en": "$P(q)\\le25;\\quad q=5$"
+    },
+    {
+     "zh": "取得最大值的產量非負，符合限制。",
+     "en": "The maximizing output is nonnegative and therefore feasible."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "平方項非負。",
+     "en": "The squared term is nonnegative."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-4-example-3",
+   "number": 3,
+   "lessonId": "c1-3-4",
+   "chapter": "c1-3",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "學生用兩個觀測值配一直線，並聲稱模型永遠有效。評價此說法。",
+    "en": "A learner fits a straight line through two observations and claims the model is valid forever. Evaluate the claim."
+   },
+   "answer": {
+    "zh": "兩個觀測值可決定直線，但不能驗證無限外推。",
+    "en": "Two observations determine a line but do not validate unlimited extrapolation."
+   },
+   "steps": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "檢查更多觀測及產生數據的機制，並交代有理據的使用範圍。",
+     "en": "Check further observations and the mechanism generating the data; state a justified range of use."
+    },
+    {
+     "zh": "模型依賴假設與證據。",
+     "en": "A model is conditional on assumptions and evidence."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "區分擬合與驗證。",
+     "en": "Distinguish fitting from validation."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-4-number-4",
+   "number": 4,
+   "lessonId": "c1-3-4",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "的士起錶 3 元，其後每公里 3 元，求 5 公里的車資。",
+    "en": "A taxi charges 3 units initially and 3 per kilometre. Find the charge for 5 km."
+   },
+   "answer": {
+    "zh": "所求值為 18。",
+    "en": "The requested value is 18."
+   },
+   "steps": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "$C=3+3(5)=18$",
+     "en": "$C=3+3(5)=18$"
+    },
+    {
+     "zh": "模型假設沒有附加費及進位收費。",
+     "en": "The model assumes no extra surcharges or rounding."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "把固定費用與按程費用相加。",
+     "en": "Add the fixed charge and the variable charge."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-4-number-5",
+   "number": 5,
+   "lessonId": "c1-3-4",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "按連續模型求最大利潤。\n$P(q)=-(q-6)^2+36,\\quad q\\ge0$",
+    "en": "Find the maximum profit under the continuous model.\n$P(q)=-(q-6)^2+36,\\quad q\\ge0$"
+   },
+   "answer": {
+    "zh": "所求值為 36。",
+    "en": "The requested value is 36."
+   },
+   "steps": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "$P(q)\\le36;\\quad q=6$",
+     "en": "$P(q)\\le36;\\quad q=6$"
+    },
+    {
+     "zh": "取得最大值的產量非負，符合限制。",
+     "en": "The maximizing output is nonnegative and therefore feasible."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "平方項非負。",
+     "en": "The squared term is nonnegative."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-4-number-6",
+   "number": 6,
+   "lessonId": "c1-3-4",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "一段旅程的前後兩等距段，速度分別 6 與 18，求平均速度。",
+    "en": "A journey covers equal distances at speeds 6 and 18. Find its average speed."
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "$v=\\frac{2d}{d/6+d/18}=9$",
+     "en": "$v=\\frac{2d}{d/6+d/18}=9$"
+    },
+    {
+     "zh": "等距不表示行程時間相同。",
+     "en": "Equal distances do not imply equal travel times."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "平均速度為總路程除以總時間。",
+     "en": "Average speed is total distance divided by total time."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-4-number-7",
+   "number": 7,
+   "lessonId": "c1-3-4",
+   "chapter": "c1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "服務費 C=3+4n，n 是件數；帳單為 23 元，求 n。",
+    "en": "A service costs C=3+4n for n whole items. A bill is 23. Find n."
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "$4n=(23)-3=20\\Rightarrow n=5$",
+     "en": "$4n=(23)-3=20\\Rightarrow n=5$"
+    },
+    {
+     "zh": "答案必須為非負整數。",
+     "en": "The answer must be a nonnegative integer."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "先扣除固定費用再相除。",
+     "en": "Subtract the fixed charge before dividing."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-4-number-8",
+   "number": 8,
+   "lessonId": "c1-3-4",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "預算 17 元，每件 5 元，最多可買多少整件？",
+    "en": "A budget is 17 and each item costs 5. Find the greatest number of whole items affordable."
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "$5n\\le17;\\quad n\\in\\mathbb Z_{\\ge0};\\quad n_{\\max}=3$",
+     "en": "$5n\\le17;\\quad n\\in\\mathbb Z_{\\ge0};\\quad n_{\\max}=3$"
+    },
+    {
+     "zh": "向上取整會超出預算。",
+     "en": "A rounded-up purchase would exceed the budget."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "連續上界須向下取整，不是四捨五入。",
+     "en": "Round the continuous upper bound down, not to the nearest integer."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-4-written-9",
+   "number": 9,
+   "lessonId": "c1-3-4",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "為何售票收入模型的輸入應離散且有上界？\n$R(n)=pn$",
+    "en": "Why should the input domain of a ticket-revenue model be discrete and bounded?\n$R(n)=pn$"
+   },
+   "answer": {
+    "zh": "票數為零至容量之間的整數。",
+    "en": "Ticket counts are integers from zero to capacity."
+   },
+   "steps": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "$n\\in\\{0,1,\\ldots,N\\}$",
+     "en": "$n\\in\\{0,1,\\ldots,N\\}$"
+    },
+    {
+     "zh": "平滑圖像只供分析，分數張票及超容量售票可能不可行。",
+     "en": "A smooth graph is an aid; fractional tickets and over-capacity sales may be infeasible."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "交代輸入的一個單位代表甚麼。",
+     "en": "State what one unit of the input represents."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-4-written-10",
+   "number": 10,
+   "lessonId": "c1-3-4",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "車資在 0≤d≤2 為 8，d>2 時為 8+3(d−2)。求 d=5 車資，並解釋兩段在 d=2 如何接合。",
+    "en": "A fare is 8 for 0≤d≤2, then 8+3(d−2) for d>2. Find the fare at d=5 and explain why the branches agree at d=2."
+   },
+   "answer": {
+    "zh": "所求值為 17。",
+    "en": "The requested value is 17."
+   },
+   "steps": [
+    {
+     "zh": "選包含該輸入的一段。",
+     "en": "Choose the branch containing the input."
+    },
+    {
+     "zh": "$C(5)=8+3(5-2)=17;\\quad8+3(2-2)=8$",
+     "en": "$C(5)=8+3(5-2)=17;\\quad8+3(2-2)=8$"
+    },
+    {
+     "zh": "兩公式在邊界數值相同，因此車資沒有跳躍。",
+     "en": "The two formulas give the same boundary value, so the fare has no jump there."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選包含該輸入的一段。",
+     "en": "Choose the branch containing the input."
+    },
+    {
+     "zh": "額外路程由二開始計，不是由零開始。",
+     "en": "The added distance is measured beyond two, not from zero."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-4-number-11",
+   "number": 11,
+   "lessonId": "c1-3-4",
+   "chapter": "c1-3",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "的士起錶 4 元，其後每公里 3 元，求 6 公里的車資。",
+    "en": "A taxi charges 4 units initially and 3 per kilometre. Find the charge for 6 km."
+   },
+   "answer": {
+    "zh": "所求值為 22。",
+    "en": "The requested value is 22."
+   },
+   "steps": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "$C=4+3(6)=22$",
+     "en": "$C=4+3(6)=22$"
+    },
+    {
+     "zh": "模型假設沒有附加費及進位收費。",
+     "en": "The model assumes no extra surcharges or rounding."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "把固定費用與按程費用相加。",
+     "en": "Add the fixed charge and the variable charge."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-4-number-12",
+   "number": 12,
+   "lessonId": "c1-3-4",
+   "chapter": "c1-3",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "按連續模型求最大利潤。\n$P(q)=-(q-7)^2+49,\\quad q\\ge0$",
+    "en": "Find the maximum profit under the continuous model.\n$P(q)=-(q-7)^2+49,\\quad q\\ge0$"
+   },
+   "answer": {
+    "zh": "所求值為 49。",
+    "en": "The requested value is 49."
+   },
+   "steps": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "$P(q)\\le49;\\quad q=7$",
+     "en": "$P(q)\\le49;\\quad q=7$"
+    },
+    {
+     "zh": "取得最大值的產量非負，符合限制。",
+     "en": "The maximizing output is nonnegative and therefore feasible."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "平方項非負。",
+     "en": "The squared term is nonnegative."
+    }
+   ]
+  },
+  {
+   "id": "c1-3-4-number-13",
+   "number": 13,
+   "lessonId": "c1-3-4",
+   "chapter": "c1-3",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "一段旅程的前後兩等距段，速度分別 8 與 24，求平均速度。",
+    "en": "A journey covers equal distances at speeds 8 and 24. Find its average speed."
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "$v=\\frac{2d}{d/8+d/24}=12$",
+     "en": "$v=\\frac{2d}{d/8+d/24}=12$"
+    },
+    {
+     "zh": "等距不表示行程時間相同。",
+     "en": "Equal distances do not imply equal travel times."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+     "en": "Define the variable and its units, form a model, and check feasible inputs."
+    },
+    {
+     "zh": "平均速度為總路程除以總時間。",
+     "en": "Average speed is total distance divided by total time."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "函數的應用（一）",
+    "en": "Applications of functions I"
+   },
+   "body": {
+    "zh": "解讀及運用函數的應用（一），並檢查定義域。",
+    "en": "Interpret and use applications of functions i with domain checks."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "解讀及運用函數的應用（一），並檢查定義域。\n建模：交代變數、單位、假設與可行輸入。\n驗證：擬合公式仍須情境檢查及更多證據。",
+    "en": "Interpret and use applications of functions i with domain checks.\nModelling: State variables, units, assumptions and feasible inputs.\nValidation: A fitted formula needs contextual checks and further evidence."
+   }
+  },
+  {
+   "title": {
+    "zh": "建模",
+    "en": "Modelling"
+   },
+   "body": {
+    "zh": "交代變數、單位、假設與可行輸入。",
+    "en": "State variables, units, assumptions and feasible inputs."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：交代變數、單位、假設與可行輸入。",
+    "en": "Expected reasoning: State variables, units, assumptions and feasible inputs."
+   }
+  },
+  {
+   "title": {
+    "zh": "驗證",
+    "en": "Validation"
+   },
+   "body": {
+    "zh": "擬合公式仍須情境檢查及更多證據。",
+    "en": "A fitted formula needs contextual checks and further evidence."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：交代變數、單位、假設與可行輸入。",
+    "en": "Expected reasoning: State variables, units, assumptions and feasible inputs."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "收費 A = 5 + 2x，B = 3x。何時 A 較便宜？",
+    "en": "Charges are A = 5 + 2x and B = 3x. When is A cheaper?"
+   },
+   "steps": [
+    {
+     "zh": "解 5 + 2x < 3x，得 x > 5。",
+     "en": "Solving 5 + 2x < 3x gives x > 5."
+    },
+    {
+     "zh": "交點是 (5,15)，之後 B 每單位多增加 1。",
+     "en": "The lines meet at (5,15). Beyond this, B grows by one extra unit per step."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n解 5 + 2x < 3x，得 x > 5。\n交點是 (5,15)，之後 B 每單位多增加 1。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nSolving 5 + 2x < 3x gives x > 5.\nThe lines meet at (5,15). Beyond this, B grows by one extra unit per step."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+    "en": "Define the variable and its units, form a model, and check feasible inputs."
+   },
+   "questionId": "c1-3-4-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+    "en": "Define the variable and its units, form a model, and check feasible inputs."
+   },
+   "questionId": "c1-3-4-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+    "en": "Define the variable and its units, form a model, and check feasible inputs."
+   },
+   "questionId": "c1-3-4-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "收費 A = 5 + 2x，B = 3x。何時 A 較便宜？\n若 x 只取非負整數，最小可行值是 6。",
+    "en": "Charges are A = 5 + 2x and B = 3x. When is A cheaper?\nFor nonnegative integer x the first qualifying value is 6."
+   },
+   "steps": [
+    {
+     "zh": "5 時平手，須取下一個整數。",
+     "en": "The plans tie at 5, so take the next integer."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n5 時平手，須取下一個整數。\n平均速度通常不等於兩速度的平均。",
+    "en": "True\nThe plans tie at 5, so take the next integer.\nAverage speed is not generally the average of two speeds."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 5 時平手，須取下一個整數。",
+      "en": "Correct. The plans tie at 5, so take the next integer."
+     },
+     {
+      "zh": "再檢查條件。 5 時平手，須取下一個整數。",
+      "en": "Recheck the conditions. The plans tie at 5, so take the next integer."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+    "en": "Define the variable and its units, form a model, and check feasible inputs."
+   },
+   "questionId": "c1-3-4-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+    "en": "Define the variable and its units, form a model, and check feasible inputs."
+   },
+   "questionId": "c1-3-4-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+    "en": "Define the variable and its units, form a model, and check feasible inputs."
+   },
+   "questionId": "c1-3-4-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+    "en": "Define the variable and its units, form a model, and check feasible inputs."
+   },
+   "questionId": "c1-3-4-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+    "en": "Define the variable and its units, form a model, and check feasible inputs."
+   },
+   "questionId": "c1-3-4-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+    "en": "Define the variable and its units, form a model, and check feasible inputs."
+   },
+   "questionId": "c1-3-4-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選包含該輸入的一段。",
+    "en": "Choose the branch containing the input."
+   },
+   "questionId": "c1-3-4-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+    "en": "Define the variable and its units, form a model, and check feasible inputs."
+   },
+   "questionId": "c1-3-4-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "定義變數與單位，建立模型並檢查可行輸入。",
+    "en": "Define the variable and its units, form a model, and check feasible inputs."
+   },
+   "questionId": "c1-3-4-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "定義變數與單位，建立模型並檢查可行輸入。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Define the variable and its units, form a model, and check feasible inputs.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-3-4-number-13"
+  }
+ ]
+}

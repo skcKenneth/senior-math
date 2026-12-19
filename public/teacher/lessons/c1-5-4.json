@@ -1,0 +1,1004 @@
+{
+ "id": "c1-5-4",
+ "chapter": "c1-5",
+ "kind": "lesson",
+ "title": {
+  "zh": "三角函數的圖像與性質",
+  "en": "Graphs and properties of trigonometric functions"
+ },
+ "path": "teaching/senior-math/lessons/c1-5-4/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握三角函數的圖像與性質。",
+  "en": "Build understanding of graphs and properties of trigonometric functions through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-5-4-example-1",
+   "number": 1,
+   "lessonId": "c1-5-4",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "最小正周期為 cπ，求 c。\n$y=\\sin(2x)$",
+    "en": "The least positive period is cπ. Find c.\n$y=\\sin(2x)$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "$2T=2\\pi\\Rightarrow T=\\frac2{2}\\pi$",
+     "en": "$2T=2\\pi\\Rightarrow T=\\frac2{2}\\pi$"
+    },
+    {
+     "zh": "頻率乘輸入，因此周期相除。",
+     "en": "Frequency multiplies the input and divides the period."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "內部角須增加一個完整周期。",
+     "en": "The input angle must increase by one complete cycle."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-4-example-2",
+   "number": 2,
+   "lessonId": "c1-5-4",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "寫出完整值域。\n$y=2\\cos x+1$",
+    "en": "State the full range.\n$y=2\\cos x+1$"
+   },
+   "answer": {
+    "zh": "[-1,3]。",
+    "en": "[-1,3]."
+   },
+   "steps": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "$-1\\le\\cos x\\le1\\Rightarrow -1\\le y\\le3$",
+     "en": "$-1\\le\\cos x\\le1\\Rightarrow -1\\le y\\le3$"
+    },
+    {
+     "zh": "兩個極值均可取得。",
+     "en": "Both extremes are attained."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "伸縮餘弦界限後向上移。",
+     "en": "Scale the cosine bounds and shift upward."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-4-example-3",
+   "number": 3,
+   "lessonId": "c1-5-4",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "正弦在整條實軸遞增嗎？給出反例。\n$y=\\sin x$",
+    "en": "Is sine increasing on the whole real line? Give a counterexample.\n$y=\\sin x$"
+   },
+   "answer": {
+    "zh": "否：π/2<π，但 sin(π/2)>sin π。",
+    "en": "No: π/2<π but sin(π/2)>sin π."
+   },
+   "steps": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "$\\sin(\\pi/2)=1>0=\\sin\\pi$",
+     "en": "$\\sin(\\pi/2)=1>0=\\sin\\pi$"
+    },
+    {
+     "zh": "單調性須在合適區間內說明。",
+     "en": "Monotonicity must be specified on suitable intervals."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "比較頂峰兩側的輸入。",
+     "en": "Compare inputs on opposite sides of a peak."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-4-number-4",
+   "number": 4,
+   "lessonId": "c1-5-4",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "最小正周期為 cπ，求 c。\n$y=\\sin(3x)$",
+    "en": "The least positive period is cπ. Find c.\n$y=\\sin(3x)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.66666667。",
+    "en": "The requested value is 0.66666667."
+   },
+   "steps": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "$3T=2\\pi\\Rightarrow T=\\frac2{3}\\pi$",
+     "en": "$3T=2\\pi\\Rightarrow T=\\frac2{3}\\pi$"
+    },
+    {
+     "zh": "頻率乘輸入，因此周期相除。",
+     "en": "Frequency multiplies the input and divides the period."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "內部角須增加一個完整周期。",
+     "en": "The input angle must increase by one complete cycle."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-4-written-5",
+   "number": 5,
+   "lessonId": "c1-5-4",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "寫出完整值域。\n$y=3\\cos x+1$",
+    "en": "State the full range.\n$y=3\\cos x+1$"
+   },
+   "answer": {
+    "zh": "[-2,4]。",
+    "en": "[-2,4]."
+   },
+   "steps": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "$-1\\le\\cos x\\le1\\Rightarrow -2\\le y\\le4$",
+     "en": "$-1\\le\\cos x\\le1\\Rightarrow -2\\le y\\le4$"
+    },
+    {
+     "zh": "兩個極值均可取得。",
+     "en": "Both extremes are attained."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "伸縮餘弦界限後向上移。",
+     "en": "Scale the cosine bounds and shift upward."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-4-written-6",
+   "number": 6,
+   "lessonId": "c1-5-4",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "寫出正切函數不允許的輸入。\n$y=\\tan x$",
+    "en": "State the excluded inputs for tangent.\n$y=\\tan x$"
+   },
+   "answer": {
+    "zh": "x=π/2+nπ，其中 n 為整數。",
+    "en": "x=π/2+nπ, where n is any integer."
+   },
+   "steps": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "$\\cos x=0\\iff x=\\pi/2+n\\pi$",
+     "en": "$\\cos x=0\\iff x=\\pi/2+n\\pi$"
+    },
+    {
+     "zh": "定義域由無限多個分離區間組成。",
+     "en": "The domain has infinitely many separated intervals."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "單位圓的垂直終邊使正切分母為零。",
+     "en": "A tangent denominator vanishes on vertical unit-circle rays."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-4-number-7",
+   "number": 7,
+   "lessonId": "c1-5-4",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "數出閉區間內零點個數。\n$y=\\sin x;\\quad0\\le x\\le3\\pi$",
+    "en": "Count the zeros on the closed interval.\n$y=\\sin x;\\quad0\\le x\\le3\\pi$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "$x=n\\pi,\\quad n=0,1,\\ldots,3$",
+     "en": "$x=n\\pi,\\quad n=0,1,\\ldots,3$"
+    },
+    {
+     "zh": "小區間個數與端點個數不同。",
+     "en": "The number of subintervals differs from the number of endpoints."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "若端點為零點，須包括兩端。",
+     "en": "Include both interval endpoints if they are zeros."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-4-written-8",
+   "number": 8,
+   "lessonId": "c1-5-4",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "判斷正切在自然定義域的奇偶性。\n$\\tan x$",
+    "en": "Classify the parity of tangent on its natural domain.\n$\\tan x$"
+   },
+   "answer": {
+    "zh": "奇函數。",
+    "en": "Odd."
+   },
+   "steps": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "$\\tan(-x)=\\frac{-\\sin x}{\\cos x}=-\\tan x$",
+     "en": "$\\tan(-x)=\\frac{-\\sin x}{\\cos x}=-\\tan x$"
+    },
+    {
+     "zh": "不允許的輸入關於零對稱。",
+     "en": "The excluded inputs are symmetric about zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "用正弦奇性及餘弦偶性。",
+     "en": "Use sine oddness and cosine evenness."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-4-written-9",
+   "number": 9,
+   "lessonId": "c1-5-4",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "寫出正弦取得最大值的所有 x。\n$y=\\sin x$",
+    "en": "Give every x where sine reaches its maximum.\n$y=\\sin x$"
+   },
+   "answer": {
+    "zh": "x=π/2+2nπ，其中 n 為整數。",
+    "en": "x=π/2+2nπ for integer n."
+   },
+   "steps": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "$\\sin x=1\\iff x=\\pi/2+2n\\pi$",
+     "en": "$\\sin x=1\\iff x=\\pi/2+2n\\pi$"
+    },
+    {
+     "zh": "半周重複會由最大值變成最小值。",
+     "en": "Half-turn repeats would switch the maximum to the minimum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "用單位圓頂點及整周重複。",
+     "en": "Use the top of the unit circle and full-turn repeats."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-4-written-10",
+   "number": 10,
+   "lessonId": "c1-5-4",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求 cos x 在 [0,π] 的最小值及取得位置。\n$y=\\cos x,\\quad0\\le x\\le\\pi$",
+    "en": "Find the minimum of cosine on [0,π] and where it occurs.\n$y=\\cos x,\\quad0\\le x\\le\\pi$"
+   },
+   "answer": {
+    "zh": "在 x=π 取得最小值 −1。",
+    "en": "Minimum −1 at x=π."
+   },
+   "steps": [
+    {
+     "zh": "沿單位圓上半圓追蹤橫坐標。",
+     "en": "Follow the horizontal coordinate on the upper unit semicircle."
+    },
+    {
+     "zh": "$\\cos0=1,\\quad\\cos\\pi=-1$",
+     "en": "$\\cos0=1,\\quad\\cos\\pi=-1$"
+    },
+    {
+     "zh": "閉端點 π 包括在內。",
+     "en": "The closed endpoint π is included."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "沿單位圓上半圓追蹤橫坐標。",
+     "en": "Follow the horizontal coordinate on the upper unit semicircle."
+    },
+    {
+     "zh": "此區間內橫坐標持續減小。",
+     "en": "The horizontal coordinate decreases throughout this interval."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-4-number-11",
+   "number": 11,
+   "lessonId": "c1-5-4",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "最小正周期為 cπ，求 c。\n$y=\\sin(4x)$",
+    "en": "The least positive period is cπ. Find c.\n$y=\\sin(4x)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "$4T=2\\pi\\Rightarrow T=\\frac2{4}\\pi$",
+     "en": "$4T=2\\pi\\Rightarrow T=\\frac2{4}\\pi$"
+    },
+    {
+     "zh": "頻率乘輸入，因此周期相除。",
+     "en": "Frequency multiplies the input and divides the period."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "內部角須增加一個完整周期。",
+     "en": "The input angle must increase by one complete cycle."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-4-written-12",
+   "number": 12,
+   "lessonId": "c1-5-4",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "寫出完整值域。\n$y=4\\cos x+1$",
+    "en": "State the full range.\n$y=4\\cos x+1$"
+   },
+   "answer": {
+    "zh": "[-3,5]。",
+    "en": "[-3,5]."
+   },
+   "steps": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "$-1\\le\\cos x\\le1\\Rightarrow -3\\le y\\le5$",
+     "en": "$-1\\le\\cos x\\le1\\Rightarrow -3\\le y\\le5$"
+    },
+    {
+     "zh": "兩個極值均可取得。",
+     "en": "Both extremes are attained."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "伸縮餘弦界限後向上移。",
+     "en": "Scale the cosine bounds and shift upward."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-4-written-13",
+   "number": 13,
+   "lessonId": "c1-5-4",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求 sin²x 的最小正周期 cπ，輸入 c，並說明再減半為何失敗。\n$y=\\sin^2x$",
+    "en": "Find the least positive period of sin²x, expressed as cπ; enter c and justify why a half-sized candidate fails.\n$y=\\sin^2x$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "平方消除平移 π 的變號。",
+     "en": "Squaring removes the sign change after π."
+    },
+    {
+     "zh": "$\\sin^2(x+\\pi)=\\sin^2x;\\quad f(0)=0\\ne1=f(\\pi/2)$",
+     "en": "$\\sin^2(x+\\pi)=\\sin^2x;\\quad f(0)=0\\ne1=f(\\pi/2)$"
+    },
+    {
+     "zh": "正周期須把 0 的零點移至另一零點，因此 π 最小。",
+     "en": "Any positive period must carry zero at 0 to another zero, so π is least."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "平方消除平移 π 的變號。",
+     "en": "Squaring removes the sign change after π."
+    },
+    {
+     "zh": "用零點排列 x=nπ 限制可能周期。",
+     "en": "Use the zero pattern x=nπ to locate possible periods."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "三角函數的圖像與性質",
+    "en": "Graphs and properties of trigonometric functions"
+   },
+   "body": {
+    "zh": "運用三角函數的圖像與性質，並明示角量單位及定義域。",
+    "en": "Use graphs and properties of trigonometric functions with explicit angle units and domains."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "運用三角函數的圖像與性質，並明示角量單位及定義域。\n周期與值域：正弦餘弦每 2π 重複，值域為 −1 至 1。\n正切限制：正切排除餘弦零點，周期為 π。",
+    "en": "Use graphs and properties of trigonometric functions with explicit angle units and domains.\nCycle and range: Sine and cosine repeat every 2π and take values from −1 to 1.\nTangent restrictions: Tangent excludes zeros of cosine and has period π."
+   }
+  },
+  {
+   "title": {
+    "zh": "周期與值域",
+    "en": "Cycle and range"
+   },
+   "body": {
+    "zh": "正弦餘弦每 2π 重複，值域為 −1 至 1。",
+    "en": "Sine and cosine repeat every 2π and take values from −1 to 1."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：正弦餘弦每 2π 重複，值域為 −1 至 1。",
+    "en": "Expected reasoning: Sine and cosine repeat every 2π and take values from −1 to 1."
+   }
+  },
+  {
+   "title": {
+    "zh": "正切限制",
+    "en": "Tangent restrictions"
+   },
+   "body": {
+    "zh": "正切排除餘弦零點，周期為 π。",
+    "en": "Tangent excludes zeros of cosine and has period π."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：正弦餘弦每 2π 重複，值域為 −1 至 1。",
+    "en": "Expected reasoning: Sine and cosine repeat every 2π and take values from −1 to 1."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 sin x = 1/2 在 [0,2π) 的解。",
+    "en": "Solve sin x = 1/2 on [0,2π)."
+   },
+   "steps": [
+    {
+     "zh": "單位圓水平線 y = 1/2 有兩個交點，對應 π/6、5π/6。",
+     "en": "The horizontal line y = 1/2 meets the unit circle at angles π/6 and 5π/6."
+    },
+    {
+     "zh": "讀取正弦圖像上升和下降兩段與水平線的交點。",
+     "en": "Read the crossings on the rising and falling branches of the sine graph."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n單位圓水平線 y = 1/2 有兩個交點，對應 π/6、5π/6。\n讀取正弦圖像上升和下降兩段與水平線的交點。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe horizontal line y = 1/2 meets the unit circle at angles π/6 and 5π/6.\nRead the crossings on the rising and falling branches of the sine graph."
+   }
+  },
+  {
+   "title": {
+    "zh": "每隔多久重複？",
+    "en": "How often does it repeat?"
+   },
+   "body": {
+    "zh": "先固定 b = 1，改變振幅。再把 b 改為 2。對比相鄰兩個最高點的橫距。",
+    "en": "With b = 1 vary the amplitude. Then set b = 2. Compare the spacing of consecutive peaks."
+   },
+   "steps": [
+    {
+     "zh": "振幅非零時，橫距由 2π 減至 π。",
+     "en": "With nonzero amplitude, the spacing falls from 2π to π."
+    }
+   ],
+   "notes": {
+    "zh": "比較振幅為零時為何不能用最高點間距。",
+    "en": "Ask why measuring between peaks fails at zero amplitude."
+   },
+   "interactive": {
+    "type": "trig"
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從三角圖像辨識振幅、周期及允許區間。",
+    "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+   },
+   "questionId": "c1-5-4-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從三角圖像辨識振幅、周期及允許區間。",
+    "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+   },
+   "questionId": "c1-5-4-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從三角圖像辨識振幅、周期及允許區間。",
+    "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+   },
+   "questionId": "c1-5-4-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 sin x = 1/2 在 [0,2π) 的解。\n把區間延長至 [0,4π)，共有四個解。",
+    "en": "Solve sin x = 1/2 on [0,2π).\nExtending to [0,4π) gives four solutions."
+   },
+   "steps": [
+    {
+     "zh": "每個周期有兩個不同解。",
+     "en": "Each period contributes two distinct solutions."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n每個周期有兩個不同解。\n周期性不代表全域單調。",
+    "en": "True\nEach period contributes two distinct solutions.\nPeriodicity does not imply global monotonicity."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 每個周期有兩個不同解。",
+      "en": "Correct. Each period contributes two distinct solutions."
+     },
+     {
+      "zh": "再檢查條件。 每個周期有兩個不同解。",
+      "en": "Recheck the conditions. Each period contributes two distinct solutions."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從三角圖像辨識振幅、周期及允許區間。",
+    "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+   },
+   "questionId": "c1-5-4-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從三角圖像辨識振幅、周期及允許區間。",
+    "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+   },
+   "questionId": "c1-5-4-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從三角圖像辨識振幅、周期及允許區間。",
+    "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+   },
+   "questionId": "c1-5-4-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從三角圖像辨識振幅、周期及允許區間。",
+    "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+   },
+   "questionId": "c1-5-4-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從三角圖像辨識振幅、周期及允許區間。",
+    "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+   },
+   "questionId": "c1-5-4-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從三角圖像辨識振幅、周期及允許區間。",
+    "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+   },
+   "questionId": "c1-5-4-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "沿單位圓上半圓追蹤橫坐標。",
+    "en": "Follow the horizontal coordinate on the upper unit semicircle."
+   },
+   "questionId": "c1-5-4-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從三角圖像辨識振幅、周期及允許區間。",
+    "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+   },
+   "questionId": "c1-5-4-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從三角圖像辨識振幅、周期及允許區間。",
+    "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+   },
+   "questionId": "c1-5-4-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "平方消除平移 π 的變號。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Squaring removes the sign change after π.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-5-4-written-13"
+  }
+ ]
+}

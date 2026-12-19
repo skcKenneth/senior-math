@@ -1,0 +1,911 @@
+{
+ "id": "c1-5-7",
+ "chapter": "c1-5",
+ "kind": "lesson",
+ "title": {
+  "zh": "三角函數的應用",
+  "en": "Applications of trigonometric functions"
+ },
+ "path": "teaching/senior-math/lessons/c1-5-7/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握三角函數的應用。",
+  "en": "Build understanding of applications of trigonometric functions through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-5-7-example-1",
+   "number": 1,
+   "lessonId": "c1-5-7",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "4 米長梯與水平地面夾 30°，求頂端高度。",
+    "en": "A 4-metre ladder makes 30° with level ground. Find the top height."
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "$h=4\\sin30^{\\circ}=2$",
+     "en": "$h=4\\sin30^{\\circ}=2$"
+    },
+    {
+     "zh": "梯長為斜邊，不是水平距離。",
+     "en": "The ladder is the hypotenuse, not the horizontal distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "高度是地面夾角的對邊。",
+     "en": "Height is opposite the ground angle."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-7-example-2",
+   "number": 2,
+   "lessonId": "c1-5-7",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求周期，單位為小時。\n$h(t)=3+2\\sin(\\pi t/2)$",
+    "en": "Find the period in hours.\n$h(t)=3+2\\sin(\\pi t/2)$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "$(\\pi/2)T=2\\pi\\Rightarrow T=4$",
+     "en": "$(\\pi/2)T=2\\pi\\Rightarrow T=4$"
+    },
+    {
+     "zh": "周期使用與 t 相同的時間單位。",
+     "en": "The period uses the same time unit as t."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "一個完整周期令內部角增加 2π。",
+     "en": "One complete cycle changes the angle by 2π."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-7-example-3",
+   "number": 3,
+   "lessonId": "c1-5-7",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "兩個每日溫度觀測可配正弦曲線，解釋為何預測周期前需要更多觀測。",
+    "en": "Two daily temperature observations fit a sinusoid. Explain why more observations are needed before predicting its period."
+   },
+   "answer": {
+    "zh": "多種振幅、相位與周期均可能符合兩個觀測。",
+    "en": "Several amplitudes, phases and periods can fit two observations."
+   },
+   "steps": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "跨越多個周期記錄足夠觀測，並以殘差及情境檢查擬合曲線。",
+     "en": "Record enough observations over several cycles and compare a fitted curve with residual errors and context."
+    },
+    {
+     "zh": "視覺擬合本身不能確立唯一周期模型。",
+     "en": "A visual fit alone does not establish a unique periodic model."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "數出一般正弦模型的未知參數。",
+     "en": "Count the unknown parameters in a general sinusoid."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-7-number-4",
+   "number": 4,
+   "lessonId": "c1-5-7",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "6 米長梯與水平地面夾 30°，求頂端高度。",
+    "en": "A 6-metre ladder makes 30° with level ground. Find the top height."
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "$h=6\\sin30^{\\circ}=3$",
+     "en": "$h=6\\sin30^{\\circ}=3$"
+    },
+    {
+     "zh": "梯長為斜邊，不是水平距離。",
+     "en": "The ladder is the hypotenuse, not the horizontal distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "高度是地面夾角的對邊。",
+     "en": "Height is opposite the ground angle."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-7-number-5",
+   "number": 5,
+   "lessonId": "c1-5-7",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求周期，單位為小時。\n$h(t)=3+2\\sin(\\pi t/3)$",
+    "en": "Find the period in hours.\n$h(t)=3+2\\sin(\\pi t/3)$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "$(\\pi/3)T=2\\pi\\Rightarrow T=6$",
+     "en": "$(\\pi/3)T=2\\pi\\Rightarrow T=6$"
+    },
+    {
+     "zh": "周期使用與 t 相同的時間單位。",
+     "en": "The period uses the same time unit as t."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "一個完整周期令內部角增加 2π。",
+     "en": "One complete cycle changes the angle by 2π."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-7-number-6",
+   "number": 6,
+   "lessonId": "c1-5-7",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "摩天輪半徑 3 米，輪心離地 5 米，求乘客最大高度。",
+    "en": "A wheel has radius 3 m and its centre is 5 m above ground. Find the greatest passenger height."
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "$h_{\\max}=(5)+3=8$",
+     "en": "$h_{\\max}=(5)+3=8$"
+    },
+    {
+     "zh": "相應最低高度為 2 米，因此輪仍在地面之上。",
+     "en": "The corresponding minimum is 2 m, so the wheel remains above ground."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "最高點為輪心高度加半徑。",
+     "en": "At the top, add radius to centre height."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-7-number-7",
+   "number": 7,
+   "lessonId": "c1-5-7",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "模型首次在非負時間何時達最大值？\n$h(t)=5+2\\sin(\\pi t/6)$",
+    "en": "At which first nonnegative time does the model reach its maximum?\n$h(t)=5+2\\sin(\\pi t/6)$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "$\\pi t/6=\\pi/2\\Rightarrow t=3$",
+     "en": "$\\pi t/6=\\pi/2\\Rightarrow t=3$"
+    },
+    {
+     "zh": "之後的最大值每隔完整周期 12 再現。",
+     "en": "Later maxima recur after a full period of 12."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "正弦首次在 π/2 達一。",
+     "en": "Sine first reaches one at π/2."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-7-number-8",
+   "number": 8,
+   "lessonId": "c1-5-7",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "潮高最大 8 米、最小 4 米，求對稱正弦模型的平均水位。",
+    "en": "A tide has maximum 8 m and minimum 4 m. Find its mean level in a symmetric sinusoidal model."
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "$c=\\frac{(8)+(4)}2=6$",
+     "en": "$c=\\frac{(8)+(4)}2=6$"
+    },
+    {
+     "zh": "這是正弦模型假設，並非聲稱所有真實潮汐皆如此。",
+     "en": "This is a sinusoidal modelling assumption, not a claim about every real tide."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "中線平分兩極值。",
+     "en": "The midline bisects the extremes."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-7-written-9",
+   "number": 9,
+   "lessonId": "c1-5-7",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "學生用弧度模式輸入 30 計算 sin 30°，解釋並修正錯誤。",
+    "en": "A student enters 30 into a calculator in radian mode to calculate sin 30°. Explain and repair the error."
+   },
+   "answer": {
+    "zh": "用角度模式，或在弧度模式輸入 π/6；值為 1/2。",
+    "en": "Use degree mode or enter π/6 in radian mode; the value is 1/2."
+   },
+   "steps": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "$30^{\\circ}=\\pi/6$",
+     "en": "$30^{\\circ}=\\pi/6$"
+    },
+    {
+     "zh": "角度與弧度是同一角的不同量度尺度。",
+     "en": "Degrees and radians are measurements of the same angle with different scales."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "數值輸入須配合所選角量單位。",
+     "en": "The numerical input must match the selected angular unit."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-7-written-10",
+   "number": 10,
+   "lessonId": "c1-5-7",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "h(t)=1+2cos t 能否模擬必須一直在地面以上的物體高度？說明。\n$h(t)=1+2\\cos t$",
+    "en": "Could h(t)=1+2cos t model the height above ground of an object that must always stay above ground? Explain.\n$h(t)=1+2\\cos t$"
+   },
+   "answer": {
+    "zh": "不能適用所有實數 t，因為模型可達 −1。",
+    "en": "Not over all real t, because the model reaches −1."
+   },
+   "steps": [
+    {
+     "zh": "比較振幅與中線。",
+     "en": "Compare amplitude with the midline."
+    },
+    {
+     "zh": "$-1\\le h(t)\\le3;\\quad h(\\pi)=-1$",
+     "en": "$-1\\le h(t)\\le3;\\quad h(\\pi)=-1$"
+    },
+    {
+     "zh": "模型可能須限制時間範圍或修正縱向平移。",
+     "en": "A model may require a restricted time domain or a revised vertical shift."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較振幅與中線。",
+     "en": "Compare amplitude with the midline."
+    },
+    {
+     "zh": "振幅大於平均高度。",
+     "en": "The amplitude exceeds the mean height."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-7-number-11",
+   "number": 11,
+   "lessonId": "c1-5-7",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "8 米長梯與水平地面夾 30°，求頂端高度。",
+    "en": "A 8-metre ladder makes 30° with level ground. Find the top height."
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "$h=8\\sin30^{\\circ}=4$",
+     "en": "$h=8\\sin30^{\\circ}=4$"
+    },
+    {
+     "zh": "梯長為斜邊，不是水平距離。",
+     "en": "The ladder is the hypotenuse, not the horizontal distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "高度是地面夾角的對邊。",
+     "en": "Height is opposite the ground angle."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-7-number-12",
+   "number": 12,
+   "lessonId": "c1-5-7",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求周期，單位為小時。\n$h(t)=3+2\\sin(\\pi t/4)$",
+    "en": "Find the period in hours.\n$h(t)=3+2\\sin(\\pi t/4)$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "$(\\pi/4)T=2\\pi\\Rightarrow T=8$",
+     "en": "$(\\pi/4)T=2\\pi\\Rightarrow T=8$"
+    },
+    {
+     "zh": "周期使用與 t 相同的時間單位。",
+     "en": "The period uses the same time unit as t."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "一個完整周期令內部角增加 2π。",
+     "en": "One complete cycle changes the angle by 2π."
+    }
+   ]
+  },
+  {
+   "id": "c1-5-7-number-13",
+   "number": 13,
+   "lessonId": "c1-5-7",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "摩天輪半徑 4 米，輪心離地 6 米，求乘客最大高度。",
+    "en": "A wheel has radius 4 m and its centre is 6 m above ground. Find the greatest passenger height."
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "$h_{\\max}=(6)+4=10$",
+     "en": "$h_{\\max}=(6)+4=10$"
+    },
+    {
+     "zh": "相應最低高度為 2 米，因此輪仍在地面之上。",
+     "en": "The corresponding minimum is 2 m, so the wheel remains above ground."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "最高點為輪心高度加半徑。",
+     "en": "At the top, add radius to centre height."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "三角函數的應用",
+    "en": "Applications of trigonometric functions"
+   },
+   "body": {
+    "zh": "運用三角函數的應用，並明示角量單位及定義域。",
+    "en": "Use applications of trigonometric functions with explicit angle units and domains."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "運用三角函數的應用，並明示角量單位及定義域。\n幾何與單位：選適當邊長比及角量單位。\n周期模型：按情境解釋振幅、中線、周期及相位。",
+    "en": "Use applications of trigonometric functions with explicit angle units and domains.\nGeometry and units: Choose the appropriate side ratio and angular unit.\nPeriodic models: Interpret amplitude, midline, period and phase in the context."
+   }
+  },
+  {
+   "title": {
+    "zh": "幾何與單位",
+    "en": "Geometry and units"
+   },
+   "body": {
+    "zh": "選適當邊長比及角量單位。",
+    "en": "Choose the appropriate side ratio and angular unit."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：選適當邊長比及角量單位。",
+    "en": "Expected reasoning: Choose the appropriate side ratio and angular unit."
+   }
+  },
+  {
+   "title": {
+    "zh": "周期模型",
+    "en": "Periodic models"
+   },
+   "body": {
+    "zh": "按情境解釋振幅、中線、周期及相位。",
+    "en": "Interpret amplitude, midline, period and phase in the context."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：選適當邊長比及角量單位。",
+    "en": "Expected reasoning: Choose the appropriate side ratio and angular unit."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "水位 $h=3+2\\sin(\\pi t/6)$，何時首次達最高？t ≥ 0。",
+    "en": "For $h=3+2\\sin(\\pi t/6)$, find the first peak at t ≥ 0."
+   },
+   "steps": [
+    {
+     "zh": "內角首次達 π/2 時，t = 3，水位 5。",
+     "en": "The argument first reaches π/2 at t = 3, giving height 5."
+    },
+    {
+     "zh": "周期為 12，從中線上升到最高需四分之一周期。",
+     "en": "The period is 12. Rising from the midline to the peak takes a quarter cycle."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n內角首次達 π/2 時，t = 3，水位 5。\n周期為 12，從中線上升到最高需四分之一周期。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe argument first reaches π/2 at t = 3, giving height 5.\nThe period is 12. Rising from the midline to the peak takes a quarter cycle."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "交代幾何或周期量及單位，再選三角關係。",
+    "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+   },
+   "questionId": "c1-5-7-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "交代幾何或周期量及單位，再選三角關係。",
+    "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+   },
+   "questionId": "c1-5-7-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "交代幾何或周期量及單位，再選三角關係。",
+    "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+   },
+   "questionId": "c1-5-7-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "水位 $h=3+2\\sin(\\pi t/6)$，何時首次達最高？t ≥ 0。\n把中線調高 1，首次最高時刻也推遲 1。",
+    "en": "For $h=3+2\\sin(\\pi t/6)$, find the first peak at t ≥ 0.\nRaising the midline by 1 delays the first peak by 1."
+   },
+   "steps": [
+    {
+     "zh": "垂直平移只改高度。",
+     "en": "A vertical translation changes only the height."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n垂直平移只改高度。\n配出曲線不等於證明物理定律。",
+    "en": "False\nA vertical translation changes only the height.\nFitting a curve does not prove a physical law."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 垂直平移只改高度。",
+      "en": "Recheck the conditions. A vertical translation changes only the height."
+     },
+     {
+      "zh": "答對了。 垂直平移只改高度。",
+      "en": "Correct. A vertical translation changes only the height."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "交代幾何或周期量及單位，再選三角關係。",
+    "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+   },
+   "questionId": "c1-5-7-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "交代幾何或周期量及單位，再選三角關係。",
+    "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+   },
+   "questionId": "c1-5-7-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "交代幾何或周期量及單位，再選三角關係。",
+    "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+   },
+   "questionId": "c1-5-7-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "交代幾何或周期量及單位，再選三角關係。",
+    "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+   },
+   "questionId": "c1-5-7-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "交代幾何或周期量及單位，再選三角關係。",
+    "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+   },
+   "questionId": "c1-5-7-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "交代幾何或周期量及單位，再選三角關係。",
+    "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+   },
+   "questionId": "c1-5-7-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較振幅與中線。",
+    "en": "Compare amplitude with the midline."
+   },
+   "questionId": "c1-5-7-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "交代幾何或周期量及單位，再選三角關係。",
+    "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+   },
+   "questionId": "c1-5-7-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "交代幾何或周期量及單位，再選三角關係。",
+    "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+   },
+   "questionId": "c1-5-7-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "交代幾何或周期量及單位，再選三角關係。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-5-7-number-13"
+  }
+ ]
+}

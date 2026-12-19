@@ -1,0 +1,1176 @@
+{
+ "id": "probability-conditional",
+ "chapter": "skills-probability-statistics",
+ "kind": "skill",
+ "title": {
+  "zh": "條件、分割與後驗概率",
+  "en": "Conditions, partitions and posterior probability"
+ },
+ "path": "teaching/senior-math/skills/probability-conditional/",
+ "count": 15,
+ "summary": {
+  "zh": "辨識條件組、核對分割，按觀察證據更新先驗。",
+  "en": "Identify the conditioning group, verify partitions, and update priors with observed evidence."
+ },
+ "parents": [
+  "s3-7-1",
+  "c2-10-2"
+ ],
+ "questions": [
+  {
+   "id": "skill-probability-conditional-example-1",
+   "number": 1,
+   "lessonId": "probability-conditional",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "班上 30 人，12 人玩音樂，其中 5 人玩象棋。已知玩音樂，求玩象棋概率。\n$N=30;\\ n(M)=12;\\ n(C\\cap M)=5$",
+    "en": "In a class of 30, 12 play music and 5 of those play chess. Given music, find P(chess).\n$N=30;\\ n(M)=12;\\ n(C\\cap M)=5$"
+   },
+   "answer": {
+    "zh": "所求值為 0.4166666666666667。",
+    "en": "The requested value is 0.4166666666666667."
+   },
+   "steps": [
+    {
+     "zh": "條件使分母限制為音樂組人數。",
+     "en": "Conditioning restricts the denominator to the music group."
+    },
+    {
+     "zh": "$P(C|M)=n(C\\cap M)/n(M)$",
+     "en": "$P(C|M)=n(C\\cap M)/n(M)$"
+    },
+    {
+     "zh": "$P(C|M)=5/12$",
+     "en": "$P(C|M)=5/12$"
+    },
+    {
+     "zh": "全班人數作分母回答的是聯合概率問題。",
+     "en": "The whole-class denominator would answer a joint-probability question."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "條件使分母限制為音樂組人數。",
+     "en": "Conditioning restricts the denominator to the music group."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(C|M)=n(C\\cap M)/n(M)$",
+     "en": "Start from this intermediate relation.\n$P(C|M)=n(C\\cap M)/n(M)$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-conditional-example-2",
+   "number": 2,
+   "lessonId": "probability-conditional",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "以 0.4 概率選機器 A，否則 B；次品率為 0.1 及 0.2。求次品概率。\n$P(A)=0.4;\\ P(D|A)=0.1;\\ P(D|B)=0.2$",
+    "en": "Select machine A with probability 0.4, otherwise B. Defect rates are 0.1 and 0.2. Find the defect probability.\n$P(A)=0.4;\\ P(D|A)=0.1;\\ P(D|B)=0.2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.16。",
+    "en": "The requested value is 0.16."
+   },
+   "steps": [
+    {
+     "zh": "按選機概率加權條件次品率。",
+     "en": "Weight the two conditional rates by the selection probabilities."
+    },
+    {
+     "zh": "$P(D)=0.4(0.1)+0.6(0.2)$",
+     "en": "$P(D)=0.4(0.1)+0.6(0.2)$"
+    },
+    {
+     "zh": "$P(D)=0.16$",
+     "en": "$P(D)=0.16$"
+    },
+    {
+     "zh": "直接平均忽略不同的先驗概率。",
+     "en": "An unweighted average ignores the unequal priors."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按選機概率加權條件次品率。",
+     "en": "Weight the two conditional rates by the selection probabilities."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(D)=0.4(0.1)+0.6(0.2)$",
+     "en": "Start from this intermediate relation.\n$P(D)=0.4(0.1)+0.6(0.2)$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-conditional-example-3",
+   "number": 3,
+   "lessonId": "probability-conditional",
+   "chapter": "skills-probability-statistics",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "非醫療檢測中，真正次品佔 10%；會標示 90% 次品及 10% 良品。已被標示，求次品概率。\n$P(D)=0.1;\\ P(F|D)=0.9;\\ P(F|D^c)=0.1$",
+    "en": "A nonmedical screening process flags 90% of the 10% genuinely defective units and 10% of good units. Given a flag, find P(defective).\n$P(D)=0.1;\\ P(F|D)=0.9;\\ P(F|D^c)=0.1$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "先建立兩分支聯合概率樹，再反轉條件。",
+     "en": "Create a two-branch joint-probability tree before reversing the condition."
+    },
+    {
+     "zh": "$P(D\\cap F)=0.09;\\ P(F)=0.09+0.09=0.18$",
+     "en": "$P(D\\cap F)=0.09;\\ P(F)=0.09+0.09=0.18$"
+    },
+    {
+     "zh": "$P(D|F)=0.09/0.18=0.5$",
+     "en": "$P(D|F)=0.09/0.18=0.5$"
+    },
+    {
+     "zh": "90% 檢出率不是 90% 後驗概率。",
+     "en": "A 90% detection rate is not a 90% posterior probability."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先建立兩分支聯合概率樹，再反轉條件。",
+     "en": "Create a two-branch joint-probability tree before reversing the condition."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(D\\cap F)=0.09;\\ P(F)=0.09+0.09=0.18$",
+     "en": "Start from this intermediate relation.\n$P(D\\cap F)=0.09;\\ P(F)=0.09+0.09=0.18$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-conditional-practice-4",
+   "number": 4,
+   "lessonId": "probability-conditional",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "P(A∩B)=0.12、P(B)=0.3，求 P(A|B)。\n$P(A\\cap B)=0.12;\\ P(B)=0.3$",
+    "en": "P(A∩B)=0.12 and P(B)=0.3. Find P(A|B).\n$P(A\\cap B)=0.12;\\ P(B)=0.3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.4。",
+    "en": "The requested value is 0.4."
+   },
+   "steps": [
+    {
+     "zh": "除以條件事件概率。",
+     "en": "Divide by the probability of the conditioning event."
+    },
+    {
+     "zh": "$P(A|B)=P(A\\cap B)/P(B)$",
+     "en": "$P(A|B)=P(A\\cap B)/P(B)$"
+    },
+    {
+     "zh": "$P(A|B)=0.4$",
+     "en": "$P(A|B)=0.4$"
+    },
+    {
+     "zh": "檢查條件事件概率為正。",
+     "en": "Check the conditioning probability is positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "除以條件事件概率。",
+     "en": "Divide by the probability of the conditioning event."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(A|B)=P(A\\cap B)/P(B)$",
+     "en": "Start from this intermediate relation.\n$P(A|B)=P(A\\cap B)/P(B)$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-conditional-practice-5",
+   "number": 5,
+   "lessonId": "probability-conditional",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "P(A∩B)=0.12、P(A)=0.2，求 P(B|A)。\n$P(A\\cap B)=0.12;\\ P(A)=0.2$",
+    "en": "P(A∩B)=0.12, P(A)=0.2. Find P(B|A).\n$P(A\\cap B)=0.12;\\ P(A)=0.2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.6。",
+    "en": "The requested value is 0.6."
+   },
+   "steps": [
+    {
+     "zh": "條件反轉時分母也改變。",
+     "en": "The denominator changes when the condition is reversed."
+    },
+    {
+     "zh": "$P(B|A)=0.12/0.2$",
+     "en": "$P(B|A)=0.12/0.2$"
+    },
+    {
+     "zh": "$P(B|A)=0.6$",
+     "en": "$P(B|A)=0.6$"
+    },
+    {
+     "zh": "條件概率不必對稱。",
+     "en": "Conditional probabilities need not be symmetric."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "條件反轉時分母也改變。",
+     "en": "The denominator changes when the condition is reversed."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(B|A)=0.12/0.2$",
+     "en": "Start from this intermediate relation.\n$P(B|A)=0.12/0.2$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-conditional-practice-6",
+   "number": 6,
+   "lessonId": "probability-conditional",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "袋中 4 紅 3 藍，不放回抽取；已知首球為紅，求第二球為藍的概率。\n$R=4;\\ B=3$",
+    "en": "A bag has 4 red and 3 blue. Given the first draw was red without replacement, find the second-blue probability.\n$R=4;\\ B=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "先移除已知抽到的紅球。",
+     "en": "Remove the observed red ball before counting."
+    },
+    {
+     "zh": "$R_{remaining}=3;\\ B_{remaining}=3$",
+     "en": "$R_{remaining}=3;\\ B_{remaining}=3$"
+    },
+    {
+     "zh": "$P(B_2|R_1)=3/6=1/2$",
+     "en": "$P(B_2|R_1)=3/6=1/2$"
+    },
+    {
+     "zh": "第二次分母為 6，而不是 7。",
+     "en": "The second denominator is 6 rather than 7."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先移除已知抽到的紅球。",
+     "en": "Remove the observed red ball before counting."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$R_{remaining}=3;\\ B_{remaining}=3$",
+     "en": "Start from this intermediate relation.\n$R_{remaining}=3;\\ B_{remaining}=3$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-conditional-practice-7",
+   "number": 7,
+   "lessonId": "probability-conditional",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "P(B)=0 時，可用基本比值公式求 P(A|B) 嗎？",
+    "en": "Can P(A|B) be computed by the elementary ratio when P(B)=0?"
+   },
+   "answer": {
+    "zh": "不可以；基本比值的分母為零。",
+    "en": "No; the elementary ratio has a zero denominator."
+   },
+   "steps": [
+    {
+     "zh": "相除前先檢查分母。",
+     "en": "Inspect the denominator before division."
+    },
+    {
+     "zh": "$P(A\\cap B)=0$",
+     "en": "$P(A\\cap B)=0$"
+    },
+    {
+     "zh": "$P(A|B)=0/0\\text{ is undefined by this formula}$",
+     "en": "$P(A|B)=0/0\\text{ is undefined by this formula}$"
+    },
+    {
+     "zh": "不能把未定義的條件比值指定為零。",
+     "en": "Do not assign zero to an undefined conditional ratio."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "相除前先檢查分母。",
+     "en": "Inspect the denominator before division."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(A\\cap B)=0$",
+     "en": "Start from this intermediate relation.\n$P(A\\cap B)=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "相除前先檢查分母。",
+     "en": "Inspect the denominator before division."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "不能把未定義的條件比值指定為零。",
+     "en": "Do not assign zero to an undefined conditional ratio."
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-conditional-practice-8",
+   "number": 8,
+   "lessonId": "probability-conditional",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "P(A)=0.4、P(B)=0.5、P(A∩B)=0.2。A、B 獨立嗎？\n$P(A)=0.4;\\ P(B)=0.5;\\ P(A\\cap B)=0.2$",
+    "en": "P(A)=0.4, P(B)=0.5, P(A∩B)=0.2. Are A and B independent?\n$P(A)=0.4;\\ P(B)=0.5;\\ P(A\\cap B)=0.2$"
+   },
+   "answer": {
+    "zh": "獨立，因交集概率等於概率乘積。",
+    "en": "Yes, because the intersection probability equals the product."
+   },
+   "steps": [
+    {
+     "zh": "用定義，不是看兩事件能否同時發生。",
+     "en": "Use the definition rather than the ability to occur together."
+    },
+    {
+     "zh": "$P(A)P(B)=0.4(0.5)=0.2$",
+     "en": "$P(A)P(B)=0.4(0.5)=0.2$"
+    },
+    {
+     "zh": "$P(A\\cap B)=P(A)P(B)$",
+     "en": "$P(A\\cap B)=P(A)P(B)$"
+    },
+    {
+     "zh": "獨立事件可以有交集。",
+     "en": "Independent events can overlap."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用定義，不是看兩事件能否同時發生。",
+     "en": "Use the definition rather than the ability to occur together."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(A)P(B)=0.4(0.5)=0.2$",
+     "en": "Start from this intermediate relation.\n$P(A)P(B)=0.4(0.5)=0.2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "用定義，不是看兩事件能否同時發生。",
+     "en": "Use the definition rather than the ability to occur together."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "獨立事件可以有交集。",
+     "en": "Independent events can overlap."
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-conditional-practice-9",
+   "number": 9,
+   "lessonId": "probability-conditional",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "有重疊的 A、B 可直接作全概率公式的兩分類分割嗎？\n$P(A\\cap B)>0$",
+    "en": "Can overlapping A and B be used directly as a two-case total-probability partition?\n$P(A\\cap B)>0$"
+   },
+   "answer": {
+    "zh": "不可以；先建立互斥且完備的分割。",
+    "en": "No; first make a disjoint exhaustive partition."
+   },
+   "steps": [
+    {
+     "zh": "分割不能把同一結果計兩次。",
+     "en": "A partition must not count the same outcome twice."
+    },
+    {
+     "zh": "$\\Omega=A\\mathbin{\\dot\\cup}A^c$",
+     "en": "$\\Omega=A\\mathbin{\\dot\\cup}A^c$"
+    },
+    {
+     "zh": "$P(F)=P(F\\cap A)+P(F\\cap A^c)$",
+     "en": "$P(F)=P(F\\cap A)+P(F\\cap A^c)$"
+    },
+    {
+     "zh": "$P(F\\cap C)=P(F|C)P(C)\\quad\\text{if }P(C)>0$",
+     "en": "$P(F\\cap C)=P(F|C)P(C)\\quad\\text{if }P(C)>0$"
+    },
+    {
+     "zh": "$P(C)=0\\implies P(F\\cap C)=0$",
+     "en": "$P(C)=0\\implies P(F\\cap C)=0$"
+    },
+    {
+     "zh": "零概率分類使用零的聯合貢獻，不使用未定義條件概率。重疊分類的乘積和可能重複計算結果。",
+     "en": "For a cell of probability zero, use the zero joint contribution rather than an undefined conditional. Overlapping case products can double-count outcomes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分割不能把同一結果計兩次。",
+     "en": "A partition must not count the same outcome twice."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\Omega=A\\mathbin{\\dot\\cup}A^c$",
+     "en": "Start from this intermediate relation.\n$\\Omega=A\\mathbin{\\dot\\cup}A^c$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "分割不能把同一結果計兩次。",
+     "en": "A partition must not count the same outcome twice."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "零概率分類使用零的聯合貢獻，不使用未定義條件概率。重疊分類的乘積和可能重複計算結果。",
+     "en": "For a cell of probability zero, use the zero joint contribution rather than an undefined conditional. Overlapping case products can double-count outcomes."
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-conditional-practice-10",
+   "number": 10,
+   "lessonId": "probability-conditional",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "先驗概率 0.4、0.6，次品率 0.1、0.2，求 P(A|次品)。\n$P(A)=0.4;\\ P(D|A)=0.1;\\ P(D|B)=0.2$",
+    "en": "With priors 0.4,0.6 and defect rates 0.1,0.2, find P(A|defect).\n$P(A)=0.4;\\ P(D|A)=0.1;\\ P(D|B)=0.2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.25。",
+    "en": "The requested value is 0.25."
+   },
+   "steps": [
+    {
+     "zh": "A 的次品貢獻除以全部次品貢獻。",
+     "en": "Divide A’s defective contribution by all defective contributions."
+    },
+    {
+     "zh": "$P(A\\cap D)=0.04;\\ P(D)=0.16$",
+     "en": "$P(A\\cap D)=0.04;\\ P(D)=0.16$"
+    },
+    {
+     "zh": "$P(A|D)=0.04/0.16=0.25$",
+     "en": "$P(A|D)=0.04/0.16=0.25$"
+    },
+    {
+     "zh": "觀察到次品後，先驗 0.4 已改變。",
+     "en": "The prior 0.4 changes after observing a defect."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "A 的次品貢獻除以全部次品貢獻。",
+     "en": "Divide A’s defective contribution by all defective contributions."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(A\\cap D)=0.04;\\ P(D)=0.16$",
+     "en": "Start from this intermediate relation.\n$P(A\\cap D)=0.04;\\ P(D)=0.16$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-conditional-practice-11",
+   "number": 11,
+   "lessonId": "probability-conditional",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "40 名走讀生及 20 名宿生中，分別 10 及 12 人使用圖書館。已知使用圖書館，求宿生概率。\n$n(D)=40;\\ n(B)=20;\\ n(L\\cap D)=10;\\ n(L\\cap B)=12$",
+    "en": "Among 40 day pupils and 20 boarders, 10 and 12 respectively use the library. Given library use, find P(boarder).\n$n(D)=40;\\ n(B)=20;\\ n(L\\cap D)=10;\\ n(L\\cap B)=12$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5454545454545454。",
+    "en": "The requested value is 0.5454545454545454."
+   },
+   "steps": [
+    {
+     "zh": "只保留雙向表的圖書館欄。",
+     "en": "Keep only the library column of the two-way table."
+    },
+    {
+     "zh": "$n(L)=10+12=22$",
+     "en": "$n(L)=10+12=22$"
+    },
+    {
+     "zh": "$P(B|L)=12/22=6/11$",
+     "en": "$P(B|L)=12/22=6/11$"
+    },
+    {
+     "zh": "條件組有 22 人，不是全部 60 人。",
+     "en": "The conditioning group has 22 students, not all 60."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只保留雙向表的圖書館欄。",
+     "en": "Keep only the library column of the two-way table."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$n(L)=10+12=22$",
+     "en": "Start from this intermediate relation.\n$n(L)=10+12=22$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-conditional-practice-12",
+   "number": 12,
+   "lessonId": "probability-conditional",
+   "chapter": "skills-probability-statistics",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "等概率選袋。A 有 3 紅 1 藍，B 有 1 紅 3 藍；從所選袋不放回抽到兩紅後，求選 A 的概率。\n$P(A)=P(B)=1/2;\\ A:(3R,1B);\\ B:(1R,3B)$",
+    "en": "Two bags are selected with equal probability. A has 3 red/1 blue and B has 1 red/3 blue. Given two red draws without replacement from the chosen bag, find P(A).\n$P(A)=P(B)=1/2;\\ A:(3R,1B);\\ B:(1R,3B)$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "利用 B 袋不可能抽到兩红。",
+     "en": "Use the impossibility of two red draws from bag B."
+    },
+    {
+     "zh": "$P(RR|A)=(3/4)(2/3)=1/2;\\ P(RR|B)=0$",
+     "en": "$P(RR|A)=(3/4)(2/3)=1/2;\\ P(RR|B)=0$"
+    },
+    {
+     "zh": "$P(A|RR)=[(1/2)(1/2)]/[(1/2)(1/2)]=1$",
+     "en": "$P(A|RR)=[(1/2)(1/2)]/[(1/2)(1/2)]=1$"
+    },
+    {
+     "zh": "袋內抽取相依不妨礙貝葉斯公式，但須使用正確似然。",
+     "en": "Dependence of draws within a bag does not invalidate Bayes; use the correct likelihood."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "利用 B 袋不可能抽到兩红。",
+     "en": "Use the impossibility of two red draws from bag B."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(RR|A)=(3/4)(2/3)=1/2;\\ P(RR|B)=0$",
+     "en": "Start from this intermediate relation.\n$P(RR|A)=(3/4)(2/3)=1/2;\\ P(RR|B)=0$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-conditional-practice-13",
+   "number": 13,
+   "lessonId": "probability-conditional",
+   "chapter": "skills-probability-statistics",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "標示次品及良品的概率分別為 0.8 及 0.2。何種次品先驗 p 使標示後次品概率為 1/2？\n$P(F|D)=0.8;\\ P(F|D^c)=0.2$",
+    "en": "A defective-unit flag has likelihoods 0.8 for defective and 0.2 for good. For which defective prior p is P(defective|flag)=1/2?\n$P(F|D)=0.8;\\ P(F|D^c)=0.2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.2。",
+    "en": "The requested value is 0.2."
+   },
+   "steps": [
+    {
+     "zh": "後驗為一半時，把兩種聯合貢獻設為相等。",
+     "en": "Equate the two joint contributions for a half posterior."
+    },
+    {
+     "zh": "$0.8p=0.2(1-p)$",
+     "en": "$0.8p=0.2(1-p)$"
+    },
+    {
+     "zh": "$p=0.2$",
+     "en": "$p=0.2$"
+    },
+    {
+     "zh": "似然不同時，先驗不必為一半。",
+     "en": "The prior need not be one half when the likelihoods differ."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "後驗為一半時，把兩種聯合貢獻設為相等。",
+     "en": "Equate the two joint contributions for a half posterior."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$0.8p=0.2(1-p)$",
+     "en": "Start from this intermediate relation.\n$0.8p=0.2(1-p)$"
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-probability-conditional-1",
+   "number": 14,
+   "lessonId": "probability-conditional",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "50 人中 20 人騎車，其中 8 人戴眼鏡。已知騎車，求戴眼鏡概率。\n$N=50;\\ n(C)=20;\\ n(G\\cap C)=8$\nA. 0.16\nB. 0.4\nC. 2.5\nD. 0.8",
+    "en": "Of 50 students, 20 cycle and 8 of those wear glasses. Given cycling, what is P(glasses)?\n$N=50;\\ n(C)=20;\\ n(G\\cap C)=8$\nA. 0.16\nB. 0.4\nC. 2.5\nD. 0.8"
+   },
+   "answer": {
+    "zh": "B. 0.4",
+    "en": "B. 0.4"
+   },
+   "steps": [
+    {
+     "zh": "限制在騎車組。",
+     "en": "Restrict to the cycling group."
+    },
+    {
+     "zh": "$P(G|C)=8/20$",
+     "en": "$P(G|C)=8/20$"
+    },
+    {
+     "zh": "$P(G|C)=0.4$",
+     "en": "$P(G|C)=0.4$"
+    },
+    {
+     "zh": "分母代表已知條件。",
+     "en": "The denominator represents given information."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "限制在騎車組。",
+     "en": "Restrict to the cycling group."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(G|C)=8/20$",
+     "en": "Start from this intermediate relation.\n$P(G|C)=8/20$"
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 已知子組條件後仍以全體作分母。",
+     "en": "A · Retains the whole population after conditioning on a subgroup."
+    },
+    {
+     "zh": "C · 倒轉符合及合資格數目的相除次序。",
+     "en": "C · Reverses the favorable and eligible counts."
+    },
+    {
+     "zh": "D · 移動小數點，而非使用條件比值。",
+     "en": "D · Moves the decimal point instead of using the conditioning ratio."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-probability-conditional-2",
+   "number": 15,
+   "lessonId": "probability-conditional",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "A、B 互斥且各有概率 1/4。它們獨立嗎？\n$P(A)=P(B)=1/4;\\ A\\cap B=\\varnothing$\nA. 是，互斥就是獨立。\nB. 是，概率相等即獨立。\nC. 否，0 不等於 1/16。\nD. 無法判斷。",
+    "en": "A,B are disjoint and each has probability 1/4. Are they independent?\n$P(A)=P(B)=1/4;\\ A\\cap B=\\varnothing$\nA. Yes: disjoint means independent.\nB. Yes: equal probabilities imply independence.\nC. No: 0 differs from 1/16.\nD. Impossible to decide."
+   },
+   "answer": {
+    "zh": "C. 否，0 不等於 1/16。",
+    "en": "C. No: 0 differs from 1/16."
+   },
+   "steps": [
+    {
+     "zh": "比較交集概率及乘積。",
+     "en": "Compare intersection and product."
+    },
+    {
+     "zh": "$P(A\\cap B)=0$",
+     "en": "$P(A\\cap B)=0$"
+    },
+    {
+     "zh": "$P(A)P(B)=1/16$",
+     "en": "$P(A)P(B)=1/16$"
+    },
+    {
+     "zh": "正概率互斥事件並不獨立。",
+     "en": "Positive-probability disjoint events are dependent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較交集概率及乘積。",
+     "en": "Compare intersection and product."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$P(A\\cap B)=0$",
+     "en": "Start from this intermediate relation.\n$P(A\\cap B)=0$"
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 把互斥等同獨立。",
+     "en": "A · Equates disjointness with independence."
+    },
+    {
+     "zh": "B · 由相等邊際概率推斷獨立。",
+     "en": "B · Infers independence from equal marginal probabilities."
+    },
+    {
+     "zh": "D · 沒有比較交集概率及概率乘積。",
+     "en": "D · Does not compare intersection probability with the product."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "條件、分割與後驗概率",
+    "en": "Conditions, partitions and posterior probability"
+   },
+   "body": {
+    "zh": "辨識條件組、核對分割，按觀察證據更新先驗。",
+    "en": "Identify the conditioning group, verify partitions, and update priors with observed evidence."
+   },
+   "steps": [
+    {
+     "zh": "區分反向條件概率、互斥及獨立。",
+     "en": "Distinguish reverse conditionals, disjointness and independence."
+    }
+   ],
+   "notes": {
+    "zh": "改變分母",
+    "en": "Change the denominator"
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 已知子組條件後仍以全體作分母。\nC · 倒轉符合及合資格數目的相除次序。\nD · 移動小數點，而非使用條件比值。",
+    "en": "A · Retains the whole population after conditioning on a subgroup.\nC · Reverses the favorable and eligible counts.\nD · Moves the decimal point instead of using the conditioning ratio."
+   },
+   "questionId": "diagnostic-probability-conditional-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 把互斥等同獨立。\nB · 由相等邊際概率推斷獨立。\nD · 沒有比較交集概率及概率乘積。",
+    "en": "A · Equates disjointness with independence.\nB · Infers independence from equal marginal probabilities.\nD · Does not compare intersection probability with the product."
+   },
+   "questionId": "diagnostic-probability-conditional-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "保持標示似然不變，預測次品先驗改變如何影響後驗。",
+    "en": "Keep flagging likelihoods fixed and predict how changing the defective prior changes the posterior."
+   },
+   "steps": [
+    {
+     "zh": "讀取兩種聯合貢獻，分母是全部標示。",
+     "en": "Read both joint contributions; the denominator is all flags."
+    }
+   ],
+   "notes": {
+    "zh": "示例回答：100 件中 9 次品及 9 良品被標示，後驗為一半。\n返回首個例題，找出遺漏條件，再不看解答完成一道新題。",
+    "en": "Sample response: among 100 units, 9 defective and 9 good units are flagged; posterior is one half.\nReturn to the first example, identify the missing condition, then solve one fresh task without viewing its solution."
+   }
+  },
+  {
+   "title": {
+    "zh": "改變分母",
+    "en": "Change the denominator"
+   },
+   "body": {
+    "zh": "標示可能來自真正次品或誤標，所以其意義取決於先驗比例。",
+    "en": "A flag can come from true positives or false flags, so its meaning depends on prevalence."
+   },
+   "steps": [
+    {
+     "zh": "已知 B 時只保留 B 內結果，反向條件則使用另一組。",
+     "en": "Given B, the eligible outcomes are those in B; reverse conditioning uses a different group."
+    },
+    {
+     "zh": "$P(F)=p\\alpha+(1-p)\\beta$",
+     "en": "$P(F)=p\\alpha+(1-p)\\beta$"
+    },
+    {
+     "zh": "$P(D|F)=p\\alpha/[p\\alpha+(1-p)\\beta]$",
+     "en": "$P(D|F)=p\\alpha/[p\\alpha+(1-p)\\beta]$"
+    }
+   ],
+   "notes": {
+    "zh": "雙向頻數表、概率樹及先驗／後驗長條比較。",
+    "en": "Two-way count table, probability tree and prior/posterior bar comparison."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$P(A|B)=P(A\\cap B)/P(B)$",
+    "en": "$P(A|B)=P(A\\cap B)/P(B)$"
+   },
+   "steps": [
+    {
+     "zh": "P(B)>0，混合分類須互斥且完備。",
+     "en": "P(B)>0; mixture cases are disjoint and exhaustive."
+    },
+    {
+     "zh": "抽紅後等先驗袋未必仍等可能，正概率互斥事件並不獨立。",
+     "en": "Equal prior bags need not remain equally likely after a red draw; positive-probability disjoint events are dependent."
+    }
+   ],
+   "notes": {
+    "zh": "追問：限制在騎車組。 再解釋 0.16 為何不成立。\n追問：比較交集概率及乘積。 再解釋 是，互斥就是獨立。 為何不成立。",
+    "en": "Follow-up: Restrict to the cycling group. Then explain why 0.16 fails.\nFollow-up: Compare intersection and product. Then explain why Yes: disjoint means independent. fails."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "公平骰已知為偶數，得 6 的概率？",
+    "en": "A fair die shows an even number. What is the chance of 6?"
+   },
+   "steps": [
+    {
+     "zh": "縮小樣本空間為 {2,4,6}，得 1/3。",
+     "en": "Restrict to {2,4,6}, giving 1/3."
+    },
+    {
+     "zh": "計 (1/6)/(1/2) = 1/3。",
+     "en": "Divide (1/6) by (1/2) for 1/3."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n縮小樣本空間為 {2,4,6}，得 1/3。\n計 (1/6)/(1/2) = 1/3。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nRestrict to {2,4,6}, giving 1/3.\nDivide (1/6) by (1/2) for 1/3."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "條件使分母限制為音樂組人數。",
+    "en": "Conditioning restricts the denominator to the music group."
+   },
+   "questionId": "skill-probability-conditional-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按選機概率加權條件次品率。",
+    "en": "Weight the two conditional rates by the selection probabilities."
+   },
+   "questionId": "skill-probability-conditional-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先建立兩分支聯合概率樹，再反轉條件。",
+    "en": "Create a two-branch joint-probability tree before reversing the condition."
+   },
+   "questionId": "skill-probability-conditional-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "公平骰已知為偶數，得 6 的概率？\n已知為 6 時，得偶數的概率也為 1/3。",
+    "en": "A fair die shows an even number. What is the chance of 6?\nGiven 6, the chance of an even result is also 1/3."
+   },
+   "steps": [
+    {
+     "zh": "6 必為偶數，故概率是 1。",
+     "en": "Six is always even, so the probability is 1."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n6 必為偶數，故概率是 1。\n已知條件後仍使用全部母體作分母。\n把似然當成後驗概率。",
+    "en": "False\nSix is always even, so the probability is 1.\nUsing the whole-population denominator after conditioning.\nEquating likelihood with posterior probability."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 6 必為偶數，故概率是 1。",
+      "en": "Recheck the conditions. Six is always even, so the probability is 1."
+     },
+     {
+      "zh": "答對了。 6 必為偶數，故概率是 1。",
+      "en": "Correct. Six is always even, so the probability is 1."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "除以條件事件概率。",
+    "en": "Divide by the probability of the conditioning event."
+   },
+   "questionId": "skill-probability-conditional-practice-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "條件反轉時分母也改變。",
+    "en": "The denominator changes when the condition is reversed."
+   },
+   "questionId": "skill-probability-conditional-practice-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先移除已知抽到的紅球。",
+    "en": "Remove the observed red ball before counting."
+   },
+   "questionId": "skill-probability-conditional-practice-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "相除前先檢查分母。",
+    "en": "Inspect the denominator before division."
+   },
+   "questionId": "skill-probability-conditional-practice-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用定義，不是看兩事件能否同時發生。",
+    "en": "Use the definition rather than the ability to occur together."
+   },
+   "questionId": "skill-probability-conditional-practice-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分割不能把同一結果計兩次。",
+    "en": "A partition must not count the same outcome twice."
+   },
+   "questionId": "skill-probability-conditional-practice-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A 的次品貢獻除以全部次品貢獻。",
+    "en": "Divide A’s defective contribution by all defective contributions."
+   },
+   "questionId": "skill-probability-conditional-practice-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只保留雙向表的圖書館欄。",
+    "en": "Keep only the library column of the two-way table."
+   },
+   "questionId": "skill-probability-conditional-practice-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "利用 B 袋不可能抽到兩红。",
+    "en": "Use the impossibility of two red draws from bag B."
+   },
+   "questionId": "skill-probability-conditional-practice-12"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "找出後驗為一半的先驗，解釋零標示概率的邊界。",
+    "en": "Find a prior giving a half posterior and explain the zero-flag-probability boundary."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "課末：指出條件事件、其正概率及互斥貢獻。",
+    "en": "Exit: state the given event, its positive probability and the disjoint contributions."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "後驗為一半時，把兩種聯合貢獻設為相等。\n表示法及條件\n連貫數學推理",
+    "en": "Equate the two joint contributions for a half posterior.\nRepresentation and conditions\nConnected mathematical reasoning"
+   },
+   "questionId": "skill-probability-conditional-practice-13"
+  }
+ ]
+}

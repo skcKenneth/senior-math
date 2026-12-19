@@ -1,0 +1,974 @@
+{
+ "id": "s1-2-4",
+ "chapter": "s1-2",
+ "kind": "lesson",
+ "title": {
+  "zh": "圓的方程",
+  "en": "Equations of a circle"
+ },
+ "path": "teaching/senior-math/lessons/s1-2-4/",
+ "count": 13,
+ "summary": {
+  "zh": "由圓心、半徑、直徑及點的條件建立圓的方程。",
+  "en": "Construct circle equations from centers, radii, diameters and point constraints."
+ },
+ "questions": [
+  {
+   "id": "s1-2-4-example-1",
+   "number": 1,
+   "lessonId": "s1-2-4",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求圓的半徑。\n$(x-2)^2+(y+1)^2=4$",
+    "en": "Find the radius of the circle.\n$(x-2)^2+(y+1)^2=4$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "先配方，再讀取幾何參數。",
+     "en": "Complete squares before reading the geometric parameters."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r=\\sqrt{4}=2$",
+     "en": "Apply the stated relation and retain its conditions.\n$r=\\sqrt{4}=2$"
+    },
+    {
+     "zh": "半徑取正平方根。",
+     "en": "The radius is the positive square root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先配方，再讀取幾何參數。",
+     "en": "Complete squares before reading the geometric parameters."
+    },
+    {
+     "zh": "使用此中間關係式。\n$r^2=t^2$",
+     "en": "Use this intermediate relation.\n$r^2=t^2$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-4-example-2",
+   "number": 2,
+   "lessonId": "s1-2-4",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求表示實非退化圓的參數範圍。\n$x^2+y^2-6x+4y+\\lambda=0$",
+    "en": "Find the parameter range for a real nondegenerate circle.\n$x^2+y^2-6x+4y+\\lambda=0$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\lambda<13$",
+    "en": "The requested relation or conclusion is shown below.\n$\\lambda<13$"
+   },
+   "steps": [
+    {
+     "zh": "先配方，再讀取幾何參數。",
+     "en": "Complete squares before reading the geometric parameters."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(x-3)^2+(y+2)^2=13-\\lambda$",
+     "en": "Apply the stated relation and retain its conditions.\n$(x-3)^2+(y+2)^2=13-\\lambda$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r^2>0$",
+     "en": "Apply the stated relation and retain its conditions.\n$r^2>0$"
+    },
+    {
+     "zh": "零半徑邊界是單點，不是圓。",
+     "en": "The zero-radius boundary is a point rather than a circle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先配方，再讀取幾何參數。",
+     "en": "Complete squares before reading the geometric parameters."
+    },
+    {
+     "zh": "使用此中間關係式。\n$r²=t²+4−λ$",
+     "en": "Use this intermediate relation.\n$r²=t²+4−λ$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-4-example-3",
+   "number": 3,
+   "lessonId": "s1-2-4",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "圓心為 (t,0)，半徑為2。求圓上最大的 x 座標。\n$t=4$",
+    "en": "The circle center is (t,0), radius 2. Find the largest x-coordinate on it.\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x_{\\max}=4+2=6$",
+     "en": "Apply the stated relation and retain its conditions.\n$x_{\\max}=4+2=6$"
+    },
+    {
+     "zh": "極值點在水平直徑上。",
+     "en": "The extremal point lies on the horizontal diameter."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$|x-t|\\le2$",
+     "en": "Use this intermediate relation.\n$|x-t|\\le2$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-4-number-4",
+   "number": 4,
+   "lessonId": "s1-2-4",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求圓的半徑。\n$(x-2)^2+(y+1)^2=25$",
+    "en": "Find the radius of the circle.\n$(x-2)^2+(y+1)^2=25$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "先配方，再讀取幾何參數。",
+     "en": "Complete squares before reading the geometric parameters."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r=\\sqrt{25}=5$",
+     "en": "Apply the stated relation and retain its conditions.\n$r=\\sqrt{25}=5$"
+    },
+    {
+     "zh": "半徑取正平方根。",
+     "en": "The radius is the positive square root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先配方，再讀取幾何參數。",
+     "en": "Complete squares before reading the geometric parameters."
+    },
+    {
+     "zh": "使用此中間關係式。\n$r^2=t^2$",
+     "en": "Use this intermediate relation.\n$r^2=t^2$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-4-number-5",
+   "number": 5,
+   "lessonId": "s1-2-4",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求圓心的 x 座標。\n$x^2+y^2-12x+4y+1=0$",
+    "en": "Find the x-coordinate of the center.\n$x^2+y^2-12x+4y+1=0$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "先配方，再讀取幾何參數。",
+     "en": "Complete squares before reading the geometric parameters."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(x-6)^2+(y+2)^2=39$",
+     "en": "Apply the stated relation and retain its conditions.\n$(x-6)^2+(y+2)^2=39$"
+    },
+    {
+     "zh": "圓心座標的符號與平方括號內的平移量相反。",
+     "en": "The center has the opposite signs from the offsets inside the squares."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先配方，再讀取幾何參數。",
+     "en": "Complete squares before reading the geometric parameters."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x^2-2tx=(x-t)^2-t^2$",
+     "en": "Use this intermediate relation.\n$x^2-2tx=(x-t)^2-t^2$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-4-number-6",
+   "number": 6,
+   "lessonId": "s1-2-4",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求以 A、B 為直徑端點的圓之半徑平方。\n$A=(0,0),\\quad B=(14,4)$",
+    "en": "Find the squared radius of the circle with diameter endpoints A and B.\n$A=(0,0),\\quad B=(14,4)$"
+   },
+   "answer": {
+    "zh": "所求值為 53。",
+    "en": "The requested value is 53."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$AB^2=(2\\cdot7)^2+4^2$",
+     "en": "Apply the stated relation and retain its conditions.\n$AB^2=(2\\cdot7)^2+4^2$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r^2=53$",
+     "en": "Apply the stated relation and retain its conditions.\n$r^2=53$"
+    },
+    {
+     "zh": "半徑為直徑的一半，因此平方為四分之一。",
+     "en": "The radius is half the diameter, so its square is one quarter."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$r^2=AB^2/4$",
+     "en": "Use this intermediate relation.\n$r^2=AB^2/4$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-4-written-7",
+   "number": 7,
+   "lessonId": "s1-2-4",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求圓心為 (t,−1) 且通過 (t+3,3) 的圓。\n$t=8$",
+    "en": "Find the circle centered at (t,−1) and passing through (t+3,3).\n$t=8$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$(x-8)^2+(y+1)^2=25$",
+    "en": "The requested relation or conclusion is shown below.\n$(x-8)^2+(y+1)^2=25$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r^2=25$",
+     "en": "Apply the stated relation and retain its conditions.\n$r^2=25$"
+    },
+    {
+     "zh": "使用圓心到所給點的距離；所給點不是圓心。",
+     "en": "Use the center-to-point distance; the point itself is not the center."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$r^2=3^2+4^2$",
+     "en": "Use this intermediate relation.\n$r^2=3^2+4^2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-4-written-8",
+   "number": 8,
+   "lessonId": "s1-2-4",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求圓心為 (t,−1) 且通過 (t+3,3) 的圓。\n$t=9$",
+    "en": "Find the circle centered at (t,−1) and passing through (t+3,3).\n$t=9$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$(x-9)^2+(y+1)^2=25$",
+    "en": "The requested relation or conclusion is shown below.\n$(x-9)^2+(y+1)^2=25$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r^2=25$",
+     "en": "Apply the stated relation and retain its conditions.\n$r^2=25$"
+    },
+    {
+     "zh": "使用圓心到所給點的距離；所給點不是圓心。",
+     "en": "Use the center-to-point distance; the point itself is not the center."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$r^2=3^2+4^2$",
+     "en": "Use this intermediate relation.\n$r^2=3^2+4^2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-4-written-9",
+   "number": 9,
+   "lessonId": "s1-2-4",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求表示實非退化圓的參數範圍。\n$x^2+y^2-20x+4y+\\lambda=0$",
+    "en": "Find the parameter range for a real nondegenerate circle.\n$x^2+y^2-20x+4y+\\lambda=0$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\lambda<104$",
+    "en": "The requested relation or conclusion is shown below.\n$\\lambda<104$"
+   },
+   "steps": [
+    {
+     "zh": "先配方，再讀取幾何參數。",
+     "en": "Complete squares before reading the geometric parameters."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(x-10)^2+(y+2)^2=104-\\lambda$",
+     "en": "Apply the stated relation and retain its conditions.\n$(x-10)^2+(y+2)^2=104-\\lambda$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r^2>0$",
+     "en": "Apply the stated relation and retain its conditions.\n$r^2>0$"
+    },
+    {
+     "zh": "零半徑邊界是單點，不是圓。",
+     "en": "The zero-radius boundary is a point rather than a circle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先配方，再讀取幾何參數。",
+     "en": "Complete squares before reading the geometric parameters."
+    },
+    {
+     "zh": "使用此中間關係式。\n$r²=t²+4−λ$",
+     "en": "Use this intermediate relation.\n$r²=t²+4−λ$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-4-written-10",
+   "number": 10,
+   "lessonId": "s1-2-4",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求通過 O=(0,0)、A=(2t,0)、B=(0,2) 的圓。\n$t=11$",
+    "en": "Find the circle through O=(0,0), A=(2t,0), B=(0,2).\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x^2+y^2-22x-2y=0$",
+    "en": "The requested relation or conclusion is shown below.\n$x^2+y^2-22x-2y=0$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$484+22D=0\\Rightarrow D=-22$",
+     "en": "Apply the stated relation and retain its conditions.\n$484+22D=0\\Rightarrow D=-22$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$4+2E=0\\Rightarrow E=-2$",
+     "en": "Apply the stated relation and retain its conditions.\n$4+2E=0\\Rightarrow E=-2$"
+    },
+    {
+     "zh": "三個不共線點決定唯一的圓。",
+     "en": "Three noncollinear points determine one circle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$F=0;\\quad D=-2t;\\quad E=-2$",
+     "en": "Use this intermediate relation.\n$F=0;\\quad D=-2t;\\quad E=-2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-4-number-11",
+   "number": 11,
+   "lessonId": "s1-2-4",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "圓心為 (t,0)，半徑為2。求圓上最大的 x 座標。\n$t=12$",
+    "en": "The circle center is (t,0), radius 2. Find the largest x-coordinate on it.\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求值為 14。",
+    "en": "The requested value is 14."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x_{\\max}=12+2=14$",
+     "en": "Apply the stated relation and retain its conditions.\n$x_{\\max}=12+2=14$"
+    },
+    {
+     "zh": "極值點在水平直徑上。",
+     "en": "The extremal point lies on the horizontal diameter."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$|x-t|\\le2$",
+     "en": "Use this intermediate relation.\n$|x-t|\\le2$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-4-written-12",
+   "number": 12,
+   "lessonId": "s1-2-4",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求通過 O=(0,0)、A=(2t,0)、B=(0,2) 的圓。\n$t=13$",
+    "en": "Find the circle through O=(0,0), A=(2t,0), B=(0,2).\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x^2+y^2-26x-2y=0$",
+    "en": "The requested relation or conclusion is shown below.\n$x^2+y^2-26x-2y=0$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$676+26D=0\\Rightarrow D=-26$",
+     "en": "Apply the stated relation and retain its conditions.\n$676+26D=0\\Rightarrow D=-26$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$4+2E=0\\Rightarrow E=-2$",
+     "en": "Apply the stated relation and retain its conditions.\n$4+2E=0\\Rightarrow E=-2$"
+    },
+    {
+     "zh": "三個不共線點決定唯一的圓。",
+     "en": "Three noncollinear points determine one circle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$F=0;\\quad D=-2t;\\quad E=-2$",
+     "en": "Use this intermediate relation.\n$F=0;\\quad D=-2t;\\quad E=-2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-4-number-13",
+   "number": 13,
+   "lessonId": "s1-2-4",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "圓心為 (t,0)，半徑為2。求圓上最大的 x 座標。\n$t=14$",
+    "en": "The circle center is (t,0), radius 2. Find the largest x-coordinate on it.\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求值為 16。",
+    "en": "The requested value is 16."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x_{\\max}=14+2=16$",
+     "en": "Apply the stated relation and retain its conditions.\n$x_{\\max}=14+2=16$"
+    },
+    {
+     "zh": "極值點在水平直徑上。",
+     "en": "The extremal point lies on the horizontal diameter."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$|x-t|\\le2$",
+     "en": "Use this intermediate relation.\n$|x-t|\\le2$"
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "圓的方程",
+    "en": "Equations of a circle"
+   },
+   "body": {
+    "zh": "由圓心、半徑、直徑及點的條件建立圓的方程。",
+    "en": "Construct circle equations from centers, radii, diameters and point constraints."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "標準式：圓是與圓心相距固定正距離的點的軌跡。\n存在條件：在一般式中，非退化圓要求 (D²+E²)/4−F>0。",
+    "en": "Standard form: A circle is the locus at fixed positive distance from its center.\nExistence: In x²+y²+Dx+Ey+F=0, a nondegenerate circle requires (D²+E²)/4−F>0."
+   }
+  },
+  {
+   "title": {
+    "zh": "標準式",
+    "en": "Standard form"
+   },
+   "body": {
+    "zh": "圓是與圓心相距固定正距離的點的軌跡。",
+    "en": "A circle is the locus at fixed positive distance from its center."
+   },
+   "steps": [
+    {
+     "zh": "$(x-h)^2+(y-k)^2=r^2$",
+     "en": "$(x-h)^2+(y-k)^2=r^2$"
+    }
+   ],
+   "notes": {
+    "zh": "半徑平方須為正；零表示單點，負數表示沒有實點軌跡。",
+    "en": "A positive squared radius is necessary; zero gives a single point, and negative gives no real locus."
+   }
+  },
+  {
+   "title": {
+    "zh": "存在條件",
+    "en": "Existence"
+   },
+   "body": {
+    "zh": "在一般式中，非退化圓要求 (D²+E²)/4−F>0。",
+    "en": "In x²+y²+Dx+Ey+F=0, a nondegenerate circle requires (D²+E²)/4−F>0."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "半徑平方須為正；零表示單點，負數表示沒有實點軌跡。",
+    "en": "A positive squared radius is necessary; zero gives a single point, and negative gives no real locus."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 $x^2+y^2-4x+6y=12$ 的圓心和半徑。",
+    "en": "Find the centre and radius of $x^2+y^2-4x+6y=12$."
+   },
+   "steps": [
+    {
+     "zh": "配方得 $(x-2)^2+(y+3)^2=25$，圓心 (2,−3)，半徑 5。",
+     "en": "Complete the square for centre (2,−3) and radius 5."
+    },
+    {
+     "zh": "比較一般式一次項的係數，再由 r² = 12 + 4 + 9 求半徑。",
+     "en": "Match the linear coefficients and use r² = 12 + 4 + 9."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n配方得 $(x-2)^2+(y+3)^2=25$，圓心 (2,−3)，半徑 5。\n比較一般式一次項的係數，再由 r² = 12 + 4 + 9 求半徑。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nComplete the square for centre (2,−3) and radius 5.\nMatch the linear coefficients and use r² = 12 + 4 + 9."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先配方，再讀取幾何參數。",
+    "en": "Complete squares before reading the geometric parameters."
+   },
+   "questionId": "s1-2-4-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先配方，再讀取幾何參數。",
+    "en": "Complete squares before reading the geometric parameters."
+   },
+   "questionId": "s1-2-4-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-4-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 $x^2+y^2-4x+6y=12$ 的圓心和半徑。\n只把右邊改為 −13，仍有半徑為正的圓。",
+    "en": "Find the centre and radius of $x^2+y^2-4x+6y=12$.\nA right side of −13 still gives a positive-radius circle."
+   },
+   "steps": [
+    {
+     "zh": "配方後右邊為零，只餘圓心。",
+     "en": "After completing squares only the centre remains."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n配方後右邊為零，只餘圓心。\n半徑平方須為正；零表示單點，負數表示沒有實點軌跡。",
+    "en": "False\nAfter completing squares only the centre remains.\nA positive squared radius is necessary; zero gives a single point, and negative gives no real locus."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 配方後右邊為零，只餘圓心。",
+      "en": "Recheck the conditions. After completing squares only the centre remains."
+     },
+     {
+      "zh": "答對了。 配方後右邊為零，只餘圓心。",
+      "en": "Correct. After completing squares only the centre remains."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先配方，再讀取幾何參數。",
+    "en": "Complete squares before reading the geometric parameters."
+   },
+   "questionId": "s1-2-4-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先配方，再讀取幾何參數。",
+    "en": "Complete squares before reading the geometric parameters."
+   },
+   "questionId": "s1-2-4-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-4-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-4-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-4-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先配方，再讀取幾何參數。",
+    "en": "Complete squares before reading the geometric parameters."
+   },
+   "questionId": "s1-2-4-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-4-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-4-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-4-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Translate the geometric condition into a coordinate equation.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s1-2-4-number-13"
+  }
+ ]
+}

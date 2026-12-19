@@ -1,0 +1,944 @@
+{
+ "id": "c1-1-1",
+ "chapter": "c1-1",
+ "kind": "lesson",
+ "title": {
+  "zh": "集合的概念",
+  "en": "Concept of a set"
+ },
+ "path": "teaching/senior-math/lessons/c1-1-1/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握集合的概念。",
+  "en": "Build understanding of concept of a set through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-1-1-example-1",
+   "number": 1,
+   "lessonId": "c1-1-1",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "數出不同元素個數。\n$A=\\{2,3,2,4\\}$",
+    "en": "Count the distinct elements.\n$A=\\{2,3,2,4\\}$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "$A=\\{2,3,4\\};\\quad |A|=3$",
+     "en": "$A=\\{2,3,4\\};\\quad |A|=3$"
+    },
+    {
+     "zh": "次序與重複書寫不改變集合。",
+     "en": "Order and repetition do not change a set."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "刪去重複元素。",
+     "en": "Remove the repeated entry."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-1-example-2",
+   "number": 2,
+   "lessonId": "c1-1-1",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "數出符合條件的整數個數。\n$-2<x\\le4,\\quad x\\in\\mathbb Z$",
+    "en": "Count the integers satisfying the condition.\n$-2<x\\le4,\\quad x\\in\\mathbb Z$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "$4-(-1)+1=6$",
+     "en": "$4-(-1)+1=6$"
+    },
+    {
+     "zh": "開端點不包括，閉端點包括。",
+     "en": "Exclude the open endpoint but include the closed endpoint."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "第一個整數是 -1。",
+     "en": "The first integer is -1."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-1-example-3",
+   "number": 3,
+   "lessonId": "c1-1-1",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "「有趣的書」是否明確定義集合？修正其描述。",
+    "en": "Does “interesting books” specify a well-defined set? Repair the description."
+   },
+   "answer": {
+    "zh": "否；可改用某固定年份出版的書等客觀準則。",
+    "en": "No; use an objective criterion such as books published in a fixed year."
+   },
+   "steps": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "不同讀者可能對元素資格有分歧。固定書目與出版年份後，元素資格才能明確判定。",
+     "en": "Different readers may disagree about membership. Fix a catalogue and a publication year to make membership decidable."
+    },
+    {
+     "zh": "集合元素資格須確定，不能只是個人喜好。",
+     "en": "Set membership must be definite rather than a personal preference."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "兩人使用同一規則會否仍有分歧？",
+     "en": "Could two people apply the same rule and disagree?"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-1-number-4",
+   "number": 4,
+   "lessonId": "c1-1-1",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "數出不同元素個數。\n$A=\\{3,4,3,5\\}$",
+    "en": "Count the distinct elements.\n$A=\\{3,4,3,5\\}$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "$A=\\{3,4,5\\};\\quad |A|=3$",
+     "en": "$A=\\{3,4,5\\};\\quad |A|=3$"
+    },
+    {
+     "zh": "次序與重複書寫不改變集合。",
+     "en": "Order and repetition do not change a set."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "刪去重複元素。",
+     "en": "Remove the repeated entry."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-1-number-5",
+   "number": 5,
+   "lessonId": "c1-1-1",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "數出符合條件的整數個數。\n$-3<x\\le5,\\quad x\\in\\mathbb Z$",
+    "en": "Count the integers satisfying the condition.\n$-3<x\\le5,\\quad x\\in\\mathbb Z$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "$5-(-2)+1=8$",
+     "en": "$5-(-2)+1=8$"
+    },
+    {
+     "zh": "開端點不包括，閉端點包括。",
+     "en": "Exclude the open endpoint but include the closed endpoint."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "第一個整數是 -2。",
+     "en": "The first integer is -2."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-1-written-6",
+   "number": 6,
+   "lessonId": "c1-1-1",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "寫出實數解集。\n$(x-3)^2=0$",
+    "en": "Write the real solution set.\n$(x-3)^2=0$"
+   },
+   "answer": {
+    "zh": "集合為 {3}。",
+    "en": "The set is {3}."
+   },
+   "steps": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "$x=3;\\quad A=\\{3\\}$",
+     "en": "$x=3;\\quad A=\\{3\\}$"
+    },
+    {
+     "zh": "根的重數與根集的元素個數不同。",
+     "en": "Multiplicity of a root is not the cardinality of its set."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "平方為零，底數為零。",
+     "en": "A zero square has zero base."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-1-written-7",
+   "number": 7,
+   "lessonId": "c1-1-1",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "兩集合是否相等？說明理由。\n$A=\\{3,4\\},\\ B=\\{4,3,3\\}$",
+    "en": "Are the two sets equal? Explain.\n$A=\\{3,4\\},\\ B=\\{4,3,3\\}$"
+   },
+   "answer": {
+    "zh": "相等，元素完全相同。",
+    "en": "Yes; the members coincide."
+   },
+   "steps": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "$A\\subseteq B,\\quad B\\subseteq A$",
+     "en": "$A\\subseteq B,\\quad B\\subseteq A$"
+    },
+    {
+     "zh": "任一集合的每個元素均出現在另一集合中。",
+     "en": "Every element of either set occurs in the other."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "比較元素資格，不比較位置。",
+     "en": "Compare membership, not position."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-1-number-8",
+   "number": 8,
+   "lessonId": "c1-1-1",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "此集合有多少個元素？\n$A=\\{\\varnothing,\\{0\\}\\}$",
+    "en": "How many elements are in this set?\n$A=\\{\\varnothing,\\{0\\}\\}$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "$|\\varnothing|=0,\\quad |\\{0\\}|=1,\\quad |A|=2$",
+     "en": "$|\\varnothing|=0,\\quad |\\{0\\}|=1,\\quad |A|=2$"
+    },
+    {
+     "zh": "空集可以是另一集合的元素。",
+     "en": "An empty set can be an element of a different set."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "外層括號內兩個物件不同。",
+     "en": "The two objects inside the outer braces differ."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-1-written-9",
+   "number": 9,
+   "lessonId": "c1-1-1",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "用描述法表示集合。\n$A=\\{3,4,5,6\\}$",
+    "en": "Give a set-builder description.\n$A=\\{3,4,5,6\\}$"
+   },
+   "answer": {
+    "zh": "由 3 至 6 的整數，包括兩端。",
+    "en": "Integers from 3 to 6, inclusive."
+   },
+   "steps": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "$A=\\{x\\in\\mathbb Z:3\\le x\\le6\\}$",
+     "en": "$A=\\{x\\in\\mathbb Z:3\\le x\\le6\\}$"
+    },
+    {
+     "zh": "區間若無整數限制，會包含額外元素。",
+     "en": "An interval without the integer restriction contains additional elements."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "同時交代數域及上下界。",
+     "en": "State both the domain and the bounds."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-1-written-10",
+   "number": 10,
+   "lessonId": "c1-1-1",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "此實數解集有多少個元素？\n$A=\\{x\\in\\mathbb R:x^2+1=0\\}$",
+    "en": "How many elements are in this real solution set?\n$A=\\{x\\in\\mathbb R:x^2+1=0\\}$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "檢查有沒有實數能符合條件。",
+     "en": "Check whether any real value can satisfy the condition."
+    },
+    {
+     "zh": "$x^2+1\\ge1>0;\\quad A=\\varnothing$",
+     "en": "$x^2+1\\ge1>0;\\quad A=\\varnothing$"
+    },
+    {
+     "zh": "空集與包含零的單元素集不同。",
+     "en": "The empty set is different from the singleton containing zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查有沒有實數能符合條件。",
+     "en": "Check whether any real value can satisfy the condition."
+    },
+    {
+     "zh": "實數平方不會為負。",
+     "en": "A real square cannot be negative."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-1-number-11",
+   "number": 11,
+   "lessonId": "c1-1-1",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "數出不同元素個數。\n$A=\\{4,5,4,6\\}$",
+    "en": "Count the distinct elements.\n$A=\\{4,5,4,6\\}$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "$A=\\{4,5,6\\};\\quad |A|=3$",
+     "en": "$A=\\{4,5,6\\};\\quad |A|=3$"
+    },
+    {
+     "zh": "次序與重複書寫不改變集合。",
+     "en": "Order and repetition do not change a set."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "刪去重複元素。",
+     "en": "Remove the repeated entry."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-1-number-12",
+   "number": 12,
+   "lessonId": "c1-1-1",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "數出符合條件的整數個數。\n$-4<x\\le6,\\quad x\\in\\mathbb Z$",
+    "en": "Count the integers satisfying the condition.\n$-4<x\\le6,\\quad x\\in\\mathbb Z$"
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "$6-(-3)+1=10$",
+     "en": "$6-(-3)+1=10$"
+    },
+    {
+     "zh": "開端點不包括，閉端點包括。",
+     "en": "Exclude the open endpoint but include the closed endpoint."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "第一個整數是 -3。",
+     "en": "The first integer is -3."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-1-written-13",
+   "number": 13,
+   "lessonId": "c1-1-1",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "寫出實數解集。\n$(x-4)^2=0$",
+    "en": "Write the real solution set.\n$(x-4)^2=0$"
+   },
+   "answer": {
+    "zh": "集合為 {4}。",
+    "en": "The set is {4}."
+   },
+   "steps": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "$x=4;\\quad A=\\{4\\}$",
+     "en": "$x=4;\\quad A=\\{4\\}$"
+    },
+    {
+     "zh": "根的重數與根集的元素個數不同。",
+     "en": "Multiplicity of a root is not the cardinality of its set."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查元素資格，並只計算不同物件。",
+     "en": "Check the membership rule and count distinct objects."
+    },
+    {
+     "zh": "平方為零，底數為零。",
+     "en": "A zero square has zero base."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "集合的概念",
+    "en": "Concept of a set"
+   },
+   "body": {
+    "zh": "在明確條件下運用集合的概念。",
+    "en": "Apply concept of a set with explicit conditions."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "在明確條件下運用集合的概念。\n元素資格：集合的元素資格確定，元素互不重複。\n表示法：列舉法列出元素；描述法交代數域及條件。",
+    "en": "Apply concept of a set with explicit conditions.\nMembership: A set has definite membership and distinct elements.\nRepresentations: A roster lists members; set-builder notation specifies their domain and condition."
+   }
+  },
+  {
+   "title": {
+    "zh": "元素資格",
+    "en": "Membership"
+   },
+   "body": {
+    "zh": "集合的元素資格確定，元素互不重複。",
+    "en": "A set has definite membership and distinct elements."
+   },
+   "steps": [
+    {
+     "zh": "$x\\in A$",
+     "en": "$x\\in A$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：集合的元素資格確定，元素互不重複。",
+    "en": "Expected reasoning: A set has definite membership and distinct elements."
+   }
+  },
+  {
+   "title": {
+    "zh": "表示法",
+    "en": "Representations"
+   },
+   "body": {
+    "zh": "列舉法列出元素；描述法交代數域及條件。",
+    "en": "A roster lists members; set-builder notation specifies their domain and condition."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：集合的元素資格確定，元素互不重複。",
+    "en": "Expected reasoning: A set has definite membership and distinct elements."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 {2,2,3,4} 的元素個數。",
+    "en": "Count the elements of {2,2,3,4}."
+   },
+   "steps": [
+    {
+     "zh": "列舉去重得 {2,3,4}，共 3 個。",
+     "en": "Remove duplicates to obtain {2,3,4}, of size 3."
+    },
+    {
+     "zh": "改寫成 2 至 4 的整數，計 4 − 2 + 1 = 3。",
+     "en": "Count the integers from 2 to 4 as 4 − 2 + 1 = 3."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n列舉去重得 {2,3,4}，共 3 個。\n改寫成 2 至 4 的整數，計 4 − 2 + 1 = 3。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nRemove duplicates to obtain {2,3,4}, of size 3.\nCount the integers from 2 to 4 as 4 − 2 + 1 = 3."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查元素資格，並只計算不同物件。",
+    "en": "Check the membership rule and count distinct objects."
+   },
+   "questionId": "c1-1-1-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查元素資格，並只計算不同物件。",
+    "en": "Check the membership rule and count distinct objects."
+   },
+   "questionId": "c1-1-1-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查元素資格，並只計算不同物件。",
+    "en": "Check the membership rule and count distinct objects."
+   },
+   "questionId": "c1-1-1-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 {2,2,3,4} 的元素個數。\n再加入一個 2，元素個數變成 4。",
+    "en": "Count the elements of {2,2,3,4}.\nAdding another 2 raises the size to 4."
+   },
+   "steps": [
+    {
+     "zh": "重複列出的 2 仍是同一個元素。",
+     "en": "Another copy of 2 is the same member."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n重複列出的 2 仍是同一個元素。\n重複書寫不增加元素。",
+    "en": "False\nAnother copy of 2 is the same member.\nRepeated entries do not add elements."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 重複列出的 2 仍是同一個元素。",
+      "en": "Recheck the conditions. Another copy of 2 is the same member."
+     },
+     {
+      "zh": "答對了。 重複列出的 2 仍是同一個元素。",
+      "en": "Correct. Another copy of 2 is the same member."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查元素資格，並只計算不同物件。",
+    "en": "Check the membership rule and count distinct objects."
+   },
+   "questionId": "c1-1-1-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查元素資格，並只計算不同物件。",
+    "en": "Check the membership rule and count distinct objects."
+   },
+   "questionId": "c1-1-1-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查元素資格，並只計算不同物件。",
+    "en": "Check the membership rule and count distinct objects."
+   },
+   "questionId": "c1-1-1-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查元素資格，並只計算不同物件。",
+    "en": "Check the membership rule and count distinct objects."
+   },
+   "questionId": "c1-1-1-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查元素資格，並只計算不同物件。",
+    "en": "Check the membership rule and count distinct objects."
+   },
+   "questionId": "c1-1-1-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查元素資格，並只計算不同物件。",
+    "en": "Check the membership rule and count distinct objects."
+   },
+   "questionId": "c1-1-1-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查有沒有實數能符合條件。",
+    "en": "Check whether any real value can satisfy the condition."
+   },
+   "questionId": "c1-1-1-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查元素資格，並只計算不同物件。",
+    "en": "Check the membership rule and count distinct objects."
+   },
+   "questionId": "c1-1-1-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查元素資格，並只計算不同物件。",
+    "en": "Check the membership rule and count distinct objects."
+   },
+   "questionId": "c1-1-1-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查元素資格，並只計算不同物件。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Check the membership rule and count distinct objects.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-1-1-written-13"
+  }
+ ]
+}

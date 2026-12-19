@@ -1,0 +1,944 @@
+{
+ "id": "c1-4-1",
+ "chapter": "c1-4",
+ "kind": "lesson",
+ "title": {
+  "zh": "指數",
+  "en": "Exponents"
+ },
+ "path": "teaching/senior-math/lessons/c1-4-1/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握指數。",
+  "en": "Build understanding of exponents through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-4-1-example-1",
+   "number": 1,
+   "lessonId": "c1-4-1",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "化簡乘積。\n$2^{2}\\cdot2^3$",
+    "en": "Simplify the product.\n$2^{2}\\cdot2^3$"
+   },
+   "answer": {
+    "zh": "所求值為 32。",
+    "en": "The requested value is 32."
+   },
+   "steps": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "$2^{2+3}=2^{5}=32$",
+     "en": "$2^{2+3}=2^{5}=32$"
+    },
+    {
+     "zh": "此法則要求底數相同。",
+     "en": "The bases must be the same for this rule."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "同底冪相乘，指數相加。",
+     "en": "Add exponents when multiplying equal bases."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-1-example-2",
+   "number": 2,
+   "lessonId": "c1-4-1",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "計算負指數冪。\n$2^{-2}$",
+    "en": "Evaluate the negative power.\n$2^{-2}$"
+   },
+   "answer": {
+    "zh": "所求值為 0.25。",
+    "en": "The requested value is 0.25."
+   },
+   "steps": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "$2^{-2}=1/4$",
+     "en": "$2^{-2}=1/4$"
+    },
+    {
+     "zh": "負指數並不表示答案為負。",
+     "en": "It does not mean the answer is negative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "負指數表示倒數。",
+     "en": "A negative exponent indicates a reciprocal."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-1-example-3",
+   "number": 3,
+   "lessonId": "c1-4-1",
+   "chapter": "c1-4",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "不用小數近似比較兩冪。\n$(1/2)^2,\\quad(1/2)^3$",
+    "en": "Compare the powers without decimal approximations.\n$(1/2)^2,\\quad(1/2)^3$"
+   },
+   "answer": {
+    "zh": "平方的值較大。",
+    "en": "The squared value is larger."
+   },
+   "steps": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "$(1/2)^2-(1/2)^3=(2-1)/8>0$",
+     "en": "$(1/2)^2-(1/2)^3=(2-1)/8>0$"
+    },
+    {
+     "zh": "底數介乎零與一時，增大正指數會減小冪值。",
+     "en": "Increasing a positive exponent reduces a power with base between zero and one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "共同底數介乎零與一。",
+     "en": "The common base is between zero and one."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-1-number-4",
+   "number": 4,
+   "lessonId": "c1-4-1",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "化簡乘積。\n$2^{3}\\cdot2^3$",
+    "en": "Simplify the product.\n$2^{3}\\cdot2^3$"
+   },
+   "answer": {
+    "zh": "所求值為 64。",
+    "en": "The requested value is 64."
+   },
+   "steps": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "$2^{3+3}=2^{6}=64$",
+     "en": "$2^{3+3}=2^{6}=64$"
+    },
+    {
+     "zh": "此法則要求底數相同。",
+     "en": "The bases must be the same for this rule."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "同底冪相乘，指數相加。",
+     "en": "Add exponents when multiplying equal bases."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-1-number-5",
+   "number": 5,
+   "lessonId": "c1-4-1",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "計算負指數冪。\n$3^{-2}$",
+    "en": "Evaluate the negative power.\n$3^{-2}$"
+   },
+   "answer": {
+    "zh": "所求值為 0.11111111。",
+    "en": "The requested value is 0.11111111."
+   },
+   "steps": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "$3^{-2}=1/9$",
+     "en": "$3^{-2}=1/9$"
+    },
+    {
+     "zh": "負指數並不表示答案為負。",
+     "en": "It does not mean the answer is negative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "負指數表示倒數。",
+     "en": "A negative exponent indicates a reciprocal."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-1-number-6",
+   "number": 6,
+   "lessonId": "c1-4-1",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "計算有理數冪。\n$27^{2/3}$",
+    "en": "Evaluate the rational power.\n$27^{2/3}$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "$(27)^{2/3}=(\\sqrt[3]{27})^2=9$",
+     "en": "$(27)^{2/3}=(\\sqrt[3]{27})^2=9$"
+    },
+    {
+     "zh": "底數為正，兩種計算次序均有效。",
+     "en": "The chosen positive base makes both orders of calculation valid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "先取立方根再平方。",
+     "en": "Take the cube root before squaring."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-1-written-7",
+   "number": 7,
+   "lessonId": "c1-4-1",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "a>0，化簡。\n$\\frac{a^{7}}{a^{3}}$",
+    "en": "Simplify for a>0.\n$\\frac{a^{7}}{a^{3}}$"
+   },
+   "answer": {
+    "zh": "a⁴。",
+    "en": "a⁴."
+   },
+   "steps": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "$a^{7-3}=a^4$",
+     "en": "$a^{7-3}=a^4$"
+    },
+    {
+     "zh": "相除要求底數非零。",
+     "en": "The nonzero base is required for division."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "同一非零底數的冪相除，指數相減。",
+     "en": "Subtract exponents when dividing equal nonzero bases."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-1-written-8",
+   "number": 8,
+   "lessonId": "c1-4-1",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "解釋為何此處不能用 a⁰=1 決定 0⁰。\n$a^0=1\\quad(a\\ne0)$",
+    "en": "Explain why the rule a⁰=1 must not be used to assign 0⁰ here.\n$a^0=1\\quad(a\\ne0)$"
+   },
+   "answer": {
+    "zh": "此法則由除以非零冪推導。",
+    "en": "The rule was derived using division by a nonzero power."
+   },
+   "steps": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "$a^m/a^m=1=a^0\\quad(a\\ne0)$",
+     "en": "$a^m/a^m=1=a^0\\quad(a\\ne0)$"
+    },
+    {
+     "zh": "此通常實數指數法則的推導排除 a=0。",
+     "en": "The usual real exponent rule excludes a=0 in this derivation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "檢查推導中的分母。",
+     "en": "Examine the denominator in the derivation."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-1-written-9",
+   "number": 9,
+   "lessonId": "c1-4-1",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "對所有實數 x 化簡，包括負 x。\n$\\sqrt{x^2}$",
+    "en": "Simplify for real x, including negative x.\n$\\sqrt{x^2}$"
+   },
+   "answer": {
+    "zh": "|x|。",
+    "en": "|x|."
+   },
+   "steps": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "$\\sqrt{x^2}=|x|\\ge0$",
+     "en": "$\\sqrt{x^2}=|x|\\ge0$"
+    },
+    {
+     "zh": "若改成 x，則在 x<0 時失敗。",
+     "en": "Replacing it by x would fail when x<0."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "算術平方根非負。",
+     "en": "The principal square root is nonnegative."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-1-written-10",
+   "number": 10,
+   "lessonId": "c1-4-1",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "不用小數近似比較兩冪。\n$(1/3)^2,\\quad(1/3)^3$",
+    "en": "Compare the powers without decimal approximations.\n$(1/3)^2,\\quad(1/3)^3$"
+   },
+   "answer": {
+    "zh": "平方的值較大。",
+    "en": "The squared value is larger."
+   },
+   "steps": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "$(1/3)^2-(1/3)^3=(3-1)/27>0$",
+     "en": "$(1/3)^2-(1/3)^3=(3-1)/27>0$"
+    },
+    {
+     "zh": "底數介乎零與一時，增大正指數會減小冪值。",
+     "en": "Increasing a positive exponent reduces a power with base between zero and one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "共同底數介乎零與一。",
+     "en": "The common base is between zero and one."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-1-number-11",
+   "number": 11,
+   "lessonId": "c1-4-1",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "化簡乘積。\n$2^{4}\\cdot2^3$",
+    "en": "Simplify the product.\n$2^{4}\\cdot2^3$"
+   },
+   "answer": {
+    "zh": "所求值為 128。",
+    "en": "The requested value is 128."
+   },
+   "steps": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "$2^{4+3}=2^{7}=128$",
+     "en": "$2^{4+3}=2^{7}=128$"
+    },
+    {
+     "zh": "此法則要求底數相同。",
+     "en": "The bases must be the same for this rule."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "同底冪相乘，指數相加。",
+     "en": "Add exponents when multiplying equal bases."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-1-number-12",
+   "number": 12,
+   "lessonId": "c1-4-1",
+   "chapter": "c1-4",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "計算負指數冪。\n$4^{-2}$",
+    "en": "Evaluate the negative power.\n$4^{-2}$"
+   },
+   "answer": {
+    "zh": "所求值為 0.0625。",
+    "en": "The requested value is 0.0625."
+   },
+   "steps": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "$4^{-2}=1/16$",
+     "en": "$4^{-2}=1/16$"
+    },
+    {
+     "zh": "負指數並不表示答案為負。",
+     "en": "It does not mean the answer is negative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "負指數表示倒數。",
+     "en": "A negative exponent indicates a reciprocal."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-1-number-13",
+   "number": 13,
+   "lessonId": "c1-4-1",
+   "chapter": "c1-4",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "計算有理數冪。\n$64^{2/3}$",
+    "en": "Evaluate the rational power.\n$64^{2/3}$"
+   },
+   "answer": {
+    "zh": "所求值為 16。",
+    "en": "The requested value is 16."
+   },
+   "steps": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "$(64)^{2/3}=(\\sqrt[3]{64})^2=16$",
+     "en": "$(64)^{2/3}=(\\sqrt[3]{64})^2=16$"
+    },
+    {
+     "zh": "底數為正，兩種計算次序均有效。",
+     "en": "The chosen positive base makes both orders of calculation valid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在符合實數定義域時使用指數法則。",
+     "en": "Use exponent laws only within their real-number domain."
+    },
+    {
+     "zh": "先取立方根再平方。",
+     "en": "Take the cube root before squaring."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "指數",
+    "en": "Exponents"
+   },
+   "body": {
+    "zh": "解讀及運用指數，並檢查定義域。",
+    "en": "Interpret and use exponents with domain checks."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "解讀及運用指數，並檢查定義域。\n指數法則：在適用範圍內使用同底乘除法則。\n方根：算術偶次根非負；奇次根允許負的被開方數。",
+    "en": "Interpret and use exponents with domain checks.\nExponent laws: Use common-base product and quotient laws within their valid domains.\nRoots: Principal even roots are nonnegative; odd roots allow negative arguments."
+   }
+  },
+  {
+   "title": {
+    "zh": "指數法則",
+    "en": "Exponent laws"
+   },
+   "body": {
+    "zh": "在適用範圍內使用同底乘除法則。",
+    "en": "Use common-base product and quotient laws within their valid domains."
+   },
+   "steps": [
+    {
+     "zh": "$a^ma^n=a^{m+n}$",
+     "en": "$a^ma^n=a^{m+n}$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：在適用範圍內使用同底乘除法則。",
+    "en": "Expected reasoning: Use common-base product and quotient laws within their valid domains."
+   }
+  },
+  {
+   "title": {
+    "zh": "方根",
+    "en": "Roots"
+   },
+   "body": {
+    "zh": "算術偶次根非負；奇次根允許負的被開方數。",
+    "en": "Principal even roots are nonnegative; odd roots allow negative arguments."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：在適用範圍內使用同底乘除法則。",
+    "en": "Expected reasoning: Use common-base product and quotient laws within their valid domains."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "計算 $16^{3/4}$。",
+    "en": "Evaluate $16^{3/4}$."
+   },
+   "steps": [
+    {
+     "zh": "先取正四次方根 2，再立方，得 8。",
+     "en": "Take the positive fourth root 2 and cube it to obtain 8."
+    },
+    {
+     "zh": "改寫為 $(2^4)^{3/4}=2^3$。",
+     "en": "Rewrite as $(2^4)^{3/4}=2^3$."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n先取正四次方根 2，再立方，得 8。\n改寫為 $(2^4)^{3/4}=2^3$。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nTake the positive fourth root 2 and cube it to obtain 8.\nRewrite as $(2^4)^{3/4}=2^3$."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在符合實數定義域時使用指數法則。",
+    "en": "Use exponent laws only within their real-number domain."
+   },
+   "questionId": "c1-4-1-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在符合實數定義域時使用指數法則。",
+    "en": "Use exponent laws only within their real-number domain."
+   },
+   "questionId": "c1-4-1-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在符合實數定義域時使用指數法則。",
+    "en": "Use exponent laws only within their real-number domain."
+   },
+   "questionId": "c1-4-1-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "計算 $16^{3/4}$。\n把底數改為 −16，仍有實數四次方根。",
+    "en": "Evaluate $16^{3/4}$.\nThe base −16 still has a real fourth root."
+   },
+   "steps": [
+    {
+     "zh": "實數四次方不能是負數。",
+     "en": "A fourth power of a real number cannot be negative."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n實數四次方不能是負數。\nx² 的平方根為 |x|，不一定是 x。",
+    "en": "False\nA fourth power of a real number cannot be negative.\nThe square root of x² is |x|, not always x."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 實數四次方不能是負數。",
+      "en": "Recheck the conditions. A fourth power of a real number cannot be negative."
+     },
+     {
+      "zh": "答對了。 實數四次方不能是負數。",
+      "en": "Correct. A fourth power of a real number cannot be negative."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在符合實數定義域時使用指數法則。",
+    "en": "Use exponent laws only within their real-number domain."
+   },
+   "questionId": "c1-4-1-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在符合實數定義域時使用指數法則。",
+    "en": "Use exponent laws only within their real-number domain."
+   },
+   "questionId": "c1-4-1-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在符合實數定義域時使用指數法則。",
+    "en": "Use exponent laws only within their real-number domain."
+   },
+   "questionId": "c1-4-1-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在符合實數定義域時使用指數法則。",
+    "en": "Use exponent laws only within their real-number domain."
+   },
+   "questionId": "c1-4-1-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在符合實數定義域時使用指數法則。",
+    "en": "Use exponent laws only within their real-number domain."
+   },
+   "questionId": "c1-4-1-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在符合實數定義域時使用指數法則。",
+    "en": "Use exponent laws only within their real-number domain."
+   },
+   "questionId": "c1-4-1-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在符合實數定義域時使用指數法則。",
+    "en": "Use exponent laws only within their real-number domain."
+   },
+   "questionId": "c1-4-1-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在符合實數定義域時使用指數法則。",
+    "en": "Use exponent laws only within their real-number domain."
+   },
+   "questionId": "c1-4-1-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在符合實數定義域時使用指數法則。",
+    "en": "Use exponent laws only within their real-number domain."
+   },
+   "questionId": "c1-4-1-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在符合實數定義域時使用指數法則。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Use exponent laws only within their real-number domain.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-4-1-number-13"
+  }
+ ]
+}

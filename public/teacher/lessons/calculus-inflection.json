@@ -1,0 +1,1306 @@
+{
+ "id": "calculus-inflection",
+ "chapter": "skills-calculus",
+ "kind": "skill",
+ "title": {
+  "zh": "凹凸性、拐點與導數圖",
+  "en": "Curvature, inflections and derivative graphs"
+ },
+ "path": "teaching/senior-math/skills/calculus-inflection/",
+ "count": 15,
+ "summary": {
+  "zh": "確認曲線上一點的凹凸性轉變，區分拐點及駐點。",
+  "en": "Verify a concavity change at a point on the curve, distinguishing inflections from stationary points."
+ },
+ "parents": [
+  "s2-5-3"
+ ],
+ "questions": [
+  {
+   "id": "skill-calculus-inflection-example-1",
+   "number": 1,
+   "lessonId": "calculus-inflection",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求 x³ 的拐點。\n$f=x^3$",
+    "en": "Find the inflection point of x³.\n$f=x^3$"
+   },
+   "answer": {
+    "zh": "(0,0)，因 f″=6x 改變正負號。",
+    "en": "(0,0), since f″=6x changes sign."
+   },
+   "steps": [
+    {
+     "zh": "要求曲線上一點的凹凸性轉變。",
+     "en": "Require a change of concavity at a point on the curve."
+    },
+    {
+     "zh": "$f''=6x$",
+     "en": "$f''=6x$"
+    },
+    {
+     "zh": "$x<0:f\\prime\\prime<0;\\ x>0:f\\prime\\prime>0$",
+     "en": "$x<0:f\\prime\\prime<0;\\ x>0:f\\prime\\prime>0$"
+    },
+    {
+     "zh": "二階導數為零不足以證明拐點。",
+     "en": "A zero second derivative alone does not prove inflection."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "要求曲線上一點的凹凸性轉變。",
+     "en": "Require a change of concavity at a point on the curve."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f''=6x$",
+     "en": "Start from this intermediate relation.\n$f''=6x$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "要求曲線上一點的凹凸性轉變。",
+     "en": "Require a change of concavity at a point on the curve."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "二階導數為零不足以證明拐點。",
+     "en": "A zero second derivative alone does not prove inflection."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-inflection-example-2",
+   "number": 2,
+   "lessonId": "calculus-inflection",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求 x³−6x²+3x 的拐點。\n$f=x^3-6x^2+3x$",
+    "en": "Find the inflection point of x³−6x²+3x.\n$f=x^3-6x^2+3x$"
+   },
+   "answer": {
+    "zh": "(2,−10)。",
+    "en": "(2,−10)."
+   },
+   "steps": [
+    {
+     "zh": "找出 f″ 變號位置後，代入 f 而不是 f′。",
+     "en": "After locating the change of f″, evaluate f rather than f′."
+    },
+    {
+     "zh": "$f''=6x-12=6(x-2)$",
+     "en": "$f''=6x-12=6(x-2)$"
+    },
+    {
+     "zh": "$f(2)=8-24+6=-10$",
+     "en": "$f(2)=8-24+6=-10$"
+    },
+    {
+     "zh": "拐點須包含兩個坐標。",
+     "en": "The inflection point includes both coordinates."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出 f″ 變號位置後，代入 f 而不是 f′。",
+     "en": "After locating the change of f″, evaluate f rather than f′."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f''=6x-12=6(x-2)$",
+     "en": "Start from this intermediate relation.\n$f''=6x-12=6(x-2)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "找出 f″ 變號位置後，代入 f 而不是 f′。",
+     "en": "After locating the change of f″, evaluate f rather than f′."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "拐點須包含兩個坐標。",
+     "en": "The inflection point includes both coordinates."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-inflection-example-3",
+   "number": 3,
+   "lessonId": "calculus-inflection",
+   "chapter": "skills-calculus",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "證明 x³+x 在零有拐點，但切線不是水平。\n$f=x^3+x$",
+    "en": "Show that x³+x has an inflection at zero but no horizontal tangent there.\n$f=x^3+x$"
+   },
+   "answer": {
+    "zh": "拐點 (0,0)，切線 y=x。",
+    "en": "Inflection (0,0), tangent y=x."
+   },
+   "steps": [
+    {
+     "zh": "分別檢查凹凸性及切線斜率。",
+     "en": "Test curvature separately from tangent slope."
+    },
+    {
+     "zh": "$f''=6x\\text{ changes sign}$",
+     "en": "$f''=6x\\text{ changes sign}$"
+    },
+    {
+     "zh": "$f'(0)=1;\\ y=x$",
+     "en": "$f'(0)=1;\\ y=x$"
+    },
+    {
+     "zh": "拐點不必為駐點。",
+     "en": "An inflection need not be stationary."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分別檢查凹凸性及切線斜率。",
+     "en": "Test curvature separately from tangent slope."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f''=6x\\text{ changes sign}$",
+     "en": "Start from this intermediate relation.\n$f''=6x\\text{ changes sign}$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "分別檢查凹凸性及切線斜率。",
+     "en": "Test curvature separately from tangent slope."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "拐點不必為駐點。",
+     "en": "An inflection need not be stationary."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-inflection-practice-4",
+   "number": 4,
+   "lessonId": "calculus-inflection",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "f=x³，求 f″(−1)。\n$f=x^3$",
+    "en": "Find f″(−1) for f=x³.\n$f=x^3$"
+   },
+   "answer": {
+    "zh": "所求值為 -6。",
+    "en": "The requested value is -6."
+   },
+   "steps": [
+    {
+     "zh": "求導兩次，保留自變量的正負號。",
+     "en": "Differentiate twice, keeping the sign of the input."
+    },
+    {
+     "zh": "$f'=3x^2;\\ f''=6x$",
+     "en": "$f'=3x^2;\\ f''=6x$"
+    },
+    {
+     "zh": "$f''(-1)=-6$",
+     "en": "$f''(-1)=-6$"
+    },
+    {
+     "zh": "一階導數值 3 不是二階導數值。",
+     "en": "The first derivative value 3 is not the curvature value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "求導兩次，保留自變量的正負號。",
+     "en": "Differentiate twice, keeping the sign of the input."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=3x^2;\\ f''=6x$",
+     "en": "Start from this intermediate relation.\n$f'=3x^2;\\ f''=6x$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-inflection-practice-5",
+   "number": 5,
+   "lessonId": "calculus-inflection",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "x² 有拐點嗎？\n$f=x^2$",
+    "en": "Does x² have an inflection?\n$f=x^2$"
+   },
+   "answer": {
+    "zh": "沒有；f″=2 處處為正。",
+    "en": "No; f″=2 is positive everywhere."
+   },
+   "steps": [
+    {
+     "zh": "找凹凸性轉變，不是極小值。",
+     "en": "Look for a change of concavity rather than a minimum."
+    },
+    {
+     "zh": "$f''=2>0$",
+     "en": "$f''=2>0$"
+    },
+    {
+     "zh": "$\\text{no concavity change}$",
+     "en": "$\\text{no concavity change}$"
+    },
+    {
+     "zh": "有極小值不代表有拐點。",
+     "en": "A minimum can occur with no inflection."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找凹凸性轉變，不是極小值。",
+     "en": "Look for a change of concavity rather than a minimum."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f''=2>0$",
+     "en": "Start from this intermediate relation.\n$f''=2>0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "找凹凸性轉變，不是極小值。",
+     "en": "Look for a change of concavity rather than a minimum."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "有極小值不代表有拐點。",
+     "en": "A minimum can occur with no inflection."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-inflection-practice-6",
+   "number": 6,
+   "lessonId": "calculus-inflection",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "解釋為何零不是 x⁴ 的拐點。\n$f=x^4$",
+    "en": "Explain why zero is not an inflection of x⁴.\n$f=x^4$"
+   },
+   "answer": {
+    "zh": "f″=12x² 沒有變號。",
+    "en": "f″=12x² has no sign change."
+   },
+   "steps": [
+    {
+     "zh": "檢查零點兩側的正負號。",
+     "en": "Check the sign on both sides of the zero."
+    },
+    {
+     "zh": "$f''(0)=0$",
+     "en": "$f''(0)=0$"
+    },
+    {
+     "zh": "$f''(x)=12x^2>0\\ (x\\ne0)$",
+     "en": "$f''(x)=12x^2>0\\ (x\\ne0)$"
+    },
+    {
+     "zh": "候選點方程不是充分條件。",
+     "en": "The necessary candidate equation is not a sufficient criterion."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查零點兩側的正負號。",
+     "en": "Check the sign on both sides of the zero."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f''(0)=0$",
+     "en": "Start from this intermediate relation.\n$f''(0)=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "檢查零點兩側的正負號。",
+     "en": "Check the sign on both sides of the zero."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "候選點方程不是充分條件。",
+     "en": "The necessary candidate equation is not a sufficient criterion."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-inflection-practice-7",
+   "number": 7,
+   "lessonId": "calculus-inflection",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "x³−3x² 在哪裡向上凹？\n$f=x^3-3x^2$",
+    "en": "Where is x³−3x² concave up?\n$f=x^3-3x^2$"
+   },
+   "answer": {
+    "zh": "x>1。",
+    "en": "For x>1."
+   },
+   "steps": [
+    {
+     "zh": "解二階導數嚴格為正的不等式。",
+     "en": "Solve the strict positive-second-derivative inequality."
+    },
+    {
+     "zh": "$f''=6x-6$",
+     "en": "$f''=6x-6$"
+    },
+    {
+     "zh": "$6x-6>0\\iff x>1$",
+     "en": "$6x-6>0\\iff x>1$"
+    },
+    {
+     "zh": "遞增及向上凹是不同性質。",
+     "en": "Increasing and concave up are separate properties."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "解二階導數嚴格為正的不等式。",
+     "en": "Solve the strict positive-second-derivative inequality."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f''=6x-6$",
+     "en": "Start from this intermediate relation.\n$f''=6x-6$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "解二階導數嚴格為正的不等式。",
+     "en": "Solve the strict positive-second-derivative inequality."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "遞增及向上凹是不同性質。",
+     "en": "Increasing and concave up are separate properties."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-inflection-practice-8",
+   "number": 8,
+   "lessonId": "calculus-inflection",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求 x⁴−6x² 的拐點橫坐標。\n$f=x^4-6x^2$",
+    "en": "Find the inflection abscissae of x⁴−6x².\n$f=x^4-6x^2$"
+   },
+   "answer": {
+    "zh": "x=−1 及 x=1。",
+    "en": "x=−1 and x=1."
+   },
+   "steps": [
+    {
+     "zh": "分解二階導數並檢查每次變號。",
+     "en": "Factor the second derivative and inspect each sign change."
+    },
+    {
+     "zh": "$f''=12(x^2-1)$",
+     "en": "$f''=12(x^2-1)$"
+    },
+    {
+     "zh": "$\\text{signs: }+,-,+;\\ x=\\pm1$",
+     "en": "$\\text{signs: }+,-,+;\\ x=\\pm1$"
+    },
+    {
+     "zh": "此處 f″ 的兩個根均引起凹凸性轉變。",
+     "en": "The two roots of f″ both cause concavity changes here."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分解二階導數並檢查每次變號。",
+     "en": "Factor the second derivative and inspect each sign change."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f''=12(x^2-1)$",
+     "en": "Start from this intermediate relation.\n$f''=12(x^2-1)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "分解二階導數並檢查每次變號。",
+     "en": "Factor the second derivative and inspect each sign change."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "此處 f″ 的兩個根均引起凹凸性轉變。",
+     "en": "The two roots of f″ both cause concavity changes here."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-inflection-practice-9",
+   "number": 9,
+   "lessonId": "calculus-inflection",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "f′ 在 x=2 有嚴格局部極大，且可微，f″ 左正右負，f 發生甚麼？\n$f''>0\\ (x<2);\\ f''<0\\ (x>2)$",
+    "en": "If f′ has a strict local maximum at x=2 and is differentiable with f″ positive left and negative right, what happens to f?\n$f''>0\\ (x<2);\\ f''<0\\ (x>2)$"
+   },
+   "answer": {
+    "zh": "若 f 在該點有定義且連續，則 x=2 為拐點。",
+    "en": "f has an inflection at x=2, provided f is defined and continuous there."
+   },
+   "steps": [
+    {
+     "zh": "把導數圖的升降轉成 f 的凹凸性。",
+     "en": "Translate the rate graph’s increase/decrease into f’s curvature."
+    },
+    {
+     "zh": "$f'\\text{ rises then falls}$",
+     "en": "$f'\\text{ rises then falls}$"
+    },
+    {
+     "zh": "$f\\text{ changes from concave up to concave down}$",
+     "en": "$f\\text{ changes from concave up to concave down}$"
+    },
+    {
+     "zh": "f′ 的極大不自動成為 f 的極大。",
+     "en": "A maximum of f′ is not automatically a maximum of f."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把導數圖的升降轉成 f 的凹凸性。",
+     "en": "Translate the rate graph’s increase/decrease into f’s curvature."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'\\text{ rises then falls}$",
+     "en": "Start from this intermediate relation.\n$f'\\text{ rises then falls}$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "把導數圖的升降轉成 f 的凹凸性。",
+     "en": "Translate the rate graph’s increase/decrease into f’s curvature."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "f′ 的極大不自動成為 f 的極大。",
+     "en": "A maximum of f′ is not automatically a maximum of f."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-inflection-practice-10",
+   "number": 10,
+   "lessonId": "calculus-inflection",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "零可以是 1/x 的拐點嗎？\n$f=1/x;\\ x\\ne0$",
+    "en": "Can zero be an inflection point of 1/x?\n$f=1/x;\\ x\\ne0$"
+   },
+   "answer": {
+    "zh": "不可以；零不是曲線上的點。",
+    "en": "No; zero is not a point on the curve."
+   },
+   "steps": [
+    {
+     "zh": "解釋變號前先檢查定義域。",
+     "en": "Check the domain before interpreting a sign change."
+    },
+    {
+     "zh": "$f''=2/x^3$",
+     "en": "$f''=2/x^3$"
+    },
+    {
+     "zh": "$0\\notin\\operatorname{dom}(f)$",
+     "en": "$0\\notin\\operatorname{dom}(f)$"
+    },
+    {
+     "zh": "跨越缺口的凹凸性轉變不會在缺口產生拐點。",
+     "en": "A concavity change across a hole does not create an inflection point there."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "解釋變號前先檢查定義域。",
+     "en": "Check the domain before interpreting a sign change."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f''=2/x^3$",
+     "en": "Start from this intermediate relation.\n$f''=2/x^3$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "解釋變號前先檢查定義域。",
+     "en": "Check the domain before interpreting a sign change."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "跨越缺口的凹凸性轉變不會在缺口產生拐點。",
+     "en": "A concavity change across a hole does not create an inflection point there."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-inflection-practice-11",
+   "number": 11,
+   "lessonId": "calculus-inflection",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "在 x³−3x²+4 的拐點，求切線斜率。\n$f=x^3-3x^2+4$",
+    "en": "At the inflection of x³−3x²+4, find the tangent slope.\n$f=x^3-3x^2+4$"
+   },
+   "answer": {
+    "zh": "所求值為 -3。",
+    "en": "The requested value is -3."
+   },
+   "steps": [
+    {
+     "zh": "先找凹凸性轉變，再代入一階導數。",
+     "en": "Find the curvature change first, then evaluate the first derivative."
+    },
+    {
+     "zh": "$f''=6(x-1)\\implies x=1$",
+     "en": "$f''=6(x-1)\\implies x=1$"
+    },
+    {
+     "zh": "$f'(1)=3-6=-3$",
+     "en": "$f'(1)=3-6=-3$"
+    },
+    {
+     "zh": "該處二階導數為零，但切線斜率不必為零。",
+     "en": "The second derivative is zero there, but the tangent slope need not be."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先找凹凸性轉變，再代入一階導數。",
+     "en": "Find the curvature change first, then evaluate the first derivative."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f''=6(x-1)\\implies x=1$",
+     "en": "Start from this intermediate relation.\n$f''=6(x-1)\\implies x=1$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-inflection-practice-12",
+   "number": 12,
+   "lessonId": "calculus-inflection",
+   "chapter": "skills-calculus",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "f=x⁴+kx²，何時有兩個不同拐點？\n$f=x^4+kx^2$",
+    "en": "For f=x⁴+kx², determine when it has two distinct inflection points.\n$f=x^4+kx^2$"
+   },
+   "answer": {
+    "zh": "恰為 k<0，位於 x=±√(−k/6)。",
+    "en": "Exactly k<0, at x=±√(−k/6)."
+   },
+   "steps": [
+    {
+     "zh": "分類二階導數根，並處理邊界 k=0。",
+     "en": "Classify the second-derivative roots and the boundary k=0."
+    },
+    {
+     "zh": "$f''=12x^2+2k$",
+     "en": "$f''=12x^2+2k$"
+    },
+    {
+     "zh": "$k<0:x=\\pm\\sqrt{-k/6},\\ +,-,+;\\ k\\ge0:\\ \\text{no sign change}$",
+     "en": "$k<0:x=\\pm\\sqrt{-k/6},\\ +,-,+;\\ k\\ge0:\\ \\text{no sign change}$"
+    },
+    {
+     "zh": "k=0 的重根沒有拐點。",
+     "en": "At k=0, the double root gives no inflection."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分類二階導數根，並處理邊界 k=0。",
+     "en": "Classify the second-derivative roots and the boundary k=0."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f''=12x^2+2k$",
+     "en": "Start from this intermediate relation.\n$f''=12x^2+2k$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "分類二階導數根，並處理邊界 k=0。",
+     "en": "Classify the second-derivative roots and the boundary k=0."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "k=0 的重根沒有拐點。",
+     "en": "At k=0, the double root gives no inflection."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-inflection-practice-13",
+   "number": 13,
+   "lessonId": "calculus-inflection",
+   "chapter": "skills-calculus",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "f=x⁴ 在零的切線為 y=0。比較 x³，說明為何只有後者的凹凸性轉變符合拐點。\n$f=x^4;\\ g=x^3$",
+    "en": "For f=x⁴, the tangent at zero is y=0. Compare with x³ and explain why crossing behavior supports only the latter’s inflection.\n$f=x^4;\\ g=x^3$"
+   },
+   "answer": {
+    "zh": "x⁴ 位於切線上方且凹凸性不變；x³ 跨越切線，且二階導數變號。",
+    "en": "x⁴ stays above its tangent and has no concavity change; x³ crosses its tangent and f″ changes sign."
+   },
+   "steps": [
+    {
+     "zh": "對兩個多項式同時比較切線及二階導數。",
+     "en": "Use both a tangent comparison and a curvature check for these two polynomials."
+    },
+    {
+     "zh": "$x^4\\ge0;\\ x^3\\text{ changes sign at }0$",
+     "en": "$x^4\\ge0;\\ x^3\\text{ changes sign at }0$"
+    },
+    {
+     "zh": "$(x^4)''=12x^2;\\ (x^3)''=6x$",
+     "en": "$(x^4)''=12x^2;\\ (x^3)''=6x$"
+    },
+    {
+     "zh": "沒有條件時，不應把視覺上的跨切線現象當成普遍判別法。",
+     "en": "Do not promote a visual crossing rule to a universal test without assumptions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "對兩個多項式同時比較切線及二階導數。",
+     "en": "Use both a tangent comparison and a curvature check for these two polynomials."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$x^4\\ge0;\\ x^3\\text{ changes sign at }0$",
+     "en": "Start from this intermediate relation.\n$x^4\\ge0;\\ x^3\\text{ changes sign at }0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "對兩個多項式同時比較切線及二階導數。",
+     "en": "Use both a tangent comparison and a curvature check for these two polynomials."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "沒有條件時，不應把視覺上的跨切線現象當成普遍判別法。",
+     "en": "Do not promote a visual crossing rule to a universal test without assumptions."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-calculus-inflection-1",
+   "number": 14,
+   "lessonId": "calculus-inflection",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "哪個多項式在零有拐點？\nA. x²\nB. x⁴\nC. x³\nD. x⁶",
+    "en": "Which polynomial has an inflection at zero?\nA. x²\nB. x⁴\nC. x³\nD. x⁶"
+   },
+   "answer": {
+    "zh": "C. x³",
+    "en": "C. x³"
+   },
+   "steps": [
+    {
+     "zh": "檢查二階導數符號。",
+     "en": "Check second-derivative signs."
+    },
+    {
+     "zh": "$(x^3)''=6x$",
+     "en": "$(x^3)''=6x$"
+    },
+    {
+     "zh": "$(x^4)''=12x^2$",
+     "en": "$(x^4)''=12x^2$"
+    },
+    {
+     "zh": "二階導數為零只提供候選點。",
+     "en": "A zero second derivative is only a candidate."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查二階導數符號。",
+     "en": "Check second-derivative signs."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$(x^3)''=6x$",
+     "en": "Start from this intermediate relation.\n$(x^3)''=6x$"
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 把極小值當成凹凸性轉變。",
+     "en": "A · Confuses a minimum with a change in concavity."
+    },
+    {
+     "zh": "B · 未檢查變號便把二階導數為零視作充分條件。",
+     "en": "B · Treats a zero second derivative as sufficient without a sign change."
+    },
+    {
+     "zh": "D · 假設偶次冪在零改變凹凸性。",
+     "en": "D · Assumes an even power changes concavity at zero."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-calculus-inflection-2",
+   "number": 15,
+   "lessonId": "calculus-inflection",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "x³+x 的拐點切線斜率是多少？\n$f=x^3+x$\nA. 1\nB. 0\nC. 3\nD. 未定義",
+    "en": "For x³+x, what is the tangent slope at its inflection?\n$f=x^3+x$\nA. 1\nB. 0\nC. 3\nD. Undefined"
+   },
+   "answer": {
+    "zh": "A. 1",
+    "en": "A. 1"
+   },
+   "steps": [
+    {
+     "zh": "用 f″ 定位，再用 f′ 求斜率。",
+     "en": "Use f″ to locate, f′ to find slope."
+    },
+    {
+     "zh": "$f''=6x\\implies x=0$",
+     "en": "$f''=6x\\implies x=0$"
+    },
+    {
+     "zh": "$f'(0)=1$",
+     "en": "$f'(0)=1$"
+    },
+    {
+     "zh": "拐點斜率不必為零。",
+     "en": "An inflection need not have zero slope."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用 f″ 定位，再用 f′ 求斜率。",
+     "en": "Use f″ to locate, f′ to find slope."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f''=6x\\implies x=0$",
+     "en": "Start from this intermediate relation.\n$f''=6x\\implies x=0$"
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "B · 假設拐點必有水平切線。",
+     "en": "B · Assumes an inflection must have a horizontal tangent."
+    },
+    {
+     "zh": "C · 報告三次項係數，而非該點一階導數。",
+     "en": "C · Reports the cubic coefficient instead of the first derivative at the point."
+    },
+    {
+     "zh": "D · 把二階導數為零當成切線不存在。",
+     "en": "D · Confuses a vanishing second derivative with a nonexistent tangent."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "凹凸性、拐點與導數圖",
+    "en": "Curvature, inflections and derivative graphs"
+   },
+   "body": {
+    "zh": "確認曲線上一點的凹凸性轉變，區分拐點及駐點。",
+    "en": "Verify a concavity change at a point on the curve, distinguishing inflections from stationary points."
+   },
+   "steps": [
+    {
+     "zh": "解讀二階導數符號及參數退化情況。",
+     "en": "Read second-derivative signs and parameter degeneracies."
+    }
+   ],
+   "notes": {
+    "zh": "凹凸性是斜率的改變",
+    "en": "Curvature is change in slope"
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 把極小值當成凹凸性轉變。\nB · 未檢查變號便把二階導數為零視作充分條件。\nD · 假設偶次冪在零改變凹凸性。",
+    "en": "A · Confuses a minimum with a change in concavity.\nB · Treats a zero second derivative as sufficient without a sign change.\nD · Assumes an even power changes concavity at zero."
+   },
+   "questionId": "diagnostic-calculus-inflection-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "B · 假設拐點必有水平切線。\nC · 報告三次項係數，而非該點一階導數。\nD · 把二階導數為零當成切線不存在。",
+    "en": "B · Assumes an inflection must have a horizontal tangent.\nC · Reports the cubic coefficient instead of the first derivative at the point.\nD · Confuses a vanishing second derivative with a nonexistent tangent."
+   },
+   "questionId": "diagnostic-calculus-inflection-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "預測 k 跨零時 x⁴+kx² 的拐點。",
+    "en": "Predict the inflections of x⁴+kx² as k crosses zero."
+   },
+   "steps": [
+    {
+     "zh": "用表格及 f″=12x²+2k 區分兩個單根及零處重根。",
+     "en": "Use the table and f″=12x²+2k to distinguish two simple roots from the double root at zero."
+    }
+   ],
+   "notes": {
+    "zh": "示例回答：6x 變號，12x² 不變號。\n返回首個例題，找出遺漏條件，再不看解答完成一道新題。",
+    "en": "Sample response: 6x changes sign but 12x² does not.\nReturn to the first example, identify the missing condition, then solve one fresh task without viewing its solution."
+   }
+  },
+  {
+   "title": {
+    "zh": "凹凸性是斜率的改變",
+    "en": "Curvature is change in slope"
+   },
+   "body": {
+    "zh": "曲線可上升而向下彎，函數值及凹凸性回答不同問題。",
+    "en": "A curve may rise while bending downward; height and curvature answer different questions."
+   },
+   "steps": [
+    {
+     "zh": "導數遞增表示斜率增大，拐點要求曲線上一點凹凸性反轉。",
+     "en": "A rising derivative means slopes increase; an inflection requires a reversal of curvature at a curve point."
+    },
+    {
+     "zh": "$(x^4+kx^2)''=12x^2+2k$",
+     "en": "$(x^4+kx^2)''=12x^2+2k$"
+    },
+    {
+     "zh": "$k<0:\\ x=\\pm\\sqrt{-k/6}$",
+     "en": "$k<0:\\ x=\\pm\\sqrt{-k/6}$"
+    }
+   ],
+   "notes": {
+    "zh": "曲線、一階及二階導數符號、切線比較與坐標表。",
+    "en": "Curve, first/second derivative signs, tangent crossing and coordinate table."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$f''>0:\\ \\text{concave up}$",
+    "en": "$f''>0:\\ \\text{concave up}$"
+   },
+   "steps": [
+    {
+     "zh": "該點須屬於曲線，二階導數為零只提供候選點。",
+     "en": "The point must belong to the curve; a zero second derivative is only a candidate."
+    },
+    {
+     "zh": "x⁴ 的 f″(0)=0 但不變號，1/x 在零有定義域缺口。",
+     "en": "x⁴ has f″(0)=0 without a sign change; 1/x has a domain hole at zero."
+    }
+   ],
+   "notes": {
+    "zh": "追問：檢查二階導數符號。 再解釋 x² 為何不成立。\n追問：用 f″ 定位，再用 f′ 求斜率。 再解釋 0 為何不成立。",
+    "en": "Follow-up: Check second-derivative signs. Then explain why x² fails.\nFollow-up: Use f″ to locate, f′ to find slope. Then explain why 0 fails."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "x⁴ 在原點有拐點嗎？",
+    "en": "Is the origin an inflection of x⁴?"
+   },
+   "steps": [
+    {
+     "zh": "二階導數 12x² 在兩側均正，不變號。",
+     "en": "The second derivative 12x² is positive on both sides."
+    },
+    {
+     "zh": "斜率 4x³ 在整條實數線遞增，凹凸性不變。",
+     "en": "Slopes 4x³ increase throughout, so concavity does not change."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n二階導數 12x² 在兩側均正，不變號。\n斜率 4x³ 在整條實數線遞增，凹凸性不變。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe second derivative 12x² is positive on both sides.\nSlopes 4x³ increase throughout, so concavity does not change."
+   }
+  },
+  {
+   "title": {
+    "zh": "同一高度",
+    "en": "Same height"
+   },
+   "body": {
+    "zh": "選取一點。附近是否還有另一個輸入，給出同一個函數值？",
+    "en": "Choose a point. Is there another nearby input with the same function value?"
+   },
+   "steps": [
+    {
+     "zh": "沿水平方向檢查其他交點，再以代數核對。",
+     "en": "Look along the horizontal line for other intersections. Verify algebraically."
+    }
+   ],
+   "notes": {
+    "zh": "比較局部與整個定義域。有限視窗不足以證明單調性。",
+    "en": "Compare local and global behaviour. A finite plot alone cannot prove monotonicity."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "x^4",
+    "params": [],
+    "probe": true,
+    "x": 0
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "要求曲線上一點的凹凸性轉變。",
+    "en": "Require a change of concavity at a point on the curve."
+   },
+   "questionId": "skill-calculus-inflection-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出 f″ 變號位置後，代入 f 而不是 f′。",
+    "en": "After locating the change of f″, evaluate f rather than f′."
+   },
+   "questionId": "skill-calculus-inflection-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分別檢查凹凸性及切線斜率。",
+    "en": "Test curvature separately from tangent slope."
+   },
+   "questionId": "skill-calculus-inflection-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "x⁴ 在原點有拐點嗎？\n若改為 x³，原點是拐點。",
+    "en": "Is the origin an inflection of x⁴?\nFor x³ the origin is an inflection."
+   },
+   "steps": [
+    {
+     "zh": "二階導數 6x 在原點變號。",
+     "en": "Its second derivative 6x changes sign at zero."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n二階導數 6x 在原點變號。\n混淆拐點及水平切線。\n忽略定義域缺口。",
+    "en": "True\nIts second derivative 6x changes sign at zero.\nConfusing an inflection with a horizontal tangent.\nIgnoring a hole in the domain."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 二階導數 6x 在原點變號。",
+      "en": "Correct. Its second derivative 6x changes sign at zero."
+     },
+     {
+      "zh": "再檢查條件。 二階導數 6x 在原點變號。",
+      "en": "Recheck the conditions. Its second derivative 6x changes sign at zero."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "求導兩次，保留自變量的正負號。",
+    "en": "Differentiate twice, keeping the sign of the input."
+   },
+   "questionId": "skill-calculus-inflection-practice-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找凹凸性轉變，不是極小值。",
+    "en": "Look for a change of concavity rather than a minimum."
+   },
+   "questionId": "skill-calculus-inflection-practice-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查零點兩側的正負號。",
+    "en": "Check the sign on both sides of the zero."
+   },
+   "questionId": "skill-calculus-inflection-practice-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "解二階導數嚴格為正的不等式。",
+    "en": "Solve the strict positive-second-derivative inequality."
+   },
+   "questionId": "skill-calculus-inflection-practice-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分解二階導數並檢查每次變號。",
+    "en": "Factor the second derivative and inspect each sign change."
+   },
+   "questionId": "skill-calculus-inflection-practice-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把導數圖的升降轉成 f 的凹凸性。",
+    "en": "Translate the rate graph’s increase/decrease into f’s curvature."
+   },
+   "questionId": "skill-calculus-inflection-practice-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "解釋變號前先檢查定義域。",
+    "en": "Check the domain before interpreting a sign change."
+   },
+   "questionId": "skill-calculus-inflection-practice-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先找凹凸性轉變，再代入一階導數。",
+    "en": "Find the curvature change first, then evaluate the first derivative."
+   },
+   "questionId": "skill-calculus-inflection-practice-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分類二階導數根，並處理邊界 k=0。",
+    "en": "Classify the second-derivative roots and the boundary k=0."
+   },
+   "questionId": "skill-calculus-inflection-practice-12"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "解釋兩拐點消失為何不表示零處極小值消失。",
+    "en": "Explain why the disappearance of two inflections does not eliminate the minimum at zero."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "課末：分別檢查定義域、凹凸性轉變及切線斜率。",
+    "en": "Exit: test membership in the domain, curvature change, and the separate tangent slope."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "對兩個多項式同時比較切線及二階導數。\n表示法及條件\n連貫數學推理",
+    "en": "Use both a tangent comparison and a curvature check for these two polynomials.\nRepresentation and conditions\nConnected mathematical reasoning"
+   },
+   "questionId": "skill-calculus-inflection-practice-13"
+  }
+ ]
+}

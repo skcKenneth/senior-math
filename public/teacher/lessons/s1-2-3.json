@@ -1,0 +1,954 @@
+{
+ "id": "s1-2-3",
+ "chapter": "s1-2",
+ "kind": "lesson",
+ "title": {
+  "zh": "直線的交點座標與距離公式",
+  "en": "Intersections and distance formulas"
+ },
+ "path": "teaching/senior-math/lessons/s1-2-3/",
+ "count": 13,
+ "summary": {
+  "zh": "求直線交點，計算點到直線及平行直線距離，並作幾何檢查。",
+  "en": "Solve intersections and calculate point-line and parallel-line distances with geometric checks."
+ },
+ "questions": [
+  {
+   "id": "s1-2-3-example-1",
+   "number": 1,
+   "lessonId": "s1-2-3",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求交點的 x 座標。\n$x+y=4,\\quad x-y=2$",
+    "en": "Find the x-coordinate of the intersection.\n$x+y=4,\\quad x-y=2$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2x=6\\Rightarrow x=3$",
+     "en": "Apply the stated relation and retain its conditions.\n$2x=6\\Rightarrow x=3$"
+    },
+    {
+     "zh": "兩式相加消去 y；若需要，可相減求 y。",
+     "en": "Adding eliminates y; subtraction finds y if needed."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$2x=2t+2$",
+     "en": "Use this intermediate relation.\n$2x=2t+2$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-3-example-2",
+   "number": 2,
+   "lessonId": "s1-2-3",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求 P 到直線的垂足。\n$P=(3,2),\\quad y=x$",
+    "en": "Find the foot of the perpendicular from P to the line.\n$P=(3,2),\\quad y=x$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$H=(2.5,2.5)$",
+    "en": "The requested relation or conclusion is shown below.\n$H=(2.5,2.5)$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$3+2-2h=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$3+2-2h=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$h=2.5$",
+     "en": "Apply the stated relation and retain its conditions.\n$h=2.5$"
+    },
+    {
+     "zh": "垂足在直線上，且與 P 的位移垂直於直線。",
+     "en": "A foot lies on the line and its displacement from P is perpendicular to the line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$H=(h,h),\\quad(P-H)\\cdot(1,1)=0$",
+     "en": "Use this intermediate relation.\n$H=(h,h),\\quad(P-H)\\cdot(1,1)=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-3-example-3",
+   "number": 3,
+   "lessonId": "s1-2-3",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "A=(0,1)、B=(t,3)，P 在 y=0 上。求 AP+PB 的最小值。\n$t=4$",
+    "en": "A=(0,1), B=(t,3), P is on y=0. Find the minimum of AP+PB.\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求值為 5.65685424949。",
+    "en": "The requested value is 5.65685424949."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$AP=A'P$",
+     "en": "Apply the stated relation and retain its conditions.\n$AP=A'P$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$AP+PB\\ge A'B=\\sqrt{4^2+4^2}$",
+     "en": "Apply the stated relation and retain its conditions.\n$AP+PB\\ge A'B=\\sqrt{4^2+4^2}$"
+    },
+    {
+     "zh": "線段 A′B 穿過 y=0，因此等號可成立。",
+     "en": "The segment A′B crosses y=0, so equality is attainable."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "把 A 對稱至 A′=(0,−1)。",
+     "en": "Reflect A to A′=(0,-1)."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-3-number-4",
+   "number": 4,
+   "lessonId": "s1-2-3",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求交點的 x 座標。\n$x+y=10,\\quad x-y=2$",
+    "en": "Find the x-coordinate of the intersection.\n$x+y=10,\\quad x-y=2$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2x=12\\Rightarrow x=6$",
+     "en": "Apply the stated relation and retain its conditions.\n$2x=12\\Rightarrow x=6$"
+    },
+    {
+     "zh": "兩式相加消去 y；若需要，可相減求 y。",
+     "en": "Adding eliminates y; subtraction finds y if needed."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$2x=2t+2$",
+     "en": "Use this intermediate relation.\n$2x=2t+2$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-3-number-5",
+   "number": 5,
+   "lessonId": "s1-2-3",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 (0,0) 到 x=t 的距離。\n$t=6$",
+    "en": "Find the distance from (0,0) to x=t.\n$t=6$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d=6$",
+     "en": "Apply the stated relation and retain its conditions.\n$d=6$"
+    },
+    {
+     "zh": "最短線段為水平線段。",
+     "en": "The shortest segment is horizontal."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$d=|0-t|$",
+     "en": "Use this intermediate relation.\n$d=|0-t|$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-3-number-6",
+   "number": 6,
+   "lessonId": "s1-2-3",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 P 到直線的距離。\n$P=(0,0),\\quad 3x+4y-35=0$",
+    "en": "Find the distance from P to the line.\n$P=(0,0),\\quad 3x+4y-35=0$"
+   },
+   "answer": {
+    "zh": "所求值為 7。",
+    "en": "The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d=35/\\sqrt{9+16}=7$",
+     "en": "Apply the stated relation and retain its conditions.\n$d=35/\\sqrt{9+16}=7$"
+    },
+    {
+     "zh": "法向量 (3,4) 的長度為5。",
+     "en": "The normal (3,4) has length 5."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$d=|C|/5$",
+     "en": "Use this intermediate relation.\n$d=|C|/5$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-3-number-7",
+   "number": 7,
+   "lessonId": "s1-2-3",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求兩條平行直線的距離。\n$3x+4y=0,\\quad 6x+8y=80$",
+    "en": "Find the distance between the parallel lines.\n$3x+4y=0,\\quad 6x+8y=80$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d=|40-0|/5=8$",
+     "en": "Apply the stated relation and retain its conditions.\n$d=|40-0|/5=8$"
+    },
+    {
+     "zh": "先把第二式除以二，才比較常數。",
+     "en": "Divide the second equation by two before comparing constants."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$3x+4y=5t$",
+     "en": "Use this intermediate relation.\n$3x+4y=5t$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-3-number-8",
+   "number": 8,
+   "lessonId": "s1-2-3",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求兩條平行直線的距離。\n$3x+4y=0,\\quad 6x+8y=90$",
+    "en": "Find the distance between the parallel lines.\n$3x+4y=0,\\quad 6x+8y=90$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d=|45-0|/5=9$",
+     "en": "Apply the stated relation and retain its conditions.\n$d=|45-0|/5=9$"
+    },
+    {
+     "zh": "先把第二式除以二，才比較常數。",
+     "en": "Divide the second equation by two before comparing constants."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$3x+4y=5t$",
+     "en": "Use this intermediate relation.\n$3x+4y=5t$"
+    }
+   ]
+  },
+  {
+   "id": "s1-2-3-written-9",
+   "number": 9,
+   "lessonId": "s1-2-3",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求 P 到直線的垂足。\n$P=(10,2),\\quad y=x$",
+    "en": "Find the foot of the perpendicular from P to the line.\n$P=(10,2),\\quad y=x$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$H=(6,6)$",
+    "en": "The requested relation or conclusion is shown below.\n$H=(6,6)$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$10+2-2h=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$10+2-2h=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$h=6$",
+     "en": "Apply the stated relation and retain its conditions.\n$h=6$"
+    },
+    {
+     "zh": "垂足在直線上，且與 P 的位移垂直於直線。",
+     "en": "A foot lies on the line and its displacement from P is perpendicular to the line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$H=(h,h),\\quad(P-H)\\cdot(1,1)=0$",
+     "en": "Use this intermediate relation.\n$H=(h,h),\\quad(P-H)\\cdot(1,1)=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-3-written-10",
+   "number": 10,
+   "lessonId": "s1-2-3",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求 P 關於 y=x 的對稱點。\n$P=(11,2)$",
+    "en": "Reflect P in the line y=x.\n$P=(11,2)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$P'=(2,11)$",
+    "en": "The requested relation or conclusion is shown below.\n$P'=(2,11)$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$H=(6.5,6.5)$",
+     "en": "Apply the stated relation and retain its conditions.\n$H=(6.5,6.5)$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P'=2H-P=(2,11)$",
+     "en": "Apply the stated relation and retain its conditions.\n$P'=2H-P=(2,11)$"
+    },
+    {
+     "zh": "關於 y=x 對稱會交換兩個座標。",
+     "en": "Reflection across y=x swaps coordinates."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P+P\\prime=2H$",
+     "en": "Use this intermediate relation.\n$P+P\\prime=2H$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-3-number-11",
+   "number": 11,
+   "lessonId": "s1-2-3",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "A=(0,1)、B=(t,3)，P 在 y=0 上。求 AP+PB 的最小值。\n$t=12$",
+    "en": "A=(0,1), B=(t,3), P is on y=0. Find the minimum of AP+PB.\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求值為 12.6491106407。",
+    "en": "The requested value is 12.6491106407."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$AP=A'P$",
+     "en": "Apply the stated relation and retain its conditions.\n$AP=A'P$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$AP+PB\\ge A'B=\\sqrt{12^2+4^2}$",
+     "en": "Apply the stated relation and retain its conditions.\n$AP+PB\\ge A'B=\\sqrt{12^2+4^2}$"
+    },
+    {
+     "zh": "線段 A′B 穿過 y=0，因此等號可成立。",
+     "en": "The segment A′B crosses y=0, so equality is attainable."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "把 A 對稱至 A′=(0,−1)。",
+     "en": "Reflect A to A′=(0,-1)."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-3-written-12",
+   "number": 12,
+   "lessonId": "s1-2-3",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求 P 關於 y=x 的對稱點。\n$P=(13,2)$",
+    "en": "Reflect P in the line y=x.\n$P=(13,2)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$P'=(2,13)$",
+    "en": "The requested relation or conclusion is shown below.\n$P'=(2,13)$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$H=(7.5,7.5)$",
+     "en": "Apply the stated relation and retain its conditions.\n$H=(7.5,7.5)$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P'=2H-P=(2,13)$",
+     "en": "Apply the stated relation and retain its conditions.\n$P'=2H-P=(2,13)$"
+    },
+    {
+     "zh": "關於 y=x 對稱會交換兩個座標。",
+     "en": "Reflection across y=x swaps coordinates."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P+P\\prime=2H$",
+     "en": "Use this intermediate relation.\n$P+P\\prime=2H$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-2-3-number-13",
+   "number": 13,
+   "lessonId": "s1-2-3",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "A=(0,1)、B=(t,3)，P 在 y=0 上。求 AP+PB 的最小值。\n$t=14$",
+    "en": "A=(0,1), B=(t,3), P is on y=0. Find the minimum of AP+PB.\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求值為 14.5602197786。",
+    "en": "The requested value is 14.5602197786."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$AP=A'P$",
+     "en": "Apply the stated relation and retain its conditions.\n$AP=A'P$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$AP+PB\\ge A'B=\\sqrt{14^2+4^2}$",
+     "en": "Apply the stated relation and retain its conditions.\n$AP+PB\\ge A'B=\\sqrt{14^2+4^2}$"
+    },
+    {
+     "zh": "線段 A′B 穿過 y=0，因此等號可成立。",
+     "en": "The segment A′B crosses y=0, so equality is attainable."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "把 A 對稱至 A′=(0,−1)。",
+     "en": "Reflect A to A′=(0,-1)."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "直線的交點座標與距離公式",
+    "en": "Intersections and distance formulas"
+   },
+   "body": {
+    "zh": "求直線交點，計算點到直線及平行直線距離，並作幾何檢查。",
+    "en": "Solve intersections and calculate point-line and parallel-line distances with geometric checks."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "交點：聯立兩條線性方程求解，再代入兩式檢查。\n正規化距離：分母是法向量長度；平行線距離公式要求係數先化成一致。",
+    "en": "Intersection: Solve both linear equations simultaneously and check both.\nNormalized distance: The denominator is the norm of the normal vector; parallel-line formulas require matched coefficients."
+   }
+  },
+  {
+   "title": {
+    "zh": "交點",
+    "en": "Intersection"
+   },
+   "body": {
+    "zh": "聯立兩條線性方程求解，再代入兩式檢查。",
+    "en": "Solve both linear equations simultaneously and check both."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "未統一平行線係數便相減常數，會得到錯誤距離。",
+    "en": "Subtracting constants before matching parallel-line coefficients gives a wrong distance."
+   }
+  },
+  {
+   "title": {
+    "zh": "正規化距離",
+    "en": "Normalized distance"
+   },
+   "body": {
+    "zh": "分母是法向量長度；平行線距離公式要求係數先化成一致。",
+    "en": "The denominator is the norm of the normal vector; parallel-line formulas require matched coefficients."
+   },
+   "steps": [
+    {
+     "zh": "$d=|Ax_0+By_0+C|/\\sqrt{A^2+B^2}$",
+     "en": "$d=|Ax_0+By_0+C|/\\sqrt{A^2+B^2}$"
+    }
+   ],
+   "notes": {
+    "zh": "未統一平行線係數便相減常數，會得到錯誤距離。",
+    "en": "Subtracting constants before matching parallel-line coefficients gives a wrong distance."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求原點到 3x + 4y = 10 的距離。",
+    "en": "Find the distance from the origin to 3x + 4y = 10."
+   },
+   "steps": [
+    {
+     "zh": "點線距離公式給 10/5 = 2。",
+     "en": "The distance formula gives 10/5 = 2."
+    },
+    {
+     "zh": "垂足在 (3t,4t) 上，代入得 t = 2/5，距離為 5t。",
+     "en": "The foot (3t,4t) requires t = 2/5. The distance is 5t."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n點線距離公式給 10/5 = 2。\n垂足在 (3t,4t) 上，代入得 t = 2/5，距離為 5t。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe distance formula gives 10/5 = 2.\nThe foot (3t,4t) requires t = 2/5. The distance is 5t."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-3-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-3-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-3-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求原點到 3x + 4y = 10 的距離。\n直線改成 3x + 4y = −10，距離相同。",
+    "en": "Find the distance from the origin to 3x + 4y = 10.\nReplacing 10 by −10 preserves the distance."
+   },
+   "steps": [
+    {
+     "zh": "兩條直線關於原點對稱。",
+     "en": "The lines are centrally symmetric about the origin."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n兩條直線關於原點對稱。\n未統一平行線係數便相減常數，會得到錯誤距離。",
+    "en": "True\nThe lines are centrally symmetric about the origin.\nSubtracting constants before matching parallel-line coefficients gives a wrong distance."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 兩條直線關於原點對稱。",
+      "en": "Correct. The lines are centrally symmetric about the origin."
+     },
+     {
+      "zh": "再檢查條件。 兩條直線關於原點對稱。",
+      "en": "Recheck the conditions. The lines are centrally symmetric about the origin."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-3-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-3-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-3-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-3-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-3-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-3-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-3-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-3-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-2-3-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Translate the geometric condition into a coordinate equation.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s1-2-3-number-13"
+  }
+ ]
+}

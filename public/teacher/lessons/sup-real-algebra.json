@@ -1,0 +1,995 @@
+{
+ "id": "sup-real-algebra",
+ "chapter": "supplement",
+ "kind": "lesson",
+ "title": {
+  "zh": "根式、分式方程與聯立方程",
+  "en": "Radicals, rational equations and simultaneous equations"
+ },
+ "path": "teaching/senior-math/lessons/sup-real-algebra/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握根式、分式方程與聯立方程。",
+  "en": "Build understanding of radicals, rational equations and simultaneous equations through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "sup-real-algebra-example-1",
+   "number": 1,
+   "lessonId": "sup-real-algebra",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "化簡根式。\n$\\sqrt{72}$",
+    "en": "Simplify the radical.\n$\\sqrt{72}$"
+   },
+   "answer": {
+    "zh": "6√2。",
+    "en": "6√2."
+   },
+   "steps": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "$\\sqrt{36\\cdot2}=6\\sqrt2$",
+     "en": "$\\sqrt{36\\cdot2}=6\\sqrt2$"
+    },
+    {
+     "zh": "平方根符號表示非負平方根。",
+     "en": "A square root denotes the nonnegative root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "提出正平方因子。",
+     "en": "Extract a positive square factor."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-real-algebra-example-2",
+   "number": 2,
+   "lessonId": "sup-real-algebra",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "解分式方程。\n$\\frac{x+1}{x-2}=2$",
+    "en": "Solve the rational equation.\n$\\frac{x+1}{x-2}=2$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "$x\\ne2;\\quad x+1=2x-4;\\quad x=5$",
+     "en": "$x\\ne2;\\quad x+1=2x-4;\\quad x=5$"
+    },
+    {
+     "zh": "檢查所得根令分母不為零。",
+     "en": "Check that the proposed root leaves a nonzero denominator."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "排除 x=2 後乘以 x−2。",
+     "en": "Multiply by x−2 after excluding x=2."
+    }
+   ]
+  },
+  {
+   "id": "sup-real-algebra-example-3",
+   "number": 3,
+   "lessonId": "sup-real-algebra",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "用此方程說明為何兩邊平方可能產生增根。\n$\\sqrt{x+2}=-x$",
+    "en": "Explain why squaring both sides may introduce a root, using this equation.\n$\\sqrt{x+2}=-x$"
+   },
+   "answer": {
+    "zh": "只有 x=(1−√9)/2 滿足原式。",
+    "en": "Only x=(1−√9)/2 satisfies the original equation."
+   },
+   "steps": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "$x\\le0;\\quad x^2-x-2=0$",
+     "en": "$x\\le0;\\quad x^2-x-2=0$"
+    },
+    {
+     "zh": "正的二次方程候選根使原式右邊為負。",
+     "en": "The positive quadratic candidate makes the right side negative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "平方前保留 −x 的符號限制。",
+     "en": "Keep the sign restriction on −x before squaring."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-real-algebra-written-4",
+   "number": 4,
+   "lessonId": "sup-real-algebra",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "化簡根式。\n$\\sqrt{162}$",
+    "en": "Simplify the radical.\n$\\sqrt{162}$"
+   },
+   "answer": {
+    "zh": "9√2。",
+    "en": "9√2."
+   },
+   "steps": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "$\\sqrt{81\\cdot2}=9\\sqrt2$",
+     "en": "$\\sqrt{81\\cdot2}=9\\sqrt2$"
+    },
+    {
+     "zh": "平方根符號表示非負平方根。",
+     "en": "A square root denotes the nonnegative root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "提出正平方因子。",
+     "en": "Extract a positive square factor."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-real-algebra-number-5",
+   "number": 5,
+   "lessonId": "sup-real-algebra",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "解分式方程。\n$\\frac{x+1}{x-3}=2$",
+    "en": "Solve the rational equation.\n$\\frac{x+1}{x-3}=2$"
+   },
+   "answer": {
+    "zh": "所求值為 7。",
+    "en": "The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "$x\\ne3;\\quad x+1=2x-6;\\quad x=7$",
+     "en": "$x\\ne3;\\quad x+1=2x-6;\\quad x=7$"
+    },
+    {
+     "zh": "檢查所得根令分母不為零。",
+     "en": "Check that the proposed root leaves a nonzero denominator."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "排除 x=3 後乘以 x−3。",
+     "en": "Multiply by x−3 after excluding x=3."
+    }
+   ]
+  },
+  {
+   "id": "sup-real-algebra-written-6",
+   "number": 6,
+   "lessonId": "sup-real-algebra",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "解無理方程，排除增根。\n$\\sqrt{x+3}=x$",
+    "en": "Solve the radical equation and reject any extraneous candidate.\n$\\sqrt{x+3}=x$"
+   },
+   "answer": {
+    "zh": "x=(1+√13)/2。",
+    "en": "x=(1+√13)/2."
+   },
+   "steps": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "$x\\ge0;\\quad x^2-x-3=0;\\quad x=\\frac{1\\pm\\sqrt{13}}{2}$",
+     "en": "$x\\ge0;\\quad x^2-x-3=0;\\quad x=\\frac{1\\pm\\sqrt{13}}{2}$"
+    },
+    {
+     "zh": "負的二次方程根不能滿足未平方的原式。",
+     "en": "The negative quadratic root cannot satisfy the unsquared equation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "平方根要求右邊非負。",
+     "en": "The square root forces the right side to be nonnegative."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-real-algebra-number-7",
+   "number": 7,
+   "lessonId": "sup-real-algebra",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "解一次方程組，輸入 x。\n$x+y=6;\\quad 2x-y=9$",
+    "en": "Solve the linear system; enter x.\n$x+y=6;\\quad 2x-y=9$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "$3x=15;\\quad x=5;\\quad y=1$",
+     "en": "$3x=15;\\quad x=5;\\quad y=1$"
+    },
+    {
+     "zh": "解對須同時滿足兩式。",
+     "en": "A system requires the pair to satisfy both equations."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "兩式相加消去 y。",
+     "en": "Add the equations to eliminate y."
+    }
+   ]
+  },
+  {
+   "id": "sup-real-algebra-written-8",
+   "number": 8,
+   "lessonId": "sup-real-algebra",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "完整解一次與二次聯立方程組。\n$y=x+3;\\quad y=x^2$",
+    "en": "Solve the linear–quadratic system completely.\n$y=x+3;\\quad y=x^2$"
+   },
+   "answer": {
+    "zh": "x=(1±√13)/2，y=x+3。",
+    "en": "x=(1±√13)/2; y=x+3."
+   },
+   "steps": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "$x^2-x-3=0;\\quad x=\\frac{1\\pm\\sqrt{13}}{2}$",
+     "en": "$x^2-x-3=0;\\quad x=\\frac{1\\pm\\sqrt{13}}{2}$"
+    },
+    {
+     "zh": "兩個實根均給出交點，不可只因負根而捨去。",
+     "en": "Both real roots give intersections; neither can be discarded merely for being negative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "把 y 的一次式代入。",
+     "en": "Substitute the linear expression for y."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-real-algebra-written-9",
+   "number": 9,
+   "lessonId": "sup-real-algebra",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "約去 x−3 後，可否判定原式在所有實數成立？說明。\n$\\frac{x^2-9}{x-3}=x+3$",
+    "en": "Is cancelling x−3 sufficient to conclude that the original equation has every real solution? Explain.\n$\\frac{x^2-9}{x-3}=x+3$"
+   },
+   "answer": {
+    "zh": "不能：所有實數 x 中除去 3。",
+    "en": "No: all real x except 3."
+   },
+   "steps": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "$\\frac{(x-3)(x+3)}{x-3}=x+3\\quad(x\\ne3)$",
+     "en": "$\\frac{(x-3)(x+3)}{x-3}=x+3\\quad(x\\ne3)$"
+    },
+    {
+     "zh": "化簡後恆等不會填補原定義域的缺口。",
+     "en": "A simplified identity does not fill a hole in the original domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "約去的因子仍須保留原排除值。",
+     "en": "A cancelled factor retains its original exclusion."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-real-algebra-written-10",
+   "number": 10,
+   "lessonId": "sup-real-algebra",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "用此方程說明為何兩邊平方可能產生增根。\n$\\sqrt{x+3}=-x$",
+    "en": "Explain why squaring both sides may introduce a root, using this equation.\n$\\sqrt{x+3}=-x$"
+   },
+   "answer": {
+    "zh": "只有 x=(1−√13)/2 滿足原式。",
+    "en": "Only x=(1−√13)/2 satisfies the original equation."
+   },
+   "steps": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "$x\\le0;\\quad x^2-x-3=0$",
+     "en": "$x\\le0;\\quad x^2-x-3=0$"
+    },
+    {
+     "zh": "正的二次方程候選根使原式右邊為負。",
+     "en": "The positive quadratic candidate makes the right side negative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "平方前保留 −x 的符號限制。",
+     "en": "Keep the sign restriction on −x before squaring."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-real-algebra-written-11",
+   "number": 11,
+   "lessonId": "sup-real-algebra",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "化簡根式。\n$\\sqrt{288}$",
+    "en": "Simplify the radical.\n$\\sqrt{288}$"
+   },
+   "answer": {
+    "zh": "12√2。",
+    "en": "12√2."
+   },
+   "steps": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "$\\sqrt{144\\cdot2}=12\\sqrt2$",
+     "en": "$\\sqrt{144\\cdot2}=12\\sqrt2$"
+    },
+    {
+     "zh": "平方根符號表示非負平方根。",
+     "en": "A square root denotes the nonnegative root."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "提出正平方因子。",
+     "en": "Extract a positive square factor."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-real-algebra-number-12",
+   "number": 12,
+   "lessonId": "sup-real-algebra",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "解分式方程。\n$\\frac{x+1}{x-4}=2$",
+    "en": "Solve the rational equation.\n$\\frac{x+1}{x-4}=2$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "$x\\ne4;\\quad x+1=2x-8;\\quad x=9$",
+     "en": "$x\\ne4;\\quad x+1=2x-8;\\quad x=9$"
+    },
+    {
+     "zh": "檢查所得根令分母不為零。",
+     "en": "Check that the proposed root leaves a nonzero denominator."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "排除 x=4 後乘以 x−4。",
+     "en": "Multiply by x−4 after excluding x=4."
+    }
+   ]
+  },
+  {
+   "id": "sup-real-algebra-written-13",
+   "number": 13,
+   "lessonId": "sup-real-algebra",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "解無理方程，排除增根。\n$\\sqrt{x+4}=x$",
+    "en": "Solve the radical equation and reject any extraneous candidate.\n$\\sqrt{x+4}=x$"
+   },
+   "answer": {
+    "zh": "x=(1+√17)/2。",
+    "en": "x=(1+√17)/2."
+   },
+   "steps": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "$x\\ge0;\\quad x^2-x-4=0;\\quad x=\\frac{1\\pm\\sqrt{17}}{2}$",
+     "en": "$x\\ge0;\\quad x^2-x-4=0;\\quad x=\\frac{1\\pm\\sqrt{17}}{2}$"
+    },
+    {
+     "zh": "負的二次方程根不能滿足未平方的原式。",
+     "en": "The negative quadratic root cannot satisfy the unsquared equation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+     "en": "Write the domain first, then use reversible algebra and check the original equation."
+    },
+    {
+     "zh": "平方根要求右邊非負。",
+     "en": "The square root forces the right side to be nonnegative."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "根式、分式方程與聯立方程",
+    "en": "Radicals, rational equations and simultaneous equations"
+   },
+   "body": {
+    "zh": "計算前選取等價方法並交代排除條件。",
+    "en": "Choose an equivalent method and explain exclusions before calculating."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "計算前選取等價方法並交代排除條件。\n先處理定義域：分母不為零，被開方數非負，平方還須檢查符號。\n等價與代換：代入法連結方程組，每個候選解均須代回原式。",
+    "en": "Choose an equivalent method and explain exclusions before calculating.\nDomains first: Denominators are nonzero; radicands are nonnegative; squaring also needs a sign check.\nEquivalence and substitution: Substitution connects a system; every candidate is checked in its original equations."
+   }
+  },
+  {
+   "title": {
+    "zh": "先處理定義域",
+    "en": "Domains first"
+   },
+   "body": {
+    "zh": "分母不為零，被開方數非負，平方還須檢查符號。",
+    "en": "Denominators are nonzero; radicands are nonnegative; squaring also needs a sign check."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：分母不為零，被開方數非負，平方還須檢查符號。",
+    "en": "Expected reasoning: Denominators are nonzero; radicands are nonnegative; squaring also needs a sign check."
+   }
+  },
+  {
+   "title": {
+    "zh": "等價與代換",
+    "en": "Equivalence and substitution"
+   },
+   "body": {
+    "zh": "代入法連結方程組，每個候選解均須代回原式。",
+    "en": "Substitution connects a system; every candidate is checked in its original equations."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：分母不為零，被開方數非負，平方還須檢查符號。",
+    "en": "Expected reasoning: Denominators are nonzero; radicands are nonnegative; squaring also needs a sign check."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "解 $\\sqrt{x+2}=x$。",
+    "en": "Solve $\\sqrt{x+2}=x$."
+   },
+   "steps": [
+    {
+     "zh": "要求 x ≥ 0。平方得 (x − 2)(x + 1) = 0，只留 2。",
+     "en": "Require x ≥ 0. Squaring gives (x − 2)(x + 1) = 0, leaving 2."
+    },
+    {
+     "zh": "圖像交點候選是 2 和 −1，但直線在 −1 的高度為負。",
+     "en": "Of the two squared candidates, the line is negative at −1 and cannot meet a principal root there."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n要求 x ≥ 0。平方得 (x − 2)(x + 1) = 0，只留 2。\n圖像交點候選是 2 和 −1，但直線在 −1 的高度為負。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nRequire x ≥ 0. Squaring gives (x − 2)(x + 1) = 0, leaving 2.\nOf the two squared candidates, the line is negative at −1 and cannot meet a principal root there."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+    "en": "Write the domain first, then use reversible algebra and check the original equation."
+   },
+   "questionId": "sup-real-algebra-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+    "en": "Write the domain first, then use reversible algebra and check the original equation."
+   },
+   "questionId": "sup-real-algebra-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+    "en": "Write the domain first, then use reversible algebra and check the original equation."
+   },
+   "questionId": "sup-real-algebra-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "解 $\\sqrt{x+2}=x$。\n−1 是原方程的解。",
+    "en": "Solve $\\sqrt{x+2}=x$.\n−1 solves the original equation."
+   },
+   "steps": [
+    {
+     "zh": "左邊為 1，右邊為 −1。",
+     "en": "The two sides are 1 and −1."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n左邊為 1，右邊為 −1。\n代數產生的候選解可能違反原定義域或符號條件。",
+    "en": "False\nThe two sides are 1 and −1.\nA candidate produced by algebra may violate the original domain or sign condition."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 左邊為 1，右邊為 −1。",
+      "en": "Recheck the conditions. The two sides are 1 and −1."
+     },
+     {
+      "zh": "答對了。 左邊為 1，右邊為 −1。",
+      "en": "Correct. The two sides are 1 and −1."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+    "en": "Write the domain first, then use reversible algebra and check the original equation."
+   },
+   "questionId": "sup-real-algebra-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+    "en": "Write the domain first, then use reversible algebra and check the original equation."
+   },
+   "questionId": "sup-real-algebra-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+    "en": "Write the domain first, then use reversible algebra and check the original equation."
+   },
+   "questionId": "sup-real-algebra-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+    "en": "Write the domain first, then use reversible algebra and check the original equation."
+   },
+   "questionId": "sup-real-algebra-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+    "en": "Write the domain first, then use reversible algebra and check the original equation."
+   },
+   "questionId": "sup-real-algebra-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+    "en": "Write the domain first, then use reversible algebra and check the original equation."
+   },
+   "questionId": "sup-real-algebra-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+    "en": "Write the domain first, then use reversible algebra and check the original equation."
+   },
+   "questionId": "sup-real-algebra-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+    "en": "Write the domain first, then use reversible algebra and check the original equation."
+   },
+   "questionId": "sup-real-algebra-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先寫定義域，再作可逆代數運算，最後代回原式。",
+    "en": "Write the domain first, then use reversible algebra and check the original equation."
+   },
+   "questionId": "sup-real-algebra-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先寫定義域，再作可逆代數運算，最後代回原式。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Write the domain first, then use reversible algebra and check the original equation.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "sup-real-algebra-written-13"
+  }
+ ]
+}

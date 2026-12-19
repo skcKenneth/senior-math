@@ -1,0 +1,911 @@
+{
+ "id": "c2-8-1",
+ "chapter": "c2-8",
+ "kind": "lesson",
+ "title": {
+  "zh": "基本立體圖形",
+  "en": "Basic solid figures"
+ },
+ "path": "teaching/senior-math/lessons/c2-8-1/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握基本立體圖形。",
+  "en": "Build understanding of basic solid figures through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c2-8-1-example-1",
+   "number": 1,
+   "lessonId": "c2-8-1",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "5 棱柱有多少個頂點？",
+    "en": "How many vertices does an 5-gonal prism have?"
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "$V=2n=2(5)=10$",
+     "en": "$V=2n=2(5)=10$"
+    },
+    {
+     "zh": "對應底面頂點互異，並以側棱連接。",
+     "en": "Corresponding base vertices are distinct and joined by lateral edges."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "每個底面提供 n 個頂點。",
+     "en": "Each base contributes n vertices."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-1-example-2",
+   "number": 2,
+   "lessonId": "c2-8-1",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "5 棱錐有多少條棱？",
+    "en": "How many edges does an 5-gonal pyramid have?"
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "$E=n+n=2(5)=10$",
+     "en": "$E=n+n=2(5)=10$"
+    },
+    {
+     "zh": "底面的對角線不是立體的棱。",
+     "en": "Do not count diagonals of the base as edges of the solid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "分開數底棱及由頂點連至底面的棱。",
+     "en": "Count base edges and apex-to-base edges separately."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-1-example-3",
+   "number": 3,
+   "lessonId": "c2-8-1",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "列出 5 棱柱的 V、E、F，驗證歐拉關係。",
+    "en": "Verify Euler’s relation for an 5-gonal prism by giving V,E,F."
+   },
+   "answer": {
+    "zh": "V=10、E=15、F=7；V−E+F=2。",
+    "en": "V=10, E=15, F=7; V−E+F=2."
+   },
+   "steps": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "$2n-3n+(n+2)=2\\quad(n=5)$",
+     "en": "$2n-3n+(n+2)=2\\quad(n=5)$"
+    },
+    {
+     "zh": "此驗證適用此凸多面體族，並非所有多面體的通用證明。",
+     "en": "This verifies the relation for this convex polyhedron family; it is not a proof for every polyhedron."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "數出兩個底面及 n 個側面。",
+     "en": "Count two bases and n lateral faces."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-1-number-4",
+   "number": 4,
+   "lessonId": "c2-8-1",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "6 棱柱有多少個頂點？",
+    "en": "How many vertices does an 6-gonal prism have?"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "$V=2n=2(6)=12$",
+     "en": "$V=2n=2(6)=12$"
+    },
+    {
+     "zh": "對應底面頂點互異，並以側棱連接。",
+     "en": "Corresponding base vertices are distinct and joined by lateral edges."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "每個底面提供 n 個頂點。",
+     "en": "Each base contributes n vertices."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-1-number-5",
+   "number": 5,
+   "lessonId": "c2-8-1",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "6 棱錐有多少條棱？",
+    "en": "How many edges does an 6-gonal pyramid have?"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "$E=n+n=2(6)=12$",
+     "en": "$E=n+n=2(6)=12$"
+    },
+    {
+     "zh": "底面的對角線不是立體的棱。",
+     "en": "Do not count diagonals of the base as edges of the solid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "分開數底棱及由頂點連至底面的棱。",
+     "en": "Count base edges and apex-to-base edges separately."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-1-number-6",
+   "number": 6,
+   "lessonId": "c2-8-1",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求正圓錐的母線長。\n$r=9,\\quad h=12$",
+    "en": "Find the slant height of the right circular cone.\n$r=9,\\quad h=12$"
+   },
+   "answer": {
+    "zh": "所求值為 15。",
+    "en": "The requested value is 15."
+   },
+   "steps": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "$l=\\sqrt{r^2+h^2}=\\sqrt{81+144}=15$",
+     "en": "$l=\\sqrt{r^2+h^2}=\\sqrt{81+144}=15$"
+    },
+    {
+     "zh": "母線長不等於垂直高。",
+     "en": "A slant height is not the perpendicular height."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "半徑與垂直高構成直角三角形。",
+     "en": "The radius and vertical height form a right triangle."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-1-number-7",
+   "number": 7,
+   "lessonId": "c2-8-1",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "平面平行棱錐底面，並在頂點與底面中間截取，求截面與底面面積比。",
+    "en": "A plane parallel to a pyramid base cuts halfway between apex and base. Find the ratio of the small cross-section area to the base area."
+   },
+   "answer": {
+    "zh": "所求值為 0.25。",
+    "en": "The requested value is 0.25."
+   },
+   "steps": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "$\\lambda=1/2;\\quad S_{\\text{section}}/S_{\\text{base}}=\\lambda^2=1/4$",
+     "en": "$\\lambda=1/2;\\quad S_{\\text{section}}/S_{\\text{base}}=\\lambda^2=1/4$"
+    },
+    {
+     "zh": "面積比為長度比的平方。",
+     "en": "Area ratios are squares of linear ratios."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "平行截面為相似圖形。",
+     "en": "Parallel sections form similar figures."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-1-written-8",
+   "number": 8,
+   "lessonId": "c2-8-1",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "只有兩個平行面，能否保證是棱柱？說明。",
+    "en": "Does having two parallel faces alone guarantee a prism? Explain."
+   },
+   "answer": {
+    "zh": "不能。棱柱還要求底面為全等多邊形及側棱按棱柱結構平行。",
+    "en": "No. The bases must also be congruent polygons and the lateral edges parallel in the prism structure."
+   },
+   "steps": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "截棱錐可有平行但不全等的底面，因此為反例。",
+     "en": "A truncated pyramid can have parallel but unequal bases, so it is a counterexample."
+    },
+    {
+     "zh": "一項可見的必要特徵不一定構成充分定義。",
+     "en": "A necessary visible feature need not be a sufficient definition."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "考慮平行底面截得的棱台。",
+     "en": "Consider a frustum cut parallel to a pyramid base."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-1-number-9",
+   "number": 9,
+   "lessonId": "c2-8-1",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "球的半徑為 r，球面上每點距球心多少？\n$r=3$",
+    "en": "A sphere has radius r. What is the distance of every surface point from its centre?\n$r=3$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "$|OP|=r=3$",
+     "en": "$|OP|=r=3$"
+    },
+    {
+     "zh": "內部點可較近，本題只指球面。",
+     "en": "Interior points may be closer; the statement concerns the surface."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "使用球面的軌跡定義。",
+     "en": "Use the defining locus of a sphere."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-1-written-10",
+   "number": 10,
+   "lessonId": "c2-8-1",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "列出 6 棱柱的 V、E、F，驗證歐拉關係。",
+    "en": "Verify Euler’s relation for an 6-gonal prism by giving V,E,F."
+   },
+   "answer": {
+    "zh": "V=12、E=18、F=8；V−E+F=2。",
+    "en": "V=12, E=18, F=8; V−E+F=2."
+   },
+   "steps": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "$2n-3n+(n+2)=2\\quad(n=6)$",
+     "en": "$2n-3n+(n+2)=2\\quad(n=6)$"
+    },
+    {
+     "zh": "此驗證適用此凸多面體族，並非所有多面體的通用證明。",
+     "en": "This verifies the relation for this convex polyhedron family; it is not a proof for every polyhedron."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "數出兩個底面及 n 個側面。",
+     "en": "Count two bases and n lateral faces."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-1-number-11",
+   "number": 11,
+   "lessonId": "c2-8-1",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "7 棱柱有多少個頂點？",
+    "en": "How many vertices does an 7-gonal prism have?"
+   },
+   "answer": {
+    "zh": "所求值為 14。",
+    "en": "The requested value is 14."
+   },
+   "steps": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "$V=2n=2(7)=14$",
+     "en": "$V=2n=2(7)=14$"
+    },
+    {
+     "zh": "對應底面頂點互異，並以側棱連接。",
+     "en": "Corresponding base vertices are distinct and joined by lateral edges."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "每個底面提供 n 個頂點。",
+     "en": "Each base contributes n vertices."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-1-number-12",
+   "number": 12,
+   "lessonId": "c2-8-1",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "7 棱錐有多少條棱？",
+    "en": "How many edges does an 7-gonal pyramid have?"
+   },
+   "answer": {
+    "zh": "所求值為 14。",
+    "en": "The requested value is 14."
+   },
+   "steps": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "$E=n+n=2(7)=14$",
+     "en": "$E=n+n=2(7)=14$"
+    },
+    {
+     "zh": "底面的對角線不是立體的棱。",
+     "en": "Do not count diagonals of the base as edges of the solid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "分開數底棱及由頂點連至底面的棱。",
+     "en": "Count base edges and apex-to-base edges separately."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-1-number-13",
+   "number": 13,
+   "lessonId": "c2-8-1",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求正圓錐的母線長。\n$r=12,\\quad h=16$",
+    "en": "Find the slant height of the right circular cone.\n$r=12,\\quad h=16$"
+   },
+   "answer": {
+    "zh": "所求值為 20。",
+    "en": "The requested value is 20."
+   },
+   "steps": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "$l=\\sqrt{r^2+h^2}=\\sqrt{144+256}=20$",
+     "en": "$l=\\sqrt{r^2+h^2}=\\sqrt{144+256}=20$"
+    },
+    {
+     "zh": "母線長不等於垂直高。",
+     "en": "A slant height is not the perpendicular height."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識立體的定義面、截面及生成要素。",
+     "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+    },
+    {
+     "zh": "半徑與垂直高構成直角三角形。",
+     "en": "The radius and vertical height form a right triangle."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "基本立體圖形",
+    "en": "Basic solid figures"
+   },
+   "body": {
+    "zh": "以定義、有效空間推理及度量檢查處理基本立體圖形。",
+    "en": "Use definitions, valid spatial reasoning and metric checks for basic solid figures."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "以定義、有效空間推理及度量檢查處理基本立體圖形。\n定義結構：棱柱、棱錐、棱台及旋轉體有不同底面及側面定義關係。\n截面：棱錐平行截面相似，度量比例取決於距頂點的位置。",
+    "en": "Use definitions, valid spatial reasoning and metric checks for basic solid figures.\nDefining structures: Prisms, pyramids, frustums and solids of revolution have different defining base and side relations.\nSections: Parallel sections of a pyramid are similar; metric ratios depend on distance from the apex."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義結構",
+    "en": "Defining structures"
+   },
+   "body": {
+    "zh": "棱柱、棱錐、棱台及旋轉體有不同底面及側面定義關係。",
+    "en": "Prisms, pyramids, frustums and solids of revolution have different defining base and side relations."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：棱柱、棱錐、棱台及旋轉體有不同底面及側面定義關係。",
+    "en": "Expected reasoning: Prisms, pyramids, frustums and solids of revolution have different defining base and side relations."
+   }
+  },
+  {
+   "title": {
+    "zh": "截面",
+    "en": "Sections"
+   },
+   "body": {
+    "zh": "棱錐平行截面相似，度量比例取決於距頂點的位置。",
+    "en": "Parallel sections of a pyramid are similar; metric ratios depend on distance from the apex."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：棱柱、棱錐、棱台及旋轉體有不同底面及側面定義關係。",
+    "en": "Expected reasoning: Prisms, pyramids, frustums and solids of revolution have different defining base and side relations."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "五棱柱有多少條棱？",
+    "en": "How many edges does a pentagonal prism have?"
+   },
+   "steps": [
+    {
+     "zh": "兩底各 5 條，加 5 條側棱，共 15。",
+     "en": "Two bases contribute 10 and the sides add 5, giving 15."
+    },
+    {
+     "zh": "10 個頂點各接 3 條棱，除以 2 避免重複。",
+     "en": "Count 3 per vertex at 10 vertices and halve to avoid double counting."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n兩底各 5 條，加 5 條側棱，共 15。\n10 個頂點各接 3 條棱，除以 2 避免重複。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nTwo bases contribute 10 and the sides add 5, giving 15.\nCount 3 per vertex at 10 vertices and halve to avoid double counting."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識立體的定義面、截面及生成要素。",
+    "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+   },
+   "questionId": "c2-8-1-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識立體的定義面、截面及生成要素。",
+    "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+   },
+   "questionId": "c2-8-1-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識立體的定義面、截面及生成要素。",
+    "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+   },
+   "questionId": "c2-8-1-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "五棱柱有多少條棱？\n五棱錐也有 15 條棱。",
+    "en": "How many edges does a pentagonal prism have?\nA pentagonal pyramid also has 15 edges."
+   },
+   "steps": [
+    {
+     "zh": "底棱 5 條，側棱 5 條。",
+     "en": "It has 5 base and 5 lateral edges."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n底棱 5 條，側棱 5 條。\n只有兩個平行面不足以定義棱柱。",
+    "en": "False\nIt has 5 base and 5 lateral edges.\nTwo parallel faces alone do not define a prism."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 底棱 5 條，側棱 5 條。",
+      "en": "Recheck the conditions. It has 5 base and 5 lateral edges."
+     },
+     {
+      "zh": "答對了。 底棱 5 條，側棱 5 條。",
+      "en": "Correct. It has 5 base and 5 lateral edges."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識立體的定義面、截面及生成要素。",
+    "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+   },
+   "questionId": "c2-8-1-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識立體的定義面、截面及生成要素。",
+    "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+   },
+   "questionId": "c2-8-1-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識立體的定義面、截面及生成要素。",
+    "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+   },
+   "questionId": "c2-8-1-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識立體的定義面、截面及生成要素。",
+    "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+   },
+   "questionId": "c2-8-1-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識立體的定義面、截面及生成要素。",
+    "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+   },
+   "questionId": "c2-8-1-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識立體的定義面、截面及生成要素。",
+    "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+   },
+   "questionId": "c2-8-1-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識立體的定義面、截面及生成要素。",
+    "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+   },
+   "questionId": "c2-8-1-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識立體的定義面、截面及生成要素。",
+    "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+   },
+   "questionId": "c2-8-1-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識立體的定義面、截面及生成要素。",
+    "en": "Identify the defining faces, cross-sections and generating elements of the solid."
+   },
+   "questionId": "c2-8-1-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識立體的定義面、截面及生成要素。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Identify the defining faces, cross-sections and generating elements of the solid.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c2-8-1-number-13"
+  }
+ ]
+}

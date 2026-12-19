@@ -1,0 +1,920 @@
+{
+ "id": "c2-9-2",
+ "chapter": "c2-9",
+ "kind": "lesson",
+ "title": {
+  "zh": "用樣本估計總體",
+  "en": "Estimating a population from a sample"
+ },
+ "path": "teaching/senior-math/lessons/c2-9-2/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握用樣本估計總體。",
+  "en": "Build understanding of estimating a population from a sample through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c2-9-2-example-1",
+   "number": 1,
+   "lessonId": "c2-9-2",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "20k人的樣本中5k乘公共交通。估計母體比例。\n$k=2$",
+    "en": "In a sample of 20k, 5k use public transport. Estimate the population proportion.\n$k=2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.25。",
+    "en": "The requested value is 0.25."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$\\hat p=10/40=0.25$",
+     "en": "$\\hat p=10/40=0.25$"
+    },
+    {
+     "zh": "母體比例是估計值，不是精確已知。",
+     "en": "The population proportion is estimated rather than known exactly."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "以觀察比例作估計。",
+     "en": "Use the observed fraction as an estimate."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-2-example-2",
+   "number": 2,
+   "lessonId": "c2-9-2",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "具代表性的樣本估計比例1/4，母體有80k人。估計相應人數。\n$k=2$",
+    "en": "A representative sample estimates a proportion 1/4 in a population of 80k. Estimate the corresponding count.\n$k=2$"
+   },
+   "answer": {
+    "zh": "所求值為 40。",
+    "en": "The requested value is 40."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$\\hat N=160/4=40$",
+     "en": "$\\hat N=160/4=40$"
+    },
+    {
+     "zh": "估計人數仍有抽樣及涵蓋不確定性。",
+     "en": "The estimated count inherits sampling and coverage uncertainty."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "估計比例乘母體人數。",
+     "en": "Multiply the estimated fraction by the population size."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-2-example-3",
+   "number": 3,
+   "lessonId": "c2-9-2",
+   "chapter": "c2-9",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "樣本平均數為k，再加入極端觀察值100k。中位數必須與平均數改變同樣多嗎？說明。\n$k=2$",
+    "en": "A sample’s mean is k and one extreme observation 100k is added. Must the median change as much as the mean? Explain.\n$k=2$"
+   },
+   "answer": {
+    "zh": "不必。平均數使用數值大小，中位數主要由排序位置決定。",
+    "en": "No. The mean uses numerical magnitudes; the median mainly depends on ranks."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$\\bar x_{new}=(n\\bar x+100k)/(n+1)$",
+     "en": "$\\bar x_{new}=(n\\bar x+100k)/(n+1)$"
+    },
+    {
+     "zh": "中位數變化取決於排序數據，不能只由平均數推定。",
+     "en": "The change in the median depends on the ordered data; it cannot be inferred from the mean alone."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "比較數值權重與排序統計量。",
+     "en": "Compare value weighting with order statistics."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-2-number-4",
+   "number": 4,
+   "lessonId": "c2-9-2",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "20k人的樣本中5k乘公共交通。估計母體比例。\n$k=3$",
+    "en": "In a sample of 20k, 5k use public transport. Estimate the population proportion.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.25。",
+    "en": "The requested value is 0.25."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$\\hat p=15/60=0.25$",
+     "en": "$\\hat p=15/60=0.25$"
+    },
+    {
+     "zh": "母體比例是估計值，不是精確已知。",
+     "en": "The population proportion is estimated rather than known exactly."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "以觀察比例作估計。",
+     "en": "Use the observed fraction as an estimate."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-2-number-5",
+   "number": 5,
+   "lessonId": "c2-9-2",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "具代表性的樣本估計比例1/4，母體有80k人。估計相應人數。\n$k=3$",
+    "en": "A representative sample estimates a proportion 1/4 in a population of 80k. Estimate the corresponding count.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 60。",
+    "en": "The requested value is 60."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$\\hat N=240/4=60$",
+     "en": "$\\hat N=240/4=60$"
+    },
+    {
+     "zh": "估計人數仍有抽樣及涵蓋不確定性。",
+     "en": "The estimated count inherits sampling and coverage uncertainty."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "估計比例乘母體人數。",
+     "en": "Multiply the estimated fraction by the population size."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-2-number-6",
+   "number": 6,
+   "lessonId": "c2-9-2",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "直方圖組距[0,2k)頻數6k。求頻數密度（每單位頻數）。\n$k=3$",
+    "en": "A histogram class [0,2k) has frequency 6k. Find its frequency density (count per unit).\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$d=18/(6-0)=3$",
+     "en": "$d=18/(6-0)=3$"
+    },
+    {
+     "zh": "組寬不等時，面積才代表頻數，不能只看高度。",
+     "en": "With unequal widths, area represents frequency; height alone does not."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "頻數除以組寬。",
+     "en": "Divide frequency by class width."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-2-number-7",
+   "number": 7,
+   "lessonId": "c2-9-2",
+   "chapter": "c2-9",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "觀察值k、k+2、k+4，求樣本平均數。\n$k=3$",
+    "en": "For observations k,k+2,k+4, find the sample mean.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$\\bar x=(3+5+7)/3=5$",
+     "en": "$\\bar x=(3+5+7)/3=5$"
+    },
+    {
+     "zh": "此無權重樣本每個觀察值權重相同。",
+     "en": "Every observation is equally weighted in this unweighted sample."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "所有觀察值相加，再除以個數。",
+     "en": "Add all observations and divide by their count."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-2-number-8",
+   "number": 8,
+   "lessonId": "c2-9-2",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "觀察值k、k+2、k+4，依題目指定分母3求方差。\n$k=3$",
+    "en": "For observations k,k+2,k+4, find variance using denominator 3 as specified.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 2.66666667。",
+    "en": "The requested value is 2.66666667."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$v=[(-2)^2+0^2+2^2]/3=8/3$",
+     "en": "$v=[(-2)^2+0^2+2^2]/3=8/3$"
+    },
+    {
+     "zh": "此描述方差不同於分母n−1的不偏樣本方差。",
+     "en": "This descriptive variance differs from an unbiased sample variance using n−1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "先中心化再平方，使用指定分母。",
+     "en": "Center the data before squaring; use the stated denominator."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-2-number-9",
+   "number": 9,
+   "lessonId": "c2-9-2",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "三個完備分類的樣本比例為1/4、1/2、p。求p。\n$n=12$",
+    "en": "The sample proportions for three exhaustive categories are 1/4,1/2,p. Find p.\n$n=12$"
+   },
+   "answer": {
+    "zh": "所求值為 0.25。",
+    "en": "The requested value is 0.25."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$p=1-1/4-1/2=1/4$",
+     "en": "$p=1-1/4-1/2=1/4$"
+    },
+    {
+     "zh": "比例相加前須檢查分類互斥。",
+     "en": "Check that the categories are disjoint before adding their proportions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "各分類分割整個樣本。",
+     "en": "The categories partition the sample."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-2-written-10",
+   "number": 10,
+   "lessonId": "c2-9-2",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "樣本平均數為k，再加入極端觀察值100k。中位數必須與平均數改變同樣多嗎？說明。\n$k=3$",
+    "en": "A sample’s mean is k and one extreme observation 100k is added. Must the median change as much as the mean? Explain.\n$k=3$"
+   },
+   "answer": {
+    "zh": "不必。平均數使用數值大小，中位數主要由排序位置決定。",
+    "en": "No. The mean uses numerical magnitudes; the median mainly depends on ranks."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$\\bar x_{new}=(n\\bar x+100k)/(n+1)$",
+     "en": "$\\bar x_{new}=(n\\bar x+100k)/(n+1)$"
+    },
+    {
+     "zh": "中位數變化取決於排序數據，不能只由平均數推定。",
+     "en": "The change in the median depends on the ordered data; it cannot be inferred from the mean alone."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "比較數值權重與排序統計量。",
+     "en": "Compare value weighting with order statistics."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-2-number-11",
+   "number": 11,
+   "lessonId": "c2-9-2",
+   "chapter": "c2-9",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "20k人的樣本中5k乘公共交通。估計母體比例。\n$k=4$",
+    "en": "In a sample of 20k, 5k use public transport. Estimate the population proportion.\n$k=4$"
+   },
+   "answer": {
+    "zh": "所求值為 0.25。",
+    "en": "The requested value is 0.25."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$\\hat p=20/80=0.25$",
+     "en": "$\\hat p=20/80=0.25$"
+    },
+    {
+     "zh": "母體比例是估計值，不是精確已知。",
+     "en": "The population proportion is estimated rather than known exactly."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "以觀察比例作估計。",
+     "en": "Use the observed fraction as an estimate."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-2-number-12",
+   "number": 12,
+   "lessonId": "c2-9-2",
+   "chapter": "c2-9",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "具代表性的樣本估計比例1/4，母體有80k人。估計相應人數。\n$k=4$",
+    "en": "A representative sample estimates a proportion 1/4 in a population of 80k. Estimate the corresponding count.\n$k=4$"
+   },
+   "answer": {
+    "zh": "所求值為 80。",
+    "en": "The requested value is 80."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$\\hat N=320/4=80$",
+     "en": "$\\hat N=320/4=80$"
+    },
+    {
+     "zh": "估計人數仍有抽樣及涵蓋不確定性。",
+     "en": "The estimated count inherits sampling and coverage uncertainty."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "估計比例乘母體人數。",
+     "en": "Multiply the estimated fraction by the population size."
+    }
+   ]
+  },
+  {
+   "id": "c2-9-2-number-13",
+   "number": 13,
+   "lessonId": "c2-9-2",
+   "chapter": "c2-9",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "直方圖組距[0,2k)頻數6k。求頻數密度（每單位頻數）。\n$k=4$",
+    "en": "A histogram class [0,2k) has frequency 6k. Find its frequency density (count per unit).\n$k=4$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "$d=24/(8-0)=3$",
+     "en": "$d=24/(8-0)=3$"
+    },
+    {
+     "zh": "組寬不等時，面積才代表頻數，不能只看高度。",
+     "en": "With unequal widths, area represents frequency; height alone does not."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+     "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+    },
+    {
+     "zh": "頻數除以組寬。",
+     "en": "Divide frequency by class width."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "用樣本估計總體",
+    "en": "Estimating a population from a sample"
+   },
+   "body": {
+    "zh": "運用用樣本估計總體，作有理據的結論。",
+    "en": "Use estimating a population from a sample to state a justified conclusion."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "運用用樣本估計總體，作有理據的結論。\n分佈估計：用頻數、組密度及樣本比例描述數據。\n位置與離散：平均數、中位數、分位數及方差回答不同分佈問題。",
+    "en": "Use estimating a population from a sample to state a justified conclusion.\nDistribution estimates: Use frequency, class density and sample proportions to describe data.\nLocation and spread: Mean, median, quantiles and variance answer different questions about the distribution."
+   }
+  },
+  {
+   "title": {
+    "zh": "分佈估計",
+    "en": "Distribution estimates"
+   },
+   "body": {
+    "zh": "用頻數、組密度及樣本比例描述數據。",
+    "en": "Use frequency, class density and sample proportions to describe data."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：用頻數、組密度及樣本比例描述數據。",
+    "en": "Expected reasoning: Use frequency, class density and sample proportions to describe data."
+   }
+  },
+  {
+   "title": {
+    "zh": "位置與離散",
+    "en": "Location and spread"
+   },
+   "body": {
+    "zh": "平均數、中位數、分位數及方差回答不同分佈問題。",
+    "en": "Mean, median, quantiles and variance answer different questions about the distribution."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：用頻數、組密度及樣本比例描述數據。",
+    "en": "Expected reasoning: Use frequency, class density and sample proportions to describe data."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "數據 1、2、3、4、100，哪個量較能描述中間位置？",
+    "en": "Which summary describes the middle of 1, 2, 3, 4, 100?"
+   },
+   "steps": [
+    {
+     "zh": "排序後第三個值為 3，給出中位數。",
+     "en": "The third ordered value is the median 3."
+    },
+    {
+     "zh": "平均數為 22，明顯受 100 影響。",
+     "en": "The mean is 22, pulled upwards by 100."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n排序後第三個值為 3，給出中位數。\n平均數為 22，明顯受 100 影響。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe third ordered value is the median 3.\nThe mean is 22, pulled upwards by 100."
+   }
+  },
+  {
+   "title": {
+    "zh": "改動一筆數據",
+    "en": "Change one observation"
+   },
+   "body": {
+    "zh": "只把最大值再調高，平均數、中位數和方差會怎樣改變？",
+    "en": "Raise only the largest observation. How do mean, median and variance change?"
+   },
+   "steps": [
+    {
+     "zh": "平均數和方差增加，中間兩項不變。",
+     "en": "The mean and variance rise. The middle two values stay the same."
+    }
+   ],
+   "notes": {
+    "zh": "先記原始數值，再比較前後差距。",
+    "en": "Record the starting values before comparing the changes."
+   },
+   "interactive": {
+    "type": "stats"
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+   },
+   "questionId": "c2-9-2-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+   },
+   "questionId": "c2-9-2-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+   },
+   "questionId": "c2-9-2-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "數據 1、2、3、4、100，哪個量較能描述中間位置？\n把 100 換成 200，中位數不變。",
+    "en": "Which summary describes the middle of 1, 2, 3, 4, 100?\nReplacing 100 by 200 leaves the median unchanged."
+   },
+   "steps": [
+    {
+     "zh": "中間排序位置仍是 3。",
+     "en": "The middle ordered entry remains 3."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n中間排序位置仍是 3。\n樣本估計不是精確已知的母體參數。",
+    "en": "True\nThe middle ordered entry remains 3.\nA sample estimate is not a known exact population parameter."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 中間排序位置仍是 3。",
+      "en": "Correct. The middle ordered entry remains 3."
+     },
+     {
+      "zh": "再檢查條件。 中間排序位置仍是 3。",
+      "en": "Recheck the conditions. The middle ordered entry remains 3."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+   },
+   "questionId": "c2-9-2-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+   },
+   "questionId": "c2-9-2-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+   },
+   "questionId": "c2-9-2-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+   },
+   "questionId": "c2-9-2-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+   },
+   "questionId": "c2-9-2-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+   },
+   "questionId": "c2-9-2-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+   },
+   "questionId": "c2-9-2-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+   },
+   "questionId": "c2-9-2-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible."
+   },
+   "questionId": "c2-9-2-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把頻數轉成樣本比例，保留組別、單位及不確定性。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Translate counts into sample proportions and keep classes, units and uncertainty visible.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c2-9-2-number-13"
+  }
+ ]
+}

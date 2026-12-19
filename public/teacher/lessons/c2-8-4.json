@@ -1,0 +1,967 @@
+{
+ "id": "c2-8-4",
+ "chapter": "c2-8",
+ "kind": "lesson",
+ "title": {
+  "zh": "空間點、直線、平面之間的位置關係",
+  "en": "Positions of points, lines and planes in space"
+ },
+ "path": "teaching/senior-math/lessons/c2-8-4/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握空間點、直線、平面之間的位置關係。",
+  "en": "Build understanding of positions of points, lines and planes in space through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c2-8-4-example-1",
+   "number": 1,
+   "lessonId": "c2-8-4",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "三個不共線點確定多少個平面？",
+    "en": "How many planes are determined by three noncollinear points?"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "$A,B,C\\text{ noncollinear }\\Rightarrow\\exists!\\alpha:A,B,C\\in\\alpha$",
+     "en": "$A,B,C\\text{ noncollinear }\\Rightarrow\\exists!\\alpha:A,B,C\\in\\alpha$"
+    },
+    {
+     "zh": "三個共線點則在無限多個平面內。",
+     "en": "Three collinear points instead lie in infinitely many planes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "不共線條件非常重要。",
+     "en": "The noncollinear condition is essential."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-4-example-2",
+   "number": 2,
+   "lessonId": "c2-8-4",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "四個不共面點中任取三點，可確定多少個平面？",
+    "en": "How many planes are determined by choosing three of four noncoplanar points?"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "$\\binom43=4$",
+     "en": "$\\binom43=4$"
+    },
+    {
+     "zh": "若兩者相同，四點將共面，與假設矛盾。",
+     "en": "If two such planes coincided, all four points would be coplanar."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "此處不同三點組不會決定同一平面。",
+     "en": "Different triples cannot determine the same plane here."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-4-example-3",
+   "number": 3,
+   "lessonId": "c2-8-4",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "兩條不同平行直線共屬多少個平面？說明。",
+    "en": "How many planes contain two distinct parallel lines? Explain."
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "$l\\parallel m,\\ l\\ne m\\Rightarrow\\exists!\\alpha:l,m\\subseteq\\alpha$",
+     "en": "$l\\parallel m,\\ l\\ne m\\Rightarrow\\exists!\\alpha:l,m\\subseteq\\alpha$"
+    },
+    {
+     "zh": "所取三點不共線，因而決定唯一平面。",
+     "en": "The three selected points are noncollinear and determine a unique plane."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "在一線取兩點，在另一線取一點。",
+     "en": "Take two points on one line and a point on the other."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-4-number-4",
+   "number": 4,
+   "lessonId": "c2-8-4",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "有多少個平面通過三個不同共線點？說明。",
+    "en": "How many planes pass through three distinct collinear points? Explain."
+   },
+   "answer": {
+    "zh": "無限多個。",
+    "en": "Infinitely many."
+   },
+   "steps": [
+    {
+     "zh": "三點定平面的公理要求不共線。",
+     "en": "The three-point plane axiom requires noncollinearity."
+    },
+    {
+     "zh": "任何包含共同直線的平面均包含三點；繞該線旋轉平面可得無限多個選擇。",
+     "en": "Every plane containing their common line contains all three points; rotating a plane around that line gives infinitely many choices."
+    },
+    {
+     "zh": "缺少不共線條件，唯一性便完全改變。",
+     "en": "The missing noncollinearity condition changes uniqueness completely."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "三點定平面的公理要求不共線。",
+     "en": "The three-point plane axiom requires noncollinearity."
+    },
+    {
+     "zh": "三點只確定一條直線。",
+     "en": "The points determine only a line."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-4-number-5",
+   "number": 5,
+   "lessonId": "c2-8-4",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "有多少個平面包含一條已知直線及線外一點？說明。",
+    "en": "How many planes contain a given line and a point outside it? Explain."
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "在直線選兩個不同點。",
+     "en": "Select two distinct points on the line."
+    },
+    {
+     "zh": "$A,B\\in l,\\ A\\ne B,\\ P\\notin l\\Rightarrow A,B,P\\text{ noncollinear}$",
+     "en": "$A,B\\in l,\\ A\\ne B,\\ P\\notin l\\Rightarrow A,B,P\\text{ noncollinear}$"
+    },
+    {
+     "zh": "三點所定唯一平面包含原整條直線。",
+     "en": "The unique plane of those three points contains the whole original line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "在直線選兩個不同點。",
+     "en": "Select two distinct points on the line."
+    },
+    {
+     "zh": "加上線外點後三點不共線。",
+     "en": "Together with the external point they are noncollinear."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-4-written-6",
+   "number": 6,
+   "lessonId": "c2-8-4",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "在坐標正方體中，判斷 AB 與 CC′ 的關係。\n$A=(0,0,0),B=(3,0,0),C=(3,3,0),C'=(3,3,3)$",
+    "en": "In the coordinate cube, classify AB and CC′.\n$A=(0,0,0),B=(3,0,0),C=(3,3,0),C'=(3,3,3)$"
+   },
+   "answer": {
+    "zh": "異面直線。",
+    "en": "Skew lines."
+   },
+   "steps": [
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "$AB:(t,0,0);\\quad CC\\prime:(3,3,s)$",
+     "en": "$AB:(t,0,0);\\quad CC\\prime:(3,3,s)$"
+    },
+    {
+     "zh": "空間中不平行又不相交的直線為異面，不是平行。",
+     "en": "Two nonparallel nonintersecting lines in space are skew, not parallel."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "它們不平行，且 y 坐標不同，不能相交。",
+     "en": "They are not parallel and cannot intersect because their y-coordinates differ."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-4-written-7",
+   "number": 7,
+   "lessonId": "c2-8-4",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "兩個不同平面共有兩個不同點，交集是甚麼？",
+    "en": "State the intersection of two distinct planes known to share two distinct points."
+   },
+   "answer": {
+    "zh": "經過兩點的整條直線。",
+    "en": "The entire line through those two points."
+   },
+   "steps": [
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "$A,B\\in\\alpha\\cap\\beta,\\ A\\ne B\\Rightarrow AB\\subseteq\\alpha\\cap\\beta$",
+     "en": "$A,B\\in\\alpha\\cap\\beta,\\ A\\ne B\\Rightarrow AB\\subseteq\\alpha\\cap\\beta$"
+    },
+    {
+     "zh": "不同相交平面的交集為直線，不是有限線段。",
+     "en": "Distinct intersecting planes meet in a line, not a finite segment."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "兩平面均包含兩點所決定的直線。",
+     "en": "Both planes contain the line determined by the points."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-4-written-8",
+   "number": 8,
+   "lessonId": "c2-8-4",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "三條兩兩相交的直線必共面嗎？給出反例。",
+    "en": "Do three pairwise intersecting lines always lie in one plane? Give a counterexample."
+   },
+   "answer": {
+    "zh": "不一定：三條直角坐標軸交於同一點，但不共面。",
+    "en": "No: the three Cartesian coordinate axes meet at one point but are not coplanar."
+   },
+   "steps": [
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "$Ox\\cap Oy\\cap Oz=\\{O\\}$",
+     "en": "$Ox\\cap Oy\\cap Oz=\\{O\\}$"
+    },
+    {
+     "zh": "若三個交點互異，則會有不同結論。",
+     "en": "Pairwise intersections at three distinct points would give a different conclusion."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "考慮共點直線，而非三角形三邊。",
+     "en": "Consider concurrent lines instead of triangle sides."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-4-written-9",
+   "number": 9,
+   "lessonId": "c2-8-4",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "證明有兩個不同點在平面內的直線，整條都在平面內。\n$A,B\\in\\alpha,\\quad A\\ne B$",
+    "en": "Prove that a line with two distinct points in a plane lies entirely in the plane.\n$A,B\\in\\alpha,\\quad A\\ne B$"
+   },
+   "answer": {
+    "zh": "由平面相交公理，直線 AB 包含於 α。",
+    "en": "The line AB is contained in α by the plane incidence axiom."
+   },
+   "steps": [
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "$A,B\\in\\alpha\\Rightarrow AB\\subseteq\\alpha$",
+     "en": "$A,B\\in\\alpha\\Rightarrow AB\\subseteq\\alpha$"
+    },
+    {
+     "zh": "只有一個公共點時，直線可能只是穿過平面。",
+     "en": "One common point permits a line to pass through the plane without lying in it."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "公理須使用兩點，不能只用一點。",
+     "en": "Use the axiom with both points, not just one."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-4-number-10",
+   "number": 10,
+   "lessonId": "c2-8-4",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "兩個不同平面可否恰有一個公共點？說明。",
+    "en": "Can two distinct planes have exactly one common point? Explain."
+   },
+   "answer": {
+    "zh": "不能；不同平面相交時，交集為直線。",
+    "en": "No; distinct planes that intersect do so in a line."
+   },
+   "steps": [
+    {
+     "zh": "回想相交公理，不要靠透視圖判斷。",
+     "en": "Recall the intersection axiom rather than judging a perspective sketch."
+    },
+    {
+     "zh": "使用平面相交性質：兩不同平面的非空交集為整條直線。",
+     "en": "Apply the intersection property of planes: nonempty intersection of two distinct planes is an entire straight line."
+    },
+    {
+     "zh": "一個公共點已保證有更多公共點。",
+     "en": "A single common point guarantees many common points."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "回想相交公理，不要靠透視圖判斷。",
+     "en": "Recall the intersection axiom rather than judging a perspective sketch."
+    },
+    {
+     "zh": "直線包含無限多個點。",
+     "en": "A line contains infinitely many points."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-4-number-11",
+   "number": 11,
+   "lessonId": "c2-8-4",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "五點中無三點共線、無四點共面，三點組共確定多少個不同平面？",
+    "en": "Five points have no three collinear and no four coplanar. How many different planes do their triples determine?"
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "數出無序三點組。",
+     "en": "Count unordered triples."
+    },
+    {
+     "zh": "$\\binom53=5\\cdot4\\cdot3/(3\\cdot2\\cdot1)=10$",
+     "en": "$\\binom53=5\\cdot4\\cdot3/(3\\cdot2\\cdot1)=10$"
+    },
+    {
+     "zh": "此計數需要兩項一般位置條件。",
+     "en": "Both general-position conditions are needed for this count."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "數出無序三點組。",
+     "en": "Count unordered triples."
+    },
+    {
+     "zh": "無四點共面保證不同三點組產生不同平面。",
+     "en": "No-four-coplanar ensures distinct triples yield distinct planes."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-4-number-12",
+   "number": 12,
+   "lessonId": "c2-8-4",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "兩個不同相交平面把空間分成多少個區域？",
+    "en": "How many regions do two distinct intersecting planes divide space into?"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "取垂直交線的截面。",
+     "en": "Take a cross-section perpendicular to the intersection line."
+    },
+    {
+     "zh": "$2\\times2=4$",
+     "en": "$2\\times2=4$"
+    },
+    {
+     "zh": "四個平面扇區對應四個空間區域。",
+     "en": "The four planar sectors correspond to four spatial regions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "取垂直交線的截面。",
+     "en": "Take a cross-section perpendicular to the intersection line."
+    },
+    {
+     "zh": "截面內為兩條相交線。",
+     "en": "The section contains two intersecting lines."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-4-written-13",
+   "number": 13,
+   "lessonId": "c2-8-4",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "在坐標正方體中，判斷 AB 與 CC′ 的關係。\n$A=(0,0,0),B=(4,0,0),C=(4,4,0),C'=(4,4,4)$",
+    "en": "In the coordinate cube, classify AB and CC′.\n$A=(0,0,0),B=(4,0,0),C=(4,4,0),C'=(4,4,4)$"
+   },
+   "answer": {
+    "zh": "異面直線。",
+    "en": "Skew lines."
+   },
+   "steps": [
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "$AB:(t,0,0);\\quad CC\\prime:(4,4,s)$",
+     "en": "$AB:(t,0,0);\\quad CC\\prime:(4,4,s)$"
+    },
+    {
+     "zh": "空間中不平行又不相交的直線為異面，不是平行。",
+     "en": "Two nonparallel nonintersecting lines in space are skew, not parallel."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+     "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+    },
+    {
+     "zh": "它們不平行，且 y 坐標不同，不能相交。",
+     "en": "They are not parallel and cannot intersect because their y-coordinates differ."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "空間點、直線、平面之間的位置關係",
+    "en": "Positions of points, lines and planes in space"
+   },
+   "body": {
+    "zh": "以定義、有效空間推理及度量檢查處理空間點、直線、平面之間的位置關係。",
+    "en": "Use definitions, valid spatial reasoning and metric checks for positions of points, lines and planes in space."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "以定義、有效空間推理及度量檢查處理空間點、直線、平面之間的位置關係。\n平面確定：三個不共線點確定唯一平面。\n直線位置：空間直線可相交、平行或異面。",
+    "en": "Use definitions, valid spatial reasoning and metric checks for positions of points, lines and planes in space.\nPlane determination: Three noncollinear points determine one plane.\nLine positions: Spatial lines may intersect, be parallel, or be skew."
+   }
+  },
+  {
+   "title": {
+    "zh": "平面確定",
+    "en": "Plane determination"
+   },
+   "body": {
+    "zh": "三個不共線點確定唯一平面。",
+    "en": "Three noncollinear points determine one plane."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：三個不共線點確定唯一平面。",
+    "en": "Expected reasoning: Three noncollinear points determine one plane."
+   }
+  },
+  {
+   "title": {
+    "zh": "直線位置",
+    "en": "Line positions"
+   },
+   "body": {
+    "zh": "空間直線可相交、平行或異面。",
+    "en": "Spatial lines may intersect, be parallel, or be skew."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：三個不共線點確定唯一平面。",
+    "en": "Expected reasoning: Three noncollinear points determine one plane."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "兩條不平行的空間直線必相交嗎？",
+    "en": "Must two nonparallel lines in space meet?"
+   },
+   "steps": [
+    {
+     "zh": "正方體底面前棱與頂面右棱方向不同且不相交。",
+     "en": "The bottom front edge and top right edge of a cube give skew lines."
+    },
+    {
+     "zh": "直線 (t,0,0) 和 (0,s,1) 的高度永不相同。",
+     "en": "The lines (t,0,0) and (0,s,1) always have different heights."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n正方體底面前棱與頂面右棱方向不同且不相交。\n直線 (t,0,0) 和 (0,s,1) 的高度永不相同。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe bottom front edge and top right edge of a cube give skew lines.\nThe lines (t,0,0) and (0,s,1) always have different heights."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+    "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+   },
+   "questionId": "c2-8-4-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+    "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+   },
+   "questionId": "c2-8-4-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+    "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+   },
+   "questionId": "c2-8-4-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "兩條不平行的空間直線必相交嗎？\n加上共面條件後，兩條不平行直線必相交。",
+    "en": "Must two nonparallel lines in space meet?\nTwo nonparallel coplanar lines must meet."
+   },
+   "steps": [
+    {
+     "zh": "同一平面內不相交的兩直線必平行。",
+     "en": "Disjoint lines within a plane are parallel."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n同一平面內不相交的兩直線必平行。\n空間直線不相交，不一定平行。",
+    "en": "True\nDisjoint lines within a plane are parallel.\nNonintersecting spatial lines need not be parallel."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 同一平面內不相交的兩直線必平行。",
+      "en": "Correct. Disjoint lines within a plane are parallel."
+     },
+     {
+      "zh": "再檢查條件。 同一平面內不相交的兩直線必平行。",
+      "en": "Recheck the conditions. Disjoint lines within a plane are parallel."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "三點定平面的公理要求不共線。",
+    "en": "The three-point plane axiom requires noncollinearity."
+   },
+   "questionId": "c2-8-4-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "在直線選兩個不同點。",
+    "en": "Select two distinct points on the line."
+   },
+   "questionId": "c2-8-4-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+    "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+   },
+   "questionId": "c2-8-4-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+    "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+   },
+   "questionId": "c2-8-4-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+    "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+   },
+   "questionId": "c2-8-4-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。",
+    "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships."
+   },
+   "questionId": "c2-8-4-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "回想相交公理，不要靠透視圖判斷。",
+    "en": "Recall the intersection axiom rather than judging a perspective sketch."
+   },
+   "questionId": "c2-8-4-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "數出無序三點組。",
+    "en": "Count unordered triples."
+   },
+   "questionId": "c2-8-4-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "取垂直交線的截面。",
+    "en": "Take a cross-section perpendicular to the intersection line."
+   },
+   "questionId": "c2-8-4-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用精確的相交條件；單靠圖像不能證明空間關係。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Use precise incidence conditions; diagrams alone do not prove spatial relationships.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c2-8-4-written-13"
+  }
+ ]
+}

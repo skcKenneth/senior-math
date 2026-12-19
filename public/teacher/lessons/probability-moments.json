@@ -1,0 +1,1191 @@
+{
+ "id": "probability-moments",
+ "chapter": "skills-probability-statistics",
+ "kind": "skill",
+ "title": {
+  "zh": "分佈期望、方差與相依",
+  "en": "Distribution means, variances and dependence"
+ },
+ "path": "teaching/senior-math/skills/probability-moments/",
+ "count": 15,
+ "summary": {
+  "zh": "計算加權數字特徵，按正確單位及相依條件使用平移與倍數公式。",
+  "en": "Compute weighted moments and apply shifts/scales with correct units and dependence conditions."
+ },
+ "parents": [
+  "s3-7-2",
+  "s3-7-3"
+ ],
+ "questions": [
+  {
+   "id": "skill-probability-moments-example-1",
+   "number": 1,
+   "lessonId": "probability-moments",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "X 取 0、2，概率為 3/4、1/4，求 E(X)。\n$X=(0,2);\\ P=(3/4,1/4)$",
+    "en": "X takes 0,2 with probabilities 3/4,1/4. Find E(X).\n$X=(0,2);\\ P=(3/4,1/4)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "按概率對每個值加權。",
+     "en": "Weight each value by its probability."
+    },
+    {
+     "zh": "$E(X)=0(3/4)+2(1/4)$",
+     "en": "$E(X)=0(3/4)+2(1/4)$"
+    },
+    {
+     "zh": "$E(X)=1/2$",
+     "en": "$E(X)=1/2$"
+    },
+    {
+     "zh": "可能值的簡單平均忽略概率。",
+     "en": "An unweighted average of possible values ignores probabilities."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按概率對每個值加權。",
+     "en": "Weight each value by its probability."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$E(X)=0(3/4)+2(1/4)$",
+     "en": "Start from this intermediate relation.\n$E(X)=0(3/4)+2(1/4)$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-moments-example-2",
+   "number": 2,
+   "lessonId": "probability-moments",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "X 等概率取 0、2，用中心化方法求方差。\n$X=(0,2);\\ P=(1/2,1/2)$",
+    "en": "X takes 0,2 with equal probabilities. Find Var(X) by centering.\n$X=(0,2);\\ P=(1/2,1/2)$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "先計算平均值，再求離均平方。",
+     "en": "Calculate the mean before squared deviations."
+    },
+    {
+     "zh": "$E(X)=1$",
+     "en": "$E(X)=1$"
+    },
+    {
+     "zh": "$\\operatorname{Var}(X)=(-1)^2/2+1^2/2=1$",
+     "en": "$\\operatorname{Var}(X)=(-1)^2/2+1^2/2=1$"
+    },
+    {
+     "zh": "方差平均離均平方，而不是絕對離差。",
+     "en": "Variance averages squared deviations rather than absolute deviations."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先計算平均值，再求離均平方。",
+     "en": "Calculate the mean before squared deviations."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$E(X)=1$",
+     "en": "Start from this intermediate relation.\n$E(X)=1$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-moments-example-3",
+   "number": 3,
+   "lessonId": "probability-moments",
+   "chapter": "skills-probability-statistics",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "X 為公平伯努利變量，Y=1−X。求 Var(X+Y)，說明為何不能直接把方差相加。\n$P(X=0)=P(X=1)=1/2;\\ Y=1-X$",
+    "en": "X is a fair Bernoulli variable and Y=1−X. Find Var(X+Y), then explain why adding the two variances fails.\n$P(X=0)=P(X=1)=1/2;\\ Y=1-X$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "使用獨立公式前先觀察和。",
+     "en": "Inspect the sum before applying an independence formula."
+    },
+    {
+     "zh": "$X+Y=1$",
+     "en": "$X+Y=1$"
+    },
+    {
+     "zh": "$\\operatorname{Var}(X+Y)=0;\\ \\operatorname{Cov}(X,Y)=-1/4$",
+     "en": "$\\operatorname{Var}(X+Y)=0;\\ \\operatorname{Cov}(X,Y)=-1/4$"
+    },
+    {
+     "zh": "兩變量完全相依，不是獨立。",
+     "en": "The two variables are perfectly dependent, not independent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用獨立公式前先觀察和。",
+     "en": "Inspect the sum before applying an independence formula."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$X+Y=1$",
+     "en": "Start from this intermediate relation.\n$X+Y=1$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-moments-practice-4",
+   "number": 4,
+   "lessonId": "probability-moments",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "X=0、1、2 的概率為 p、2p、p，求 p。\n$P=(p,2p,p)$",
+    "en": "Probabilities of X=0,1,2 are p,2p,p. Find p.\n$P=(p,2p,p)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.25。",
+    "en": "The requested value is 0.25."
+   },
+   "steps": [
+    {
+     "zh": "使用概率歸一化。",
+     "en": "Use probability normalization."
+    },
+    {
+     "zh": "$p+2p+p=1$",
+     "en": "$p+2p+p=1$"
+    },
+    {
+     "zh": "$p=1/4$",
+     "en": "$p=1/4$"
+    },
+    {
+     "zh": "歸一化後須檢查每個概率非負。",
+     "en": "After normalization, check every probability is nonnegative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用概率歸一化。",
+     "en": "Use probability normalization."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$p+2p+p=1$",
+     "en": "Start from this intermediate relation.\n$p+2p+p=1$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-moments-practice-5",
+   "number": 5,
+   "lessonId": "probability-moments",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "X 取 −1、2，概率 2/3、1/3，求 E(X²)。\n$X=(-1,2);\\ P=(2/3,1/3)$",
+    "en": "X takes −1,2 with probabilities 2/3,1/3. Find E(X²).\n$X=(-1,2);\\ P=(2/3,1/3)$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "先把結果平方，再平均。",
+     "en": "Square outcomes before averaging."
+    },
+    {
+     "zh": "$E(X^2)=1(2/3)+4(1/3)$",
+     "en": "$E(X^2)=1(2/3)+4(1/3)$"
+    },
+    {
+     "zh": "$E(X^2)=2$",
+     "en": "$E(X^2)=2$"
+    },
+    {
+     "zh": "E(X²) 不同於 E(X)=0 的平方。",
+     "en": "E(X²) differs from the square of E(X)=0."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先把結果平方，再平均。",
+     "en": "Square outcomes before averaging."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$E(X^2)=1(2/3)+4(1/3)$",
+     "en": "Start from this intermediate relation.\n$E(X^2)=1(2/3)+4(1/3)$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-moments-practice-6",
+   "number": 6,
+   "lessonId": "probability-moments",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "E(X)=3，求 E(2X−5)。",
+    "en": "E(X)=3. Find E(2X−5)."
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "使用期望的線性性。",
+     "en": "Use linearity of expectation."
+    },
+    {
+     "zh": "$E(2X-5)=2E(X)-5$",
+     "en": "$E(2X-5)=2E(X)-5$"
+    },
+    {
+     "zh": "$E(2X-5)=1$",
+     "en": "$E(2X-5)=1$"
+    },
+    {
+     "zh": "固定偏移量直接改變平均值。",
+     "en": "A fixed offset shifts the mean directly."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用期望的線性性。",
+     "en": "Use linearity of expectation."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$E(2X-5)=2E(X)-5$",
+     "en": "Start from this intermediate relation.\n$E(2X-5)=2E(X)-5$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-moments-practice-7",
+   "number": 7,
+   "lessonId": "probability-moments",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "Var(X)=3，求 Var(−2X+7)。\n$\\operatorname{Var}(X)=3$",
+    "en": "Var(X)=3. Find Var(−2X+7).\n$\\operatorname{Var}(X)=3$"
+   },
+   "answer": {
+    "zh": "所求值為 12。",
+    "en": "The requested value is 12."
+   },
+   "steps": [
+    {
+     "zh": "倍數須平方；方差不受常數平移影響。",
+     "en": "Square the scale; ignore the constant shift for variance."
+    },
+    {
+     "zh": "$\\operatorname{Var}(-2X+7)=(-2)^2\\operatorname{Var}(X)$",
+     "en": "$\\operatorname{Var}(-2X+7)=(-2)^2\\operatorname{Var}(X)$"
+    },
+    {
+     "zh": "$\\operatorname{Var}(-2X+7)=12$",
+     "en": "$\\operatorname{Var}(-2X+7)=12$"
+    },
+    {
+     "zh": "負倍數不會產生負方差。",
+     "en": "A negative scale cannot create negative variance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "倍數須平方；方差不受常數平移影響。",
+     "en": "Square the scale; ignore the constant shift for variance."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\operatorname{Var}(-2X+7)=(-2)^2\\operatorname{Var}(X)$",
+     "en": "Start from this intermediate relation.\n$\\operatorname{Var}(-2X+7)=(-2)^2\\operatorname{Var}(X)$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-moments-practice-8",
+   "number": 8,
+   "lessonId": "probability-moments",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "遊戲以 1/4 概率派發 8，否則為零；入場費 3。求預期淨收益。\n$P(W=8)=1/4;\\ P(W=0)=3/4;\\ G=W-3$",
+    "en": "A game pays 8 with probability 1/4 and zero otherwise. Entry costs 3. Find expected net gain.\n$P(W=8)=1/4;\\ P(W=0)=3/4;\\ G=W-3$"
+   },
+   "answer": {
+    "zh": "所求值為 -1。",
+    "en": "The requested value is -1."
+   },
+   "steps": [
+    {
+     "zh": "預期派發額減去費用。",
+     "en": "Subtract the fee from expected payment."
+    },
+    {
+     "zh": "$E(W)=8/4=2$",
+     "en": "$E(W)=8/4=2$"
+    },
+    {
+     "zh": "$E(G)=2-3=-1$",
+     "en": "$E(G)=2-3=-1$"
+    },
+    {
+     "zh": "預期虧損是平均值，不表示每次都損失相同金額。",
+     "en": "An expected loss is an average, not a claim that every play loses the same amount."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "預期派發額減去費用。",
+     "en": "Subtract the fee from expected payment."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$E(W)=8/4=2$",
+     "en": "Start from this intermediate relation.\n$E(W)=8/4=2$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-moments-practice-9",
+   "number": 9,
+   "lessonId": "probability-moments",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "獨立 X、Y 的方差為 2 及 5，求 Var(X−Y)。\n$X\\perp Y;\\ \\operatorname{Var}(X)=2;\\ \\operatorname{Var}(Y)=5$",
+    "en": "Independent X,Y have variances 2 and 5. Find Var(X−Y).\n$X\\perp Y;\\ \\operatorname{Var}(X)=2;\\ \\operatorname{Var}(Y)=5$"
+   },
+   "answer": {
+    "zh": "所求值為 7。",
+    "en": "The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "負號須平方，獨立性消去協方差。",
+     "en": "The minus sign is squared, and independence removes covariance."
+    },
+    {
+     "zh": "$\\operatorname{Var}(X-Y)=\\operatorname{Var}(X)+\\operatorname{Var}(Y)$",
+     "en": "$\\operatorname{Var}(X-Y)=\\operatorname{Var}(X)+\\operatorname{Var}(Y)$"
+    },
+    {
+     "zh": "$\\operatorname{Var}(X-Y)=7$",
+     "en": "$\\operatorname{Var}(X-Y)=7$"
+    },
+    {
+     "zh": "變量相減不表示方差相減。",
+     "en": "Subtracting variables does not mean subtracting variances."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "負號須平方，獨立性消去協方差。",
+     "en": "The minus sign is squared, and independence removes covariance."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\operatorname{Var}(X-Y)=\\operatorname{Var}(X)+\\operatorname{Var}(Y)$",
+     "en": "Start from this intermediate relation.\n$\\operatorname{Var}(X-Y)=\\operatorname{Var}(X)+\\operatorname{Var}(Y)$"
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-moments-practice-10",
+   "number": 10,
+   "lessonId": "probability-moments",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "擬定概率為 0.7、0.4、−0.1，解釋為何不成立。\n$P=(0.7,0.4,-0.1)$",
+    "en": "The proposed probabilities are 0.7,0.4,−0.1. Explain why they fail.\n$P=(0.7,0.4,-0.1)$"
+   },
+   "answer": {
+    "zh": "總和為一，但包含負概率。",
+    "en": "They sum to one but include a negative probability."
+   },
+   "steps": [
+    {
+     "zh": "檢查兩個條件，不只總和。",
+     "en": "Check both axioms, not just normalization."
+    },
+    {
+     "zh": "$0.7+0.4-0.1=1$",
+     "en": "$0.7+0.4-0.1=1$"
+    },
+    {
+     "zh": "$-0.1<0$",
+     "en": "$-0.1<0$"
+    },
+    {
+     "zh": "正確總和不能修補無效的單一概率。",
+     "en": "A correct total cannot repair an invalid cell."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查兩個條件，不只總和。",
+     "en": "Check both axioms, not just normalization."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$0.7+0.4-0.1=1$",
+     "en": "Start from this intermediate relation.\n$0.7+0.4-0.1=1$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "檢查兩個條件，不只總和。",
+     "en": "Check both axioms, not just normalization."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "正確總和不能修補無效的單一概率。",
+     "en": "A correct total cannot repair an invalid cell."
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-moments-practice-11",
+   "number": 11,
+   "lessonId": "probability-moments",
+   "chapter": "skills-probability-statistics",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "對有限分佈，解釋 Var(X)=0 的含義。\n$\\operatorname{Var}(X)=0$",
+    "en": "Explain what Var(X)=0 implies for a finite distribution.\n$\\operatorname{Var}(X)=0$"
+   },
+   "answer": {
+    "zh": "X 以概率一等於其平均值。",
+    "en": "X equals its mean with probability one."
+   },
+   "steps": [
+    {
+     "zh": "非負加權平方和為零，要求每個正權重平方項為零。",
+     "en": "A sum of nonnegative weighted squares can be zero only when every positive-weight square vanishes."
+    },
+    {
+     "zh": "$\\sum_xp_x(x-\\mu)^2=0$",
+     "en": "$\\sum_xp_x(x-\\mu)^2=0$"
+    },
+    {
+     "zh": "$p_x>0\\implies x=\\mu$",
+     "en": "$p_x>0\\implies x=\\mu$"
+    },
+    {
+     "zh": "概率為零的標記值不妨礙「幾乎必然」的結論。",
+     "en": "Zero-probability support labels do not contradict the almost-sure claim."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "非負加權平方和為零，要求每個正權重平方項為零。",
+     "en": "A sum of nonnegative weighted squares can be zero only when every positive-weight square vanishes."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\sum_xp_x(x-\\mu)^2=0$",
+     "en": "Start from this intermediate relation.\n$\\sum_xp_x(x-\\mu)^2=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "非負加權平方和為零，要求每個正權重平方項為零。",
+     "en": "A sum of nonnegative weighted squares can be zero only when every positive-weight square vanishes."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "概率為零的標記值不妨礙「幾乎必然」的結論。",
+     "en": "Zero-probability support labels do not contradict the almost-sure claim."
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-moments-practice-12",
+   "number": 12,
+   "lessonId": "probability-moments",
+   "chapter": "skills-probability-statistics",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "E(X)=2、E(X²)=3 能同時成立嗎？證明或反駁。\n$E(X)=2;\\ E(X^2)=3$",
+    "en": "Can E(X)=2 and E(X²)=3 hold? Prove or refute.\n$E(X)=2;\\ E(X^2)=3$"
+   },
+   "answer": {
+    "zh": "不能；所推出方差為 −1。",
+    "en": "No; the implied variance is −1."
+   },
+   "steps": [
+    {
+     "zh": "用方差非負作可行條件。",
+     "en": "Use nonnegativity of variance as a feasibility condition."
+    },
+    {
+     "zh": "$\\operatorname{Var}(X)=3-2^2=-1$",
+     "en": "$\\operatorname{Var}(X)=3-2^2=-1$"
+    },
+    {
+     "zh": "$\\operatorname{Var}(X)\\ge0$",
+     "en": "$\\operatorname{Var}(X)\\ge0$"
+    },
+    {
+     "zh": "數字特徵須符合結構限制，不能只逐個看似合理。",
+     "en": "Moment summaries must satisfy structural constraints, not only look plausible separately."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用方差非負作可行條件。",
+     "en": "Use nonnegativity of variance as a feasibility condition."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\operatorname{Var}(X)=3-2^2=-1$",
+     "en": "Start from this intermediate relation.\n$\\operatorname{Var}(X)=3-2^2=-1$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "用方差非負作可行條件。",
+     "en": "Use nonnegativity of variance as a feasibility condition."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "數字特徵須符合結構限制，不能只逐個看似合理。",
+     "en": "Moment summaries must satisfy structural constraints, not only look plausible separately."
+    }
+   ]
+  },
+  {
+   "id": "skill-probability-moments-practice-13",
+   "number": 13,
+   "lessonId": "probability-moments",
+   "chapter": "skills-probability-statistics",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "X 恆為 2，Y 等概率取 0、4。兩者平均相同；誰的方差較大，相差多少？\n$X=2;\\ P(Y=0)=P(Y=4)=1/2$",
+    "en": "Compare X=2 always with Y taking 0,4 equally. They have the same mean; which has larger variance, and by how much?\n$X=2;\\ P(Y=0)=P(Y=4)=1/2$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "比較中心化分佈，不只平均值。",
+     "en": "Compare centered distributions, not just their means."
+    },
+    {
+     "zh": "$E(X)=E(Y)=2;\\ \\operatorname{Var}(X)=0$",
+     "en": "$E(X)=E(Y)=2;\\ \\operatorname{Var}(X)=0$"
+    },
+    {
+     "zh": "$\\operatorname{Var}(Y)=[(0-2)^2+(4-2)^2]/2=4$",
+     "en": "$\\operatorname{Var}(Y)=[(0-2)^2+(4-2)^2]/2=4$"
+    },
+    {
+     "zh": "期望相同不代表離散程度相同。",
+     "en": "An equal expected value does not imply equal dispersion."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較中心化分佈，不只平均值。",
+     "en": "Compare centered distributions, not just their means."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$E(X)=E(Y)=2;\\ \\operatorname{Var}(X)=0$",
+     "en": "Start from this intermediate relation.\n$E(X)=E(Y)=2;\\ \\operatorname{Var}(X)=0$"
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-probability-moments-1",
+   "number": 14,
+   "lessonId": "probability-moments",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "X 等概率取 0、2，方差是多少？\n$X=(0,2);\\ P=(1/2,1/2)$\nA. 2\nB. 0\nC. 1\nD. 4",
+    "en": "A fair X takes 0,2. What is Var(X)?\n$X=(0,2);\\ P=(1/2,1/2)$\nA. 2\nB. 0\nC. 1\nD. 4"
+   },
+   "answer": {
+    "zh": "C. 1",
+    "en": "C. 1"
+   },
+   "steps": [
+    {
+     "zh": "先中心化再平方，或用二階矩減平均值平方。",
+     "en": "Center before squaring or subtract the squared mean from the second moment."
+    },
+    {
+     "zh": "$E(X)=1;\\ E(X^2)=2$",
+     "en": "$E(X)=1;\\ E(X^2)=2$"
+    },
+    {
+     "zh": "$\\operatorname{Var}(X)=2-1=1$",
+     "en": "$\\operatorname{Var}(X)=2-1=1$"
+    },
+    {
+     "zh": "方差不是原始二階矩。",
+     "en": "The variance is not the raw second moment."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先中心化再平方，或用二階矩減平均值平方。",
+     "en": "Center before squaring or subtract the squared mean from the second moment."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$E(X)=1;\\ E(X^2)=2$",
+     "en": "Start from this intermediate relation.\n$E(X)=1;\\ E(X^2)=2$"
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 未中心化便把二階原點矩當方差。",
+     "en": "A · Uses the second raw moment without centering."
+    },
+    {
+     "zh": "B · 把平均值平方自行相減，而非從二階矩減去。",
+     "en": "B · Subtracts the mean square from itself instead of from the second moment."
+    },
+    {
+     "zh": "D · 使用極差平方，而非加權離均平方。",
+     "en": "D · Uses squared range instead of weighted squared deviations."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-probability-moments-2",
+   "number": 15,
+   "lessonId": "probability-moments",
+   "chapter": "skills-probability-statistics",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "Var(X)=2，求 Var(3X+5)。\n$\\operatorname{Var}(X)=2$\nA. 11\nB. 18\nC. 6\nD. 23",
+    "en": "Var(X)=2. What is Var(3X+5)?\n$\\operatorname{Var}(X)=2$\nA. 11\nB. 18\nC. 6\nD. 23"
+   },
+   "answer": {
+    "zh": "B. 18",
+    "en": "B. 18"
+   },
+   "steps": [
+    {
+     "zh": "把倍數平方，平移常數不影響方差。",
+     "en": "Square the scale and remove the constant shift."
+    },
+    {
+     "zh": "$\\operatorname{Var}(3X+5)=9\\operatorname{Var}(X)$",
+     "en": "$\\operatorname{Var}(3X+5)=9\\operatorname{Var}(X)$"
+    },
+    {
+     "zh": "$\\operatorname{Var}(3X+5)=18$",
+     "en": "$\\operatorname{Var}(3X+5)=18$"
+    },
+    {
+     "zh": "方差具有平方單位。",
+     "en": "Variance has squared units."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把倍數平方，平移常數不影響方差。",
+     "en": "Square the scale and remove the constant shift."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\operatorname{Var}(3X+5)=9\\operatorname{Var}(X)$",
+     "en": "Start from this intermediate relation.\n$\\operatorname{Var}(3X+5)=9\\operatorname{Var}(X)$"
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 把方差線性放大並加上常數偏移。",
+     "en": "A · Scales variance linearly and adds a constant shift."
+    },
+    {
+     "zh": "C · 方差乘係數，而非係數平方。",
+     "en": "C · Scales variance by the coefficient instead of its square."
+    },
+    {
+     "zh": "D · 把位置偏移加入方差。",
+     "en": "D · Adds a location shift to the variance."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "分佈期望、方差與相依",
+    "en": "Distribution means, variances and dependence"
+   },
+   "body": {
+    "zh": "計算加權數字特徵，按正確單位及相依條件使用平移與倍數公式。",
+    "en": "Compute weighted moments and apply shifts/scales with correct units and dependence conditions."
+   },
+   "steps": [
+    {
+     "zh": "用方差非負排除不可能摘要，比較同平均值分佈。",
+     "en": "Use nonnegative variance to reject impossible summaries and compare equal-mean distributions."
+    }
+   ],
+   "notes": {
+    "zh": "先求平均，再中心化量度離散",
+    "en": "Average first, center before measuring spread"
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 未中心化便把二階原點矩當方差。\nB · 把平均值平方自行相減，而非從二階矩減去。\nD · 使用極差平方，而非加權離均平方。",
+    "en": "A · Uses the second raw moment without centering.\nB · Subtracts the mean square from itself instead of from the second moment.\nD · Uses squared range instead of weighted squared deviations."
+   },
+   "questionId": "diagnostic-probability-moments-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 把方差線性放大並加上常數偏移。\nC · 方差乘係數，而非係數平方。\nD · 把位置偏移加入方差。",
+    "en": "A · Scales variance linearly and adds a constant shift.\nC · Scales variance by the coefficient instead of its square.\nD · Adds a location shift to the variance."
+   },
+   "questionId": "diagnostic-probability-moments-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "預測倍數 a 及平移 b 對公平二點分佈的影響。",
+    "en": "Predict the effects of scale a and shift b on a fair two-point distribution."
+   },
+   "steps": [
+    {
+     "zh": "讀取變換後期望及方差，a=0 把兩結果合併為一。",
+     "en": "Read the transformed mean and variance; a=0 combines both outcomes into one."
+    }
+   ],
+   "notes": {
+    "zh": "示例回答：平移不改離散程度，倍數平方為四。\n返回首個例題，找出遺漏條件，再不看解答完成一道新題。",
+    "en": "Sample response: shift does not affect spread; the scale squares to four.\nReturn to the first example, identify the missing condition, then solve one fresh task without viewing its solution."
+   }
+  },
+  {
+   "title": {
+    "zh": "先求平均，再中心化量度離散",
+    "en": "Average first, center before measuring spread"
+   },
+   "body": {
+    "zh": "兩遊戲平均收益可相同，而風險不同。",
+    "en": "Two games can have the same average reward and very different risk."
+   },
+   "steps": [
+    {
+     "zh": "期望按概率平均取值，方差平均離均平方。",
+     "en": "Expectation averages values by probability; variance averages their squared deviations."
+    },
+    {
+     "zh": "$E[(X-\\mu)^2]=E(X^2)-2\\mu E(X)+\\mu^2$",
+     "en": "$E[(X-\\mu)^2]=E(X^2)-2\\mu E(X)+\\mu^2$"
+    },
+    {
+     "zh": "$\\operatorname{Var}(aX+b)=a^2\\operatorname{Var}(X)$",
+     "en": "$\\operatorname{Var}(aX+b)=a^2\\operatorname{Var}(X)$"
+    }
+   ],
+   "notes": {
+    "zh": "概率表、變換結果、平均值標記及離均平方欄。",
+    "en": "Probability table, transformed outcomes, mean marker and squared-distance columns."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$E(X)=\\sum xp_x;\\ \\operatorname{Var}(X)=E(X^2)-E(X)^2$",
+    "en": "$E(X)=\\sum xp_x;\\ \\operatorname{Var}(X)=E(X^2)-E(X)^2$"
+   },
+   "steps": [
+    {
+     "zh": "概率須歸一化且非負，和的方差須計協方差，除非有理據可省略。",
+     "en": "Probabilities normalize and are nonnegative; a sum variance includes covariance unless justified otherwise."
+    },
+    {
+     "zh": "Y=1−X 時，X+Y 為常數，儘管兩變量都有正方差。",
+     "en": "For Y=1−X, X+Y is constant even though each variable has positive variance."
+    }
+   ],
+   "notes": {
+    "zh": "追問：先中心化再平方，或用二階矩減平均值平方。 再解釋 2 為何不成立。\n追問：把倍數平方，平移常數不影響方差。 再解釋 11 為何不成立。",
+    "en": "Follow-up: Center before squaring or subtract the squared mean from the second moment. Then explain why 2 fails.\nFollow-up: Square the scale and remove the constant shift. Then explain why 11 fails."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "X 等可能為 0 或 2。求 E(X²)。",
+    "en": "X is equally likely to be 0 or 2. Find E(X²)."
+   },
+   "steps": [
+    {
+     "zh": "直接平均 0 和 4，得 2。",
+     "en": "Average 0 and 4 to obtain 2."
+    },
+    {
+     "zh": "平均為 1，方差為 1，故二次矩為 1 + 1²。",
+     "en": "The mean and variance both equal 1, giving second moment 1 + 1²."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n直接平均 0 和 4，得 2。\n平均為 1，方差為 1，故二次矩為 1 + 1²。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nAverage 0 and 4 to obtain 2.\nThe mean and variance both equal 1, giving second moment 1 + 1²."
+   }
+  },
+  {
+   "title": {
+    "zh": "改動一筆數據",
+    "en": "Change one observation"
+   },
+   "body": {
+    "zh": "只把最大值再調高，平均數、中位數和方差會怎樣改變？",
+    "en": "Raise only the largest observation. How do mean, median and variance change?"
+   },
+   "steps": [
+    {
+     "zh": "平均數和方差增加，中間兩項不變。",
+     "en": "The mean and variance rise. The middle two values stay the same."
+    }
+   ],
+   "notes": {
+    "zh": "先記原始數值，再比較前後差距。",
+    "en": "Record the starting values before comparing the changes."
+   },
+   "interactive": {
+    "type": "stats"
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按概率對每個值加權。",
+    "en": "Weight each value by its probability."
+   },
+   "questionId": "skill-probability-moments-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先計算平均值，再求離均平方。",
+    "en": "Calculate the mean before squared deviations."
+   },
+   "questionId": "skill-probability-moments-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用獨立公式前先觀察和。",
+    "en": "Inspect the sum before applying an independence formula."
+   },
+   "questionId": "skill-probability-moments-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "X 等可能為 0 或 2。求 E(X²)。\n這裏 E(X²) 等於 E(X)²。",
+    "en": "X is equally likely to be 0 or 2. Find E(X²).\nHere E(X²) equals E(X)²."
+   },
+   "steps": [
+    {
+     "zh": "兩者之差是方差 1。",
+     "en": "Their difference is the variance 1."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n兩者之差是方差 1。\n概率不同仍使用無權重平均。\n未檢查協方差便直接把方差相加。",
+    "en": "False\nTheir difference is the variance 1.\nUsing unweighted means for unequal probabilities.\nAdding variances without checking covariance."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 兩者之差是方差 1。",
+      "en": "Recheck the conditions. Their difference is the variance 1."
+     },
+     {
+      "zh": "答對了。 兩者之差是方差 1。",
+      "en": "Correct. Their difference is the variance 1."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用概率歸一化。",
+    "en": "Use probability normalization."
+   },
+   "questionId": "skill-probability-moments-practice-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先把結果平方，再平均。",
+    "en": "Square outcomes before averaging."
+   },
+   "questionId": "skill-probability-moments-practice-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用期望的線性性。",
+    "en": "Use linearity of expectation."
+   },
+   "questionId": "skill-probability-moments-practice-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "倍數須平方；方差不受常數平移影響。",
+    "en": "Square the scale; ignore the constant shift for variance."
+   },
+   "questionId": "skill-probability-moments-practice-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期派發額減去費用。",
+    "en": "Subtract the fee from expected payment."
+   },
+   "questionId": "skill-probability-moments-practice-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "負號須平方，獨立性消去協方差。",
+    "en": "The minus sign is squared, and independence removes covariance."
+   },
+   "questionId": "skill-probability-moments-practice-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查兩個條件，不只總和。",
+    "en": "Check both axioms, not just normalization."
+   },
+   "questionId": "skill-probability-moments-practice-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "非負加權平方和為零，要求每個正權重平方項為零。",
+    "en": "A sum of nonnegative weighted squares can be zero only when every positive-weight square vanishes."
+   },
+   "questionId": "skill-probability-moments-practice-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用方差非負作可行條件。",
+    "en": "Use nonnegativity of variance as a feasibility condition."
+   },
+   "questionId": "skill-probability-moments-practice-12"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "解釋負倍數為何反轉位置但不使方差為負。",
+    "en": "Explain why a negative scale reverses positions but does not make variance negative."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "課末：區分 E(X²) 及 E(X)²，指出方差可直接相加的獨立條件。",
+    "en": "Exit: distinguish E(X²) from E(X)² and state the independence requirement for adding variances."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較中心化分佈，不只平均值。\n表示法及條件\n連貫數學推理",
+    "en": "Compare centered distributions, not just their means.\nRepresentation and conditions\nConnected mathematical reasoning"
+   },
+   "questionId": "skill-probability-moments-practice-13"
+  }
+ ]
+}

@@ -1,0 +1,1061 @@
+{
+ "id": "review-s2-5",
+ "chapter": "s2-5",
+ "kind": "lesson",
+ "title": {
+  "zh": "一元函數的導數及其應用：混合複習",
+  "en": "Derivatives and their applications: mixed review"
+ },
+ "path": "teaching/senior-math/lessons/review-s2-5/",
+ "count": 15,
+ "summary": {
+  "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+  "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+ },
+ "questions": [
+  {
+   "id": "review-s2-5-number-1",
+   "number": 1,
+   "lessonId": "review-s2-5",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "由極限求 x² 在 x=t 的導數。\n$t=20$",
+    "en": "Find the derivative of x² at x=t from the limit.\n$t=20$"
+   },
+   "answer": {
+    "zh": "所求值為 40。",
+    "en": "The requested value is 40."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(20)=\\lim_{h\\to0}(40+h)=40$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(20)=\\lim_{h\\to0}(40+h)=40$"
+    },
+    {
+     "zh": "只有 h≠0 時才約去 h，再求極限。",
+     "en": "Cancel h only while h≠0, then take the limit."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$[(t+h)^2-t^2]/h=2t+h$",
+     "en": "Use this intermediate relation.\n$[(t+h)^2-t^2]/h=2t+h$"
+    }
+   ]
+  },
+  {
+   "id": "review-s2-5-number-2",
+   "number": 2,
+   "lessonId": "review-s2-5",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "用乘積法則求 f′(1)。\n$f(x)=x^2(x+21)$",
+    "en": "Find f′(1) using the product rule.\n$f(x)=x^2(x+21)$"
+   },
+   "answer": {
+    "zh": "所求值為 45。",
+    "en": "The requested value is 45."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(1)=2(1+21)+1=45$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(1)=2(1+21)+1=45$"
+    },
+    {
+     "zh": "兩個因子均對導數有貢獻。",
+     "en": "Both factors contribute to the derivative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime=2x(x+t)+x^2$",
+     "en": "Use this intermediate relation.\n$f\\prime=2x(x+t)+x^2$"
+    }
+   ]
+  },
+  {
+   "id": "review-s2-5-written-3",
+   "number": 3,
+   "lessonId": "review-s2-5",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求遞增及遞減區間。\n$f(x)=x^2-44x$",
+    "en": "Find the increasing and decreasing intervals.\n$f(x)=x^2-44x$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$(-\\infty,22):\\searrow;\\quad(22,\\infty):\\nearrow$",
+    "en": "The requested relation or conclusion is shown below.\n$(-\\infty,22):\\searrow;\\quad(22,\\infty):\\nearrow$"
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x<22:f'<0;\\quad x>22:f'>0$",
+     "en": "Apply the stated relation and retain its conditions.\n$x<22:f'<0;\\quad x>22:f'>0$"
+    },
+    {
+     "zh": "導數符號由負轉正。",
+     "en": "The derivative sign changes from negative to positive."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=2(x-t)$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=2(x-t)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "review-s2-5-written-4",
+   "number": 4,
+   "lessonId": "review-s2-5",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求 y=x² 在 x=t 的切線。\n$t=23$",
+    "en": "Find the tangent to y=x² at x=t.\n$t=23$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y-529=46(x-23)$",
+    "en": "The requested relation or conclusion is shown below.\n$y-529=46(x-23)$"
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m=46$",
+     "en": "Apply the stated relation and retain its conditions.\n$m=46$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y-529=46(x-23)$",
+     "en": "Apply the stated relation and retain its conditions.\n$y-529=46(x-23)$"
+    },
+    {
+     "zh": "斜率本身不是直線方程；須包含切點。",
+     "en": "A slope alone is not a line equation; include the point of contact."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$m=f\\prime(t),\\quad P=(t,t^2)$",
+     "en": "Use this intermediate relation.\n$m=f\\prime(t),\\quad P=(t,t^2)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "review-s2-5-number-5",
+   "number": 5,
+   "lessonId": "review-s2-5",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 f′(1)。\n$f(x)=x^3+24x$",
+    "en": "Find f′(1).\n$f(x)=x^3+24x$"
+   },
+   "answer": {
+    "zh": "所求值為 27。",
+    "en": "The requested value is 27."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(1)=3+24=27$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(1)=3+24=27$"
+    },
+    {
+     "zh": "逐項求導。",
+     "en": "Differentiate term by term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=3x^2+t$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=3x^2+t$"
+    }
+   ]
+  },
+  {
+   "id": "review-s2-5-number-6",
+   "number": 6,
+   "lessonId": "review-s2-5",
+   "chapter": "s2-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 f 在 [0,t] 的最大值。\n$f(x)=x^2,\\quad t=25$",
+    "en": "Find the maximum of f on [0,t].\n$f(x)=x^2,\\quad t=25$"
+   },
+   "answer": {
+    "zh": "所求值為 625。",
+    "en": "The requested value is 625."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f(0)=0,\\quad f(25)=625$",
+     "en": "Apply the stated relation and retain its conditions.\n$f(0)=0,\\quad f(25)=625$"
+    },
+    {
+     "zh": "比較閉區間兩個端點。",
+     "en": "Compare the endpoints of the closed interval."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=2x\\ge0$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=2x\\ge0$"
+    }
+   ]
+  },
+  {
+   "id": "review-s2-5-written-7",
+   "number": 7,
+   "lessonId": "review-s2-5",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求 y=x² 在 x=t 的切線。\n$t=26$",
+    "en": "Find the tangent to y=x² at x=t.\n$t=26$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y-676=52(x-26)$",
+    "en": "The requested relation or conclusion is shown below.\n$y-676=52(x-26)$"
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m=52$",
+     "en": "Apply the stated relation and retain its conditions.\n$m=52$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y-676=52(x-26)$",
+     "en": "Apply the stated relation and retain its conditions.\n$y-676=52(x-26)$"
+    },
+    {
+     "zh": "斜率本身不是直線方程；須包含切點。",
+     "en": "A slope alone is not a line equation; include the point of contact."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$m=f\\prime(t),\\quad P=(t,t^2)$",
+     "en": "Use this intermediate relation.\n$m=f\\prime(t),\\quad P=(t,t^2)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "review-s2-5-number-8",
+   "number": 8,
+   "lessonId": "review-s2-5",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 f′(0)。\n$f(x)=e^{27x}$",
+    "en": "Find f′(0).\n$f(x)=e^{27x}$"
+   },
+   "answer": {
+    "zh": "所求值為 27。",
+    "en": "The requested value is 27."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(0)=27e^0=27$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(0)=27e^0=27$"
+    },
+    {
+     "zh": "自然指數函數求導後仍保留本身。",
+     "en": "The natural exponential reproduces itself under differentiation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=te^{tx}$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=te^{tx}$"
+    }
+   ]
+  },
+  {
+   "id": "review-s2-5-number-9",
+   "number": 9,
+   "lessonId": "review-s2-5",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "x>0 時，求 x+t²/x 的最小值。\n$t=28$",
+    "en": "Find the minimum of x+t²/x for x>0.\n$t=28$"
+   },
+   "answer": {
+    "zh": "所求值為 56。",
+    "en": "The requested value is 56."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'=0\\Rightarrow x=28$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'=0\\Rightarrow x=28$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f''=1568/x^3>0$",
+     "en": "Apply the stated relation and retain its conditions.\n$f''=1568/x^3>0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f(28)=56$",
+     "en": "Apply the stated relation and retain its conditions.\n$f(28)=56$"
+    },
+    {
+     "zh": "負的駐點解不在正數定義域內。",
+     "en": "The negative critical solution is outside the positive domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=1-t^2/x^2$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=1-t^2/x^2$"
+    }
+   ]
+  },
+  {
+   "id": "review-s2-5-written-10",
+   "number": 10,
+   "lessonId": "review-s2-5",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求 y=x² 在 x=t 的切線。\n$t=29$",
+    "en": "Find the tangent to y=x² at x=t.\n$t=29$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y-841=58(x-29)$",
+    "en": "The requested relation or conclusion is shown below.\n$y-841=58(x-29)$"
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m=58$",
+     "en": "Apply the stated relation and retain its conditions.\n$m=58$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y-841=58(x-29)$",
+     "en": "Apply the stated relation and retain its conditions.\n$y-841=58(x-29)$"
+    },
+    {
+     "zh": "斜率本身不是直線方程；須包含切點。",
+     "en": "A slope alone is not a line equation; include the point of contact."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$m=f\\prime(t),\\quad P=(t,t^2)$",
+     "en": "Use this intermediate relation.\n$m=f\\prime(t),\\quad P=(t,t^2)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "review-s2-5-number-11",
+   "number": 11,
+   "lessonId": "review-s2-5",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 f′(0)。\n$f(x)=e^{30x}$",
+    "en": "Find f′(0).\n$f(x)=e^{30x}$"
+   },
+   "answer": {
+    "zh": "所求值為 30。",
+    "en": "The requested value is 30."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(0)=30e^0=30$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(0)=30e^0=30$"
+    },
+    {
+     "zh": "自然指數函數求導後仍保留本身。",
+     "en": "The natural exponential reproduces itself under differentiation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=te^{tx}$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=te^{tx}$"
+    }
+   ]
+  },
+  {
+   "id": "review-s2-5-number-12",
+   "number": 12,
+   "lessonId": "review-s2-5",
+   "chapter": "s2-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "x>0 時，求 x+t²/x 的最小值。\n$t=31$",
+    "en": "Find the minimum of x+t²/x for x>0.\n$t=31$"
+   },
+   "answer": {
+    "zh": "所求值為 62。",
+    "en": "The requested value is 62."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'=0\\Rightarrow x=31$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'=0\\Rightarrow x=31$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f''=1922/x^3>0$",
+     "en": "Apply the stated relation and retain its conditions.\n$f''=1922/x^3>0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f(31)=62$",
+     "en": "Apply the stated relation and retain its conditions.\n$f(31)=62$"
+    },
+    {
+     "zh": "負的駐點解不在正數定義域內。",
+     "en": "The negative critical solution is outside the positive domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=1-t^2/x^2$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=1-t^2/x^2$"
+    }
+   ]
+  },
+  {
+   "id": "review-s2-5-number-13",
+   "number": 13,
+   "lessonId": "review-s2-5",
+   "chapter": "s2-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "水箱體積 V(h)=3h²。求 h=t 時 dV/dh。\n$t=32$",
+    "en": "A tank volume V(h)=3h². Find dV/dh at h=t.\n$t=32$"
+   },
+   "answer": {
+    "zh": "所求值為 192。",
+    "en": "The requested value is 192."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$V'(32)=192$",
+     "en": "Apply the stated relation and retain its conditions.\n$V'(32)=192$"
+    },
+    {
+     "zh": "此導數是體積對高度的變化率，不一定是對時間的變化率。",
+     "en": "The derivative is volume change per height change, not necessarily volume change per time."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$dV/dh=6h$",
+     "en": "Use this intermediate relation.\n$dV/dh=6h$"
+    }
+   ]
+  },
+  {
+   "id": "review-s2-5-number-14",
+   "number": 14,
+   "lessonId": "review-s2-5",
+   "chapter": "s2-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "使用弧度，求 f′(0)。\n$f(x)=\\sin(33x)+\\cos x$",
+    "en": "Find f′(0), using radians.\n$f(x)=\\sin(33x)+\\cos x$"
+   },
+   "answer": {
+    "zh": "所求值為 33。",
+    "en": "The requested value is 33."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'(0)=33\\cdot1-0=33$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'(0)=33\\cdot1-0=33$"
+    },
+    {
+     "zh": "常用正弦導數公式必須使用弧度。",
+     "en": "A radian argument is essential for the familiar sine derivative formula."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=t\\cos(tx)-\\sin x$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=t\\cos(tx)-\\sin x$"
+    }
+   ]
+  },
+  {
+   "id": "review-s2-5-number-15",
+   "number": 15,
+   "lessonId": "review-s2-5",
+   "chapter": "s2-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "x>0 時，求 x+t²/x 的最小值。\n$t=34$",
+    "en": "Find the minimum of x+t²/x for x>0.\n$t=34$"
+   },
+   "answer": {
+    "zh": "所求值為 68。",
+    "en": "The requested value is 68."
+   },
+   "steps": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f'=0\\Rightarrow x=34$",
+     "en": "Apply the stated relation and retain its conditions.\n$f'=0\\Rightarrow x=34$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f''=2312/x^3>0$",
+     "en": "Apply the stated relation and retain its conditions.\n$f''=2312/x^3>0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$f(34)=68$",
+     "en": "Apply the stated relation and retain its conditions.\n$f(34)=68$"
+    },
+    {
+     "zh": "負的駐點解不在正數定義域內。",
+     "en": "The negative critical solution is outside the positive domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先對指定函數求導，再代入指定值。",
+     "en": "Differentiate the specified function and substitute only after differentiating."
+    },
+    {
+     "zh": "使用此中間關係式。\n$f\\prime(x)=1-t^2/x^2$",
+     "en": "Use this intermediate relation.\n$f\\prime(x)=1-t^2/x^2$"
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "一元函數的導數及其應用：混合複習",
+    "en": "Derivatives and their applications: mixed review"
+   },
+   "body": {
+    "zh": "不依賴題目排列提示，綜合運用本章知識。",
+    "en": "Connect the chapter skills without relying on the order of the exercises."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較成立的方法，並標示各自條件。",
+    "en": "Compare valid methods and annotate their conditions."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "x³ 在 0 有極值嗎？",
+    "en": "Does x³ have an extremum at 0?"
+   },
+   "steps": [
+    {
+     "zh": "導數 3x² 在兩側都正，無變號。",
+     "en": "The derivative 3x² is positive on both sides."
+    },
+    {
+     "zh": "任意小鄰域都有正值和負值，0 既非最大亦非最小。",
+     "en": "Every neighbourhood has both signs, ruling out either extremum."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n導數 3x² 在兩側都正，無變號。\n任意小鄰域都有正值和負值，0 既非最大亦非最小。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe derivative 3x² is positive on both sides.\nEvery neighbourhood has both signs, ruling out either extremum."
+   }
+  },
+  {
+   "title": {
+    "zh": "同一高度",
+    "en": "Same height"
+   },
+   "body": {
+    "zh": "選取一點。附近是否還有另一個輸入，給出同一個函數值？",
+    "en": "Choose a point. Is there another nearby input with the same function value?"
+   },
+   "steps": [
+    {
+     "zh": "沿水平方向檢查其他交點，再以代數核對。",
+     "en": "Look along the horizontal line for other intersections. Verify algebraically."
+    }
+   ],
+   "notes": {
+    "zh": "比較局部與整個定義域。有限視窗不足以證明單調性。",
+    "en": "Compare local and global behaviour. A finite plot alone cannot prove monotonicity."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "x^3",
+    "params": [],
+    "probe": true,
+    "x": 0
+   }
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "x³ 在 0 有極值嗎？\n0 是駐點。",
+    "en": "Does x³ have an extremum at 0?\nZero is a stationary point."
+   },
+   "steps": [
+    {
+     "zh": "導數在該點為零。",
+     "en": "The derivative there vanishes."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n導數在該點為零。",
+    "en": "True\nThe derivative there vanishes."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 導數在該點為零。",
+      "en": "Correct. The derivative there vanishes."
+     },
+     {
+      "zh": "再檢查條件。 導數在該點為零。",
+      "en": "Recheck the conditions. The derivative there vanishes."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 1",
+    "en": "Foundation · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "review-s2-5-number-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 2",
+    "en": "Foundation · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "review-s2-5-number-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 3",
+    "en": "Foundation · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "review-s2-5-written-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "review-s2-5-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "review-s2-5-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "review-s2-5-number-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 7",
+    "en": "Practice · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "review-s2-5-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "review-s2-5-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "review-s2-5-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "review-s2-5-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "review-s2-5-number-11"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 12",
+    "en": "Practice · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "review-s2-5-number-12"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 13",
+    "en": "Transfer · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "review-s2-5-number-13"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 14",
+    "en": "Transfer · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。",
+    "en": "Differentiate the specified function and substitute only after differentiating."
+   },
+   "questionId": "review-s2-5-number-14"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 15",
+    "en": "Exit check · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先對指定函數求導，再代入指定值。\n分別檢核方法、條件、推理與結果解釋。",
+    "en": "Differentiate the specified function and substitute only after differentiating.\nCheck the method, conditions, reasoning and interpretation separately."
+   },
+   "questionId": "review-s2-5-number-15"
+  }
+ ]
+}

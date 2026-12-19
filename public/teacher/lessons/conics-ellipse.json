@@ -1,0 +1,1125 @@
+{
+ "id": "conics-ellipse",
+ "chapter": "s1-3",
+ "kind": "skill",
+ "title": {
+  "zh": "橢圓：定義、軸與限制",
+  "en": "Ellipse: definition, axes and constraints"
+ },
+ "path": "teaching/senior-math/skills/conics-ellipse/",
+ "count": 15,
+ "summary": {
+  "zh": "由距離和建立橢圓，辨認長軸方向，分辨真正橢圓與邊界軌跡。",
+  "en": "Build an ellipse from a distance sum, identify its major direction and distinguish a genuine ellipse from boundary loci."
+ },
+ "parents": [
+  "s1-3-1"
+ ],
+ "questions": [
+  {
+   "id": "skill-conics-ellipse-example-1",
+   "number": 1,
+   "lessonId": "conics-ellipse",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "辨認長軸、焦點及離心率。\n$\\frac{x^2}{25}+\\frac{y^2}{9}=1$",
+    "en": "Identify the major axis, foci and eccentricity.\n$\\frac{x^2}{25}+\\frac{y^2}{9}=1$"
+   },
+   "answer": {
+    "zh": "水平長軸；焦點(±4,0)；e=4/5。",
+    "en": "Horizontal major axis; foci (±4,0); e=4/5."
+   },
+   "steps": [
+    {
+     "zh": "長半軸沿x，長5；短半軸長3。\n$c^2=25-9=16$",
+     "en": "The major semiaxis is 5 along x; the minor is 3.\n$c^2=25-9=16$"
+    },
+    {
+     "zh": "定位對稱焦點，並以c除以a。\n$F=(\\pm4,0),\\ e=4/5$",
+     "en": "Locate the symmetric foci and divide c by a.\n$F=(\\pm4,0),\\ e=4/5$"
+    },
+    {
+     "zh": "分母是半軸平方，不是全軸長。",
+     "en": "The denominator is a squared semiaxis, not a full axis length."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較分母。",
+     "en": "Compare the denominators."
+    },
+    {
+     "zh": "焦距平方為其正差。",
+     "en": "The focal square is their positive difference."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "水平長軸；焦點(±4,0)；e=4/5。",
+     "en": "Horizontal major axis; foci (±4,0); e=4/5."
+    },
+    {
+     "zh": "分母是半軸平方，不是全軸長。",
+     "en": "The denominator is a squared semiaxis, not a full axis length."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-ellipse-example-2",
+   "number": 2,
+   "lessonId": "conics-ellipse",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "橢圓焦點為(±3,0)，到兩焦點的距離和為10。求方程。",
+    "en": "An ellipse has foci (±3,0) and distance sum 10. Derive its equation."
+   },
+   "answer": {
+    "zh": "x²/25+y²/16=1。",
+    "en": "x²/25+y²/16=1."
+   },
+   "steps": [
+    {
+     "zh": "讀出a=5、c=3。\n$b^2=25-9=16$",
+     "en": "Read a=5 and c=3.\n$b^2=25-9=16$"
+    },
+    {
+     "zh": "使用水平長軸形式。\n$x^2/25+y^2/16=1$",
+     "en": "Use the horizontal-major-axis form.\n$x^2/25+y^2/16=1$"
+    },
+    {
+     "zh": "取a=10會令距離和加倍。",
+     "en": "Using a=10 would double the intended distance sum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "距離和等於2a。",
+     "en": "The distance sum equals 2a."
+    },
+    {
+     "zh": "用b²=a²−c²。",
+     "en": "Use b²=a²−c²."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "x²/25+y²/16=1。",
+     "en": "x²/25+y²/16=1."
+    },
+    {
+     "zh": "取a=10會令距離和加倍。",
+     "en": "Using a=10 would double the intended distance sum."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-ellipse-example-3",
+   "number": 3,
+   "lessonId": "conics-ellipse",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求橢圓上一點到右焦點的最大距離。\n$x^2/25+y^2/9=1$",
+    "en": "Find the greatest possible distance from a point on this ellipse to its right focus.\n$x^2/25+y^2/9=1$"
+   },
+   "answer": {
+    "zh": "最大9，在(−5,0)取得。",
+    "en": "Maximum 9 at (−5,0)."
+   },
+   "steps": [
+    {
+     "zh": "此處a=5、c=4，且−5≤x≤5。\n$r=5-4x/5$",
+     "en": "Here a=5,c=4 and −5≤x≤5.\n$r=5-4x/5$"
+    },
+    {
+     "zh": "最小x給最大r。\n$r_{\\max}=5+4=9$",
+     "en": "The minimum x gives the maximum r.\n$r_{\\max}=5+4=9$"
+    },
+    {
+     "zh": "焦距和10不等於任一單獨焦距。",
+     "en": "The focal sum 10 is not either individual focal distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "最遠頂點在長軸另一端。",
+     "en": "The farthest vertex is on the opposite end of the major axis."
+    },
+    {
+     "zh": "使用焦距關係r=a−ex。",
+     "en": "Use the focal-distance relation r=a−ex."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-ellipse-number-4",
+   "number": 4,
+   "lessonId": "conics-ellipse",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求中心至焦點距離c。\n$x^2/16+y^2/7=1$",
+    "en": "Find c, the centre-to-focus distance.\n$x^2/16+y^2/7=1$"
+   },
+   "answer": {
+    "zh": "c=3。",
+    "en": "c=3."
+   },
+   "steps": [
+    {
+     "zh": "用橢圓關係。\n$c^2=16-7=9$",
+     "en": "Use the ellipse relation.\n$c^2=16-7=9$"
+    },
+    {
+     "zh": "取正平方根。\n$c=3$",
+     "en": "Take the positive root.\n$c=3$"
+    },
+    {
+     "zh": "相加關係屬雙曲線。",
+     "en": "The plus relation belongs to a hyperbola."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把半軸平方相減。",
+     "en": "Subtract the squared semiaxes."
+    },
+    {
+     "zh": "c為正。",
+     "en": "c is positive."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-ellipse-written-5",
+   "number": 5,
+   "lessonId": "conics-ellipse",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求垂直橢圓的焦點。\n$x^2/9+y^2/25=1$",
+    "en": "Find the foci of the vertical ellipse.\n$x^2/9+y^2/25=1$"
+   },
+   "answer": {
+    "zh": "(0,±4)。",
+    "en": "(0,±4)."
+   },
+   "steps": [
+    {
+     "zh": "求c²。\n$c^2=25-9=16$",
+     "en": "Calculate c².\n$c^2=25-9=16$"
+    },
+    {
+     "zh": "把焦點置於原點兩側。\n$F_1=(0,-4),\\ F_2=(0,4)$",
+     "en": "Place the foci about the origin.\n$F_1=(0,-4),\\ F_2=(0,4)$"
+    },
+    {
+     "zh": "x不會自動代表長軸方向。",
+     "en": "The letter x does not automatically indicate the major axis."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "較大分母在y²下。",
+     "en": "The larger denominator is under y²."
+    },
+    {
+     "zh": "把c放在垂直軸。",
+     "en": "Place c on the vertical axis."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "(0,±4)。",
+     "en": "(0,±4)."
+    },
+    {
+     "zh": "x不會自動代表長軸方向。",
+     "en": "The letter x does not automatically indicate the major axis."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-ellipse-number-6",
+   "number": 6,
+   "lessonId": "conics-ellipse",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求到兩焦點距離之和的常數。\n$x^2/36+y^2/20=1$",
+    "en": "Find the constant sum of focal distances.\n$x^2/36+y^2/20=1$"
+   },
+   "answer": {
+    "zh": "12。",
+    "en": "12."
+   },
+   "steps": [
+    {
+     "zh": "長半軸為√36。\n$a=6$",
+     "en": "The major semiaxis is √36.\n$a=6$"
+    },
+    {
+     "zh": "用焦點定義。\n$r_1+r_2=2a=12$",
+     "en": "Use the focal definition.\n$r_1+r_2=2a=12$"
+    },
+    {
+     "zh": "距離和不隨橢圓上的點而變。",
+     "en": "The sum is independent of the point on the ellipse."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "讀出長半軸。",
+     "en": "Read the major semiaxis."
+    },
+    {
+     "zh": "定義距離和為其兩倍。",
+     "en": "The defining sum is twice it."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-ellipse-number-7",
+   "number": 7,
+   "lessonId": "conics-ellipse",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "點(3,y)在橢圓上，求y²。\n$x^2/25+y^2/16=1$",
+    "en": "The point (3,y) lies on the ellipse. Find y².\n$x^2/25+y^2/16=1$"
+   },
+   "answer": {
+    "zh": "y²=256/25。",
+    "en": "y²=256/25."
+   },
+   "steps": [
+    {
+     "zh": "整理剩下的分數。\n$y^2/16=1-9/25=16/25$",
+     "en": "Rearrange the residual fraction.\n$y^2/16=1-9/25=16/25$"
+    },
+    {
+     "zh": "乘以分母。\n$y^2=256/25$",
+     "en": "Multiply by the denominator.\n$y^2=256/25$"
+    },
+    {
+     "zh": "y可有兩個符號，但平方唯一。",
+     "en": "Both signs of y are possible; its square is unique."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "代入x=3。",
+     "en": "Substitute x=3."
+    },
+    {
+     "zh": "選符號前先求y²。",
+     "en": "Solve for y² before choosing a sign."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-ellipse-written-8",
+   "number": 8,
+   "lessonId": "conics-ellipse",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "哪些k使軌跡為非圓且非退化的橢圓？\n$x^2/9+y^2/k=1$",
+    "en": "For which k is the locus a noncircular, nondegenerate ellipse?\n$x^2/9+y^2/k=1$"
+   },
+   "answer": {
+    "zh": "k>0且k≠9。",
+    "en": "k>0 and k≠9."
+   },
+   "steps": [
+    {
+     "zh": "排除零及負k。\n$k>0$",
+     "en": "Exclude zero and negative k.\n$k>0$"
+    },
+    {
+     "zh": "排除圓，但容許兩種長軸方向。\n$k\\ne9$",
+     "en": "Exclude the circle while permitting either major-axis direction.\n$k\\ne9$"
+    },
+    {
+     "zh": "k>9亦為橢圓，只是長軸垂直。",
+     "en": "k>9 is also an ellipse; it simply has a vertical major axis."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩分母須為正。",
+     "en": "Both denominators must be positive."
+    },
+    {
+     "zh": "分母相等得到圓。",
+     "en": "Equal denominators give a circle."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "k>0且k≠9。",
+     "en": "k>0 and k≠9."
+    },
+    {
+     "zh": "k>9亦為橢圓，只是長軸垂直。",
+     "en": "k>9 is also an ellipse; it simply has a vertical major axis."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-ellipse-number-9",
+   "number": 9,
+   "lessonId": "conics-ellipse",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求離心率。\n$x^2/100+y^2/36=1$",
+    "en": "Find the eccentricity.\n$x^2/100+y^2/36=1$"
+   },
+   "answer": {
+    "zh": "e=4/5。",
+    "en": "e=4/5."
+   },
+   "steps": [
+    {
+     "zh": "求焦距。\n$c=\\sqrt{100-36}=8$",
+     "en": "Find the focal distance.\n$c=\\sqrt{100-36}=8$"
+    },
+    {
+     "zh": "除以長半軸。\n$e=8/10=4/5$",
+     "en": "Divide by the major semiaxis.\n$e=8/10=4/5$"
+    },
+    {
+     "zh": "非圓橢圓滿足0<e<1。",
+     "en": "For a noncircular ellipse, 0<e<1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先求c，再相除。",
+     "en": "Find c before dividing."
+    },
+    {
+     "zh": "用c/a，不是b/a。",
+     "en": "Use c/a, not b/a."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-ellipse-written-10",
+   "number": 10,
+   "lessonId": "conics-ellipse",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求中心、長軸頂點及焦點。\n$(x-2)^2/16+(y+1)^2/7=1$",
+    "en": "Find the centre, major-axis vertices and foci.\n$(x-2)^2/16+(y+1)^2/7=1$"
+   },
+   "answer": {
+    "zh": "中心(2,−1)；長軸頂點(−2,−1)、(6,−1)；焦點(−1,−1)、(5,−1)。",
+    "en": "Centre (2,−1); major-axis vertices (−2,−1),(6,−1); foci (−1,−1),(5,−1)."
+   },
+   "steps": [
+    {
+     "zh": "中心(2,−1)，a=4。\n$V=(2\\pm4,-1)$",
+     "en": "The centre is (2,−1), with a=4.\n$V=(2\\pm4,-1)$"
+    },
+    {
+     "zh": "一致平移兩焦點。\n$F=(2\\pm3,-1)$",
+     "en": "Translate both foci consistently.\n$F=(2\\pm3,-1)$"
+    },
+    {
+     "zh": "y+1表示中心的y=−1。",
+     "en": "The sign in y+1 places the centre at y=−1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認平移中心，再讀參數。",
+     "en": "Subtract the centre shift before reading parameters."
+    },
+    {
+     "zh": "焦距為3。",
+     "en": "The focal distance is 3."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "中心(2,−1)；長軸頂點(−2,−1)、(6,−1)；焦點(−1,−1)、(5,−1)。",
+     "en": "Centre (2,−1); major-axis vertices (−2,−1),(6,−1); foci (−1,−1),(5,−1)."
+    },
+    {
+     "zh": "y+1表示中心的y=−1。",
+     "en": "The sign in y+1 places the centre at y=−1."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-ellipse-written-11",
+   "number": 11,
+   "lessonId": "conics-ellipse",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "焦點為(−3,0)、(3,0)，焦距和為6。軌跡是非退化橢圓嗎？描述它。",
+    "en": "The foci are (−3,0),(3,0), and the focal-distance sum is 6. Is the locus a nondegenerate ellipse? Describe it."
+   },
+   "answer": {
+    "zh": "閉線段−3≤x≤3、y=0，不是非退化橢圓。",
+    "en": "The closed segment −3≤x≤3,y=0, not a nondegenerate ellipse."
+   },
+   "steps": [
+    {
+     "zh": "等號迫使點位於連焦點線段上。\n$r_1+r_2=|F_1F_2|$",
+     "en": "Equality forces the point onto the segment joining the foci.\n$r_1+r_2=|F_1F_2|$"
+    },
+    {
+     "zh": "該閉線段上每點均有指定距離和。",
+     "en": "Every point of that closed segment has the required sum."
+    },
+    {
+     "zh": "真正橢圓要求距離和嚴格大於焦點間距。",
+     "en": "A genuine ellipse needs the distance sum strictly larger than the focal separation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "距離和等於兩焦點間距。",
+     "en": "The sum equals the distance between foci."
+    },
+    {
+     "zh": "使用三角不等式的等號情況。",
+     "en": "Use the equality case of the triangle inequality."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "閉線段−3≤x≤3、y=0，不是非退化橢圓。",
+     "en": "The closed segment −3≤x≤3,y=0, not a nondegenerate ellipse."
+    },
+    {
+     "zh": "真正橢圓要求距離和嚴格大於焦點間距。",
+     "en": "A genuine ellipse needs the distance sum strictly larger than the focal separation."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-ellipse-written-12",
+   "number": 12,
+   "lessonId": "conics-ellipse",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求橢圓上3x+4y的最大值，並給出取等點。\n$x^2/4+y^2/9=1$",
+    "en": "Find the maximum of 3x+4y on the ellipse, and give an attaining point.\n$x^2/4+y^2/9=1$"
+   },
+   "answer": {
+    "zh": "最大6√5，在(2/√5,6/√5)取得。",
+    "en": "Maximum 6√5 at (2/√5,6/√5)."
+   },
+   "steps": [
+    {
+     "zh": "設u＝x/2、v＝y/3，則u²＋v²＝1；目標變成與(6,12)的數量積。\n$3x+4y=6u+12v\\le\\sqrt{180}=6\\sqrt5$",
+     "en": "Set u=x/2 and v=y/3, so u²+v²=1; the objective becomes a dot product with (6,12).\n$3x+4y=6u+12v\\le\\sqrt{180}=6\\sqrt5$"
+    },
+    {
+     "zh": "等號要求單位方向相同。\n$(u,v)=(1/\\sqrt5,2/\\sqrt5)$",
+     "en": "Equality requires parallel unit directions.\n$(u,v)=(1/\\sqrt5,2/\\sqrt5)$"
+    },
+    {
+     "zh": "分別取3x及4y最大值，會得到不可達到的角點。",
+     "en": "Bounding 3x and 4y separately gives an unattainable corner."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "令x=2u、y=3v，則u²+v²=1。",
+     "en": "Set x=2u,y=3v with u²+v²=1."
+    },
+    {
+     "zh": "在伸縮坐標中使用數量積上界。",
+     "en": "Apply the dot-product bound in scaled coordinates."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "最大6√5，在(2/√5,6/√5)取得。",
+     "en": "Maximum 6√5 at (2/√5,6/√5)."
+    },
+    {
+     "zh": "分別取3x及4y最大值，會得到不可達到的角點。",
+     "en": "Bounding 3x and 4y separately gives an unattainable corner."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-ellipse-written-13",
+   "number": 13,
+   "lessonId": "conics-ellipse",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "P到(±3,0)的距離和為10，且在x=0的上半平面。求P，再解釋把距離和改為5為何軌跡為空。",
+    "en": "P has distance sum 10 to (±3,0) and lies above the x-axis at x=0. Find P, then explain why replacing sum 10 by 5 makes the locus empty."
+   },
+   "answer": {
+    "zh": "P=(0,4)；距離和5的軌跡為空。",
+    "en": "P=(0,4); the sum-5 locus is empty."
+   },
+   "steps": [
+    {
+     "zh": "每距離為5，因此y²+9=25。\n$P=(0,4)$",
+     "en": "Each distance is 5, so y²+9=25.\n$P=(0,4)$"
+    },
+    {
+     "zh": "兩焦距和至少等於焦點間距。\n$r_1+r_2\\ge6>5$",
+     "en": "Any two focal distances sum to at least the focal separation.\n$r_1+r_2\\ge6>5$"
+    },
+    {
+     "zh": "寫出貌似標準方程，不保證幾何軌跡可行。",
+     "en": "Writing a standard-looking equation does not guarantee a geometrically possible locus."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "x=0時兩距離相等。",
+     "en": "At x=0 both distances are equal."
+    },
+    {
+     "zh": "比較距離和5與焦點間距6。",
+     "en": "Compare the proposed sum 5 with focal separation 6."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "P=(0,4)；距離和5的軌跡為空。",
+     "en": "P=(0,4); the sum-5 locus is empty."
+    },
+    {
+     "zh": "寫出貌似標準方程，不保證幾何軌跡可行。",
+     "en": "Writing a standard-looking equation does not guarantee a geometrically possible locus."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-conics-ellipse-1",
+   "number": 14,
+   "lessonId": "conics-ellipse",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "對x²/9+y²/25=1，選出長半軸長。\nA. $3$\nB. $5$\nC. $9$\nD. $25$",
+    "en": "Choose the major semiaxis length for x²/9+y²/25=1.\nA. $3$\nB. $5$\nC. $9$\nD. $25$"
+   },
+   "answer": {
+    "zh": "B：5。",
+    "en": "B: 5."
+   },
+   "steps": [
+    {
+     "zh": "比較9及25。\n$a^2=25$",
+     "en": "Compare 9 and 25.\n$a^2=25$"
+    },
+    {
+     "zh": "把平方長度轉成長度。\n$a=5$",
+     "en": "Convert squared length to length.\n$a=5$"
+    },
+    {
+     "zh": "全長軸的長度則為10。",
+     "en": "A full major axis would have length 10."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "較大分母辨認長軸。",
+     "en": "The larger denominator identifies the major axis."
+    },
+    {
+     "zh": "取其平方根。",
+     "en": "Take its square root."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-conics-ellipse-2",
+   "number": 15,
+   "lessonId": "conics-ellipse",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "對x²/25+y²/9=1，選出c²。\nA. $34$\nB. $16$\nC. $4$\nD. $25$",
+    "en": "Choose c² for x²/25+y²/9=1.\nA. $34$\nB. $16$\nC. $4$\nD. $25$"
+   },
+   "answer": {
+    "zh": "B：16。",
+    "en": "B: 16."
+   },
+   "steps": [
+    {
+     "zh": "使用焦距關係。\n$c^2=a^2-b^2$",
+     "en": "Apply the focal relation.\n$c^2=a^2-b^2$"
+    },
+    {
+     "zh": "計算差。\n$25-9=16$",
+     "en": "Calculate the difference.\n$25-9=16$"
+    },
+    {
+     "zh": "焦點位於長軸頂點內側。",
+     "en": "The focus lies inside the major vertex."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "此為兩平方項相加的橢圓。",
+     "en": "This is an ellipse with positive squared terms."
+    },
+    {
+     "zh": "長半軸平方減短半軸平方。",
+     "en": "Subtract minor from major squared semiaxis."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "橢圓：定義、軸與限制",
+    "en": "Ellipse: definition, axes and constraints"
+   },
+   "body": {
+    "zh": "連結焦點定義與a²＝b²＋c²。",
+    "en": "Relate the focal definition to a²=b²+c²."
+   },
+   "steps": [
+    {
+     "zh": "閱讀平移及直長軸橢圓，不混淆分母與長度。",
+     "en": "Read translated and vertical ellipses without confusing denominators with lengths."
+    },
+    {
+     "zh": "用縮放求線性量最值，並檢查軌跡可行性。",
+     "en": "Use scaling to optimize a linear quantity and test locus feasibility."
+    }
+   ],
+   "notes": {
+    "zh": "分三行比較距離和小於、等於及大於焦點距離。\n先縮放x＝2U、y＝3V，再估計3x＋4y。",
+    "en": "Use three rows: sum below, equal to, and above the focal separation.\nScale x=2U,y=3V before bounding 3x+4y."
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "較大分母辨認長軸。",
+    "en": "The larger denominator identifies the major axis."
+   },
+   "questionId": "diagnostic-conics-ellipse-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "此為兩平方項相加的橢圓。",
+    "en": "This is an ellipse with positive squared terms."
+   },
+   "questionId": "diagnostic-conics-ellipse-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "預測兩半軸大小交換時焦點落在哪一軸。",
+    "en": "Predict which axis contains the foci when the two semiaxis controls exchange size."
+   },
+   "steps": [
+    {
+     "zh": "焦點距離由半軸平方差求得；半軸為零時顯示邊界線段。",
+     "en": "The focal separation is computed from the difference of squared semiaxes; a zero semiaxis is shown as a boundary segment."
+    }
+   ],
+   "notes": {
+    "zh": "先把半軸畫成實際長度，再計算c²。",
+    "en": "Draw semiaxes as actual lengths before calculating c²."
+   }
+  },
+  {
+   "title": {
+    "zh": "定和須大於焦點距離",
+    "en": "A fixed sum is possible only above the focal separation"
+   },
+   "body": {
+    "zh": "定義讓我們在處理兩個根式前，先排除不可能的資料。",
+    "en": "The definition lets us reject impossible data before manipulating two square roots."
+   },
+   "steps": [
+    {
+     "zh": "焦點(±c,0)的非退化橢圓，其距離和2a須大於2c；另一半軸滿足b²＝a²−c²。",
+     "en": "For foci (±c,0), a nondegenerate ellipse has distance sum 2a>2c. Its transverse semiaxis satisfies b²=a²−c²."
+    },
+    {
+     "zh": "長軸頂點的兩焦距和為2a。\n$(a-c)+(a+c)=2a$",
+     "en": "At a major vertex the focal distances add to 2a.\n$(a-c)+(a+c)=2a$"
+    },
+    {
+     "zh": "短軸頂點的兩焦距各為a。\n$b^2+c^2=a^2$",
+     "en": "At a minor vertex each focal distance is a.\n$b^2+c^2=a^2$"
+    }
+   ],
+   "notes": {
+    "zh": "距離和定義↔標準方程↔縮放單位圓。",
+    "en": "Distance-sum definition ↔ standard equation ↔ scaled unit circle."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$x^2/a^2+y^2/b^2=1,\\quad c^2=a^2-b^2$",
+    "en": "$x^2/a^2+y^2/b^2=1,\\quad c^2=a^2-b^2$"
+   },
+   "steps": [
+    {
+     "zh": "計算焦點量時，以a表示較大半軸。",
+     "en": "Use a for the larger semiaxis when naming focal quantities."
+    },
+    {
+     "zh": "兩半軸相等給圓；焦距和等於焦點距離給線段。",
+     "en": "Equal semiaxes give a circle; focal sum equal to separation gives a segment."
+    },
+    {
+     "zh": "焦點距離6時，距離和5不可能；距離和6給線段，不是非退化橢圓。",
+     "en": "For foci separated by 6, a distance sum of 5 is impossible and a sum of 6 gives a segment, not a nondegenerate ellipse."
+    }
+   ],
+   "notes": {
+    "zh": "求得上界後，為何仍要檢查等號能否達到？",
+    "en": "Why must an equality case be checked after finding an upper bound?"
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "橢圓焦點 (±3,0)，距離和 10。求短半軸。",
+    "en": "An ellipse has foci (±3,0) and distance sum 10. Find its minor semiaxis."
+   },
+   "steps": [
+    {
+     "zh": "a = 5、c = 3，故 b² = 25 − 9 = 16，b = 4。",
+     "en": "Use a = 5 and c = 3 to get b² = 16 and b = 4."
+    },
+    {
+     "zh": "在縱軸上兩距離相等，各長 5，構成 3、4、5 三角形。",
+     "en": "On the y-axis both distances are 5, giving a 3–4–5 triangle."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\na = 5、c = 3，故 b² = 25 − 9 = 16，b = 4。\n在縱軸上兩距離相等，各長 5，構成 3、4、5 三角形。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nUse a = 5 and c = 3 to get b² = 16 and b = 4.\nOn the y-axis both distances are 5, giving a 3–4–5 triangle."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較分母。",
+    "en": "Compare the denominators."
+   },
+   "questionId": "skill-conics-ellipse-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "距離和等於2a。",
+    "en": "The distance sum equals 2a."
+   },
+   "questionId": "skill-conics-ellipse-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "最遠頂點在長軸另一端。",
+    "en": "The farthest vertex is on the opposite end of the major axis."
+   },
+   "questionId": "skill-conics-ellipse-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "橢圓焦點 (±3,0)，距離和 10。求短半軸。\n距離和改為 6 時仍有非退化橢圓。",
+    "en": "An ellipse has foci (±3,0) and distance sum 10. Find its minor semiaxis.\nA sum of 6 still gives a nondegenerate ellipse."
+   },
+   "steps": [
+    {
+     "zh": "等於兩焦點距離時只餘連接兩點的線段。",
+     "en": "The sum equals the focal separation, leaving only the connecting segment."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n等於兩焦點距離時只餘連接兩點的線段。\n分母25是半軸平方，故半軸為5。\n較大分母決定長軸，即使它在y²之下。",
+    "en": "False\nThe sum equals the focal separation, leaving only the connecting segment.\nThe denominator 25 represents a squared semiaxis, so the semiaxis is 5.\nThe larger denominator determines the major axis even when it belongs to y²."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 等於兩焦點距離時只餘連接兩點的線段。",
+      "en": "Recheck the conditions. The sum equals the focal separation, leaving only the connecting segment."
+     },
+     {
+      "zh": "答對了。 等於兩焦點距離時只餘連接兩點的線段。",
+      "en": "Correct. The sum equals the focal separation, leaving only the connecting segment."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把半軸平方相減。",
+    "en": "Subtract the squared semiaxes."
+   },
+   "questionId": "skill-conics-ellipse-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "較大分母在y²下。",
+    "en": "The larger denominator is under y²."
+   },
+   "questionId": "skill-conics-ellipse-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "讀出長半軸。",
+    "en": "Read the major semiaxis."
+   },
+   "questionId": "skill-conics-ellipse-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "代入x=3。",
+    "en": "Substitute x=3."
+   },
+   "questionId": "skill-conics-ellipse-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩分母須為正。",
+    "en": "Both denominators must be positive."
+   },
+   "questionId": "skill-conics-ellipse-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先求c，再相除。",
+    "en": "Find c before dividing."
+   },
+   "questionId": "skill-conics-ellipse-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認平移中心，再讀參數。",
+    "en": "Subtract the centre shift before reading parameters."
+   },
+   "questionId": "skill-conics-ellipse-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "距離和等於兩焦點間距。",
+    "en": "The sum equals the distance between foci."
+   },
+   "questionId": "skill-conics-ellipse-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "令x=2u、y=3v，則u²+v²=1。",
+    "en": "Set x=2u,y=3v with u²+v²=1."
+   },
+   "questionId": "skill-conics-ellipse-written-12"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "找出圓的設定，解釋重合焦點為何仍符合距離和定義。",
+    "en": "Find the circular setting, then explain why its coincident foci still satisfy the distance-sum definition."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "對焦點(±3,0)，分類距離和5、6及10的軌跡。",
+    "en": "Classify distance sums 5, 6 and 10 for foci at (±3,0)."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "x=0時兩距離相等。\n評核軸方向、正長度條件及可達等號。示例：U²＋V²＝1時，6U＋12V≤√180，等號決定最大值點。",
+    "en": "At x=0 both distances are equal.\nCredit axis identification, positive-length conditions and an attainable equality case. Sample: 6U+12V≤√180 with U²+V²=1; equality fixes the maximizing point."
+   },
+   "questionId": "skill-conics-ellipse-written-13"
+  }
+ ]
+}

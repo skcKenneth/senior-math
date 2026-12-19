@@ -1,0 +1,882 @@
+{
+ "id": "sup-euclidean-circles",
+ "chapter": "supplement",
+ "kind": "lesson",
+ "title": {
+  "zh": "平面圖形及圓幾何定理",
+  "en": "Euclidean figures and circle theorems"
+ },
+ "path": "teaching/senior-math/lessons/sup-euclidean-circles/",
+ "count": 13,
+ "summary": {
+  "zh": "用有標示的點及相應弧，運用相似、角度及圓幾何定理。",
+  "en": "Use similarity, angle and circle theorems with labeled points and compatible arcs."
+ },
+ "questions": [
+  {
+   "id": "sup-euclidean-circles-example-1",
+   "number": 1,
+   "lessonId": "sup-euclidean-circles",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "凸多邊形有 t+3 條邊。求內角和（度）。\n$t=2$",
+    "en": "A convex polygon has t+3 sides. Find its interior-angle sum in degrees.\n$t=2$"
+   },
+   "answer": {
+    "zh": "所求值為 540。",
+    "en": "The requested value is 540."
+   },
+   "steps": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S=(5-2)180=540$",
+     "en": "Apply the stated relation and retain its conditions.\n$S=(5-2)180=540$"
+    },
+    {
+     "zh": "由一個頂點劃分會得到 n−2 個三角形。",
+     "en": "Triangulation from one vertex gives n−2 triangles."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S=(n-2)180^\\circ$",
+     "en": "Use this intermediate relation.\n$S=(n-2)180^\\circ$"
+    }
+   ]
+  },
+  {
+   "id": "sup-euclidean-circles-example-2",
+   "number": 2,
+   "lessonId": "sup-euclidean-circles",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "圓內接四邊形某內角為 a°。求其對角。\n$a=23$",
+    "en": "A cyclic quadrilateral has one interior angle a°. Find its opposite interior angle.\n$a=23$"
+   },
+   "answer": {
+    "zh": "所求值為 157。",
+    "en": "The requested value is 157."
+   },
+   "steps": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\beta=180-23=157^\\circ$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\beta=180-23=157^\\circ$"
+    },
+    {
+     "zh": "所求為對角，不是鄰角。",
+     "en": "It is the opposite angle, not an adjacent angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "對角之和為180°。",
+     "en": "Opposite angles sum to 180°."
+    }
+   ]
+  },
+  {
+   "id": "sup-euclidean-circles-example-3",
+   "number": 3,
+   "lessonId": "sup-euclidean-circles",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "半徑5t 的圓，弦到圓心距離為3t。求弦長。\n$t=4$",
+    "en": "A chord of a circle radius 5t is distance 3t from the center. Find its length.\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求值為 32。",
+    "en": "The requested value is 32."
+   },
+   "steps": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(L/2)^2=(20)^2-(12)^2=256$",
+     "en": "Apply the stated relation and retain its conditions.\n$(L/2)^2=(20)^2-(12)^2=256$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$L=32=32$",
+     "en": "Apply the stated relation and retain its conditions.\n$L=32=32$"
+    },
+    {
+     "zh": "直角三角形計算先得到半弦長。",
+     "en": "The right-triangle calculation gives half the chord first."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "圓心到弦的垂線平分此弦。",
+     "en": "The perpendicular from center bisects the chord."
+    }
+   ]
+  },
+  {
+   "id": "sup-euclidean-circles-number-4",
+   "number": 4,
+   "lessonId": "sup-euclidean-circles",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "凸多邊形有 t+3 條邊。求內角和（度）。\n$t=5$",
+    "en": "A convex polygon has t+3 sides. Find its interior-angle sum in degrees.\n$t=5$"
+   },
+   "answer": {
+    "zh": "所求值為 1080。",
+    "en": "The requested value is 1080."
+   },
+   "steps": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S=(8-2)180=1080$",
+     "en": "Apply the stated relation and retain its conditions.\n$S=(8-2)180=1080$"
+    },
+    {
+     "zh": "由一個頂點劃分會得到 n−2 個三角形。",
+     "en": "Triangulation from one vertex gives n−2 triangles."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S=(n-2)180^\\circ$",
+     "en": "Use this intermediate relation.\n$S=(n-2)180^\\circ$"
+    }
+   ]
+  },
+  {
+   "id": "sup-euclidean-circles-number-5",
+   "number": 5,
+   "lessonId": "sup-euclidean-circles",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "直角三角形兩直角邊為3t、4t。求斜邊。\n$t=6$",
+    "en": "A right triangle has legs 3t,4t. Find the hypotenuse.\n$t=6$"
+   },
+   "answer": {
+    "zh": "所求值為 30。",
+    "en": "The requested value is 30."
+   },
+   "steps": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$c=5(6)=30$",
+     "en": "Apply the stated relation and retain its conditions.\n$c=5(6)=30$"
+    },
+    {
+     "zh": "畢氏定理用於直角兩側的邊及其對面的斜邊。",
+     "en": "Pythagoras applies to the legs opposite the right angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "使用此中間關係式。\n$c^2=(3t)^2+(4t)^2$",
+     "en": "Use this intermediate relation.\n$c^2=(3t)^2+(4t)^2$"
+    }
+   ]
+  },
+  {
+   "id": "sup-euclidean-circles-number-6",
+   "number": 6,
+   "lessonId": "sup-euclidean-circles",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "相似三角形邊長比2:3，較小面積為4t。求較大面積。\n$t=7$",
+    "en": "Similar triangles have length ratio 2:3. The smaller area is 4t. Find the larger area.\n$t=7$"
+   },
+   "answer": {
+    "zh": "所求值為 63。",
+    "en": "The requested value is 63."
+   },
+   "steps": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A_{\\rm large}=4(7)\\cdot9/4=63$",
+     "en": "Apply the stated relation and retain its conditions.\n$A_{\\rm large}=4(7)\\cdot9/4=63$"
+    },
+    {
+     "zh": "面積比為對應邊長比的平方。",
+     "en": "Area ratios square the corresponding length ratio."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "面積比為 (2/3)²。",
+     "en": "Area ratio=(2/3)^2"
+    }
+   ]
+  },
+  {
+   "id": "sup-euclidean-circles-number-7",
+   "number": 7,
+   "lessonId": "sup-euclidean-circles",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "圓心角對應小弧為2a°，求對應同一小弧的圓周角。\n$a=28$",
+    "en": "A central angle subtends a minor arc of 2a°. Find an inscribed angle subtending that same arc.\n$a=28$"
+   },
+   "answer": {
+    "zh": "所求值為 28。",
+    "en": "The requested value is 28."
+   },
+   "steps": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\angle=56/2=28^\\circ$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\angle=56/2=28^\\circ$"
+    },
+    {
+     "zh": "該角必須對應題目所述同一弧。",
+     "en": "The angle must subtend the stated same arc."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\angle_{\\rm inscribed}=\\angle_{\\rm central}/2$",
+     "en": "Use this intermediate relation.\n$\\angle_{\\rm inscribed}=\\angle_{\\rm central}/2$"
+    }
+   ]
+  },
+  {
+   "id": "sup-euclidean-circles-number-8",
+   "number": 8,
+   "lessonId": "sup-euclidean-circles",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "圓心角對應小弧為2a°，求對應同一小弧的圓周角。\n$a=29$",
+    "en": "A central angle subtends a minor arc of 2a°. Find an inscribed angle subtending that same arc.\n$a=29$"
+   },
+   "answer": {
+    "zh": "所求值為 29。",
+    "en": "The requested value is 29."
+   },
+   "steps": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\angle=58/2=29^\\circ$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\angle=58/2=29^\\circ$"
+    },
+    {
+     "zh": "該角必須對應題目所述同一弧。",
+     "en": "The angle must subtend the stated same arc."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\angle_{\\rm inscribed}=\\angle_{\\rm central}/2$",
+     "en": "Use this intermediate relation.\n$\\angle_{\\rm inscribed}=\\angle_{\\rm central}/2$"
+    }
+   ]
+  },
+  {
+   "id": "sup-euclidean-circles-number-9",
+   "number": 9,
+   "lessonId": "sup-euclidean-circles",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "圓內接四邊形某內角為 a°。求其對角。\n$a=30$",
+    "en": "A cyclic quadrilateral has one interior angle a°. Find its opposite interior angle.\n$a=30$"
+   },
+   "answer": {
+    "zh": "所求值為 150。",
+    "en": "The requested value is 150."
+   },
+   "steps": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\beta=180-30=150^\\circ$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\beta=180-30=150^\\circ$"
+    },
+    {
+     "zh": "所求為對角，不是鄰角。",
+     "en": "It is the opposite angle, not an adjacent angle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "對角之和為180°。",
+     "en": "Opposite angles sum to 180°."
+    }
+   ]
+  },
+  {
+   "id": "sup-euclidean-circles-number-10",
+   "number": 10,
+   "lessonId": "sup-euclidean-circles",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "半徑 t 的圓，扇形角為 π/3 弧度。求扇形面積。\n$t=11$",
+    "en": "A circle of radius t has a sector angle π/3 radians. Find its sector area.\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求值為 63.3554518474。",
+    "en": "The requested value is 63.3554518474."
+   },
+   "steps": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A=121\\pi/6$",
+     "en": "Apply the stated relation and retain its conditions.\n$A=121\\pi/6$"
+    },
+    {
+     "zh": "此公式要求弧度，且面積隨半徑平方變化。",
+     "en": "The radian formula requires radians, and area scales with radius squared."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "使用此中間關係式。\n$A=r^2\\theta/2$",
+     "en": "Use this intermediate relation.\n$A=r^2\\theta/2$"
+    }
+   ]
+  },
+  {
+   "id": "sup-euclidean-circles-number-11",
+   "number": 11,
+   "lessonId": "sup-euclidean-circles",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "半徑5t 的圓，弦到圓心距離為3t。求弦長。\n$t=12$",
+    "en": "A chord of a circle radius 5t is distance 3t from the center. Find its length.\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求值為 96。",
+    "en": "The requested value is 96."
+   },
+   "steps": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(L/2)^2=(60)^2-(36)^2=2304$",
+     "en": "Apply the stated relation and retain its conditions.\n$(L/2)^2=(60)^2-(36)^2=2304$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$L=96=96$",
+     "en": "Apply the stated relation and retain its conditions.\n$L=96=96$"
+    },
+    {
+     "zh": "直角三角形計算先得到半弦長。",
+     "en": "The right-triangle calculation gives half the chord first."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "圓心到弦的垂線平分此弦。",
+     "en": "The perpendicular from center bisects the chord."
+    }
+   ]
+  },
+  {
+   "id": "sup-euclidean-circles-number-12",
+   "number": 12,
+   "lessonId": "sup-euclidean-circles",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "半徑 t 的圓，扇形角為 π/3 弧度。求扇形面積。\n$t=13$",
+    "en": "A circle of radius t has a sector angle π/3 radians. Find its sector area.\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求值為 88.4881930761。",
+    "en": "The requested value is 88.4881930761."
+   },
+   "steps": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A=169\\pi/6$",
+     "en": "Apply the stated relation and retain its conditions.\n$A=169\\pi/6$"
+    },
+    {
+     "zh": "此公式要求弧度，且面積隨半徑平方變化。",
+     "en": "The radian formula requires radians, and area scales with radius squared."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "使用此中間關係式。\n$A=r^2\\theta/2$",
+     "en": "Use this intermediate relation.\n$A=r^2\\theta/2$"
+    }
+   ]
+  },
+  {
+   "id": "sup-euclidean-circles-number-13",
+   "number": 13,
+   "lessonId": "sup-euclidean-circles",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "半徑5t 的圓，弦到圓心距離為3t。求弦長。\n$t=14$",
+    "en": "A chord of a circle radius 5t is distance 3t from the center. Find its length.\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求值為 112。",
+    "en": "The requested value is 112."
+   },
+   "steps": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(L/2)^2=(70)^2-(42)^2=3136$",
+     "en": "Apply the stated relation and retain its conditions.\n$(L/2)^2=(70)^2-(42)^2=3136$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$L=112=112$",
+     "en": "Apply the stated relation and retain its conditions.\n$L=112=112$"
+    },
+    {
+     "zh": "直角三角形計算先得到半弦長。",
+     "en": "The right-triangle calculation gives half the chord first."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨認相關幾何定理，並驗證其前提。",
+     "en": "Identify the relevant geometric theorem and verify its hypotheses."
+    },
+    {
+     "zh": "圓心到弦的垂線平分此弦。",
+     "en": "The perpendicular from center bisects the chord."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "平面圖形及圓幾何定理",
+    "en": "Euclidean figures and circle theorems"
+   },
+   "body": {
+    "zh": "用有標示的點及相應弧，運用相似、角度及圓幾何定理。",
+    "en": "Use similarity, angle and circle theorems with labeled points and compatible arcs."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "模型或定義：用有標示的點及相應弧，運用相似、角度及圓幾何定理。\n適用條件：圓周角比較須對應同弧及指定側；內接四邊形對角和為180°。",
+    "en": "Model or definition: Use similarity, angle and circle theorems with labeled points and compatible arcs.\nConditions: Inscribed-angle comparisons must subtend the same arc on the stated side; cyclic opposite angles sum to 180°."
+   }
+  },
+  {
+   "title": {
+    "zh": "模型或定義",
+    "en": "Model or definition"
+   },
+   "body": {
+    "zh": "用有標示的點及相應弧，運用相似、角度及圓幾何定理。",
+    "en": "Use similarity, angle and circle theorems with labeled points and compatible arcs."
+   },
+   "steps": [
+    {
+     "zh": "$\\text{similarity length ratio }k\\Rightarrow\\text{area ratio }k^2$",
+     "en": "$\\text{similarity length ratio }k\\Rightarrow\\text{area ratio }k^2$"
+    }
+   ],
+   "notes": {
+    "zh": "弧長、弦長及半徑長是不同量。",
+    "en": "Arc, chord and radius lengths are different quantities."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "圓周角比較須對應同弧及指定側；內接四邊形對角和為180°。",
+    "en": "Inscribed-angle comparisons must subtend the same arc on the stated side; cyclic opposite angles sum to 180°."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "弧長、弦長及半徑長是不同量。",
+    "en": "Arc, chord and radius lengths are different quantities."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "AB 是直徑，C 在圓上且異於 A、B。求角 ACB。",
+    "en": "AB is a diameter and C is another point on the circle. Find angle ACB."
+   },
+   "steps": [
+    {
+     "zh": "直徑所對圓周角等於 180° 的一半。",
+     "en": "The inscribed angle subtends a semicircle, giving half of 180°."
+    },
+    {
+     "zh": "連圓心 O 與 C。兩個等腰三角形使另外兩角之和等於角 C。",
+     "en": "Join OC. The two isosceles triangles show that the other two angles add to angle C."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n直徑所對圓周角等於 180° 的一半。\n連圓心 O 與 C。兩個等腰三角形使另外兩角之和等於角 C。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe inscribed angle subtends a semicircle, giving half of 180°.\nJoin OC. The two isosceles triangles show that the other two angles add to angle C."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認相關幾何定理，並驗證其前提。",
+    "en": "Identify the relevant geometric theorem and verify its hypotheses."
+   },
+   "questionId": "sup-euclidean-circles-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認相關幾何定理，並驗證其前提。",
+    "en": "Identify the relevant geometric theorem and verify its hypotheses."
+   },
+   "questionId": "sup-euclidean-circles-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認相關幾何定理，並驗證其前提。",
+    "en": "Identify the relevant geometric theorem and verify its hypotheses."
+   },
+   "questionId": "sup-euclidean-circles-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "AB 是直徑，C 在圓上且異於 A、B。求角 ACB。\n若 AB 改為較短的弦，角 C 仍必為直角。",
+    "en": "AB is a diameter and C is another point on the circle. Find angle ACB.\nA shorter chord still guarantees a right angle at C."
+   },
+   "steps": [
+    {
+     "zh": "直角所對的弦必為直徑。",
+     "en": "A right inscribed angle must subtend a diameter."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n直角所對的弦必為直徑。\n弧長、弦長及半徑長是不同量。",
+    "en": "False\nA right inscribed angle must subtend a diameter.\nArc, chord and radius lengths are different quantities."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 直角所對的弦必為直徑。",
+      "en": "Recheck the conditions. A right inscribed angle must subtend a diameter."
+     },
+     {
+      "zh": "答對了。 直角所對的弦必為直徑。",
+      "en": "Correct. A right inscribed angle must subtend a diameter."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認相關幾何定理，並驗證其前提。",
+    "en": "Identify the relevant geometric theorem and verify its hypotheses."
+   },
+   "questionId": "sup-euclidean-circles-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認相關幾何定理，並驗證其前提。",
+    "en": "Identify the relevant geometric theorem and verify its hypotheses."
+   },
+   "questionId": "sup-euclidean-circles-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認相關幾何定理，並驗證其前提。",
+    "en": "Identify the relevant geometric theorem and verify its hypotheses."
+   },
+   "questionId": "sup-euclidean-circles-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認相關幾何定理，並驗證其前提。",
+    "en": "Identify the relevant geometric theorem and verify its hypotheses."
+   },
+   "questionId": "sup-euclidean-circles-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認相關幾何定理，並驗證其前提。",
+    "en": "Identify the relevant geometric theorem and verify its hypotheses."
+   },
+   "questionId": "sup-euclidean-circles-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認相關幾何定理，並驗證其前提。",
+    "en": "Identify the relevant geometric theorem and verify its hypotheses."
+   },
+   "questionId": "sup-euclidean-circles-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認相關幾何定理，並驗證其前提。",
+    "en": "Identify the relevant geometric theorem and verify its hypotheses."
+   },
+   "questionId": "sup-euclidean-circles-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認相關幾何定理，並驗證其前提。",
+    "en": "Identify the relevant geometric theorem and verify its hypotheses."
+   },
+   "questionId": "sup-euclidean-circles-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認相關幾何定理，並驗證其前提。",
+    "en": "Identify the relevant geometric theorem and verify its hypotheses."
+   },
+   "questionId": "sup-euclidean-circles-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨認相關幾何定理，並驗證其前提。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Identify the relevant geometric theorem and verify its hypotheses.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "sup-euclidean-circles-number-13"
+  }
+ ]
+}

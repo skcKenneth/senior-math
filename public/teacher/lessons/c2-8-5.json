@@ -1,0 +1,1009 @@
+{
+ "id": "c2-8-5",
+ "chapter": "c2-8",
+ "kind": "lesson",
+ "title": {
+  "zh": "空間直線、平面的平行",
+  "en": "Parallel lines and planes in space"
+ },
+ "path": "teaching/senior-math/lessons/c2-8-5/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握空間直線、平面的平行。",
+  "en": "Build understanding of parallel lines and planes in space through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c2-8-5-example-1",
+   "number": 1,
+   "lessonId": "c2-8-5",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "直線 l 在平面 α 外，且平行 α 內的 m。寫出結論並說明。\n$l\\not\\subseteq\\alpha,\\quad m\\subseteq\\alpha,\\quad l\\parallel m$",
+    "en": "A line l is outside plane α and parallel to a line m in α. State and justify the conclusion.\n$l\\not\\subseteq\\alpha,\\quad m\\subseteq\\alpha,\\quad l\\parallel m$"
+   },
+   "answer": {
+    "zh": "l 平行於 α。",
+    "en": "l is parallel to α."
+   },
+   "steps": [
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "$l\\parallel m\\subseteq\\alpha,\\ l\\not\\subseteq\\alpha\\Rightarrow l\\parallel\\alpha$",
+     "en": "$l\\parallel m\\subseteq\\alpha,\\ l\\not\\subseteq\\alpha\\Rightarrow l\\parallel\\alpha$"
+    },
+    {
+     "zh": "沒有線在面外條件，l 可能包含於 α。",
+     "en": "Without the outside-plane condition, l could be contained in α."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "直線不可已在平面內。",
+     "en": "The line must not already lie in the plane."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-5-example-2",
+   "number": 2,
+   "lessonId": "c2-8-5",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "四面體 ABCD 中，E、F 為 AB、AC 中點。證明 EF 平行平面 BCD。",
+    "en": "In tetrahedron ABCD, E and F are midpoints of AB and AC. Prove EF is parallel to plane BCD."
+   },
+   "answer": {
+    "zh": "EF∥BC，且 EF 在平面 BCD 外，故 EF∥平面 BCD。",
+    "en": "EF∥BC and EF is outside plane BCD, hence EF∥plane BCD."
+   },
+   "steps": [
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "$EF\\parallel BC,\\quad BC\\subseteq(BCD)$",
+     "en": "$EF\\parallel BC,\\quad BC\\subseteq(BCD)$"
+    },
+    {
+     "zh": "四面體非退化，因此 E、F 不在底面。",
+     "en": "The tetrahedron is nondegenerate, so E and F do not lie in the base plane."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "先在三角形 ABC 使用中點定理。",
+     "en": "Use the midpoint theorem in triangle ABC first."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-5-example-3",
+   "number": 3,
+   "lessonId": "c2-8-5",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "兩平行平面為 z=a、z=b；a=0、b=k，求距離。\n$k=2$",
+    "en": "Two parallel planes have equations z=a and z=b. For a=0 and b=k, find their distance.\n$k=2$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "$d=|b-a|=|2-0|=2$",
+     "en": "$d=|b-a|=|2-0|=2$"
+    },
+    {
+     "zh": "斜連線段會比兩平面距離長。",
+     "en": "An oblique joining segment would be longer than the plane distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "沿共同垂直方向量度。",
+     "en": "Measure along a common perpendicular."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-5-written-4",
+   "number": 4,
+   "lessonId": "c2-8-5",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "正方體底面 z=0、頂面 z=4，證明沿 x 方向的底棱平行頂面。\n$l=(t,0,0),\\quad\\alpha:z=4$",
+    "en": "In a cube with base z=0 and top z=4, prove a base edge directed along x is parallel to the top plane.\n$l=(t,0,0),\\quad\\alpha:z=4$"
+   },
+   "answer": {
+    "zh": "它不與頂面相交，且平行相應頂棱。",
+    "en": "It does not meet the top plane and is parallel to the corresponding top edge."
+   },
+   "steps": [
+    {
+     "zh": "在頂面找出明確平行線。",
+     "en": "Find an explicit parallel line inside the top plane."
+    },
+    {
+     "zh": "$m=(t,0,4)\\subseteq\\alpha;\\quad l\\parallel m$",
+     "en": "$m=(t,0,4)\\subseteq\\alpha;\\quad l\\parallel m$"
+    },
+    {
+     "zh": "方向及面外條件均已核實。",
+     "en": "Both the direction and outside-plane condition are verified."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "在頂面找出明確平行線。",
+     "en": "Find an explicit parallel line inside the top plane."
+    },
+    {
+     "zh": "底棱始終在 z=0。",
+     "en": "The base edge remains at z=0."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-5-written-5",
+   "number": 5,
+   "lessonId": "c2-8-5",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "四面體 ABCD 中，E、F、G 為 AB、AC、AD 中點。證明平面 EFG 平行平面 BCD。",
+    "en": "In tetrahedron ABCD, E,F,G are the midpoints of AB,AC,AD. Prove plane EFG is parallel to plane BCD."
+   },
+   "answer": {
+    "zh": "EF∥BC、EG∥BD 提供兩個相交方向。",
+    "en": "EF∥BC and EG∥BD give two intersecting directions."
+   },
+   "steps": [
+    {
+     "zh": "在兩個面使用中點定理。",
+     "en": "Apply the midpoint theorem in two faces."
+    },
+    {
+     "zh": "$EF\\parallel BC,\\quad EG\\parallel BD,\\quad EF\\cap EG=\\{E\\}$",
+     "en": "$EF\\parallel BC,\\quad EG\\parallel BD,\\quad EF\\cap EG=\\{E\\}$"
+    },
+    {
+     "zh": "只用一條中位線只確立一個方向。",
+     "en": "One midpoint segment alone would establish only one direction."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "在兩個面使用中點定理。",
+     "en": "Apply the midpoint theorem in two faces."
+    },
+    {
+     "zh": "使用面面平行判準。",
+     "en": "Use the plane-plane parallelism criterion."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-5-written-6",
+   "number": 6,
+   "lessonId": "c2-8-5",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "兩平行平面被第三平面截成交線，兩交線有甚麼關係？",
+    "en": "Parallel planes are cut by a third plane in two lines. What is the relation between those lines?"
+   },
+   "answer": {
+    "zh": "兩交線平行。",
+    "en": "They are parallel."
+   },
+   "steps": [
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "$\\alpha\\parallel\\beta,\\quad l=\\alpha\\cap\\gamma,\\ m=\\beta\\cap\\gamma\\Rightarrow l\\parallel m$",
+     "en": "$\\alpha\\parallel\\beta,\\quad l=\\alpha\\cap\\gamma,\\ m=\\beta\\cap\\gamma\\Rightarrow l\\parallel m$"
+    },
+    {
+     "zh": "矛盾排除兩交線在共同截面內相交。",
+     "en": "The contradiction excludes intersection inside the common cutting plane."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "若交線相交，交點將同時屬兩平行平面。",
+     "en": "If the lines met, their common point would belong to both parallel planes."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-5-written-7",
+   "number": 7,
+   "lessonId": "c2-8-5",
+   "chapter": "c2-8",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "兩直線均平行同一平面，兩線必互相平行嗎？給出反例。",
+    "en": "Do two lines both parallel to a plane have to be parallel to each other? Give a counterexample."
+   },
+   "answer": {
+    "zh": "不必：z=1 內沿 x、y 方向的線可相交，但均平行 z=0。",
+    "en": "No: x- and y-directed lines in z=1 may intersect while both are parallel to z=0."
+   },
+   "steps": [
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "$l=(t,0,1),\\quad m=(0,s,1),\\quad\\alpha:z=0$",
+     "en": "$l=(t,0,1),\\quad m=(0,s,1),\\quad\\alpha:z=0$"
+    },
+    {
+     "zh": "共用線面平行關係不決定兩線相對方向。",
+     "en": "A shared plane-parallel relation does not determine their relative directions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "令兩線均位於非零固定高度。",
+     "en": "Keep both lines at a nonzero constant height."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-5-written-8",
+   "number": 8,
+   "lessonId": "c2-8-5",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "用一個平面內的直線，寫出兩不同平面平行的充分判準。",
+    "en": "State a sufficient criterion for two distinct planes to be parallel using lines in one plane."
+   },
+   "answer": {
+    "zh": "一平面內兩條相交直線，均平行另一平面。",
+    "en": "Two intersecting lines in one plane must each be parallel to the other plane."
+   },
+   "steps": [
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "$l,m\\subseteq\\alpha,\\ l\\cap m\\ne\\varnothing,\\ l\\parallel\\beta,\\ m\\parallel\\beta\\Rightarrow\\alpha\\parallel\\beta$",
+     "en": "$l,m\\subseteq\\alpha,\\ l\\cap m\\ne\\varnothing,\\ l\\parallel\\beta,\\ m\\parallel\\beta\\Rightarrow\\alpha\\parallel\\beta$"
+    },
+    {
+     "zh": "兩個獨立方向才可限制平面方向。",
+     "en": "Two independent directions constrain the plane orientation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "兩線須相交，不能只用平行兩線。",
+     "en": "The two lines must intersect rather than be parallel."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-5-written-9",
+   "number": 9,
+   "lessonId": "c2-8-5",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "為何 α 內兩條平行線均平行 β，仍不足以證明 α∥β？",
+    "en": "Why are two parallel lines in α, both parallel to β, insufficient to prove α∥β?"
+   },
+   "answer": {
+    "zh": "它們只提供一個方向；α 可繞該方向傾斜並與 β 相交。",
+    "en": "They supply only one direction; α can tilt about that direction and intersect β."
+   },
+   "steps": [
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "$\\alpha:z=y,\\quad\\beta:z=0;\\quad l=(t,1,1),\\ m=(t,2,2)$",
+     "en": "$\\alpha:z=y,\\quad\\beta:z=0;\\quad l=(t,1,1),\\ m=(t,2,2)$"
+    },
+    {
+     "zh": "兩線均避開 β，但其平面沿 y=z=0 與 β 相交。",
+     "en": "Both lines avoid β but their plane intersects β along y=z=0."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "構造共用 x 方向的傾斜面及水平面。",
+     "en": "Construct tilted and horizontal planes sharing the x-direction."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-5-number-10",
+   "number": 10,
+   "lessonId": "c2-8-5",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "兩平行平面為 z=a、z=b；a=0、b=k，求距離。\n$k=3$",
+    "en": "Two parallel planes have equations z=a and z=b. For a=0 and b=k, find their distance.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "$d=|b-a|=|3-0|=3$",
+     "en": "$d=|b-a|=|3-0|=3$"
+    },
+    {
+     "zh": "斜連線段會比兩平面距離長。",
+     "en": "An oblique joining segment would be longer than the plane distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+     "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+    },
+    {
+     "zh": "沿共同垂直方向量度。",
+     "en": "Measure along a common perpendicular."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-5-written-11",
+   "number": 11,
+   "lessonId": "c2-8-5",
+   "chapter": "c2-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "直線平行平面 α，而 β 平行 α，直線相對 β 有哪些可能位置？",
+    "en": "If a line is parallel to plane α and plane β is parallel to α, what are the possible positions of the line relative to β?"
+   },
+   "answer": {
+    "zh": "可包含於 β，或平行 β。",
+    "en": "It can lie in β or be parallel to β."
+   },
+   "steps": [
+    {
+     "zh": "用水平平面及高度 c 的水平直線。",
+     "en": "Use horizontal planes and a horizontal line at height c."
+    },
+    {
+     "zh": "$\\alpha:z=0,\\quad\\beta:z=1;\\quad l=(t,0,c)$",
+     "en": "$\\alpha:z=0,\\quad\\beta:z=1;\\quad l=(t,0,c)$"
+    },
+    {
+     "zh": "按無交點定義，包含於 β 的直線不稱為平行 β。",
+     "en": "A line already contained in β is not called parallel to β under the disjoint definition."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用水平平面及高度 c 的水平直線。",
+     "en": "Use horizontal planes and a horizontal line at height c."
+    },
+    {
+     "zh": "比較 c=1 與 c≠1。",
+     "en": "Compare c=1 with c≠1."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-5-written-12",
+   "number": 12,
+   "lessonId": "c2-8-5",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "一線平行一面，是否須平行面內每條線？給出反例。",
+    "en": "Does a line parallel to a plane have to be parallel to every line in that plane? Give a counterexample."
+   },
+   "answer": {
+    "zh": "不必：l=(t,0,1) 平行 z=0，但不平行該面內的 y 軸。",
+    "en": "No: l=(t,0,1) is parallel to z=0, but not parallel to the y-axis in that plane."
+   },
+   "steps": [
+    {
+     "zh": "比較方向向量。",
+     "en": "Compare direction vectors."
+    },
+    {
+     "zh": "$l\\text{ direction }(1,0,0);\\quad m\\text{ direction }(0,1,0)$",
+     "en": "$l\\text{ direction }(1,0,0);\\quad m\\text{ direction }(0,1,0)$"
+    },
+    {
+     "zh": "平面內有很多不同方向。",
+     "en": "There are many different directions in a plane."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較方向向量。",
+     "en": "Compare direction vectors."
+    },
+    {
+     "zh": "線面平行限制法向分量，並非指定唯一方向。",
+     "en": "Plane parallelism constrains a normal component, not one unique direction."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-8-5-written-13",
+   "number": 13,
+   "lessonId": "c2-8-5",
+   "chapter": "c2-8",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "平面平行棱錐底面，從頂點起在全高三分之二處截取，求截面對底面面積比。",
+    "en": "A plane parallel to a pyramid base cuts at two-thirds of the full height measured from the apex. Find the section-to-base area ratio."
+   },
+   "answer": {
+    "zh": "所求值為 0.44444444。",
+    "en": "The requested value is 0.44444444."
+   },
+   "steps": [
+    {
+     "zh": "沿頂點對應射線使用相似三角形。",
+     "en": "Use similar triangles along corresponding rays from the apex."
+    },
+    {
+     "zh": "$\\lambda=2/3;\\quad S_{\\text{section}}/S_{\\text{base}}=\\lambda^2=4/9$",
+     "en": "$\\lambda=2/3;\\quad S_{\\text{section}}/S_{\\text{base}}=\\lambda^2=4/9$"
+    },
+    {
+     "zh": "若由底面量起，長度比例會不同。",
+     "en": "Measuring from the base would give a different linear ratio."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "沿頂點對應射線使用相似三角形。",
+     "en": "Use similar triangles along corresponding rays from the apex."
+    },
+    {
+     "zh": "面積比為從頂點量起的高度比平方。",
+     "en": "Area ratio is the square of the height ratio from the apex."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "空間直線、平面的平行",
+    "en": "Parallel lines and planes in space"
+   },
+   "body": {
+    "zh": "以定義、有效空間推理及度量檢查處理空間直線、平面的平行。",
+    "en": "Use definitions, valid spatial reasoning and metric checks for parallel lines and planes in space."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "以定義、有效空間推理及度量檢查處理空間直線、平面的平行。\n線面判準：面外直線平行面內一直線，則平行該平面。\n面面判準：確定平面方向須用兩個相交方向。",
+    "en": "Use definitions, valid spatial reasoning and metric checks for parallel lines and planes in space.\nLine-plane criterion: An outside line parallel to a line in a plane is parallel to the plane.\nPlane-plane criterion: Two intersecting directions are needed to establish a plane orientation."
+   }
+  },
+  {
+   "title": {
+    "zh": "線面判準",
+    "en": "Line-plane criterion"
+   },
+   "body": {
+    "zh": "面外直線平行面內一直線，則平行該平面。",
+    "en": "An outside line parallel to a line in a plane is parallel to the plane."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：面外直線平行面內一直線，則平行該平面。",
+    "en": "Expected reasoning: An outside line parallel to a line in a plane is parallel to the plane."
+   }
+  },
+  {
+   "title": {
+    "zh": "面面判準",
+    "en": "Plane-plane criterion"
+   },
+   "body": {
+    "zh": "確定平面方向須用兩個相交方向。",
+    "en": "Two intersecting directions are needed to establish a plane orientation."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：面外直線平行面內一直線，則平行該平面。",
+    "en": "Expected reasoning: An outside line parallel to a line in a plane is parallel to the plane."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "直線 (t,2,1) 與平面 z = 0 的位置關係？",
+    "en": "Compare the line (t,2,1) with plane z = 0."
+   },
+   "steps": [
+    {
+     "zh": "直線上 z 恆為 1，與平面無公共點。",
+     "en": "All points have z = 1. The line is disjoint from the plane."
+    },
+    {
+     "zh": "它在平面外並平行於平面內的 x 軸。",
+     "en": "It lies outside the plane and is parallel to its x-axis."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n直線上 z 恆為 1，與平面無公共點。\n它在平面外並平行於平面內的 x 軸。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nAll points have z = 1. The line is disjoint from the plane.\nIt lies outside the plane and is parallel to its x-axis."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+    "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+   },
+   "questionId": "c2-8-5-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+    "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+   },
+   "questionId": "c2-8-5-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+    "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+   },
+   "questionId": "c2-8-5-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "直線 (t,2,1) 與平面 z = 0 的位置關係？\n只把 1 改為 0 後，直線包含在平面內。",
+    "en": "Compare the line (t,2,1) with plane z = 0.\nReplacing 1 by 0 puts the line in the plane."
+   },
+   "steps": [
+    {
+     "zh": "每一點都滿足 z = 0。",
+     "en": "Every point now satisfies z = 0."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n每一點都滿足 z = 0。\n同平行一面，不表示互相平行。",
+    "en": "True\nEvery point now satisfies z = 0.\nParallel to the same plane does not mean parallel to each other."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 每一點都滿足 z = 0。",
+      "en": "Correct. Every point now satisfies z = 0."
+     },
+     {
+      "zh": "再檢查條件。 每一點都滿足 z = 0。",
+      "en": "Recheck the conditions. Every point now satisfies z = 0."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "在頂面找出明確平行線。",
+    "en": "Find an explicit parallel line inside the top plane."
+   },
+   "questionId": "c2-8-5-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "在兩個面使用中點定理。",
+    "en": "Apply the midpoint theorem in two faces."
+   },
+   "questionId": "c2-8-5-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+    "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+   },
+   "questionId": "c2-8-5-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+    "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+   },
+   "questionId": "c2-8-5-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+    "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+   },
+   "questionId": "c2-8-5-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+    "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+   },
+   "questionId": "c2-8-5-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用平行判定時，保留全部相交及線在面外條件。",
+    "en": "Apply a parallelism criterion with all its incidence and outside-plane conditions."
+   },
+   "questionId": "c2-8-5-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用水平平面及高度 c 的水平直線。",
+    "en": "Use horizontal planes and a horizontal line at height c."
+   },
+   "questionId": "c2-8-5-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較方向向量。",
+    "en": "Compare direction vectors."
+   },
+   "questionId": "c2-8-5-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "沿頂點對應射線使用相似三角形。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Use similar triangles along corresponding rays from the apex.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c2-8-5-written-13"
+  }
+ ]
+}

@@ -1,0 +1,933 @@
+{
+ "id": "sup-integrals",
+ "chapter": "supplement",
+ "kind": "lesson",
+ "title": {
+  "zh": "積分、面積及校本延伸",
+  "en": "Integration, area and school extensions"
+ },
+ "path": "teaching/senior-math/lessons/sup-integrals/",
+ "count": 13,
+ "summary": {
+  "zh": "求原函數及定積分，區分有向累積與幾何面積。",
+  "en": "Find antiderivatives, evaluate definite integrals and distinguish signed accumulation from geometric area."
+ },
+ "questions": [
+  {
+   "id": "sup-integrals-example-1",
+   "number": 1,
+   "lessonId": "sup-integrals",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求 tx² 的所有原函數。\n$t=2$",
+    "en": "Find all antiderivatives of tx².\n$t=2$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$2x^3/3+C$",
+    "en": "The requested relation or conclusion is shown below.\n$2x^3/3+C$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d(2x^3/3+C)/dx=2x^2$",
+     "en": "Apply the stated relation and retain its conditions.\n$d(2x^3/3+C)/dx=2x^2$"
+    },
+    {
+     "zh": "求導檢查可確認指數及常數。",
+     "en": "The derivative check confirms the power and constant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "提高次方，並除以新的指數。",
+     "en": "Raise the power and divide by the new exponent."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-integrals-example-2",
+   "number": 2,
+   "lessonId": "sup-integrals",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求 0≤x≤t 上 y=t 與 y=x 之間面積。\n$t=3$",
+    "en": "Find the area between y=t and y=x for 0≤x≤t.\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求值為 4.5。",
+    "en": "The requested value is 4.5."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A=[3x-x^2/2]_0^{3}=9/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$A=[3x-x^2/2]_0^{3}=9/2$"
+    },
+    {
+     "zh": "此區間中，上方函數減下方函數均非負。",
+     "en": "Top minus bottom is nonnegative throughout this interval."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$A=\\int_0^t(t-x)dx$",
+     "en": "Use this intermediate relation.\n$A=\\int_0^t(t-x)dx$"
+    }
+   ]
+  },
+  {
+   "id": "sup-integrals-example-3",
+   "number": 3,
+   "lessonId": "sup-integrals",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "校本延伸：把 y=x、0≤x≤t 繞 x 軸旋轉。用圓盤模型求體積。\n$t=4$",
+    "en": "School extension: revolve y=x, 0≤x≤t, about the x-axis. Use the disk model to find volume.\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求值為 67.0206432766。",
+    "en": "The requested value is 67.0206432766."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$V=\\pi[x^3/3]_0^{4}=64\\pi/3$",
+     "en": "Apply the stated relation and retain its conditions.\n$V=\\pi[x^3/3]_0^{4}=64\\pi/3$"
+    },
+    {
+     "zh": "圓盤面積使用半徑平方；只積分 y 得到面積而非體積。",
+     "en": "The squared radius enters disk area; integrating y alone would give area rather than volume."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$V=\\pi\\int_0^t[y(x)]^2dx$",
+     "en": "Use this intermediate relation.\n$V=\\pi\\int_0^t[y(x)]^2dx$"
+    }
+   ]
+  },
+  {
+   "id": "sup-integrals-written-4",
+   "number": 4,
+   "lessonId": "sup-integrals",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求 tx² 的所有原函數。\n$t=5$",
+    "en": "Find all antiderivatives of tx².\n$t=5$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$5x^3/3+C$",
+    "en": "The requested relation or conclusion is shown below.\n$5x^3/3+C$"
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d(5x^3/3+C)/dx=5x^2$",
+     "en": "Apply the stated relation and retain its conditions.\n$d(5x^3/3+C)/dx=5x^2$"
+    },
+    {
+     "zh": "求導檢查可確認指數及常數。",
+     "en": "The derivative check confirms the power and constant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "提高次方，並除以新的指數。",
+     "en": "Raise the power and divide by the new exponent."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "sup-integrals-number-5",
+   "number": 5,
+   "lessonId": "sup-integrals",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "計算定積分。\n$\\int_0^{6}2x\\,dx$",
+    "en": "Evaluate the definite integral.\n$\\int_0^{6}2x\\,dx$"
+   },
+   "answer": {
+    "zh": "所求值為 36。",
+    "en": "The requested value is 36."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$F(6)-F(0)=36$",
+     "en": "Apply the stated relation and retain its conditions.\n$F(6)-F(0)=36$"
+    },
+    {
+     "zh": "定積分為數值，不保留任意積分常數。",
+     "en": "A definite integral has a value, not an arbitrary integration constant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$F(x)=x^2$",
+     "en": "Use this intermediate relation.\n$F(x)=x^2$"
+    }
+   ]
+  },
+  {
+   "id": "sup-integrals-number-6",
+   "number": 6,
+   "lessonId": "sup-integrals",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "計算有向積分。\n$\\int_{-7}^7x\\,dx$",
+    "en": "Evaluate the signed integral.\n$\\int_{-7}^7x\\,dx$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$[x^2/2]_{-7}^7=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$[x^2/2]_{-7}^7=0$"
+    },
+    {
+     "zh": "兩部分的有向貢獻相消。",
+     "en": "The two signed contributions cancel."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用奇函數對稱性或原函數。",
+     "en": "Use odd symmetry or the antiderivative."
+    }
+   ]
+  },
+  {
+   "id": "sup-integrals-number-7",
+   "number": 7,
+   "lessonId": "sup-integrals",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 [−t,t] 上 y=x 與 x 軸之間的幾何面積。\n$t=8$",
+    "en": "Find the geometric area between y=x and the x-axis on [−t,t].\n$t=8$"
+   },
+   "answer": {
+    "zh": "所求值為 64。",
+    "en": "The requested value is 64."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A=64/2+64/2=64$",
+     "en": "Apply the stated relation and retain its conditions.\n$A=64/2+64/2=64$"
+    },
+    {
+     "zh": "面積使用被積函數的絕對值。",
+     "en": "Use the absolute value of the integrand for area."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$Area=\\int_{-t}^0(-x)dx+\\int_0^txdx$",
+     "en": "Use this intermediate relation.\n$Area=\\int_{-t}^0(-x)dx+\\int_0^txdx$"
+    }
+   ]
+  },
+  {
+   "id": "sup-integrals-number-8",
+   "number": 8,
+   "lessonId": "sup-integrals",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 [−t,t] 上 y=x 與 x 軸之間的幾何面積。\n$t=9$",
+    "en": "Find the geometric area between y=x and the x-axis on [−t,t].\n$t=9$"
+   },
+   "answer": {
+    "zh": "所求值為 81。",
+    "en": "The requested value is 81."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A=81/2+81/2=81$",
+     "en": "Apply the stated relation and retain its conditions.\n$A=81/2+81/2=81$"
+    },
+    {
+     "zh": "面積使用被積函數的絕對值。",
+     "en": "Use the absolute value of the integrand for area."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$Area=\\int_{-t}^0(-x)dx+\\int_0^txdx$",
+     "en": "Use this intermediate relation.\n$Area=\\int_{-t}^0(-x)dx+\\int_0^txdx$"
+    }
+   ]
+  },
+  {
+   "id": "sup-integrals-number-9",
+   "number": 9,
+   "lessonId": "sup-integrals",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 0≤x≤t 上 y=t 與 y=x 之間面積。\n$t=10$",
+    "en": "Find the area between y=t and y=x for 0≤x≤t.\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求值為 50。",
+    "en": "The requested value is 50."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$A=[10x-x^2/2]_0^{10}=100/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$A=[10x-x^2/2]_0^{10}=100/2$"
+    },
+    {
+     "zh": "此區間中，上方函數減下方函數均非負。",
+     "en": "Top minus bottom is nonnegative throughout this interval."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$A=\\int_0^t(t-x)dx$",
+     "en": "Use this intermediate relation.\n$A=\\int_0^t(t-x)dx$"
+    }
+   ]
+  },
+  {
+   "id": "sup-integrals-number-10",
+   "number": 10,
+   "lessonId": "sup-integrals",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "F′(x)=2x 且 F(0)=t。求 F(2)。\n$t=11$",
+    "en": "F′(x)=2x and F(0)=t. Find F(2).\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求值為 15。",
+    "en": "The requested value is 15."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$C=11$",
+     "en": "Apply the stated relation and retain its conditions.\n$C=11$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$F(2)=4+11=15$",
+     "en": "Apply the stated relation and retain its conditions.\n$F(2)=4+11=15$"
+    },
+    {
+     "zh": "初始條件決定積分常數。",
+     "en": "An initial condition fixes the integration constant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$F(x)=x²+C$",
+     "en": "Use this intermediate relation.\n$F(x)=x²+C$"
+    }
+   ]
+  },
+  {
+   "id": "sup-integrals-number-11",
+   "number": 11,
+   "lessonId": "sup-integrals",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "校本延伸：把 y=x、0≤x≤t 繞 x 軸旋轉。用圓盤模型求體積。\n$t=12$",
+    "en": "School extension: revolve y=x, 0≤x≤t, about the x-axis. Use the disk model to find volume.\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求值為 1809.55736847。",
+    "en": "The requested value is 1809.55736847."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$V=\\pi[x^3/3]_0^{12}=1728\\pi/3$",
+     "en": "Apply the stated relation and retain its conditions.\n$V=\\pi[x^3/3]_0^{12}=1728\\pi/3$"
+    },
+    {
+     "zh": "圓盤面積使用半徑平方；只積分 y 得到面積而非體積。",
+     "en": "The squared radius enters disk area; integrating y alone would give area rather than volume."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$V=\\pi\\int_0^t[y(x)]^2dx$",
+     "en": "Use this intermediate relation.\n$V=\\pi\\int_0^t[y(x)]^2dx$"
+    }
+   ]
+  },
+  {
+   "id": "sup-integrals-number-12",
+   "number": 12,
+   "lessonId": "sup-integrals",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "F′(x)=2x 且 F(0)=t。求 F(2)。\n$t=13$",
+    "en": "F′(x)=2x and F(0)=t. Find F(2).\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求值為 17。",
+    "en": "The requested value is 17."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$C=13$",
+     "en": "Apply the stated relation and retain its conditions.\n$C=13$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$F(2)=4+13=17$",
+     "en": "Apply the stated relation and retain its conditions.\n$F(2)=4+13=17$"
+    },
+    {
+     "zh": "初始條件決定積分常數。",
+     "en": "An initial condition fixes the integration constant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$F(x)=x²+C$",
+     "en": "Use this intermediate relation.\n$F(x)=x²+C$"
+    }
+   ]
+  },
+  {
+   "id": "sup-integrals-number-13",
+   "number": 13,
+   "lessonId": "sup-integrals",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "校本延伸：把 y=x、0≤x≤t 繞 x 軸旋轉。用圓盤模型求體積。\n$t=14$",
+    "en": "School extension: revolve y=x, 0≤x≤t, about the x-axis. Use the disk model to find volume.\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求值為 2873.51008048。",
+    "en": "The requested value is 2873.51008048."
+   },
+   "steps": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$V=\\pi[x^3/3]_0^{14}=2744\\pi/3$",
+     "en": "Apply the stated relation and retain its conditions.\n$V=\\pi[x^3/3]_0^{14}=2744\\pi/3$"
+    },
+    {
+     "zh": "圓盤面積使用半徑平方；只積分 y 得到面積而非體積。",
+     "en": "The squared radius enters disk area; integrating y alone would give area rather than volume."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+     "en": "Write the defining equation, retain exclusions, and then solve or compare."
+    },
+    {
+     "zh": "使用此中間關係式。\n$V=\\pi\\int_0^t[y(x)]^2dx$",
+     "en": "Use this intermediate relation.\n$V=\\pi\\int_0^t[y(x)]^2dx$"
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "積分、面積及校本延伸",
+    "en": "Integration, area and school extensions"
+   },
+   "body": {
+    "zh": "求原函數及定積分，區分有向累積與幾何面積。",
+    "en": "Find antiderivatives, evaluate definite integrals and distinguish signed accumulation from geometric area."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "模型或定義：求原函數及定積分，區分有向累積與幾何面積。\n適用條件：不定積分須有任意常數；計算面積須在正負號改變處分段。旋轉體積屬校本延伸（T06 PDF6–10）。",
+    "en": "Model or definition: Find antiderivatives, evaluate definite integrals and distinguish signed accumulation from geometric area.\nConditions: An indefinite integral includes an arbitrary constant; split at sign changes when calculating area. Revolution volumes are a school extension (T06 PDF6–10)."
+   }
+  },
+  {
+   "title": {
+    "zh": "模型或定義",
+    "en": "Model or definition"
+   },
+   "body": {
+    "zh": "求原函數及定積分，區分有向累積與幾何面積。",
+    "en": "Find antiderivatives, evaluate definite integrals and distinguish signed accumulation from geometric area."
+   },
+   "steps": [
+    {
+     "zh": "$\\int_a^bf(x)dx=F(b)-F(a)$",
+     "en": "$\\int_a^bf(x)dx=F(b)-F(a)$"
+    }
+   ],
+   "notes": {
+    "zh": "定積分可為負，但幾何面積不能為負。",
+    "en": "A negative definite integral is not a negative geometric area."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "不定積分須有任意常數；計算面積須在正負號改變處分段。旋轉體積屬校本延伸（T06 PDF6–10）。",
+    "en": "An indefinite integral includes an arbitrary constant; split at sign changes when calculating area. Revolution volumes are a school extension (T06 PDF6–10)."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "定積分可為負，但幾何面積不能為負。",
+    "en": "A negative definite integral is not a negative geometric area."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 y = x 在 [−1,1] 的定積分。",
+    "en": "Integrate y = x over [−1,1]."
+   },
+   "steps": [
+    {
+     "zh": "奇函數在對稱區間的積分為 0。",
+     "en": "An odd integrand over a symmetric interval gives 0."
+    },
+    {
+     "zh": "原函數 x²/2 在兩端點值相等。",
+     "en": "The antiderivative x²/2 has equal endpoint values."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n奇函數在對稱區間的積分為 0。\n原函數 x²/2 在兩端點值相等。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nAn odd integrand over a symmetric interval gives 0.\nThe antiderivative x²/2 has equal endpoint values."
+   }
+  },
+  {
+   "title": {
+    "zh": "同一高度",
+    "en": "Same height"
+   },
+   "body": {
+    "zh": "選取一點。附近是否還有另一個輸入，給出同一個函數值？",
+    "en": "Choose a point. Is there another nearby input with the same function value?"
+   },
+   "steps": [
+    {
+     "zh": "沿水平方向檢查其他交點，再以代數核對。",
+     "en": "Look along the horizontal line for other intersections. Verify algebraically."
+    }
+   ],
+   "notes": {
+    "zh": "比較局部與整個定義域。有限視窗不足以證明單調性。",
+    "en": "Compare local and global behaviour. A finite plot alone cannot prove monotonicity."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "x",
+    "params": [],
+    "probe": true,
+    "x": 0
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-integrals-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-integrals-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-integrals-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 y = x 在 [−1,1] 的定積分。\n圖形與橫軸之間的總面積也為 0。",
+    "en": "Integrate y = x over [−1,1].\nThe total geometric area is also zero."
+   },
+   "steps": [
+    {
+     "zh": "兩個三角形各面積 1/2，共 1。",
+     "en": "Two triangles of area 1/2 give 1 in total."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n兩個三角形各面積 1/2，共 1。\n定積分可為負，但幾何面積不能為負。",
+    "en": "False\nTwo triangles of area 1/2 give 1 in total.\nA negative definite integral is not a negative geometric area."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 兩個三角形各面積 1/2，共 1。",
+      "en": "Recheck the conditions. Two triangles of area 1/2 give 1 in total."
+     },
+     {
+      "zh": "答對了。 兩個三角形各面積 1/2，共 1。",
+      "en": "Correct. Two triangles of area 1/2 give 1 in total."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-integrals-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-integrals-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-integrals-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-integrals-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-integrals-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-integrals-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-integrals-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-integrals-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare."
+   },
+   "questionId": "sup-integrals-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫出定義方程，保留排除條件，再求解或比較。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Write the defining equation, retain exclusions, and then solve or compare.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "sup-integrals-number-13"
+  }
+ ]
+}

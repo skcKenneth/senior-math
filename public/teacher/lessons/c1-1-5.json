@@ -1,0 +1,1045 @@
+{
+ "id": "c1-1-5",
+ "chapter": "c1-1",
+ "kind": "lesson",
+ "title": {
+  "zh": "全稱量詞與存在量詞",
+  "en": "Universal and existential quantifiers"
+ },
+ "path": "teaching/senior-math/lessons/c1-1-5/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握全稱量詞與存在量詞。",
+  "en": "Build understanding of universal and existential quantifiers through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-1-5-example-1",
+   "number": 1,
+   "lessonId": "c1-1-5",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "否定此命題。\n$\\forall x\\in\\mathbb R,\\ x^2>2$",
+    "en": "Negate this statement.\n$\\forall x\\in\\mathbb R,\\ x^2>2$"
+   },
+   "answer": {
+    "zh": "存在實數 x 使 x²≤2。",
+    "en": "Some real x satisfies x²≤2."
+   },
+   "steps": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "$\\exists x\\in\\mathbb R,\\ x^2\\le2$",
+     "en": "$\\exists x\\in\\mathbb R,\\ x^2\\le2$"
+    },
+    {
+     "zh": "否定包含相等情況。",
+     "en": "The equality case belongs in the negation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "把 ∀ 換成 ∃，並否定 >。",
+     "en": "Swap ∀ for ∃ and negate >."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-5-example-2",
+   "number": 2,
+   "lessonId": "c1-1-5",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "否定此存在命題。\n$\\exists x\\in\\mathbb Z,\\ x^2=5$",
+    "en": "Negate this existential claim.\n$\\exists x\\in\\mathbb Z,\\ x^2=5$"
+   },
+   "answer": {
+    "zh": "每個整數 x 均有 x²≠5。",
+    "en": "Every integer x has x²≠5."
+   },
+   "steps": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "$\\forall x\\in\\mathbb Z,\\ x^2\\ne5$",
+     "en": "$\\forall x\\in\\mathbb Z,\\ x^2\\ne5$"
+    },
+    {
+     "zh": "保持整數數域不變。",
+     "en": "Keep the integer domain unchanged."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "每個候選值均須不符合。",
+     "en": "Every candidate must fail."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-5-example-3",
+   "number": 3,
+   "lessonId": "c1-1-5",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "判斷每個數域有沒有見證。\n$x^2=2;\\quad x\\in\\mathbb Z\\text{ or }x\\in\\mathbb R$",
+    "en": "Decide whether each domain supplies a witness.\n$x^2=2;\\quad x\\in\\mathbb Z\\text{ or }x\\in\\mathbb R$"
+   },
+   "answer": {
+    "zh": "沒有整數見證；實數見證是 ±√2。",
+    "en": "No integer witness; real witnesses are ±√2."
+   },
+   "steps": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "$1^2<2<2^2;\\quad (\\pm\\sqrt2)^2=2$",
+     "en": "$1^2<2<2^2;\\quad (\\pm\\sqrt2)^2=2$"
+    },
+    {
+     "zh": "存在命題的真假取決於數域。",
+     "en": "An existential statement depends on its domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "比較包圍二的相鄰整數平方。",
+     "en": "Compare consecutive integer squares around two."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-5-written-4",
+   "number": 4,
+   "lessonId": "c1-1-5",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "否定此命題。\n$\\forall x\\in\\mathbb R,\\ x^2>3$",
+    "en": "Negate this statement.\n$\\forall x\\in\\mathbb R,\\ x^2>3$"
+   },
+   "answer": {
+    "zh": "存在實數 x 使 x²≤3。",
+    "en": "Some real x satisfies x²≤3."
+   },
+   "steps": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "$\\exists x\\in\\mathbb R,\\ x^2\\le3$",
+     "en": "$\\exists x\\in\\mathbb R,\\ x^2\\le3$"
+    },
+    {
+     "zh": "否定包含相等情況。",
+     "en": "The equality case belongs in the negation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "把 ∀ 換成 ∃，並否定 >。",
+     "en": "Swap ∀ for ∃ and negate >."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-5-written-5",
+   "number": 5,
+   "lessonId": "c1-1-5",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "否定此存在命題。\n$\\exists x\\in\\mathbb Z,\\ x^2=10$",
+    "en": "Negate this existential claim.\n$\\exists x\\in\\mathbb Z,\\ x^2=10$"
+   },
+   "answer": {
+    "zh": "每個整數 x 均有 x²≠10。",
+    "en": "Every integer x has x²≠10."
+   },
+   "steps": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "$\\forall x\\in\\mathbb Z,\\ x^2\\ne10$",
+     "en": "$\\forall x\\in\\mathbb Z,\\ x^2\\ne10$"
+    },
+    {
+     "zh": "保持整數數域不變。",
+     "en": "Keep the integer domain unchanged."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "每個候選值均須不符合。",
+     "en": "Every candidate must fail."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-5-written-6",
+   "number": 6,
+   "lessonId": "c1-1-5",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "證明量化命題。\n$\\forall x\\in\\mathbb R,\\ x^2+1>0$",
+    "en": "Prove the quantified statement.\n$\\forall x\\in\\mathbb R,\\ x^2+1>0$"
+   },
+   "answer": {
+    "zh": "對所有實數 x 均成立。",
+    "en": "True for every real x."
+   },
+   "steps": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "$x^2\\ge0\\Rightarrow x^2+1\\ge1>0$",
+     "en": "$x^2\\ge0\\Rightarrow x^2+1\\ge1>0$"
+    },
+    {
+     "zh": "只試幾個數不足以作全稱證明。",
+     "en": "Testing a few numbers alone is not a universal proof."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "找對所有實數平方均成立的界限。",
+     "en": "Find a bound valid for every real square."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-5-written-7",
+   "number": 7,
+   "lessonId": "c1-1-5",
+   "chapter": "c1-1",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "給出一個整數反例。\n$\\forall n\\in\\mathbb Z,\\ n^2>n$",
+    "en": "Give an integer counterexample.\n$\\forall n\\in\\mathbb Z,\\ n^2>n$"
+   },
+   "answer": {
+    "zh": "n=0 是反例。",
+    "en": "n=0 is a counterexample."
+   },
+   "steps": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "$0^2=0\\not>0$",
+     "en": "$0^2=0\\not>0$"
+    },
+    {
+     "zh": "一個失敗的見證已足夠。",
+     "en": "One witness of failure is sufficient."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "相等會使嚴格不等式失敗。",
+     "en": "A strict inequality fails at equality."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-5-number-8",
+   "number": 8,
+   "lessonId": "c1-1-5",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "數出可能的整數見證。\n$-3<x<3$",
+    "en": "Count the possible integer witnesses.\n$-3<x<3$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "$(2)-(-2)+1=5$",
+     "en": "$(2)-(-2)+1=5$"
+    },
+    {
+     "zh": "存在只需一個見證；計數則須找所有合適見證。",
+     "en": "Existence needs one witness; counting asks for all admissible witnesses."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "排除兩端點。",
+     "en": "Exclude both endpoints."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-5-written-9",
+   "number": 9,
+   "lessonId": "c1-1-5",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "解釋交換量詞次序的影響。\n$\\forall x\\exists y:y>x;\\quad \\exists y\\forall x:y>x$",
+    "en": "Explain the effect of exchanging the quantifier order.\n$\\forall x\\exists y:y>x;\\quad \\exists y\\forall x:y>x$"
+   },
+   "answer": {
+    "zh": "在實數範圍，前者真，後者假。",
+    "en": "The first is true; the second is false over the reals."
+   },
+   "steps": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "$y=x+1>x$",
+     "en": "$y=x+1>x$"
+    },
+    {
+     "zh": "$x=y+1\\Rightarrow y<x$",
+     "en": "$x=y+1\\Rightarrow y<x$"
+    },
+    {
+     "zh": "不存在最大的實數。",
+     "en": "There is no greatest real number."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "y 可否依賴 x，還是要同一 y 適用於所有 x？",
+     "en": "Can y depend on x, or must one y work for every x?"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-5-written-10",
+   "number": 10,
+   "lessonId": "c1-1-5",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "分別判斷 x²=3 在整數與實數中有沒有見證。\n$x^2=3$",
+    "en": "Determine whether x²=3 has a witness in the integers and in the reals.\n$x^2=3$"
+   },
+   "answer": {
+    "zh": "沒有整數見證；實數見證為 ±√3。",
+    "en": "No integer witness; real witnesses are ±√3."
+   },
+   "steps": [
+    {
+     "zh": "分清兩個數域。",
+     "en": "Keep the two domains separate."
+    },
+    {
+     "zh": "$1^2<3<2^2;\\quad(\\pm\\sqrt3)^2=3$",
+     "en": "$1^2<3<2^2;\\quad(\\pm\\sqrt3)^2=3$"
+    },
+    {
+     "zh": "同一述詞可因數域改變而有不同真值。",
+     "en": "The same predicate can change truth value when its domain changes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清兩個數域。",
+     "en": "Keep the two domains separate."
+    },
+    {
+     "zh": "比較包圍三的相鄰整數平方。",
+     "en": "Compare the adjacent integer squares surrounding three."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-5-written-11",
+   "number": 11,
+   "lessonId": "c1-1-5",
+   "chapter": "c1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "否定此命題。\n$\\forall x\\in\\mathbb R,\\ x^2>4$",
+    "en": "Negate this statement.\n$\\forall x\\in\\mathbb R,\\ x^2>4$"
+   },
+   "answer": {
+    "zh": "存在實數 x 使 x²≤4。",
+    "en": "Some real x satisfies x²≤4."
+   },
+   "steps": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "$\\exists x\\in\\mathbb R,\\ x^2\\le4$",
+     "en": "$\\exists x\\in\\mathbb R,\\ x^2\\le4$"
+    },
+    {
+     "zh": "否定包含相等情況。",
+     "en": "The equality case belongs in the negation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "把 ∀ 換成 ∃，並否定 >。",
+     "en": "Swap ∀ for ∃ and negate >."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-5-written-12",
+   "number": 12,
+   "lessonId": "c1-1-5",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "否定此存在命題。\n$\\exists x\\in\\mathbb Z,\\ x^2=17$",
+    "en": "Negate this existential claim.\n$\\exists x\\in\\mathbb Z,\\ x^2=17$"
+   },
+   "answer": {
+    "zh": "每個整數 x 均有 x²≠17。",
+    "en": "Every integer x has x²≠17."
+   },
+   "steps": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "$\\forall x\\in\\mathbb Z,\\ x^2\\ne17$",
+     "en": "$\\forall x\\in\\mathbb Z,\\ x^2\\ne17$"
+    },
+    {
+     "zh": "保持整數數域不變。",
+     "en": "Keep the integer domain unchanged."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留數域，區分所有值與一個見證。",
+     "en": "Keep the domain explicit and distinguish all values from one witness."
+    },
+    {
+     "zh": "每個候選值均須不符合。",
+     "en": "Every candidate must fail."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-1-5-written-13",
+   "number": 13,
+   "lessonId": "c1-1-5",
+   "chapter": "c1-1",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "分情況證明此全稱命題。\n$\\forall x\\in\\mathbb R,\\ |x|\\ge x$",
+    "en": "Prove this universal statement by cases.\n$\\forall x\\in\\mathbb R,\\ |x|\\ge x$"
+   },
+   "answer": {
+    "zh": "對所有實數 x 成立。",
+    "en": "True for all real x."
+   },
+   "steps": [
+    {
+     "zh": "使用絕對值定義。",
+     "en": "Use the definition of absolute value."
+    },
+    {
+     "zh": "$x\\ge0\\Rightarrow |x|=x$",
+     "en": "$x\\ge0\\Rightarrow |x|=x$"
+    },
+    {
+     "zh": "$x<0\\Rightarrow |x|=-x>x$",
+     "en": "$x<0\\Rightarrow |x|=-x>x$"
+    },
+    {
+     "zh": "兩種情況涵蓋全部實數範圍。",
+     "en": "The two cases cover the complete real domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用絕對值定義。",
+     "en": "Use the definition of absolute value."
+    },
+    {
+     "zh": "分開非負與負輸入。",
+     "en": "Separate nonnegative and negative inputs."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "全稱量詞與存在量詞",
+    "en": "Universal and existential quantifiers"
+   },
+   "body": {
+    "zh": "在明確條件下運用全稱量詞與存在量詞。",
+    "en": "Apply universal and existential quantifiers with explicit conditions."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "在明確條件下運用全稱量詞與存在量詞。\n範圍：全稱指數域每個成員；存在指至少一個見證。\n否定：更換量詞、否定述詞，並保留數域。",
+    "en": "Apply universal and existential quantifiers with explicit conditions.\nScope: Universal means every domain member; existential means at least one witness.\nNegation: Swap the quantifier and negate the predicate while keeping the domain."
+   }
+  },
+  {
+   "title": {
+    "zh": "範圍",
+    "en": "Scope"
+   },
+   "body": {
+    "zh": "全稱指數域每個成員；存在指至少一個見證。",
+    "en": "Universal means every domain member; existential means at least one witness."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：全稱指數域每個成員；存在指至少一個見證。",
+    "en": "Expected reasoning: Universal means every domain member; existential means at least one witness."
+   }
+  },
+  {
+   "title": {
+    "zh": "否定",
+    "en": "Negation"
+   },
+   "body": {
+    "zh": "更換量詞、否定述詞，並保留數域。",
+    "en": "Swap the quantifier and negate the predicate while keeping the domain."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：全稱指數域每個成員；存在指至少一個見證。",
+    "en": "Expected reasoning: Universal means every domain member; existential means at least one witness."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "否定「對所有實數 x，x² > 0」。",
+    "en": "Negate “for every real x, x² > 0.”"
+   },
+   "steps": [
+    {
+     "zh": "全稱改存在，同時把 > 改為 ≤。",
+     "en": "Switch universal to existential and > to ≤."
+    },
+    {
+     "zh": "找反例 x = 0，證實確有一個實數使 x² ≤ 0。",
+     "en": "The witness x = 0 shows that some real x has x² ≤ 0."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n全稱改存在，同時把 > 改為 ≤。\n找反例 x = 0，證實確有一個實數使 x² ≤ 0。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nSwitch universal to existential and > to ≤.\nThe witness x = 0 shows that some real x has x² ≤ 0."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留數域，區分所有值與一個見證。",
+    "en": "Keep the domain explicit and distinguish all values from one witness."
+   },
+   "questionId": "c1-1-5-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留數域，區分所有值與一個見證。",
+    "en": "Keep the domain explicit and distinguish all values from one witness."
+   },
+   "questionId": "c1-1-5-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留數域，區分所有值與一個見證。",
+    "en": "Keep the domain explicit and distinguish all values from one witness."
+   },
+   "questionId": "c1-1-5-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "否定「對所有實數 x，x² > 0」。\n改成「所有實數 x 都滿足 x² ≤ 0」也是正確否定。",
+    "en": "Negate “for every real x, x² > 0.”\n“Every real x has x² ≤ 0” is the correct negation."
+   },
+   "steps": [
+    {
+     "zh": "一個反例已足夠，不能要求全部都違反。",
+     "en": "One counterexample suffices. The negation does not require every x to fail."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n一個反例已足夠，不能要求全部都違反。\n只靠例子不能證明全稱命題。",
+    "en": "False\nOne counterexample suffices. The negation does not require every x to fail.\nExamples alone do not prove a universal statement."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 一個反例已足夠，不能要求全部都違反。",
+      "en": "Recheck the conditions. One counterexample suffices. The negation does not require every x to fail."
+     },
+     {
+      "zh": "答對了。 一個反例已足夠，不能要求全部都違反。",
+      "en": "Correct. One counterexample suffices. The negation does not require every x to fail."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留數域，區分所有值與一個見證。",
+    "en": "Keep the domain explicit and distinguish all values from one witness."
+   },
+   "questionId": "c1-1-5-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留數域，區分所有值與一個見證。",
+    "en": "Keep the domain explicit and distinguish all values from one witness."
+   },
+   "questionId": "c1-1-5-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留數域，區分所有值與一個見證。",
+    "en": "Keep the domain explicit and distinguish all values from one witness."
+   },
+   "questionId": "c1-1-5-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留數域，區分所有值與一個見證。",
+    "en": "Keep the domain explicit and distinguish all values from one witness."
+   },
+   "questionId": "c1-1-5-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留數域，區分所有值與一個見證。",
+    "en": "Keep the domain explicit and distinguish all values from one witness."
+   },
+   "questionId": "c1-1-5-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留數域，區分所有值與一個見證。",
+    "en": "Keep the domain explicit and distinguish all values from one witness."
+   },
+   "questionId": "c1-1-5-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清兩個數域。",
+    "en": "Keep the two domains separate."
+   },
+   "questionId": "c1-1-5-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留數域，區分所有值與一個見證。",
+    "en": "Keep the domain explicit and distinguish all values from one witness."
+   },
+   "questionId": "c1-1-5-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "保留數域，區分所有值與一個見證。",
+    "en": "Keep the domain explicit and distinguish all values from one witness."
+   },
+   "questionId": "c1-1-5-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用絕對值定義。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Use the definition of absolute value.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-1-5-written-13"
+  }
+ ]
+}

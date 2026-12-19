@@ -1,0 +1,1070 @@
+{
+ "id": "review-s1-2",
+ "chapter": "s1-2",
+ "kind": "lesson",
+ "title": {
+  "zh": "直線和圓的方程：混合複習",
+  "en": "Equations of lines and circles: mixed review"
+ },
+ "path": "teaching/senior-math/lessons/review-s1-2/",
+ "count": 15,
+ "summary": {
+  "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+  "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+ },
+ "questions": [
+  {
+   "id": "review-s1-2-number-1",
+   "number": 1,
+   "lessonId": "review-s1-2",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 AB 的斜率。\n$A=(1,2),\\ B=(3,42)$",
+    "en": "Find the slope of AB.\n$A=(1,2),\\ B=(3,42)$"
+   },
+   "answer": {
+    "zh": "所求值為 20。",
+    "en": "The requested value is 20."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m=(42-2)/(3-1)=20$",
+     "en": "Apply the stated relation and retain its conditions.\n$m=(42-2)/(3-1)=20$"
+    },
+    {
+     "zh": "分子分母必須使用一致的兩點次序。",
+     "en": "Use consistent order in numerator and denominator."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$m=\\Delta y/\\Delta x$",
+     "en": "Use this intermediate relation.\n$m=\\Delta y/\\Delta x$"
+    }
+   ]
+  },
+  {
+   "id": "review-s1-2-written-2",
+   "number": 2,
+   "lessonId": "review-s1-2",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求通過 (t,1)、(t,5) 的直線。\n$t=21$",
+    "en": "Find the line through (t,1) and (t,5).\n$t=21$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x=21$",
+    "en": "The requested relation or conclusion is shown below.\n$x=21$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x=21$",
+     "en": "Apply the stated relation and retain its conditions.\n$x=21$"
+    },
+    {
+     "zh": "直接使用鉛直線方程，避免在斜率公式中除以零。",
+     "en": "Use a vertical equation directly instead of dividing by zero in a slope formula."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x_1=x_2$",
+     "en": "Use this intermediate relation.\n$x_1=x_2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "review-s1-2-number-3",
+   "number": 3,
+   "lessonId": "review-s1-2",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 P 到直線的距離。\n$P=(0,0),\\quad 3x+4y-110=0$",
+    "en": "Find the distance from P to the line.\n$P=(0,0),\\quad 3x+4y-110=0$"
+   },
+   "answer": {
+    "zh": "所求值為 22。",
+    "en": "The requested value is 22."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d=110/\\sqrt{9+16}=22$",
+     "en": "Apply the stated relation and retain its conditions.\n$d=110/\\sqrt{9+16}=22$"
+    },
+    {
+     "zh": "法向量 (3,4) 的長度為5。",
+     "en": "The normal (3,4) has length 5."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$d=|C|/5$",
+     "en": "Use this intermediate relation.\n$d=|C|/5$"
+    }
+   ]
+  },
+  {
+   "id": "review-s1-2-written-4",
+   "number": 4,
+   "lessonId": "review-s1-2",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求圓心為 (t,−1) 且通過 (t+3,3) 的圓。\n$t=23$",
+    "en": "Find the circle centered at (t,−1) and passing through (t+3,3).\n$t=23$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$(x-23)^2+(y+1)^2=25$",
+    "en": "The requested relation or conclusion is shown below.\n$(x-23)^2+(y+1)^2=25$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r^2=25$",
+     "en": "Apply the stated relation and retain its conditions.\n$r^2=25$"
+    },
+    {
+     "zh": "使用圓心到所給點的距離；所給點不是圓心。",
+     "en": "Use the center-to-point distance; the point itself is not the center."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$r^2=3^2+4^2$",
+     "en": "Use this intermediate relation.\n$r^2=3^2+4^2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "review-s1-2-number-5",
+   "number": 5,
+   "lessonId": "review-s1-2",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求公共點個數。\n$x^2+y^2=576,\\quad y=24$",
+    "en": "Find the number of common points.\n$x^2+y^2=576,\\quad y=24$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d=24=r\\Rightarrow\\text{tangent}$",
+     "en": "Apply the stated relation and retain its conditions.\n$d=24=r\\Rightarrow\\text{tangent}$"
+    },
+    {
+     "zh": "距離等於半徑時有一個切點。",
+     "en": "Equality gives one tangent point."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$d=r$",
+     "en": "Use this intermediate relation.\n$d=r$"
+    }
+   ]
+  },
+  {
+   "id": "review-s1-2-number-6",
+   "number": 6,
+   "lessonId": "review-s1-2",
+   "chapter": "s1-2",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "直線傾斜角為135°。求斜率。\n$m=\\tan135^\\circ$",
+    "en": "A line has inclination 135°. Find its slope.\n$m=\\tan135^\\circ$"
+   },
+   "answer": {
+    "zh": "所求值為 -1。",
+    "en": "The requested value is -1."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$m=-1$",
+     "en": "Apply the stated relation and retain its conditions.\n$m=-1$"
+    },
+    {
+     "zh": "傾斜角在 [0°,180°)；第二象限的正切為負。",
+     "en": "Inclination lies in [0°,180°); a second-quadrant angle has negative tangent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\tan(180^\\circ-45^\\circ)=-\\tan45^\\circ$",
+     "en": "Use this intermediate relation.\n$\\tan(180^\\circ-45^\\circ)=-\\tan45^\\circ$"
+    }
+   ]
+  },
+  {
+   "id": "review-s1-2-number-7",
+   "number": 7,
+   "lessonId": "review-s1-2",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 C，使 Ax+By+C=0 通過 P。\n$A=2,\\ B=-3,\\ P=(26,1)$",
+    "en": "Find C so that Ax+By+C=0 passes through P.\n$A=2,\\ B=-3,\\ P=(26,1)$"
+   },
+   "answer": {
+    "zh": "所求值為 -49。",
+    "en": "The requested value is -49."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$C=-2(26)+3=-49$",
+     "en": "Apply the stated relation and retain its conditions.\n$C=-2(26)+3=-49$"
+    },
+    {
+     "zh": "點在直線上，等價於代入後的式子為零。",
+     "en": "A point satisfies the equation exactly when the substituted expression is zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C=-Ax_P-By_P$",
+     "en": "Use this intermediate relation.\n$C=-Ax_P-By_P$"
+    }
+   ]
+  },
+  {
+   "id": "review-s1-2-written-8",
+   "number": 8,
+   "lessonId": "review-s1-2",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求 P 到直線的垂足。\n$P=(27,2),\\quad y=x$",
+    "en": "Find the foot of the perpendicular from P to the line.\n$P=(27,2),\\quad y=x$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$H=(14.5,14.5)$",
+    "en": "The requested relation or conclusion is shown below.\n$H=(14.5,14.5)$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$27+2-2h=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$27+2-2h=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$h=14.5$",
+     "en": "Apply the stated relation and retain its conditions.\n$h=14.5$"
+    },
+    {
+     "zh": "垂足在直線上，且與 P 的位移垂直於直線。",
+     "en": "A foot lies on the line and its displacement from P is perpendicular to the line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$H=(h,h),\\quad(P-H)\\cdot(1,1)=0$",
+     "en": "Use this intermediate relation.\n$H=(h,h),\\quad(P-H)\\cdot(1,1)=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "review-s1-2-written-9",
+   "number": 9,
+   "lessonId": "review-s1-2",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求通過 O=(0,0)、A=(2t,0)、B=(0,2) 的圓。\n$t=28$",
+    "en": "Find the circle through O=(0,0), A=(2t,0), B=(0,2).\n$t=28$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$x^2+y^2-56x-2y=0$",
+    "en": "The requested relation or conclusion is shown below.\n$x^2+y^2-56x-2y=0$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$3136+56D=0\\Rightarrow D=-56$",
+     "en": "Apply the stated relation and retain its conditions.\n$3136+56D=0\\Rightarrow D=-56$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$4+2E=0\\Rightarrow E=-2$",
+     "en": "Apply the stated relation and retain its conditions.\n$4+2E=0\\Rightarrow E=-2$"
+    },
+    {
+     "zh": "三個不共線點決定唯一的圓。",
+     "en": "Three noncollinear points determine one circle."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$F=0;\\quad D=-2t;\\quad E=-2$",
+     "en": "Use this intermediate relation.\n$F=0;\\quad D=-2t;\\quad E=-2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "review-s1-2-written-10",
+   "number": 10,
+   "lessonId": "review-s1-2",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "分類這兩個圓的位置關係。\n$C_1:x^2+y^2=841, C_2:(x-32)^2+y^2=9$",
+    "en": "Classify the relation of these two circles.\n$C_1:x^2+y^2=841, C_2:(x-32)^2+y^2=9$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$d=r_1+r_2=32$",
+    "en": "The requested relation or conclusion is shown below.\n$d=r_1+r_2=32$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$d=32=r_1+r_2$",
+     "en": "Apply the stated relation and retain its conditions.\n$d=32=r_1+r_2$"
+    },
+    {
+     "zh": "兩圓外切。",
+     "en": "The circles are externally tangent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$d=r1+r2$",
+     "en": "Use this intermediate relation.\n$d=r1+r2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "review-s1-2-number-11",
+   "number": 11,
+   "lessonId": "review-s1-2",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 a，使兩條非鉛直直線平行。\n$y=(2a+1)x+3,\\quad y=61x-1$",
+    "en": "Find a so that the two nonvertical lines are parallel.\n$y=(2a+1)x+3,\\quad y=61x-1$"
+   },
+   "answer": {
+    "zh": "所求值為 30。",
+    "en": "The requested value is 30."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2a+1=61\\Rightarrow a=30$",
+     "en": "Apply the stated relation and retain its conditions.\n$2a+1=61\\Rightarrow a=30$"
+    },
+    {
+     "zh": "斜率相同且截距不同，保證為兩條相異平行線。",
+     "en": "Different intercepts ensure distinct parallel lines once slopes match."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$2a+1=2t+1$",
+     "en": "Use this intermediate relation.\n$2a+1=2t+1$"
+    }
+   ]
+  },
+  {
+   "id": "review-s1-2-written-12",
+   "number": 12,
+   "lessonId": "review-s1-2",
+   "chapter": "s1-2",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求直線關於 y 軸的對稱直線。\n$y=31x+2$",
+    "en": "Find the reflection of the line in the y-axis.\n$y=31x+2$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$y=-31x+2$",
+    "en": "The requested relation or conclusion is shown below.\n$y=-31x+2$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=31(-x)+2=-31x+2$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=31(-x)+2=-31x+2$"
+    },
+    {
+     "zh": "關於 y 軸對稱會反轉 x 座標的正負，保留 y 座標。",
+     "en": "Reflection changes the x-coordinate sign while leaving y unchanged."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x\\mapsto-x$",
+     "en": "Use this intermediate relation.\n$x\\mapsto-x$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "review-s1-2-written-13",
+   "number": 13,
+   "lessonId": "review-s1-2",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求 P 關於 y=x 的對稱點。\n$P=(32,2)$",
+    "en": "Reflect P in the line y=x.\n$P=(32,2)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$P'=(2,32)$",
+    "en": "The requested relation or conclusion is shown below.\n$P'=(2,32)$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$H=(17,17)$",
+     "en": "Apply the stated relation and retain its conditions.\n$H=(17,17)$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$P'=2H-P=(2,32)$",
+     "en": "Apply the stated relation and retain its conditions.\n$P'=2H-P=(2,32)$"
+    },
+    {
+     "zh": "關於 y=x 對稱會交換兩個座標。",
+     "en": "Reflection across y=x swaps coordinates."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P+P\\prime=2H$",
+     "en": "Use this intermediate relation.\n$P+P\\prime=2H$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "review-s1-2-number-14",
+   "number": 14,
+   "lessonId": "review-s1-2",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "圓心為 (t,0)，半徑為2。求圓上最大的 x 座標。\n$t=33$",
+    "en": "The circle center is (t,0), radius 2. Find the largest x-coordinate on it.\n$t=33$"
+   },
+   "answer": {
+    "zh": "所求值為 35。",
+    "en": "The requested value is 35."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$x_{\\max}=33+2=35$",
+     "en": "Apply the stated relation and retain its conditions.\n$x_{\\max}=33+2=35$"
+    },
+    {
+     "zh": "極值點在水平直徑上。",
+     "en": "The extremal point lies on the horizontal diameter."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$|x-t|\\le2$",
+     "en": "Use this intermediate relation.\n$|x-t|\\le2$"
+    }
+   ]
+  },
+  {
+   "id": "review-s1-2-written-15",
+   "number": 15,
+   "lessonId": "review-s1-2",
+   "chapter": "s1-2",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求在所給點的切線。\n$x^2+y^2=28900, P=(102,136)$",
+    "en": "Find the tangent at the given point.\n$x^2+y^2=28900, P=(102,136)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$3x+4y=850$",
+    "en": "The requested relation or conclusion is shown below.\n$3x+4y=850$"
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$3(x-102)+4(y-136)=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$3(x-102)+4(y-136)=0$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$3x+4y=850$",
+     "en": "Apply the stated relation and retain its conditions.\n$3x+4y=850$"
+    },
+    {
+     "zh": "所給點在圓上，並決定切線常數。",
+     "en": "The point is on the circle and fixes the tangent constant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "半徑是切線的法向量。",
+     "en": "The radius is normal to the tangent."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "直線和圓的方程：混合複習",
+    "en": "Equations of lines and circles: mixed review"
+   },
+   "body": {
+    "zh": "不依賴題目排列提示，綜合運用本章知識。",
+    "en": "Connect the chapter skills without relying on the order of the exercises."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較成立的方法，並標示各自條件。",
+    "en": "Compare valid methods and annotate their conditions."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "圓心 (1,2)，半徑 3。求水平切線。",
+    "en": "Find horizontal tangents for centre (1,2) and radius 3."
+   },
+   "steps": [
+    {
+     "zh": "圓心上下各移 3，得 y = 5 和 y = −1。",
+     "en": "Move 3 above and below the centre to get y = 5 and y = −1."
+    },
+    {
+     "zh": "設 y = k，令 (k − 2)² = 9。",
+     "en": "Set y = k and require (k − 2)² = 9."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n圓心上下各移 3，得 y = 5 和 y = −1。\n設 y = k，令 (k − 2)² = 9。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nMove 3 above and below the centre to get y = 5 and y = −1.\nSet y = k and require (k − 2)² = 9."
+   }
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "圓心 (1,2)，半徑 3。求水平切線。\n直線 x = 1 也是切線。",
+    "en": "Find horizontal tangents for centre (1,2) and radius 3.\nThe line x = 1 is also tangent."
+   },
+   "steps": [
+    {
+     "zh": "它通過圓心，有兩交點。",
+     "en": "It crosses the centre and meets the circle twice."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n它通過圓心，有兩交點。",
+    "en": "False\nIt crosses the centre and meets the circle twice."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 它通過圓心，有兩交點。",
+      "en": "Recheck the conditions. It crosses the centre and meets the circle twice."
+     },
+     {
+      "zh": "答對了。 它通過圓心，有兩交點。",
+      "en": "Correct. It crosses the centre and meets the circle twice."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 1",
+    "en": "Foundation · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "review-s1-2-number-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 2",
+    "en": "Foundation · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "review-s1-2-written-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 3",
+    "en": "Foundation · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "review-s1-2-number-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "review-s1-2-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "review-s1-2-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "review-s1-2-number-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 7",
+    "en": "Practice · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "review-s1-2-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "review-s1-2-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "review-s1-2-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "review-s1-2-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "review-s1-2-number-11"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 12",
+    "en": "Practice · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "review-s1-2-written-12"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 13",
+    "en": "Transfer · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "review-s1-2-written-13"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 14",
+    "en": "Transfer · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "review-s1-2-number-14"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 15",
+    "en": "Exit check · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。\n分別檢核方法、條件、推理與結果解釋。",
+    "en": "Translate the geometric condition into a coordinate equation.\nCheck the method, conditions, reasoning and interpretation separately."
+   },
+   "questionId": "review-s1-2-written-15"
+  }
+ ]
+}

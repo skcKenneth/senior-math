@@ -1,0 +1,1278 @@
+{
+ "id": "calculus-extrema",
+ "chapter": "skills-calculus",
+ "kind": "skill",
+ "title": {
+  "zh": "單調性與受限極值",
+  "en": "Monotonicity and constrained extrema"
+ },
+ "path": "teaching/senior-math/skills/calculus-extrema/",
+ "count": 15,
+ "summary": {
+  "zh": "用導數變號、端點及可行定義域區分局部極值及全域最佳值。",
+  "en": "Use derivative sign changes, endpoints and feasible domains to distinguish local extrema from global optima."
+ },
+ "parents": [
+  "s2-5-3"
+ ],
+ "questions": [
+  {
+   "id": "skill-calculus-extrema-example-1",
+   "number": 1,
+   "lessonId": "calculus-extrema",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "找出並分類 x³−3x 的駐點。\n$f=x^3-3x$",
+    "en": "Locate and classify the stationary points of x³−3x.\n$f=x^3-3x$"
+   },
+   "answer": {
+    "zh": "局部極大點 (−1,2)，局部極小點 (1,−2)。",
+    "en": "Local maximum (−1,2); local minimum (1,−2)."
+   },
+   "steps": [
+    {
+     "zh": "用相鄰區間的導數符號分類。",
+     "en": "Classify using the derivative signs on adjacent intervals."
+    },
+    {
+     "zh": "$f'=3(x-1)(x+1)$",
+     "en": "$f'=3(x-1)(x+1)$"
+    },
+    {
+     "zh": "$\\text{signs: }+,-,+;\\ f(-1)=2;\\ f(1)=-2$",
+     "en": "$\\text{signs: }+,-,+;\\ f(-1)=2;\\ f(1)=-2$"
+    },
+    {
+     "zh": "兩個根都須檢查符號轉變。",
+     "en": "Both roots require a sign-change test."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用相鄰區間的導數符號分類。",
+     "en": "Classify using the derivative signs on adjacent intervals."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=3(x-1)(x+1)$",
+     "en": "Start from this intermediate relation.\n$f'=3(x-1)(x+1)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "用相鄰區間的導數符號分類。",
+     "en": "Classify using the derivative signs on adjacent intervals."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "兩個根都須檢查符號轉變。",
+     "en": "Both roots require a sign-change test."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-extrema-example-2",
+   "number": 2,
+   "lessonId": "calculus-extrema",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求 x³−3x 在 [−2,1] 的全域最大值。\n$f=x^3-3x;\\ -2\\le x\\le1$",
+    "en": "Find the global maximum of x³−3x on [−2,1].\n$f=x^3-3x;\\ -2\\le x\\le1$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "比較端點及內部駐點函數值。",
+     "en": "Compare endpoints and interior stationary values."
+    },
+    {
+     "zh": "$f(-2)=-2;\\ f(-1)=2;\\ f(1)=-2$",
+     "en": "$f(-2)=-2;\\ f(-1)=2;\\ f(1)=-2$"
+    },
+    {
+     "zh": "$\\max f=2$",
+     "en": "$\\max f=2$"
+    },
+    {
+     "zh": "只看駐點不足以判斷閉區間最大值。",
+     "en": "Stationary points alone do not determine a closed-interval maximum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較端點及內部駐點函數值。",
+     "en": "Compare endpoints and interior stationary values."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f(-2)=-2;\\ f(-1)=2;\\ f(1)=-2$",
+     "en": "Start from this intermediate relation.\n$f(-2)=-2;\\ f(-1)=2;\\ f(1)=-2$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-extrema-example-3",
+   "number": 3,
+   "lessonId": "calculus-extrema",
+   "chapter": "skills-calculus",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "長方形周長為 20，求最大面積並說明可行定義域。\n$2x+2y=20;\\ x,y>0$",
+    "en": "A rectangle has perimeter 20. Find its maximum area and justify the feasible domain.\n$2x+2y=20;\\ x,y>0$"
+   },
+   "answer": {
+    "zh": "所求值為 25。",
+    "en": "The requested value is 25."
+   },
+   "steps": [
+    {
+     "zh": "消去一個邊長，只在正邊長範圍內最佳化。",
+     "en": "Eliminate one length and optimize only positive rectangles."
+    },
+    {
+     "zh": "$A=x(10-x);\\ 0<x<10;\\ A'=10-2x$",
+     "en": "$A=x(10-x);\\ 0<x<10;\\ A'=10-2x$"
+    },
+    {
+     "zh": "$x=5;\\ y=5;\\ A=25$",
+     "en": "$x=5;\\ y=5;\\ A=25$"
+    },
+    {
+     "zh": "端點是退化長方形且被排除，內部最佳值則可取得。",
+     "en": "The endpoints are degenerate rectangles and are excluded, but the interior optimum is attainable."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "消去一個邊長，只在正邊長範圍內最佳化。",
+     "en": "Eliminate one length and optimize only positive rectangles."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$A=x(10-x);\\ 0<x<10;\\ A'=10-2x$",
+     "en": "Start from this intermediate relation.\n$A=x(10-x);\\ 0<x<10;\\ A'=10-2x$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-extrema-practice-4",
+   "number": 4,
+   "lessonId": "calculus-extrema",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "x² 在哪裡遞減？\n$f=x^2$",
+    "en": "Where is x² decreasing?\n$f=x^2$"
+   },
+   "answer": {
+    "zh": "在 (−∞,0)。",
+    "en": "On (−∞,0)."
+   },
+   "steps": [
+    {
+     "zh": "看導數符號，不是函數值是否為正。",
+     "en": "Use the derivative sign rather than whether x² is positive."
+    },
+    {
+     "zh": "$f'=2x$",
+     "en": "$f'=2x$"
+    },
+    {
+     "zh": "$2x<0\\iff x<0$",
+     "en": "$2x<0\\iff x<0$"
+    },
+    {
+     "zh": "函數值為正仍可遞減。",
+     "en": "A positive function can decrease."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "看導數符號，不是函數值是否為正。",
+     "en": "Use the derivative sign rather than whether x² is positive."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=2x$",
+     "en": "Start from this intermediate relation.\n$f'=2x$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "看導數符號，不是函數值是否為正。",
+     "en": "Use the derivative sign rather than whether x² is positive."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "函數值為正仍可遞減。",
+     "en": "A positive function can decrease."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-extrema-practice-5",
+   "number": 5,
+   "lessonId": "calculus-extrema",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "零是否 x³ 的極值點？\n$f=x^3$",
+    "en": "Is zero an extremum of x³?\n$f=x^3$"
+   },
+   "answer": {
+    "zh": "不是；f′=3x² 在兩側都為正。",
+    "en": "No; f′=3x² is positive on both sides."
+   },
+   "steps": [
+    {
+     "zh": "檢查駐點兩側的符號。",
+     "en": "Check signs on both sides of the stationary point."
+    },
+    {
+     "zh": "$f'(0)=0$",
+     "en": "$f'(0)=0$"
+    },
+    {
+     "zh": "$f'(x)=3x^2>0\\ (x\\ne0)$",
+     "en": "$f'(x)=3x^2>0\\ (x\\ne0)$"
+    },
+    {
+     "zh": "內部可微極值須導數為零，但導數為零並不足夠。",
+     "en": "A zero derivative is necessary for an interior differentiable extremum, not sufficient."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "檢查駐點兩側的符號。",
+     "en": "Check signs on both sides of the stationary point."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'(0)=0$",
+     "en": "Start from this intermediate relation.\n$f'(0)=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "檢查駐點兩側的符號。",
+     "en": "Check signs on both sides of the stationary point."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "內部可微極值須導數為零，但導數為零並不足夠。",
+     "en": "A zero derivative is necessary for an interior differentiable extremum, not sufficient."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-extrema-practice-6",
+   "number": 6,
+   "lessonId": "calculus-extrema",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 x² 在 [1,3] 的最小值。\n$f=x^2;\\ 1\\le x\\le3$",
+    "en": "Find the minimum of x² on [1,3].\n$f=x^2;\\ 1\\le x\\le3$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "留意駐點在區間外。",
+     "en": "Recognize the stationary point lies outside the interval."
+    },
+    {
+     "zh": "$f'=2x>0\\ (1\\le x\\le3)$",
+     "en": "$f'=2x>0\\ (1\\le x\\le3)$"
+    },
+    {
+     "zh": "$\\min f=f(1)=1$",
+     "en": "$\\min f=f(1)=1$"
+    },
+    {
+     "zh": "端點最小值不必導數為零。",
+     "en": "An endpoint minimum need not have zero derivative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "留意駐點在區間外。",
+     "en": "Recognize the stationary point lies outside the interval."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=2x>0\\ (1\\le x\\le3)$",
+     "en": "Start from this intermediate relation.\n$f'=2x>0\\ (1\\le x\\le3)$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-extrema-practice-7",
+   "number": 7,
+   "lessonId": "calculus-extrema",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "f=x²−4x，求局部極小值。\n$f=x^2-4x$",
+    "en": "For f=x²−4x, find the local minimum value.\n$f=x^2-4x$"
+   },
+   "answer": {
+    "zh": "所求值為 -4。",
+    "en": "The requested value is -4."
+   },
+   "steps": [
+    {
+     "zh": "解一階導數，再確認二階導數為正。",
+     "en": "Solve the first derivative and confirm positive curvature."
+    },
+    {
+     "zh": "$f'=2x-4=0\\implies x=2;\\ f''=2$",
+     "en": "$f'=2x-4=0\\implies x=2;\\ f''=2$"
+    },
+    {
+     "zh": "$f(2)=-4$",
+     "en": "$f(2)=-4$"
+    },
+    {
+     "zh": "極值點橫坐標 2 與極小值 −4 不同。",
+     "en": "The point’s x-coordinate 2 differs from its minimum value −4."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "解一階導數，再確認二階導數為正。",
+     "en": "Solve the first derivative and confirm positive curvature."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=2x-4=0\\implies x=2;\\ f''=2$",
+     "en": "Start from this intermediate relation.\n$f'=2x-4=0\\implies x=2;\\ f''=2$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-extrema-practice-8",
+   "number": 8,
+   "lessonId": "calculus-extrema",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "解釋 |x| 在零不可微，為何仍有最小值。\n$f=|x|$",
+    "en": "Explain how |x| can have a minimum at zero despite no derivative there.\n$f=|x|$"
+   },
+   "answer": {
+    "zh": "|x|≥0，零時等號成立；最小值的定義不要求可微。",
+    "en": "|x|≥0 with equality at zero; differentiability is not required by the definition of a minimum."
+   },
+   "steps": [
+    {
+     "zh": "先用定義，再考慮要求可微的判別法。",
+     "en": "Use the definition before applying a differentiability-based test."
+    },
+    {
+     "zh": "$|x|\\ge0=|0|$",
+     "en": "$|x|\\ge0=|0|$"
+    },
+    {
+     "zh": "$f\\prime(0)\\text{ does not exist}$",
+     "en": "$f\\prime(0)\\text{ does not exist}$"
+    },
+    {
+     "zh": "駐點判別法不涵蓋尖角。",
+     "en": "The stationary-point test does not cover corners."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先用定義，再考慮要求可微的判別法。",
+     "en": "Use the definition before applying a differentiability-based test."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$|x|\\ge0=|0|$",
+     "en": "Start from this intermediate relation.\n$|x|\\ge0=|0|$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "先用定義，再考慮要求可微的判別法。",
+     "en": "Use the definition before applying a differentiability-based test."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "駐點判別法不涵蓋尖角。",
+     "en": "The stationary-point test does not cover corners."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-extrema-practice-9",
+   "number": 9,
+   "lessonId": "calculus-extrema",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "已知 f′=(x−1)²(x+2)，分類 x=−2 及 x=1。\n$f'=(x-1)^2(x+2)$",
+    "en": "If f′=(x−1)²(x+2), classify x=−2 and x=1.\n$f'=(x-1)^2(x+2)$"
+   },
+   "answer": {
+    "zh": "−2 為局部極小點；1 為駐點但非極值點。",
+    "en": "−2 is a local minimum; 1 is stationary but not an extremum."
+   },
+   "steps": [
+    {
+     "zh": "偶重因子不改變正負號。",
+     "en": "Even-multiplicity factors do not change sign."
+    },
+    {
+     "zh": "$\\text{sign}(f')=\\text{sign}(x+2)\\ (x\\ne1)$",
+     "en": "$\\text{sign}(f')=\\text{sign}(x+2)\\ (x\\ne1)$"
+    },
+    {
+     "zh": "$\\text{at }-2:-\\to+;\\ \\text{at }1:+\\to+$",
+     "en": "$\\text{at }-2:-\\to+;\\ \\text{at }1:+\\to+$"
+    },
+    {
+     "zh": "導數的重根不一定產生極值。",
+     "en": "A repeated derivative root need not produce an extremum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "偶重因子不改變正負號。",
+     "en": "Even-multiplicity factors do not change sign."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\text{sign}(f')=\\text{sign}(x+2)\\ (x\\ne1)$",
+     "en": "Start from this intermediate relation.\n$\\text{sign}(f')=\\text{sign}(x+2)\\ (x\\ne1)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "偶重因子不改變正負號。",
+     "en": "Even-multiplicity factors do not change sign."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "導數的重根不一定產生極值。",
+     "en": "A repeated derivative root need not produce an extremum."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-extrema-practice-10",
+   "number": 10,
+   "lessonId": "calculus-extrema",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "x³−3x 的局部極大值是否實數域的全域最大值？\n$f=x^3-3x$",
+    "en": "Does the local maximum of x³−3x give a global maximum on all real numbers?\n$f=x^3-3x$"
+   },
+   "answer": {
+    "zh": "不是；x→∞ 時 f(x)→∞。",
+    "en": "No: f(x)→∞ as x→∞."
+   },
+   "steps": [
+    {
+     "zh": "比較局部行為及無界定義域的行為。",
+     "en": "Compare the local behavior with unbounded-domain behavior."
+    },
+    {
+     "zh": "$f(-1)=2$",
+     "en": "$f(-1)=2$"
+    },
+    {
+     "zh": "$\\lim_{x\\to+\\infty}(x^3-3x)=+\\infty$",
+     "en": "$\\lim_{x\\to+\\infty}(x^3-3x)=+\\infty$"
+    },
+    {
+     "zh": "局部極值及全域最佳值是不同聲稱。",
+     "en": "Local extremum and global optimum are different claims."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較局部行為及無界定義域的行為。",
+     "en": "Compare the local behavior with unbounded-domain behavior."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f(-1)=2$",
+     "en": "Start from this intermediate relation.\n$f(-1)=2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "比較局部行為及無界定義域的行為。",
+     "en": "Compare the local behavior with unbounded-domain behavior."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "局部極值及全域最佳值是不同聲稱。",
+     "en": "Local extremum and global optimum are different claims."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-extrema-practice-11",
+   "number": 11,
+   "lessonId": "calculus-extrema",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "f=x⁴，f″(0)=0 是否表示零不能為極小點？\n$f=x^4$",
+    "en": "For f=x⁴, does f″(0)=0 prevent zero being a minimum?\n$f=x^4$"
+   },
+   "answer": {
+    "zh": "不是；x⁴≥0，且 f′ 由負轉正。",
+    "en": "No; x⁴≥0, and f′ changes from negative to positive."
+   },
+   "steps": [
+    {
+     "zh": "二階導數判別法無結論時，返回符號或定義。",
+     "en": "When the second-derivative test is inconclusive, return to signs or the definition."
+    },
+    {
+     "zh": "$f''(0)=0;\\ f'=4x^3$",
+     "en": "$f''(0)=0;\\ f'=4x^3$"
+    },
+    {
+     "zh": "$x^4\\ge0=f(0)$",
+     "en": "$x^4\\ge0=f(0)$"
+    },
+    {
+     "zh": "二階導數為零表示該判別法無結論，不表示沒有極值。",
+     "en": "Zero second derivative means inconclusive, not no extremum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "二階導數判別法無結論時，返回符號或定義。",
+     "en": "When the second-derivative test is inconclusive, return to signs or the definition."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f''(0)=0;\\ f'=4x^3$",
+     "en": "Start from this intermediate relation.\n$f''(0)=0;\\ f'=4x^3$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "二階導數判別法無結論時，返回符號或定義。",
+     "en": "When the second-derivative test is inconclusive, return to signs or the definition."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "二階導數為零表示該判別法無結論，不表示沒有極值。",
+     "en": "Zero second derivative means inconclusive, not no extremum."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-extrema-practice-12",
+   "number": 12,
+   "lessonId": "calculus-extrema",
+   "chapter": "skills-calculus",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "f=x³−kx，哪些實數 k 使它有兩個不同局部極值點？\n$f=x^3-kx$",
+    "en": "For f=x³−kx, determine for which real k it has two distinct local extrema.\n$f=x^3-kx$"
+   },
+   "answer": {
+    "zh": "恰為 k>0；k=0 是非極值駐點，k<0 處處遞增。",
+    "en": "Exactly k>0. At k=0 there is a stationary non-extremum; at k<0 the function increases everywhere."
+   },
+   "steps": [
+    {
+     "zh": "分開考慮導數根數及符號轉變。",
+     "en": "Separate the number of derivative roots from their sign changes."
+    },
+    {
+     "zh": "$f'=3x^2-k=0\\implies x^2=k/3$",
+     "en": "$f'=3x^2-k=0\\implies x^2=k/3$"
+    },
+    {
+     "zh": "$k>0:\\ +,-,+;\\ k=0:\\ +,0,+;\\ k<0:\\ f\\prime>0$",
+     "en": "$k>0:\\ +,-,+;\\ k=0:\\ +,0,+;\\ k<0:\\ f\\prime>0$"
+    },
+    {
+     "zh": "邊界 k=0 不屬於兩極值情況。",
+     "en": "Boundary k=0 does not belong to the two-extrema regime."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分開考慮導數根數及符號轉變。",
+     "en": "Separate the number of derivative roots from their sign changes."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=3x^2-k=0\\implies x^2=k/3$",
+     "en": "Start from this intermediate relation.\n$f'=3x^2-k=0\\implies x^2=k/3$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "分開考慮導數根數及符號轉變。",
+     "en": "Separate the number of derivative roots from their sign changes."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "邊界 k=0 不屬於兩極值情況。",
+     "en": "Boundary k=0 does not belong to the two-extrema regime."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-extrema-practice-13",
+   "number": 13,
+   "lessonId": "calculus-extrema",
+   "chapter": "skills-calculus",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求 2x−x² 在 (0,1) 的上確界。是否可取得？\n$f=2x-x^2;\\ 0<x<1$",
+    "en": "Find the supremum of 2x−x² on (0,1). Is it attained?\n$f=2x-x^2;\\ 0<x<1$"
+   },
+   "answer": {
+    "zh": "上確界為 1，沒有可取得的最大值。",
+    "en": "Supremum 1, no maximum attained."
+   },
+   "steps": [
+    {
+     "zh": "使用單調性及被排除端點的極限。",
+     "en": "Use monotonicity and the excluded endpoint limit."
+    },
+    {
+     "zh": "$f'=2-2x>0\\ (0<x<1)$",
+     "en": "$f'=2-2x>0\\ (0<x<1)$"
+    },
+    {
+     "zh": "$f(x)=1-(x-1)^2<1;\\ \\lim_{x\\to1^{-}}f(x)=1$",
+     "en": "$f(x)=1-(x-1)^2<1;\\ \\lim_{x\\to1^{-}}f(x)=1$"
+    },
+    {
+     "zh": "被排除端點的極限不是已取得的最大值。",
+     "en": "An excluded endpoint limit is not an attained maximum."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用單調性及被排除端點的極限。",
+     "en": "Use monotonicity and the excluded endpoint limit."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=2-2x>0\\ (0<x<1)$",
+     "en": "Start from this intermediate relation.\n$f'=2-2x>0\\ (0<x<1)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用單調性及被排除端點的極限。",
+     "en": "Use monotonicity and the excluded endpoint limit."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "被排除端點的極限不是已取得的最大值。",
+     "en": "An excluded endpoint limit is not an attained maximum."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-calculus-extrema-1",
+   "number": 14,
+   "lessonId": "calculus-extrema",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "x³ 在零有甚麼行為？\n$f=x^3$\nA. 局部極小\nB. 局部極大\nC. 駐點但無極值\nD. 導數不存在",
+    "en": "At zero, x³ has which behavior?\n$f=x^3$\nA. Local minimum\nB. Local maximum\nC. Stationary but no extremum\nD. Derivative does not exist"
+   },
+   "answer": {
+    "zh": "C. 駐點但無極值",
+    "en": "C. Stationary but no extremum"
+   },
+   "steps": [
+    {
+     "zh": "比較兩側導數符號。",
+     "en": "Compare derivative signs on both sides."
+    },
+    {
+     "zh": "$f'=3x^2$",
+     "en": "$f'=3x^2$"
+    },
+    {
+     "zh": "$\\text{signs: }+,+$",
+     "en": "$\\text{signs: }+,+$"
+    },
+    {
+     "zh": "導數為零不是極值的充分判別。",
+     "en": "Zero derivative is not a sufficient extremum test."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較兩側導數符號。",
+     "en": "Compare derivative signs on both sides."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=3x^2$",
+     "en": "Start from this intermediate relation.\n$f'=3x^2$"
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 未檢查符號便把所有駐點當成極小值。",
+     "en": "A · Calls every stationary point a minimum without checking signs."
+    },
+    {
+     "zh": "B · 未檢查符號便把所有駐點當成極大值。",
+     "en": "B · Calls every stationary point a maximum without checking signs."
+    },
+    {
+     "zh": "D · 把導數為零當成導數未定義。",
+     "en": "D · Confuses a zero derivative with an undefined derivative."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-calculus-extrema-2",
+   "number": 15,
+   "lessonId": "calculus-extrema",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "求 x² 在 [−1,2] 的最大值。\n$f=x^2;\\ -1\\le x\\le2$\nA. 0\nB. 1\nC. 2\nD. 4",
+    "en": "Find the maximum of x² on [−1,2].\n$f=x^2;\\ -1\\le x\\le2$\nA. 0\nB. 1\nC. 2\nD. 4"
+   },
+   "answer": {
+    "zh": "D. 4",
+    "en": "D. 4"
+   },
+   "steps": [
+    {
+     "zh": "比較兩端點及駐點。",
+     "en": "Compare both endpoints and the stationary point."
+    },
+    {
+     "zh": "$f(-1)=1;\\ f(0)=0;\\ f(2)=4$",
+     "en": "$f(-1)=1;\\ f(0)=0;\\ f(2)=4$"
+    },
+    {
+     "zh": "$\\max f=4$",
+     "en": "$\\max f=4$"
+    },
+    {
+     "zh": "取得極值的橫坐標不是所求函數值。",
+     "en": "An extremizing coordinate is not the requested value."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較兩端點及駐點。",
+     "en": "Compare both endpoints and the stationary point."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f(-1)=1;\\ f(0)=0;\\ f(2)=4$",
+     "en": "Start from this intermediate relation.\n$f(-1)=1;\\ f(0)=0;\\ f(2)=4$"
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 只檢查駐點，遺漏區間端點。",
+     "en": "A · Checks only stationary points and omits interval endpoints."
+    },
+    {
+     "zh": "B · 只檢查左端點。",
+     "en": "B · Checks only the left endpoint."
+    },
+    {
+     "zh": "C · 報告自變量坐標而非函數值。",
+     "en": "C · Reports an input coordinate instead of the function value."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "單調性與受限極值",
+    "en": "Monotonicity and constrained extrema"
+   },
+   "body": {
+    "zh": "用導數變號、端點及可行定義域區分局部極值及全域最佳值。",
+    "en": "Use derivative sign changes, endpoints and feasible domains to distinguish local extrema from global optima."
+   },
+   "steps": [
+    {
+     "zh": "處理參數邊界及不能取得的界。",
+     "en": "Handle parameter boundaries and non-attained bounds."
+    }
+   ],
+   "notes": {
+    "zh": "候選點須分類",
+    "en": "Candidates need classification"
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 未檢查符號便把所有駐點當成極小值。\nB · 未檢查符號便把所有駐點當成極大值。\nD · 把導數為零當成導數未定義。",
+    "en": "A · Calls every stationary point a minimum without checking signs.\nB · Calls every stationary point a maximum without checking signs.\nD · Confuses a zero derivative with an undefined derivative."
+   },
+   "questionId": "diagnostic-calculus-extrema-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 只檢查駐點，遺漏區間端點。\nB · 只檢查左端點。\nC · 報告自變量坐標而非函數值。",
+    "en": "A · Checks only stationary points and omits interval endpoints.\nB · Checks only the left endpoint.\nC · Reports an input coordinate instead of the function value."
+   },
+   "questionId": "diagnostic-calculus-extrema-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "預測 k<0、k=0、k>0 的 x³−kx 駐點。",
+    "en": "Predict the stationary points of x³−kx for k<0, k=0 and k>0."
+   },
+   "steps": [
+    {
+     "zh": "比較函數及導數 3x²−k，檢查根兩側符號。",
+     "en": "Compare the function with derivative 3x²−k and inspect the signs at the roots."
+    }
+   ],
+   "notes": {
+    "zh": "示例回答：k>0 有兩個變號根，k=0 為非極值駐點。\n返回首個例題，找出遺漏條件，再不看解答完成一道新題。",
+    "en": "Sample response: k>0 gives two sign-changing roots; k=0 is a stationary non-extremum.\nReturn to the first example, identify the missing condition, then solve one fresh task without viewing its solution."
+   }
+  },
+  {
+   "title": {
+    "zh": "候選點須分類",
+    "en": "Candidates need classification"
+   },
+   "body": {
+    "zh": "最佳化是在容許集合中比較，不只是解方程。",
+    "en": "Optimization is a comparison over an allowed set, not just solving an equation."
+   },
+   "steps": [
+    {
+     "zh": "導數根提供候選點，附近符號才說明方向是否反轉。",
+     "en": "A derivative root suggests a candidate; nearby signs explain whether direction reverses."
+    },
+    {
+     "zh": "$f=x^3-kx;\\ f'=3x^2-k$",
+     "en": "$f=x^3-kx;\\ f'=3x^2-k$"
+    },
+    {
+     "zh": "$k>0:\\ x=\\pm\\sqrt{k/3};\\ \\text{signs }+,-,+$",
+     "en": "$k>0:\\ x=\\pm\\sqrt{k/3};\\ \\text{signs }+,-,+$"
+    }
+   ],
+   "notes": {
+    "zh": "符號表、圖像、端點值表及可行集合不等式。",
+    "en": "Sign chart, graph, endpoint-value table and feasible-set inequality."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$f'<0\\to f'>0:\\ \\text{local minimum}$",
+    "en": "$f'<0\\to f'>0:\\ \\text{local minimum}$"
+   },
+   "steps": [
+    {
+     "zh": "閉區間須比較兩端點，開域的界未必可取得。",
+     "en": "Closed intervals require both endpoints; open-domain bounds may not be attained."
+    },
+    {
+     "zh": "x³ 在零導數為零但仍遞增，|x| 在尖角取得最小值。",
+     "en": "x³ has derivative zero at zero but keeps increasing; |x| has a minimum at a corner."
+    }
+   ],
+   "notes": {
+    "zh": "追問：比較兩側導數符號。 再解釋 局部極小 為何不成立。\n追問：比較兩端點及駐點。 再解釋 0 為何不成立。",
+    "en": "Follow-up: Compare derivative signs on both sides. Then explain why Local minimum fails.\nFollow-up: Compare both endpoints and the stationary point. Then explain why 0 fails."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 x³ − 3x 在 [−2,2] 的最大值。",
+    "en": "Maximise x³ − 3x on [−2,2]."
+   },
+   "steps": [
+    {
+     "zh": "比較端點和駐點 ±1，得最大值 2，在 −1 和 2 取到。",
+     "en": "Compare endpoints and stationary points ±1. The maximum 2 occurs at −1 and 2."
+    },
+    {
+     "zh": "$2-(x^3-3x)=(2-x)(x+1)^2\\ge0$。",
+     "en": "$2-(x^3-3x)=(2-x)(x+1)^2\\ge0$."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n比較端點和駐點 ±1，得最大值 2，在 −1 和 2 取到。\n$2-(x^3-3x)=(2-x)(x+1)^2\\ge0$。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nCompare endpoints and stationary points ±1. The maximum 2 occurs at −1 and 2.\n$2-(x^3-3x)=(2-x)(x+1)^2\\ge0$."
+   }
+  },
+  {
+   "title": {
+    "zh": "同一高度",
+    "en": "Same height"
+   },
+   "body": {
+    "zh": "選取一點。附近是否還有另一個輸入，給出同一個函數值？",
+    "en": "Choose a point. Is there another nearby input with the same function value?"
+   },
+   "steps": [
+    {
+     "zh": "沿水平方向檢查其他交點，再以代數核對。",
+     "en": "Look along the horizontal line for other intersections. Verify algebraically."
+    }
+   ],
+   "notes": {
+    "zh": "比較局部與整個定義域。有限視窗不足以證明單調性。",
+    "en": "Compare local and global behaviour. A finite plot alone cannot prove monotonicity."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "x^3-3*x",
+    "params": [],
+    "probe": true,
+    "x": -1
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用相鄰區間的導數符號分類。",
+    "en": "Classify using the derivative signs on adjacent intervals."
+   },
+   "questionId": "skill-calculus-extrema-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較端點及內部駐點函數值。",
+    "en": "Compare endpoints and interior stationary values."
+   },
+   "questionId": "skill-calculus-extrema-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "消去一個邊長，只在正邊長範圍內最佳化。",
+    "en": "Eliminate one length and optimize only positive rectangles."
+   },
+   "questionId": "skill-calculus-extrema-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 x³ − 3x 在 [−2,2] 的最大值。\n刪去右端點後，最大值仍為 2。",
+    "en": "Maximise x³ − 3x on [−2,2].\nRemoving the right endpoint keeps the maximum at 2."
+   },
+   "steps": [
+    {
+     "zh": "內部的 −1 也給出 2。",
+     "en": "The interior point −1 also gives 2."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n內部的 −1 也給出 2。\n把所有駐點當成極值。\n把排除端點的極限當成已取得的最大值。",
+    "en": "True\nThe interior point −1 also gives 2.\nCalling every stationary point an extremum.\nReporting a limit at an excluded endpoint as an attained maximum."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 內部的 −1 也給出 2。",
+      "en": "Correct. The interior point −1 also gives 2."
+     },
+     {
+      "zh": "再檢查條件。 內部的 −1 也給出 2。",
+      "en": "Recheck the conditions. The interior point −1 also gives 2."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "看導數符號，不是函數值是否為正。",
+    "en": "Use the derivative sign rather than whether x² is positive."
+   },
+   "questionId": "skill-calculus-extrema-practice-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "檢查駐點兩側的符號。",
+    "en": "Check signs on both sides of the stationary point."
+   },
+   "questionId": "skill-calculus-extrema-practice-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "留意駐點在區間外。",
+    "en": "Recognize the stationary point lies outside the interval."
+   },
+   "questionId": "skill-calculus-extrema-practice-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "解一階導數，再確認二階導數為正。",
+    "en": "Solve the first derivative and confirm positive curvature."
+   },
+   "questionId": "skill-calculus-extrema-practice-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先用定義，再考慮要求可微的判別法。",
+    "en": "Use the definition before applying a differentiability-based test."
+   },
+   "questionId": "skill-calculus-extrema-practice-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "偶重因子不改變正負號。",
+    "en": "Even-multiplicity factors do not change sign."
+   },
+   "questionId": "skill-calculus-extrema-practice-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較局部行為及無界定義域的行為。",
+    "en": "Compare the local behavior with unbounded-domain behavior."
+   },
+   "questionId": "skill-calculus-extrema-practice-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "二階導數判別法無結論時，返回符號或定義。",
+    "en": "When the second-derivative test is inconclusive, return to signs or the definition."
+   },
+   "questionId": "skill-calculus-extrema-practice-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分開考慮導數根數及符號轉變。",
+    "en": "Separate the number of derivative roots from their sign changes."
+   },
+   "questionId": "skill-calculus-extrema-practice-12"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "改變顯示區間，說明全域最佳值為何也須比較端點。",
+    "en": "Change the visible interval and explain why a global optimum also needs endpoint comparisons."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "課末：列出全部候選點，解釋開區間上確界為何未必是最大值。",
+    "en": "Exit: name all candidates and explain why a supremum on an open interval need not be a maximum."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用單調性及被排除端點的極限。\n表示法及條件\n連貫數學推理",
+    "en": "Use monotonicity and the excluded endpoint limit.\nRepresentation and conditions\nConnected mathematical reasoning"
+   },
+   "questionId": "skill-calculus-extrema-practice-13"
+  }
+ ]
+}

@@ -1,0 +1,1073 @@
+{
+ "id": "review-c2-10",
+ "chapter": "c2-10",
+ "kind": "lesson",
+ "title": {
+  "zh": "概率：綜合評估",
+  "en": "Probability: mixed assessment"
+ },
+ "path": "teaching/senior-math/lessons/review-c2-10/",
+ "count": 15,
+ "summary": {
+  "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+  "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+ },
+ "questions": [
+  {
+   "id": "review-c2-10-number-1",
+   "number": 1,
+   "lessonId": "review-c2-10",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "公平轉盤有k+3個等可能標號1至k+3。求標號1的概率。\n$k=7$",
+    "en": "A fair spinner has k+3 equally likely labels 1,…,k+3. Find the probability of label 1.\n$k=7$"
+   },
+   "answer": {
+    "zh": "所求值為 0.1。",
+    "en": "The requested value is 0.1."
+   },
+   "steps": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$P=1/10$",
+     "en": "$P=1/10$"
+    },
+    {
+     "zh": "等可能是題定條件，不能單憑標號推定。",
+     "en": "Equal-likelihood is stated, not inferred merely from the labels."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "計算有利基本結果。",
+     "en": "Count favourable elementary outcomes."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-10-number-2",
+   "number": 2,
+   "lessonId": "review-c2-10",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "兩獨立零件各以k/(k+1)概率工作，串聯系統須兩者均工作。求成功概率。\n$k=7$",
+    "en": "Two independent components each work with probability k/(k+1). A series system needs both. Find success probability.\n$k=7$"
+   },
+   "answer": {
+    "zh": "所求值為 0.765625。",
+    "en": "The requested value is 0.765625."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$P=(k/(k+1))^2=49/64$",
+     "en": "$P=(k/(k+1))^2=49/64$"
+    },
+    {
+     "zh": "「至少一個」描述的是另一種系統。",
+     "en": "“At least one” would describe a different system."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "串聯成功是交集事件。",
+     "en": "Series success is an intersection."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-10-number-3",
+   "number": 3,
+   "lessonId": "review-c2-10",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "模型 p=1/4；20k次獨立試驗，求預期發生次數。\n$k=7$",
+    "en": "A model has p=1/4. In 20k independent trials, find the expected number of occurrences.\n$k=7$"
+   },
+   "answer": {
+    "zh": "所求值為 35。",
+    "en": "The requested value is 35."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "$E(N)=np=140/4=35$",
+     "en": "$E(N)=np=140/4=35$"
+    },
+    {
+     "zh": "實際整數次數不必等於期望。",
+     "en": "The actual integer count need not equal its expectation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "預期次數為試驗數乘模型概率。",
+     "en": "Expected count equals trial number times model probability."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-10-number-4",
+   "number": 4,
+   "lessonId": "review-c2-10",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "互斥事件的概率為1/(k+3)、2/(k+3)。求聯集概率。\n$k=8$",
+    "en": "Disjoint events have probabilities 1/(k+3) and 2/(k+3). Find their union probability.\n$k=8$"
+   },
+   "answer": {
+    "zh": "所求值為 0.27272727。",
+    "en": "The requested value is 0.27272727."
+   },
+   "steps": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$P(A\\cup B)=1/11+2/11=3/11$",
+     "en": "$P(A\\cup B)=1/11+2/11=3/11$"
+    },
+    {
+     "zh": "互斥不等於獨立。",
+     "en": "Mutually exclusive does not mean independent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "互斥使交集項為零。",
+     "en": "Disjointness removes the overlap term."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-10-written-5",
+   "number": 5,
+   "lessonId": "review-c2-10",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "A、B 互斥，概率均為1/(k+2)。它們獨立嗎？\n$k=8$",
+    "en": "A and B are disjoint with P(A)=P(B)=1/(k+2). Are they independent?\n$k=8$"
+   },
+   "answer": {
+    "zh": "否，交集的概率為零，但兩事件的概率乘積為正。",
+    "en": "No, their intersection probability is zero but the product of their probabilities is positive."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$0=P(A\\cap B)\\ne P(A)P(B)=1/(k+2)^2$",
+     "en": "$0=P(A\\cap B)\\ne P(A)P(B)=1/(k+2)^2$"
+    },
+    {
+     "zh": "正概率互斥事件並不獨立。",
+     "en": "Positive-probability disjoint events are dependent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "比較交集的概率與兩事件的概率乘積。",
+     "en": "Compare the intersection probability with the product of probabilities."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-10-written-6",
+   "number": 6,
+   "lessonId": "review-c2-10",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "程式重用相同種子的偽隨機輸出。每次重跑都提供新的獨立證據嗎？\n$n=80$",
+    "en": "A program’s pseudo-random outputs are reused with the same seed. Does that create new independent evidence each rerun?\n$n=80$"
+   },
+   "answer": {
+    "zh": "否；相同數列重現只是重複同一批模擬觀察。",
+    "en": "No; reproducing the same sequence repeats the same simulated observations."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "$\\text{same seed}\\Rightarrow\\text{same deterministic sequence}$",
+     "en": "$\\text{same seed}\\Rightarrow\\text{same deterministic sequence}$"
+    },
+    {
+     "zh": "可重現有價值，但不會增加獨立運行數。",
+     "en": "Reproducibility is valuable but does not multiply the number of independent runs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "檢查數列是否實際改變。",
+     "en": "Inspect whether the sequence actually changes."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-10-written-7",
+   "number": 7,
+   "lessonId": "review-c2-10",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "有人給事件概率1+1/k。解釋為何不成立。\n$k=9$",
+    "en": "A claim assigns probability 1+1/k to an event. Explain why it cannot be valid.\n$k=9$"
+   },
+   "answer": {
+    "zh": "它大於一，超出概率範圍。",
+    "en": "It exceeds one, outside the allowed probability range."
+   },
+   "steps": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$1+1/k>1$",
+     "en": "$1+1/k>1$"
+    },
+    {
+     "zh": "所有事件概率須在[0,1]內。",
+     "en": "All event probabilities must lie in [0,1]."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "計算前先檢查概率公理。",
+     "en": "Check the probability axioms before calculating."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-10-number-8",
+   "number": 8,
+   "lessonId": "review-c2-10",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "獨立 A、B 的概率為1/2、1/(k+2)。求交集概率。\n$k=9$",
+    "en": "Independent A,B have probabilities 1/2 and 1/(k+2). Find P(A∩B).\n$k=9$"
+   },
+   "answer": {
+    "zh": "所求值為 0.04545455。",
+    "en": "The requested value is 0.04545455."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$P(A\\cap B)=1/2\\cdot1/11=1/22$",
+     "en": "$P(A\\cap B)=1/2\\cdot1/11=1/22$"
+    },
+    {
+     "zh": "相乘由獨立假設支持。",
+     "en": "The multiplication is supported by the independence assumption."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "獨立事件概率相乘。",
+     "en": "Independent event probabilities multiply."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-10-number-9",
+   "number": 9,
+   "lessonId": "review-c2-10",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "兩批分別5k次中2k成功、10k次中3k成功。求合併相對頻率。\n$k=9$",
+    "en": "Two batches have 2k successes in 5k trials and 3k in 10k. Find pooled relative frequency.\n$k=9$"
+   },
+   "answer": {
+    "zh": "所求值為 0.33333333。",
+    "en": "The requested value is 0.33333333."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "$f=(18+27)/(45+90)=1/3$",
+     "en": "$f=(18+27)/(45+90)=1/3$"
+    },
+    {
+     "zh": "直接平均兩批百分率會忽略不同樣本量。",
+     "en": "A simple average of batch percentages ignores their unequal sizes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "先合併成功數及總試驗數再相除。",
+     "en": "Pool counts and trial totals before dividing."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-10-number-10",
+   "number": 10,
+   "lessonId": "review-c2-10",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "P(A)=k/(k+2)，求補事件概率。\n$k=10$",
+    "en": "P(A)=k/(k+2). Find P(Aᶜ).\n$k=10$"
+   },
+   "answer": {
+    "zh": "所求值為 0.16666667。",
+    "en": "The requested value is 0.16666667."
+   },
+   "steps": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$P(A^c)=1-10/12=2/12$",
+     "en": "$P(A^c)=1-10/12=2/12$"
+    },
+    {
+     "zh": "補事件以題定樣本空間為準。",
+     "en": "The complement is relative to the stated sample space."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "事件及補事件分割樣本空間。",
+     "en": "An event and its complement partition the sample space."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-10-written-11",
+   "number": 11,
+   "lessonId": "review-c2-10",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "A、B 獨立且 P(B)>0。比較 P(A|B) 與 P(A)。\n$P(B)=1/11$",
+    "en": "A,B are independent and P(B)>0. Compare P(A|B) with P(A).\n$P(B)=1/11$"
+   },
+   "answer": {
+    "zh": "兩者相等。",
+    "en": "They are equal."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$P(A|B)=P(A\\cap B)/P(B)=P(A)$",
+     "en": "$P(A|B)=P(A\\cap B)/P(B)=P(A)$"
+    },
+    {
+     "zh": "此模型中，已知B不改變A的概率。",
+     "en": "Conditioning on B does not change A’s probability in this model."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "使用獨立性的乘法定義。",
+     "en": "Use the product definition of independence."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-10-number-12",
+   "number": 12,
+   "lessonId": "review-c2-10",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "模擬從1至k標號作10k次等可能選取。標號1的模型概率是多少？\n$k=10$",
+    "en": "A simulation makes 10k equally likely selections from labels 1,…,k. What model probability does label 1 have?\n$k=10$"
+   },
+   "answer": {
+    "zh": "所求值為 0.1。",
+    "en": "The requested value is 0.1."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "$p=1/10$",
+     "en": "$p=1/10$"
+    },
+    {
+     "zh": "增加模擬改善經驗證據，不改變題定概率。",
+     "en": "More simulations improve empirical evidence; they do not alter the specified probability."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "分清每次模型及模擬次數。",
+     "en": "Separate the per-trial model from the number of simulations."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-10-written-13",
+   "number": 13,
+   "lessonId": "review-c2-10",
+   "chapter": "c2-10",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：公平硬幣拋兩次，列出「恰有一次正面」事件。 乙：模型 p=1/4；20k次獨立試驗，求預期發生次數。\n$\\begin{gathered}\\text{B: }k=7\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: A fair coin is tossed twice. List the event “exactly one head”. Part B: A model has p=1/4. In 20k independent trials, find the expected number of occurrences.\n$\\begin{gathered}\\text{B: }k=7\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：{正反、反正}。 乙：所求值為 35。",
+    "en": "A: {HT,TH}. B: The requested value is 35."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$A=\\{HT,TH\\}$",
+     "en": "$A=\\{HT,TH\\}$"
+    },
+    {
+     "zh": "事件是集合，概率是數值。",
+     "en": "An event is a set; its probability is a number."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "$E(N)=np=140/4=35$",
+     "en": "$E(N)=np=140/4=35$"
+    },
+    {
+     "zh": "實際整數次數不必等於期望。",
+     "en": "The actual integer count need not equal its expectation."
+    },
+    {
+     "zh": "事件是集合，概率是數值。 實際整數次數不必等於期望。",
+     "en": "An event is a set; its probability is a number. The actual integer count need not equal its expectation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "A: Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "乙：區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "B: Distinguish observed relative frequency from a model probability and describe the experiment."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-10-written-14",
+   "number": 14,
+   "lessonId": "review-c2-10",
+   "chapter": "c2-10",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "各零件失敗概率1/(k+1)，但共同斷電會同時影響兩者。可無額外證據使用獨立串聯公式嗎？\n$k=11$",
+    "en": "The probability of each component failing is 1/(k+1), but common power failures can affect both. Can the independent-series formula be used without further evidence?\n$k=11$"
+   },
+   "answer": {
+    "zh": "不能；共同原因可能造成相依。",
+    "en": "No; a shared cause may create dependence."
+   },
+   "steps": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "$P(A\\cap B)\\ne P(A)P(B)\\text{ in general}$",
+     "en": "$P(A\\cap B)\\ne P(A)P(B)\\text{ in general}$"
+    },
+    {
+     "zh": "數值邊際比率不能證明獨立。",
+     "en": "A numerical marginal rate does not establish independence."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "只在有理據時使用獨立性，並與互斥區分。",
+     "en": "Use independence only when justified and keep it distinct from disjointness."
+    },
+    {
+     "zh": "檢查共同原因，不只看邊際概率。",
+     "en": "Inspect shared causes, not just marginal probabilities."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-10-number-15",
+   "number": 15,
+   "lessonId": "review-c2-10",
+   "chapter": "c2-10",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "事件在10k次試驗中發生3k次。求相對頻率。\n$k=11$",
+    "en": "An event occurs 3k times in 10k trials. Find its relative frequency.\n$k=11$"
+   },
+   "answer": {
+    "zh": "所求值為 0.3。",
+    "en": "The requested value is 0.3."
+   },
+   "steps": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "$f=33/110=0.3$",
+     "en": "$f=33/110=0.3$"
+    },
+    {
+     "zh": "觀察頻率是數據，不是未來結果的精確保證。",
+     "en": "Observed frequency is data, not an exact guarantee of future outcomes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+     "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+    },
+    {
+     "zh": "發生次數除以試驗次數。",
+     "en": "Use occurrences divided by trials."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "概率：綜合評估",
+    "en": "Probability: mixed assessment"
+   },
+   "body": {
+    "zh": "不依賴題目排列提示，綜合運用本章知識。",
+    "en": "Connect the chapter skills without relying on the order of the exercises."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較成立的方法，並標示各自條件。",
+    "en": "Compare valid methods and annotate their conditions."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "獨立擲兩枚公平硬幣，至少一面正面的概率？",
+    "en": "Toss two independent fair coins. Find the probability of at least one head."
+   },
+   "steps": [
+    {
+     "zh": "四個等可能結果中有三個符合，得 3/4。",
+     "en": "Three of four equally likely outcomes qualify, giving 3/4."
+    },
+    {
+     "zh": "用補集，1 − P(兩反面) = 1 − 1/4。",
+     "en": "Use the complement, 1 − P(two tails) = 1 − 1/4."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n四個等可能結果中有三個符合，得 3/4。\n用補集，1 − P(兩反面) = 1 − 1/4。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThree of four equally likely outcomes qualify, giving 3/4.\nUse the complement, 1 − P(two tails) = 1 − 1/4."
+   }
+  },
+  {
+   "title": {
+    "zh": "兩批樣本",
+    "en": "Two samples"
+   },
+   "body": {
+    "zh": "固定成功概率。先試 10 次，再增加 100 次。相對頻率一定更近理論值嗎？",
+    "en": "Fix the success probability. Try 10 trials and add 100. Must the relative frequency get closer?"
+   },
+   "steps": [
+    {
+     "zh": "有限樣本仍會有波動，個別一步沒有保證。",
+     "en": "Finite samples fluctuate. No single update guarantees improvement."
+    }
+   ],
+   "notes": {
+    "zh": "使用示範中的實際頻數，分開記錄次數和比例。",
+    "en": "Record the actual counts and proportions separately."
+   },
+   "interactive": {
+    "type": "probability"
+   }
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "獨立擲兩枚公平硬幣，至少一面正面的概率？\n恰有一個正面的概率為 1/2。",
+    "en": "Toss two independent fair coins. Find the probability of at least one head.\nExactly one head has probability 1/2."
+   },
+   "steps": [
+    {
+     "zh": "正反和反正兩種結果符合。",
+     "en": "HT and TH qualify."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n正反和反正兩種結果符合。",
+    "en": "True\nHT and TH qualify."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 正反和反正兩種結果符合。",
+      "en": "Correct. HT and TH qualify."
+     },
+     {
+      "zh": "再檢查條件。 正反和反正兩種結果符合。",
+      "en": "Recheck the conditions. HT and TH qualify."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 1",
+    "en": "Foundation · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+    "en": "Describe the sample space and event sets, then count or apply a probability identity."
+   },
+   "questionId": "review-c2-10-number-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 2",
+    "en": "Foundation · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。",
+    "en": "Use independence only when justified and keep it distinct from disjointness."
+   },
+   "questionId": "review-c2-10-number-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 3",
+    "en": "Foundation · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+   },
+   "questionId": "review-c2-10-number-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+    "en": "Describe the sample space and event sets, then count or apply a probability identity."
+   },
+   "questionId": "review-c2-10-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。",
+    "en": "Use independence only when justified and keep it distinct from disjointness."
+   },
+   "questionId": "review-c2-10-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+   },
+   "questionId": "review-c2-10-written-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 7",
+    "en": "Practice · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+    "en": "Describe the sample space and event sets, then count or apply a probability identity."
+   },
+   "questionId": "review-c2-10-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。",
+    "en": "Use independence only when justified and keep it distinct from disjointness."
+   },
+   "questionId": "review-c2-10-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+   },
+   "questionId": "review-c2-10-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+    "en": "Describe the sample space and event sets, then count or apply a probability identity."
+   },
+   "questionId": "review-c2-10-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。",
+    "en": "Use independence only when justified and keep it distinct from disjointness."
+   },
+   "questionId": "review-c2-10-written-11"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 12",
+    "en": "Practice · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment."
+   },
+   "questionId": "review-c2-10-number-12"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 13",
+    "en": "Transfer · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：先描述樣本空間及事件集合，再計數或使用概率公式。",
+    "en": "A: Describe the sample space and event sets, then count or apply a probability identity."
+   },
+   "questionId": "review-c2-10-written-13"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 14",
+    "en": "Transfer · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "只在有理據時使用獨立性，並與互斥區分。",
+    "en": "Use independence only when justified and keep it distinct from disjointness."
+   },
+   "questionId": "review-c2-10-written-14"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 15",
+    "en": "Exit check · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分觀察相對頻率及模型概率，並描述試驗。\n分別檢核方法、條件、推理與結果解釋。",
+    "en": "Distinguish observed relative frequency from a model probability and describe the experiment.\nCheck the method, conditions, reasoning and interpretation separately."
+   },
+   "questionId": "review-c2-10-number-15"
+  }
+ ]
+}

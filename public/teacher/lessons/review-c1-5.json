@@ -1,0 +1,1222 @@
+{
+ "id": "review-c1-5",
+ "chapter": "c1-5",
+ "kind": "lesson",
+ "title": {
+  "zh": "三角函數：綜合評估",
+  "en": "Trigonometric functions: mixed assessment"
+ },
+ "path": "teaching/senior-math/lessons/review-c1-5/",
+ "count": 15,
+ "summary": {
+  "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+  "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+ },
+ "questions": [
+  {
+   "id": "review-c1-5-number-1",
+   "number": 1,
+   "lessonId": "review-c1-5",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "把角寫成 cπ 弧度，求 c。\n$210^{\\circ}$",
+    "en": "Write the angle as cπ radians; find c.\n$210^{\\circ}$"
+   },
+   "answer": {
+    "zh": "所求值為 1.16666667。",
+    "en": "The requested value is 1.16666667."
+   },
+   "steps": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$210^{\\circ}\\cdot\\frac{\\pi}{180^{\\circ}}=\\frac{7}6\\pi$",
+     "en": "$210^{\\circ}\\cdot\\frac{\\pi}{180^{\\circ}}=\\frac{7}6\\pi$"
+    },
+    {
+     "zh": "單位改變會改變數值係數，但不改變幾何角。",
+     "en": "The numerical coefficient changes with the unit, but the geometric angle does not."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "平角為 π 弧度。",
+     "en": "One straight angle is π radians."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-5-number-2",
+   "number": 2,
+   "lessonId": "review-c1-5",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：θ 在第二象限，求 cos θ。 乙：兩個每日溫度觀測可配正弦曲線，解釋為何預測周期前需要更多觀測。\n$\\begin{gathered}\\text{A: }\\sin\\theta=3/5\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Find cos θ when θ is in quadrant II. Part B: Two daily temperature observations fit a sinusoid. Explain why more observations are needed before predicting its period.\n$\\begin{gathered}\\text{A: }\\sin\\theta=3/5\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：所求值為 -0.8。 乙：多種振幅、相位與周期均可能符合兩個觀測。",
+    "en": "A: The requested value is -0.8. B: Several amplitudes, phases and periods can fit two observations."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "$\\cos^2\\theta=1-9/25=16/25;\\quad\\cos\\theta=-4/5$",
+     "en": "$\\cos^2\\theta=1-9/25=16/25;\\quad\\cos\\theta=-4/5$"
+    },
+    {
+     "zh": "第二象限決定餘弦為負。",
+     "en": "The quadrant determines the negative cosine."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "跨越多個周期記錄足夠觀測，並以殘差及情境檢查擬合曲線。",
+     "en": "Record enough observations over several cycles and compare a fitted curve with residual errors and context."
+    },
+    {
+     "zh": "視覺擬合本身不能確立唯一周期模型。",
+     "en": "A visual fit alone does not establish a unique periodic model."
+    },
+    {
+     "zh": "第二象限決定餘弦為負。 視覺擬合本身不能確立唯一周期模型。",
+     "en": "The quadrant determines the negative cosine. A visual fit alone does not establish a unique periodic model."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：使用終邊坐標及正的半徑。",
+     "en": "A: Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "乙：交代幾何或周期量及單位，再選三角關係。",
+     "en": "B: Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-5-number-3",
+   "number": 3,
+   "lessonId": "review-c1-5",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求轉半周後的正切值。\n$\\tan\\alpha=7;\\quad\\tan(\\pi+\\alpha)$",
+    "en": "Find tangent after a half turn.\n$\\tan\\alpha=7;\\quad\\tan(\\pi+\\alpha)$"
+   },
+   "answer": {
+    "zh": "所求值為 7。",
+    "en": "The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "$\\tan(\\pi+\\alpha)=\\tan\\alpha=7$",
+     "en": "$\\tan(\\pi+\\alpha)=\\tan\\alpha=7$"
+    },
+    {
+     "zh": "有定義時，兩者之商保持不變。",
+     "en": "Their quotient stays unchanged when defined."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "正弦與餘弦同時變號。",
+     "en": "Both sine and cosine change sign."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-5-number-4",
+   "number": 4,
+   "lessonId": "review-c1-5",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "數出閉區間內零點個數。\n$y=\\sin x;\\quad0\\le x\\le7\\pi$",
+    "en": "Count the zeros on the closed interval.\n$y=\\sin x;\\quad0\\le x\\le7\\pi$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "$x=n\\pi,\\quad n=0,1,\\ldots,7$",
+     "en": "$x=n\\pi,\\quad n=0,1,\\ldots,7$"
+    },
+    {
+     "zh": "小區間個數與端點個數不同。",
+     "en": "The number of subintervals differs from the number of endpoints."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "若端點為零點，須包括兩端。",
+     "en": "Include both interval endpoints if they are zeros."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-5-written-5",
+   "number": 5,
+   "lessonId": "review-c1-5",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：已知 π<α<3π/2 且 cos α=−3/5，求 sin(α/2) 的正負及值。 乙：不用計算機計算。\n$\\begin{gathered}\\text{A: }\\pi<\\alpha<3\\pi/2,\\quad\\cos\\alpha=-3/5;\\quad\\sin^2(\\alpha/2)=(1-\\cos\\alpha)/2\\\\\\text{B: }\\sin(\\pi)+\\sin(0)\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: For π<α<3π/2 and cos α=−3/5, determine the sign and value of sin(α/2). Part B: Evaluate without a calculator.\n$\\begin{gathered}\\text{A: }\\pi<\\alpha<3\\pi/2,\\quad\\cos\\alpha=-3/5;\\quad\\sin^2(\\alpha/2)=(1-\\cos\\alpha)/2\\\\\\text{B: }\\sin(\\pi)+\\sin(0)\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：為正，等於 2/√5。 乙：所求值為 0。",
+    "en": "A: Positive, equal to 2/√5. B: The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "$\\pi/2<\\alpha/2<3\\pi/4;\\quad\\sin(\\alpha/2)=\\sqrt{4/5}$",
+     "en": "$\\pi/2<\\alpha/2<3\\pi/4;\\quad\\sin(\\alpha/2)=\\sqrt{4/5}$"
+    },
+    {
+     "zh": "指定區間而非單看終邊象限，才可確定半角正負；α 加上 2π 會令半角正弦變號。",
+     "en": "The interval, not merely the terminal-ray quadrant, fixes the half-angle sign; adding 2π to α reverses that sign."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "$\\sin(\\pi)+\\sin(0)=0$",
+     "en": "$\\sin(\\pi)+\\sin(0)=0$"
+    },
+    {
+     "zh": "π 的整數倍位置正弦坐標為零。",
+     "en": "The sine coordinate is zero at integer multiples of π."
+    },
+    {
+     "zh": "指定區間而非單看終邊象限，才可確定半角正負；α 加上 2π 會令半角正弦變號。 π 的整數倍位置正弦坐標為零。",
+     "en": "The interval, not merely the terminal-ray quadrant, fixes the half-angle sign; adding 2π to α reverses that sign. The sine coordinate is zero at integer multiples of π."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "A: Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "乙：利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "B: Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-5-written-6",
+   "number": 6,
+   "lessonId": "review-c1-5",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "頻率為零後成為甚麼函數？有最小正周期嗎？\n$y=7\\sin(0x+\\pi/2)$",
+    "en": "What function remains when the frequency is zero? Does it have a least positive period?\n$y=7\\sin(0x+\\pi/2)$"
+   },
+   "answer": {
+    "zh": "常數 7；沒有最小正周期。",
+    "en": "The constant 7; it has no least positive period."
+   },
+   "steps": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "$y=7;\\quad f(x+T)=f(x)\\ (T>0)$",
+     "en": "$y=7;\\quad f(x+T)=f(x)\\ (T>0)$"
+    },
+    {
+     "zh": "任意小正平移均有效，因此沒有最小者。",
+     "en": "Because arbitrarily small positive shifts work, there is no least one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "任何正平移均保持常數函數。",
+     "en": "Every positive shift preserves a constant function."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-5-written-7",
+   "number": 7,
+   "lessonId": "review-c1-5",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：兩個每日溫度觀測可配正弦曲線，解釋為何預測周期前需要更多觀測。 乙：α 為銳角，求 sin 2α。\n$\\begin{gathered}\\text{B: }\\sin\\alpha=3/5\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Two daily temperature observations fit a sinusoid. Explain why more observations are needed before predicting its period. Part B: Given an acute angle, find sin 2α.\n$\\begin{gathered}\\text{B: }\\sin\\alpha=3/5\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：多種振幅、相位與周期均可能符合兩個觀測。 乙：所求值為 0.96。",
+    "en": "A: Several amplitudes, phases and periods can fit two observations. B: The requested value is 0.96."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "跨越多個周期記錄足夠觀測，並以殘差及情境檢查擬合曲線。",
+     "en": "Record enough observations over several cycles and compare a fitted curve with residual errors and context."
+    },
+    {
+     "zh": "視覺擬合本身不能確立唯一周期模型。",
+     "en": "A visual fit alone does not establish a unique periodic model."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "$\\cos\\alpha=4/5;\\quad\\sin2\\alpha=2(3/5)(4/5)=24/25$",
+     "en": "$\\cos\\alpha=4/5;\\quad\\sin2\\alpha=2(3/5)(4/5)=24/25$"
+    },
+    {
+     "zh": "銳角條件決定正負號。",
+     "en": "The acute-angle condition selects the sign."
+    },
+    {
+     "zh": "視覺擬合本身不能確立唯一周期模型。 銳角條件決定正負號。",
+     "en": "A visual fit alone does not establish a unique periodic model. The acute-angle condition selects the sign."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：交代幾何或周期量及單位，再選三角關係。",
+     "en": "A: Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "乙：選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "B: Select an identity that matches the structure, retain signs and check denominators."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-5-number-8",
+   "number": 8,
+   "lessonId": "review-c1-5",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求指定弧度角的扇形面積。\n$r=8,\\quad\\theta=1$",
+    "en": "Find the sector area for the stated radian angle.\n$r=8,\\quad\\theta=1$"
+   },
+   "answer": {
+    "zh": "所求值為 32。",
+    "en": "The requested value is 32."
+   },
+   "steps": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$S=\\frac12r^2\\theta=\\frac{64}2$",
+     "en": "$S=\\frac12r^2\\theta=\\frac{64}2$"
+    },
+    {
+     "zh": "面積單位為半徑單位的平方。",
+     "en": "The area unit is the square of the radius unit."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "扇形佔圓面積 θ/(2π)。",
+     "en": "A sector takes θ/(2π) of the circle area."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-5-written-9",
+   "number": 9,
+   "lessonId": "review-c1-5",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：判斷兩個聲稱的三角值能否同時成立。 乙：摩天輪半徑 8 米，輪心離地 10 米，求乘客最大高度。\n$\\begin{gathered}\\text{A: }\\sin\\theta=4/5,\\quad\\cos\\theta=4/5\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Determine whether the two claimed trigonometric values can occur together. Part B: A wheel has radius 8 m and its centre is 10 m above ground. Find the greatest passenger height.\n$\\begin{gathered}\\text{A: }\\sin\\theta=4/5,\\quad\\cos\\theta=4/5\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：不能，因為平方和不為一。 乙：所求值為 18。",
+    "en": "A: No, because their squared sum is not one. B: The requested value is 18."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "$(4/5)^2+(4/5)^2=32/25\\ne1$",
+     "en": "$(4/5)^2+(4/5)^2=32/25\\ne1$"
+    },
+    {
+     "zh": "每個值分別在 −1 至 1 內仍不足以保證可行。",
+     "en": "Each value being individually between −1 and 1 is insufficient."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "$h_{\\max}=(10)+8=18$",
+     "en": "$h_{\\max}=(10)+8=18$"
+    },
+    {
+     "zh": "相應最低高度為 2 米，因此輪仍在地面之上。",
+     "en": "The corresponding minimum is 2 m, so the wheel remains above ground."
+    },
+    {
+     "zh": "每個值分別在 −1 至 1 內仍不足以保證可行。 相應最低高度為 2 米，因此輪仍在地面之上。",
+     "en": "Each value being individually between −1 and 1 is insufficient. The corresponding minimum is 2 m, so the wheel remains above ground."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：使用終邊坐標及正的半徑。",
+     "en": "A: Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "乙：交代幾何或周期量及單位，再選三角關係。",
+     "en": "B: Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-5-number-10",
+   "number": 10,
+   "lessonId": "review-c1-5",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：不用計算機計算。 乙：30° 在此閉區間有多少個同終邊代表？\n$\\begin{gathered}\\text{A: }\\sin(\\pi)+\\sin(0)\\\\\\text{B: }[-3240^{\\circ},3240^{\\circ}]\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Evaluate without a calculator. Part B: How many coterminal representatives of 30° lie in this closed interval?\n$\\begin{gathered}\\text{A: }\\sin(\\pi)+\\sin(0)\\\\\\text{B: }[-3240^{\\circ},3240^{\\circ}]\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：所求值為 0。 乙：所求值為 18。",
+    "en": "A: The requested value is 0. B: The requested value is 18."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "$\\sin(\\pi)+\\sin(0)=0$",
+     "en": "$\\sin(\\pi)+\\sin(0)=0$"
+    },
+    {
+     "zh": "π 的整數倍位置正弦坐標為零。",
+     "en": "The sine coordinate is zero at integer multiples of π."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$-3240\\le30+360n\\le3240\\Rightarrow -9\\le n\\le8$",
+     "en": "$-3240\\le30+360n\\le3240\\Rightarrow -9\\le n\\le8$"
+    },
+    {
+     "zh": "整數 n 須同時符合兩端限制。",
+     "en": "Integer n must satisfy both bounds."
+    },
+    {
+     "zh": "π 的整數倍位置正弦坐標為零。 整數 n 須同時符合兩端限制。",
+     "en": "The sine coordinate is zero at integer multiples of π. Integer n must satisfy both bounds."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：利用單位圓對稱及周期性，化簡前先判斷符號。",
+     "en": "A: Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+    },
+    {
+     "zh": "乙：區分角度與弧度，並使用角量的定義。",
+     "en": "B: Keep degrees and radians distinct and use the definition of angular measure."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-5-written-11",
+   "number": 11,
+   "lessonId": "review-c1-5",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：正弦在整條實軸遞增嗎？給出反例。 乙：把角寫成 cπ 弧度，求 c。\n$\\begin{gathered}\\text{A: }y=\\sin x\\\\\\text{B: }210^{\\circ}\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Is sine increasing on the whole real line? Give a counterexample. Part B: Write the angle as cπ radians; find c.\n$\\begin{gathered}\\text{A: }y=\\sin x\\\\\\text{B: }210^{\\circ}\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：否：π/2<π，但 sin(π/2)>sin π。 乙：所求值為 1.16666667。",
+    "en": "A: No: π/2<π but sin(π/2)>sin π. B: The requested value is 1.16666667."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "從三角圖像辨識振幅、周期及允許區間。",
+     "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "$\\sin(\\pi/2)=1>0=\\sin\\pi$",
+     "en": "$\\sin(\\pi/2)=1>0=\\sin\\pi$"
+    },
+    {
+     "zh": "單調性須在合適區間內說明。",
+     "en": "Monotonicity must be specified on suitable intervals."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$210^{\\circ}\\cdot\\frac{\\pi}{180^{\\circ}}=\\frac{7}6\\pi$",
+     "en": "$210^{\\circ}\\cdot\\frac{\\pi}{180^{\\circ}}=\\frac{7}6\\pi$"
+    },
+    {
+     "zh": "單位改變會改變數值係數，但不改變幾何角。",
+     "en": "The numerical coefficient changes with the unit, but the geometric angle does not."
+    },
+    {
+     "zh": "單調性須在合適區間內說明。 單位改變會改變數值係數，但不改變幾何角。",
+     "en": "Monotonicity must be specified on suitable intervals. The numerical coefficient changes with the unit, but the geometric angle does not."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：從三角圖像辨識振幅、周期及允許區間。",
+     "en": "A: Read amplitude, period and allowed intervals directly from the trigonometric graph."
+    },
+    {
+     "zh": "乙：區分角度與弧度，並使用角量的定義。",
+     "en": "B: Keep degrees and radians distinct and use the definition of angular measure."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-5-number-12",
+   "number": 12,
+   "lessonId": "review-c1-5",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：α 為銳角，求 sin 2α。 乙：θ 在第二象限，求 cos θ。\n$\\begin{gathered}\\text{A: }\\sin\\alpha=3/5\\\\\\text{B: }\\sin\\theta=3/5\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Given an acute angle, find sin 2α. Part B: Find cos θ when θ is in quadrant II.\n$\\begin{gathered}\\text{A: }\\sin\\alpha=3/5\\\\\\text{B: }\\sin\\theta=3/5\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：所求值為 0.96。 乙：所求值為 -0.8。",
+    "en": "A: The requested value is 0.96. B: The requested value is -0.8."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "$\\cos\\alpha=4/5;\\quad\\sin2\\alpha=2(3/5)(4/5)=24/25$",
+     "en": "$\\cos\\alpha=4/5;\\quad\\sin2\\alpha=2(3/5)(4/5)=24/25$"
+    },
+    {
+     "zh": "銳角條件決定正負號。",
+     "en": "The acute-angle condition selects the sign."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "使用終邊坐標及正的半徑。",
+     "en": "Use coordinates on the terminal ray and a positive radius."
+    },
+    {
+     "zh": "$\\cos^2\\theta=1-9/25=16/25;\\quad\\cos\\theta=-4/5$",
+     "en": "$\\cos^2\\theta=1-9/25=16/25;\\quad\\cos\\theta=-4/5$"
+    },
+    {
+     "zh": "第二象限決定餘弦為負。",
+     "en": "The quadrant determines the negative cosine."
+    },
+    {
+     "zh": "銳角條件決定正負號。 第二象限決定餘弦為負。",
+     "en": "The acute-angle condition selects the sign. The quadrant determines the negative cosine."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：選與結構相符的恆等式，保留符號並檢查分母。",
+     "en": "A: Select an identity that matches the structure, retain signs and check denominators."
+    },
+    {
+     "zh": "乙：使用終邊坐標及正的半徑。",
+     "en": "B: Use coordinates on the terminal ray and a positive radius."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-5-number-13",
+   "number": 13,
+   "lessonId": "review-c1-5",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "把最小正周期寫成 cπ，求 c。\n$y=3\\sin(8x+\\pi/4)$",
+    "en": "Write the least positive period as cπ; find c.\n$y=3\\sin(8x+\\pi/4)$"
+   },
+   "answer": {
+    "zh": "所求值為 0.25。",
+    "en": "The requested value is 0.25."
+   },
+   "steps": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "$T=2\\pi/8$",
+     "en": "$T=2\\pi/8$"
+    },
+    {
+     "zh": "非零振幅與頻率保證不是常數函數。",
+     "en": "The nonzero amplitude and frequency guarantee a nonconstant sinusoid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清振幅、內部頻率、相位與縱向平移。",
+     "en": "Separate amplitude, internal frequency, phase and vertical shift."
+    },
+    {
+     "zh": "相位不改變周期長度。",
+     "en": "Phase does not change the cycle length."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-5-number-14",
+   "number": 14,
+   "lessonId": "review-c1-5",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "摩天輪半徑 8 米，輪心離地 10 米，求乘客最大高度。",
+    "en": "A wheel has radius 8 m and its centre is 10 m above ground. Find the greatest passenger height."
+   },
+   "answer": {
+    "zh": "所求值為 18。",
+    "en": "The requested value is 18."
+   },
+   "steps": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "$h_{\\max}=(10)+8=18$",
+     "en": "$h_{\\max}=(10)+8=18$"
+    },
+    {
+     "zh": "相應最低高度為 2 米，因此輪仍在地面之上。",
+     "en": "The corresponding minimum is 2 m, so the wheel remains above ground."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "交代幾何或周期量及單位，再選三角關係。",
+     "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+    },
+    {
+     "zh": "最高點為輪心高度加半徑。",
+     "en": "At the top, add radius to centre height."
+    }
+   ]
+  },
+  {
+   "id": "review-c1-5-number-15",
+   "number": 15,
+   "lessonId": "review-c1-5",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "30° 在此閉區間有多少個同終邊代表？\n$[-3240^{\\circ},3240^{\\circ}]$",
+    "en": "How many coterminal representatives of 30° lie in this closed interval?\n$[-3240^{\\circ},3240^{\\circ}]$"
+   },
+   "answer": {
+    "zh": "所求值為 18。",
+    "en": "The requested value is 18."
+   },
+   "steps": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "$-3240\\le30+360n\\le3240\\Rightarrow -9\\le n\\le8$",
+     "en": "$-3240\\le30+360n\\le3240\\Rightarrow -9\\le n\\le8$"
+    },
+    {
+     "zh": "整數 n 須同時符合兩端限制。",
+     "en": "Integer n must satisfy both bounds."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "區分角度與弧度，並使用角量的定義。",
+     "en": "Keep degrees and radians distinct and use the definition of angular measure."
+    },
+    {
+     "zh": "把每個同終邊角寫成 30°+360°n。",
+     "en": "Write every coterminal angle as 30°+360°n."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "三角函數：綜合評估",
+    "en": "Trigonometric functions: mixed assessment"
+   },
+   "body": {
+    "zh": "不依賴題目排列提示，綜合運用本章知識。",
+    "en": "Connect the chapter skills without relying on the order of the exercises."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較成立的方法，並標示各自條件。",
+    "en": "Compare valid methods and annotate their conditions."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 cos 120°。",
+    "en": "Find cos 120°."
+   },
+   "steps": [
+    {
+     "zh": "用 180° − 60°，得 −1/2。",
+     "en": "Use 180° − 60° to get −1/2."
+    },
+    {
+     "zh": "用二倍角得 2 cos² 60° − 1。",
+     "en": "Double-angle gives 2 cos² 60° − 1."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n用 180° − 60°，得 −1/2。\n用二倍角得 2 cos² 60° − 1。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nUse 180° − 60° to get −1/2.\nDouble-angle gives 2 cos² 60° − 1."
+   }
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 cos 120°。\ncos(−120°) 也等於 −1/2。",
+    "en": "Find cos 120°.\ncos(−120°) also equals −1/2."
+   },
+   "steps": [
+    {
+     "zh": "餘弦為偶函數。",
+     "en": "Cosine is even."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n餘弦為偶函數。",
+    "en": "True\nCosine is even."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 餘弦為偶函數。",
+      "en": "Correct. Cosine is even."
+     },
+     {
+      "zh": "再檢查條件。 餘弦為偶函數。",
+      "en": "Recheck the conditions. Cosine is even."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 1",
+    "en": "Foundation · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分角度與弧度，並使用角量的定義。",
+    "en": "Keep degrees and radians distinct and use the definition of angular measure."
+   },
+   "questionId": "review-c1-5-number-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 2",
+    "en": "Foundation · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：使用終邊坐標及正的半徑。",
+    "en": "A: Use coordinates on the terminal ray and a positive radius."
+   },
+   "questionId": "review-c1-5-number-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 3",
+    "en": "Foundation · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "利用單位圓對稱及周期性，化簡前先判斷符號。",
+    "en": "Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+   },
+   "questionId": "review-c1-5-number-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從三角圖像辨識振幅、周期及允許區間。",
+    "en": "Read amplitude, period and allowed intervals directly from the trigonometric graph."
+   },
+   "questionId": "review-c1-5-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：選與結構相符的恆等式，保留符號並檢查分母。",
+    "en": "A: Select an identity that matches the structure, retain signs and check denominators."
+   },
+   "questionId": "review-c1-5-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清振幅、內部頻率、相位與縱向平移。",
+    "en": "Separate amplitude, internal frequency, phase and vertical shift."
+   },
+   "questionId": "review-c1-5-written-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 7",
+    "en": "Practice · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：交代幾何或周期量及單位，再選三角關係。",
+    "en": "A: Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+   },
+   "questionId": "review-c1-5-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分角度與弧度，並使用角量的定義。",
+    "en": "Keep degrees and radians distinct and use the definition of angular measure."
+   },
+   "questionId": "review-c1-5-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：使用終邊坐標及正的半徑。",
+    "en": "A: Use coordinates on the terminal ray and a positive radius."
+   },
+   "questionId": "review-c1-5-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：利用單位圓對稱及周期性，化簡前先判斷符號。",
+    "en": "A: Use unit-circle symmetry and periodicity; determine the sign before simplifying."
+   },
+   "questionId": "review-c1-5-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：從三角圖像辨識振幅、周期及允許區間。",
+    "en": "A: Read amplitude, period and allowed intervals directly from the trigonometric graph."
+   },
+   "questionId": "review-c1-5-written-11"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 12",
+    "en": "Practice · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：選與結構相符的恆等式，保留符號並檢查分母。",
+    "en": "A: Select an identity that matches the structure, retain signs and check denominators."
+   },
+   "questionId": "review-c1-5-number-12"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 13",
+    "en": "Transfer · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清振幅、內部頻率、相位與縱向平移。",
+    "en": "Separate amplitude, internal frequency, phase and vertical shift."
+   },
+   "questionId": "review-c1-5-number-13"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 14",
+    "en": "Transfer · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "交代幾何或周期量及單位，再選三角關係。",
+    "en": "Define the geometric or periodic quantities with units, then choose a trigonometric relation."
+   },
+   "questionId": "review-c1-5-number-14"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 15",
+    "en": "Exit check · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "區分角度與弧度，並使用角量的定義。\n分別檢核方法、條件、推理與結果解釋。",
+    "en": "Keep degrees and radians distinct and use the definition of angular measure.\nCheck the method, conditions, reasoning and interpretation separately."
+   },
+   "questionId": "review-c1-5-number-15"
+  }
+ ]
+}

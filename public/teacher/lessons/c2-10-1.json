@@ -1,0 +1,916 @@
+{
+ "id": "c2-10-1",
+ "chapter": "c2-10",
+ "kind": "lesson",
+ "title": {
+  "zh": "隨機事件與概率",
+  "en": "Random events and probability"
+ },
+ "path": "teaching/senior-math/lessons/c2-10-1/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握隨機事件與概率。",
+  "en": "Build understanding of random events and probability through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c2-10-1-example-1",
+   "number": 1,
+   "lessonId": "c2-10-1",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "公平轉盤有k+3個等可能標號1至k+3。求標號1的概率。\n$k=2$",
+    "en": "A fair spinner has k+3 equally likely labels 1,…,k+3. Find the probability of label 1.\n$k=2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.2。",
+    "en": "The requested value is 0.2."
+   },
+   "steps": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$P=1/5$",
+     "en": "$P=1/5$"
+    },
+    {
+     "zh": "等可能是題定條件，不能單憑標號推定。",
+     "en": "Equal-likelihood is stated, not inferred merely from the labels."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "計算有利基本結果。",
+     "en": "Count favourable elementary outcomes."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-1-example-2",
+   "number": 2,
+   "lessonId": "c2-10-1",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "轉盤有1至2k的等可能標號，求偶數標號概率。\n$k=2$",
+    "en": "The spinner has labels 1,…,2k. Find the probability of an even label.\n$k=2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$P=2/4=1/2$",
+     "en": "$P=2/4=1/2$"
+    },
+    {
+     "zh": "此事件包含多個基本結果。",
+     "en": "The event contains several elementary outcomes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "有k個偶數標號。",
+     "en": "There are k even labels."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-1-example-3",
+   "number": 3,
+   "lessonId": "c2-10-1",
+   "chapter": "c2-10",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "有人給事件概率1+1/k。解釋為何不成立。\n$k=2$",
+    "en": "A claim assigns probability 1+1/k to an event. Explain why it cannot be valid.\n$k=2$"
+   },
+   "answer": {
+    "zh": "它大於一，超出概率範圍。",
+    "en": "It exceeds one, outside the allowed probability range."
+   },
+   "steps": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$1+1/k>1$",
+     "en": "$1+1/k>1$"
+    },
+    {
+     "zh": "所有事件概率須在[0,1]內。",
+     "en": "All event probabilities must lie in [0,1]."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "計算前先檢查概率公理。",
+     "en": "Check the probability axioms before calculating."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-1-number-4",
+   "number": 4,
+   "lessonId": "c2-10-1",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "公平轉盤有k+3個等可能標號1至k+3。求標號1的概率。\n$k=3$",
+    "en": "A fair spinner has k+3 equally likely labels 1,…,k+3. Find the probability of label 1.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.16666667。",
+    "en": "The requested value is 0.16666667."
+   },
+   "steps": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$P=1/6$",
+     "en": "$P=1/6$"
+    },
+    {
+     "zh": "等可能是題定條件，不能單憑標號推定。",
+     "en": "Equal-likelihood is stated, not inferred merely from the labels."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "計算有利基本結果。",
+     "en": "Count favourable elementary outcomes."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-1-number-5",
+   "number": 5,
+   "lessonId": "c2-10-1",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "轉盤有1至2k的等可能標號，求偶數標號概率。\n$k=3$",
+    "en": "The spinner has labels 1,…,2k. Find the probability of an even label.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$P=3/6=1/2$",
+     "en": "$P=3/6=1/2$"
+    },
+    {
+     "zh": "此事件包含多個基本結果。",
+     "en": "The event contains several elementary outcomes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "有k個偶數標號。",
+     "en": "There are k even labels."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-1-number-6",
+   "number": 6,
+   "lessonId": "c2-10-1",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "P(A)=k/(k+2)，求補事件概率。\n$k=3$",
+    "en": "P(A)=k/(k+2). Find P(Aᶜ).\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.4。",
+    "en": "The requested value is 0.4."
+   },
+   "steps": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$P(A^c)=1-3/5=2/5$",
+     "en": "$P(A^c)=1-3/5=2/5$"
+    },
+    {
+     "zh": "補事件以題定樣本空間為準。",
+     "en": "The complement is relative to the stated sample space."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "事件及補事件分割樣本空間。",
+     "en": "An event and its complement partition the sample space."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-1-number-7",
+   "number": 7,
+   "lessonId": "c2-10-1",
+   "chapter": "c2-10",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "互斥事件的概率為1/(k+3)、2/(k+3)。求聯集概率。\n$k=3$",
+    "en": "Disjoint events have probabilities 1/(k+3) and 2/(k+3). Find their union probability.\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$P(A\\cup B)=1/6+2/6=3/6$",
+     "en": "$P(A\\cup B)=1/6+2/6=3/6$"
+    },
+    {
+     "zh": "互斥不等於獨立。",
+     "en": "Mutually exclusive does not mean independent."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "互斥使交集項為零。",
+     "en": "Disjointness removes the overlap term."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-1-number-8",
+   "number": 8,
+   "lessonId": "c2-10-1",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "已知所列概率，求 P(A∪B)。\n$k=3$",
+    "en": "P(A)=1/2,P(B)=1/3,P(A∩B)=1/(6k). Find P(A∪B).\n$k=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.77777778。",
+    "en": "The requested value is 0.77777778."
+   },
+   "steps": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$P(A\\cup B)=1/2+1/3-1/18$",
+     "en": "$P(A\\cup B)=1/2+1/3-1/18$"
+    },
+    {
+     "zh": "交集已分別計入兩個概率。",
+     "en": "The overlap was counted in both separate probabilities."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "減去一次交集。",
+     "en": "Subtract the intersection once."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-1-written-9",
+   "number": 9,
+   "lessonId": "c2-10-1",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "公平硬幣拋兩次，列出「恰有一次正面」事件。",
+    "en": "A fair coin is tossed twice. List the event “exactly one head”."
+   },
+   "answer": {
+    "zh": "{正反、反正}。",
+    "en": "{HT,TH}."
+   },
+   "steps": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$A=\\{HT,TH\\}$",
+     "en": "$A=\\{HT,TH\\}$"
+    },
+    {
+     "zh": "事件是集合，概率是數值。",
+     "en": "An event is a set; its probability is a number."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "兩次位置不同，須使用有序結果。",
+     "en": "Use ordered outcomes because toss positions differ."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-1-written-10",
+   "number": 10,
+   "lessonId": "c2-10-1",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "有人給事件概率1+1/k。解釋為何不成立。\n$k=3$",
+    "en": "A claim assigns probability 1+1/k to an event. Explain why it cannot be valid.\n$k=3$"
+   },
+   "answer": {
+    "zh": "它大於一，超出概率範圍。",
+    "en": "It exceeds one, outside the allowed probability range."
+   },
+   "steps": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$1+1/k>1$",
+     "en": "$1+1/k>1$"
+    },
+    {
+     "zh": "所有事件概率須在[0,1]內。",
+     "en": "All event probabilities must lie in [0,1]."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "計算前先檢查概率公理。",
+     "en": "Check the probability axioms before calculating."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-1-number-11",
+   "number": 11,
+   "lessonId": "c2-10-1",
+   "chapter": "c2-10",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "公平轉盤有k+3個等可能標號1至k+3。求標號1的概率。\n$k=4$",
+    "en": "A fair spinner has k+3 equally likely labels 1,…,k+3. Find the probability of label 1.\n$k=4$"
+   },
+   "answer": {
+    "zh": "所求值為 0.14285714。",
+    "en": "The requested value is 0.14285714."
+   },
+   "steps": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$P=1/7$",
+     "en": "$P=1/7$"
+    },
+    {
+     "zh": "等可能是題定條件，不能單憑標號推定。",
+     "en": "Equal-likelihood is stated, not inferred merely from the labels."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "計算有利基本結果。",
+     "en": "Count favourable elementary outcomes."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-1-number-12",
+   "number": 12,
+   "lessonId": "c2-10-1",
+   "chapter": "c2-10",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "轉盤有1至2k的等可能標號，求偶數標號概率。\n$k=4$",
+    "en": "The spinner has labels 1,…,2k. Find the probability of an even label.\n$k=4$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$P=4/8=1/2$",
+     "en": "$P=4/8=1/2$"
+    },
+    {
+     "zh": "此事件包含多個基本結果。",
+     "en": "The event contains several elementary outcomes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "有k個偶數標號。",
+     "en": "There are k even labels."
+    }
+   ]
+  },
+  {
+   "id": "c2-10-1-number-13",
+   "number": 13,
+   "lessonId": "c2-10-1",
+   "chapter": "c2-10",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "P(A)=k/(k+2)，求補事件概率。\n$k=4$",
+    "en": "P(A)=k/(k+2). Find P(Aᶜ).\n$k=4$"
+   },
+   "answer": {
+    "zh": "所求值為 0.33333333。",
+    "en": "The requested value is 0.33333333."
+   },
+   "steps": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "$P(A^c)=1-4/6=2/6$",
+     "en": "$P(A^c)=1-4/6=2/6$"
+    },
+    {
+     "zh": "補事件以題定樣本空間為準。",
+     "en": "The complement is relative to the stated sample space."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+     "en": "Describe the sample space and event sets, then count or apply a probability identity."
+    },
+    {
+     "zh": "事件及補事件分割樣本空間。",
+     "en": "An event and its complement partition the sample space."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "隨機事件與概率",
+    "en": "Random events and probability"
+   },
+   "body": {
+    "zh": "運用隨機事件與概率，作有理據的結論。",
+    "en": "Use random events and probability to state a justified conclusion."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "運用隨機事件與概率，作有理據的結論。\n事件集合：事件是樣本空間子集；概率是其數值度量。\n概率規則：配合集合意義使用補事件及容斥。",
+    "en": "Use random events and probability to state a justified conclusion.\nEvent sets: An event is a subset of the sample space; probability is its numerical measure.\nProbability rules: Use complements and inclusion-exclusion with their set meanings."
+   }
+  },
+  {
+   "title": {
+    "zh": "事件集合",
+    "en": "Event sets"
+   },
+   "body": {
+    "zh": "事件是樣本空間子集；概率是其數值度量。",
+    "en": "An event is a subset of the sample space; probability is its numerical measure."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：事件是樣本空間子集；概率是其數值度量。",
+    "en": "Expected reasoning: An event is a subset of the sample space; probability is its numerical measure."
+   }
+  },
+  {
+   "title": {
+    "zh": "概率規則",
+    "en": "Probability rules"
+   },
+   "body": {
+    "zh": "配合集合意義使用補事件及容斥。",
+    "en": "Use complements and inclusion-exclusion with their set meanings."
+   },
+   "steps": [
+    {
+     "zh": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$",
+     "en": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：事件是樣本空間子集；概率是其數值度量。",
+    "en": "Expected reasoning: An event is a subset of the sample space; probability is its numerical measure."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "擲公平骰子，得偶數或大於 4 的概率？",
+    "en": "Roll a fair die. What is the probability of an even number or a number above 4?"
+   },
+   "steps": [
+    {
+     "zh": "列出 {2,4,5,6}，得 4/6。",
+     "en": "List {2,4,5,6} for 4/6."
+    },
+    {
+     "zh": "容斥得 (3 + 2 − 1)/6，扣除重疊的 6。",
+     "en": "Use (3 + 2 − 1)/6, subtracting the shared 6."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n列出 {2,4,5,6}，得 4/6。\n容斥得 (3 + 2 − 1)/6，扣除重疊的 6。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nList {2,4,5,6} for 4/6.\nUse (3 + 2 − 1)/6, subtracting the shared 6."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+    "en": "Describe the sample space and event sets, then count or apply a probability identity."
+   },
+   "questionId": "c2-10-1-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+    "en": "Describe the sample space and event sets, then count or apply a probability identity."
+   },
+   "questionId": "c2-10-1-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+    "en": "Describe the sample space and event sets, then count or apply a probability identity."
+   },
+   "questionId": "c2-10-1-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "擲公平骰子，得偶數或大於 4 的概率？\n兩個事件互斥。",
+    "en": "Roll a fair die. What is the probability of an even number or a number above 4?\nThe events are mutually exclusive."
+   },
+   "steps": [
+    {
+     "zh": "結果 6 同時屬於兩個事件。",
+     "en": "Outcome 6 belongs to both."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n結果 6 同時屬於兩個事件。\n互斥及獨立描述不同關係。",
+    "en": "False\nOutcome 6 belongs to both.\nDisjointness and independence describe different relationships."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 結果 6 同時屬於兩個事件。",
+      "en": "Recheck the conditions. Outcome 6 belongs to both."
+     },
+     {
+      "zh": "答對了。 結果 6 同時屬於兩個事件。",
+      "en": "Correct. Outcome 6 belongs to both."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+    "en": "Describe the sample space and event sets, then count or apply a probability identity."
+   },
+   "questionId": "c2-10-1-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+    "en": "Describe the sample space and event sets, then count or apply a probability identity."
+   },
+   "questionId": "c2-10-1-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+    "en": "Describe the sample space and event sets, then count or apply a probability identity."
+   },
+   "questionId": "c2-10-1-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+    "en": "Describe the sample space and event sets, then count or apply a probability identity."
+   },
+   "questionId": "c2-10-1-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+    "en": "Describe the sample space and event sets, then count or apply a probability identity."
+   },
+   "questionId": "c2-10-1-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+    "en": "Describe the sample space and event sets, then count or apply a probability identity."
+   },
+   "questionId": "c2-10-1-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+    "en": "Describe the sample space and event sets, then count or apply a probability identity."
+   },
+   "questionId": "c2-10-1-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+    "en": "Describe the sample space and event sets, then count or apply a probability identity."
+   },
+   "questionId": "c2-10-1-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。",
+    "en": "Describe the sample space and event sets, then count or apply a probability identity."
+   },
+   "questionId": "c2-10-1-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先描述樣本空間及事件集合，再計數或使用概率公式。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Describe the sample space and event sets, then count or apply a probability identity.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c2-10-1-number-13"
+  }
+ ]
+}

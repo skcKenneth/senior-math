@@ -1,0 +1,1229 @@
+{
+ "id": "trig-transformations",
+ "chapter": "c1-5",
+ "kind": "skill",
+ "title": {
+  "zh": "模型中的振幅、週期及相位",
+  "en": "Amplitude, period and phase in models"
+ },
+ "path": "teaching/senior-math/skills/trig-transformations/",
+ "count": 15,
+ "summary": {
+  "zh": "把參數讀成可觀察改變，還原模型並保留歧義。",
+  "en": "Read parameters as observable changes and reconstruct models without hiding ambiguity."
+ },
+ "parents": [
+  "c1-5-6",
+  "c1-5-4"
+ ],
+ "questions": [
+  {
+   "id": "skill-trig-transformations-example-1",
+   "number": 1,
+   "lessonId": "trig-transformations",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求振幅、中線、最小正週期及水平平移。\n$y=1+3\\sin(2x-\\pi/2)$",
+    "en": "Give amplitude, midline, least period and horizontal shift.\n$y=1+3\\sin(2x-\\pi/2)$"
+   },
+   "answer": {
+    "zh": "振幅 3；中線 1；週期 π；右移 π/4。",
+    "en": "Amplitude 3; midline 1; period π; right shift π/4."
+   },
+   "steps": [
+    {
+     "zh": "分開讀垂直及相位參數。\n$|A|=3,\\quad D=1$",
+     "en": "Read vertical and phase parameters separately.\n$|A|=3,\\quad D=1$"
+    },
+    {
+     "zh": "相位平移除以頻率，再求完整週期。\n$h=\\pi/4,\\quad T=\\pi$",
+     "en": "Divide the phase shift by frequency and compute a full cycle.\n$h=\\pi/4,\\quad T=\\pi$"
+    },
+    {
+     "zh": "正弦內 −π/2 相位不是水平位移。",
+     "en": "A phase of −π/2 inside the sine is not the horizontal displacement."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "從角內提出 2。",
+     "en": "Factor 2 from the angle."
+    },
+    {
+     "zh": "2x−π/2=2(x−π/4)。",
+     "en": "2x−π/2=2(x−π/4)."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-transformations-example-2",
+   "number": 2,
+   "lessonId": "trig-transformations",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "正弦曲線最小 −1、最大 5、最小週期 π。求 D、正 A、正 ω，說明尚未決定甚麼。\n$y=D+A\\sin(\\omega x+\\phi)$",
+    "en": "A sinusoid has minimum −1, maximum 5 and least period π. Find D, positive A and positive ω; explain what remains undetermined.\n$y=D+A\\sin(\\omega x+\\phi)$"
+   },
+   "answer": {
+    "zh": "D=2、A=3、ω=2；相位未固定。",
+    "en": "D=2, A=3, ω=2; phase is not fixed."
+   },
+   "steps": [
+    {
+     "zh": "決定垂直參數。\n$D=2,\\quad A=3$",
+     "en": "Determine vertical parameters.\n$D=2,\\quad A=3$"
+    },
+    {
+     "zh": "決定頻率但保留自由相位。\n$\\omega=2,\\quad\\phi\\text{ undetermined}$",
+     "en": "Determine frequency but retain free phase.\n$\\omega=2,\\quad\\phi\\text{ undetermined}$"
+    },
+    {
+     "zh": "配合極值高度及週期長度不足以水平定位一周。",
+     "en": "Matching extreme heights and cycle length is insufficient to locate a cycle horizontally."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用中點、半極差，再用週期。",
+     "en": "Use midpoint and half-range, then period."
+    },
+    {
+     "zh": "題目未提供水平參考點。",
+     "en": "No horizontal reference point is supplied."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-transformations-example-3",
+   "number": 3,
+   "lessonId": "trig-transformations",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "正弦曲線值域 −2 至 6、最小週期 2π/3，於 x=π/6 向上穿中線。構造一方程。\n$A>0,\\quad\\omega>0$",
+    "en": "A sinusoid ranges from −2 to 6, has least period 2π/3, and crosses its midline upwards at x=π/6. Construct one equation.\n$A>0,\\quad\\omega>0$"
+   },
+   "answer": {
+    "zh": "y=2+4sin(3(x−π/6))。",
+    "en": "y=2+4sin(3(x−π/6))."
+   },
+   "steps": [
+    {
+     "zh": "求伸縮及頻率。\n$D=2,\\quad A=4,\\quad\\omega=3$",
+     "en": "Recover scale and frequency.\n$D=2,\\quad A=4,\\quad\\omega=3$"
+    },
+    {
+     "zh": "把向上交點放在指定輸入。\n$y=2+4\\sin(3(x-\\pi/6))$",
+     "en": "Place an upward crossing at the given input.\n$y=2+4\\sin(3(x-\\pi/6))$"
+    },
+    {
+     "zh": "交點方向消除半周歧義。",
+     "en": "The direction of crossing removes the half-cycle ambiguity."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用值域求 A、D，週期求 ω。",
+     "en": "Use range for A,D and the cycle for ω."
+    },
+    {
+     "zh": "Aω 正時，向上過中線對應零正弦相位。",
+     "en": "An upward midline crossing corresponds to zero sine phase for positive Aω."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-transformations-exercise-1",
+   "number": 4,
+   "lessonId": "trig-transformations",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求振幅。\n$y=-2\\cos3x$",
+    "en": "Find amplitude.\n$y=-2\\cos3x$"
+   },
+   "answer": {
+    "zh": "2。",
+    "en": "2."
+   },
+   "steps": [
+    {
+     "zh": "值域關於零對稱。\n$-2\\le y\\le2$",
+     "en": "The range is symmetric about zero.\n$-2\\le y\\le2$"
+    },
+    {
+     "zh": "極差一半給振幅。\n$(2-(-2))/2=2$",
+     "en": "Half the range width gives amplitude.\n$(2-(-2))/2=2$"
+    },
+    {
+     "zh": "負號使曲線垂直反射。",
+     "en": "The minus sign reflects the curve vertically."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "振幅是到中線的非負距離。",
+     "en": "Amplitude is a nonnegative distance from the midline."
+    },
+    {
+     "zh": "取係數絕對值。",
+     "en": "Take the absolute value of the coefficient."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-transformations-exercise-2",
+   "number": 5,
+   "lessonId": "trig-transformations",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求最小正週期。\n$y=5\\sin4x$",
+    "en": "Find the least positive period.\n$y=5\\sin4x$"
+   },
+   "answer": {
+    "zh": "π/2。",
+    "en": "π/2."
+   },
+   "steps": [
+    {
+     "zh": "設定完整相角增加。\n$4T=2\\pi$",
+     "en": "Set a full phase increase.\n$4T=2\\pi$"
+    },
+    {
+     "zh": "振幅不改週期長度。\n$T=\\pi/2$",
+     "en": "The amplitude does not change the cycle length.\n$T=\\pi/2$"
+    },
+    {
+     "zh": "頻率縮放水平輸入，不是垂直振幅。",
+     "en": "Frequency scales the horizontal input, not the vertical amplitude."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "一個正弦週期需相角改變 2π。",
+     "en": "One sine cycle needs an angle change 2π."
+    },
+    {
+     "zh": "解 4T=2π。",
+     "en": "Solve 4T=2π."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "設定完整相角增加。",
+     "en": "Set a full phase increase."
+    },
+    {
+     "zh": "振幅不改週期長度。",
+     "en": "The amplitude does not change the cycle length."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-transformations-exercise-3",
+   "number": 6,
+   "lessonId": "trig-transformations",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求相對 sin 2x 的水平平移。\n$y=\\sin(2x+\\pi/3)$",
+    "en": "Give the horizontal shift relative to sin 2x.\n$y=\\sin(2x+\\pi/3)$"
+   },
+   "answer": {
+    "zh": "左移 π/6。",
+    "en": "Left by π/6."
+   },
+   "steps": [
+    {
+     "zh": "顯示位移輸入。\n$2x+\\pi/3=2(x+\\pi/6)$",
+     "en": "Expose the displaced input.\n$2x+\\pi/3=2(x+\\pi/6)$"
+    },
+    {
+     "zh": "連符號讀 h。\n$h=-\\pi/6$",
+     "en": "Read h with its sign.\n$h=-\\pi/6$"
+    },
+    {
+     "zh": "讀水平距離前相位須除以 2。",
+     "en": "The phase must be divided by 2 before reading horizontal distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "提出 2。",
+     "en": "Factor 2."
+    },
+    {
+     "zh": "把輸入寫成 2(x−h)。",
+     "en": "Write the input as 2(x−h)."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "顯示位移輸入。",
+     "en": "Expose the displaced input."
+    },
+    {
+     "zh": "連符號讀 h。",
+     "en": "Read h with its sign."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-transformations-exercise-4",
+   "number": 7,
+   "lessonId": "trig-transformations",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求中線及值域。\n$y=2\\sin x+3$",
+    "en": "Give the midline and range.\n$y=2\\sin x+3$"
+   },
+   "answer": {
+    "zh": "中線 3；值域 [1,5]。",
+    "en": "Midline 3; range [1,5]."
+   },
+   "steps": [
+    {
+     "zh": "界限乘 2。\n$-2\\le2\\sin x\\le2$",
+     "en": "Multiply the bound by 2.\n$-2\\le2\\sin x\\le2$"
+    },
+    {
+     "zh": "加 3；兩正弦極值都能取得。\n$1\\le y\\le5$",
+     "en": "Add 3; both extreme sine values occur.\n$1\\le y\\le5$"
+    },
+    {
+     "zh": "垂直平移改中點，不改振幅。",
+     "en": "The vertical shift changes the midpoint, not the amplitude."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "由 −1≤sin x≤1 開始。",
+     "en": "Start with −1≤sin x≤1."
+    },
+    {
+     "zh": "先伸縮再平移。",
+     "en": "Scale then translate."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "界限乘 2。",
+     "en": "Multiply the bound by 2."
+    },
+    {
+     "zh": "加 3；兩正弦極值都能取得。",
+     "en": "Add 3; both extreme sine values occur."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-transformations-exercise-5",
+   "number": 8,
+   "lessonId": "trig-transformations",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "sin 2x 與 2sin x 是同一函數嗎？給出決定性輸入，說明參數作用差異。\n$f=\\sin2x,\\quad g=2\\sin x$",
+    "en": "Are sin 2x and 2sin x the same function? Give a decisive input and explain their different parameter roles.\n$f=\\sin2x,\\quad g=2\\sin x$"
+   },
+   "answer": {
+    "zh": "不是；一個改頻率，另一個改振幅。",
+    "en": "No; one changes frequency, the other amplitude."
+   },
+   "steps": [
+    {
+     "zh": "同一輸入代入兩式。\n$f(\\pi/2)=0,\\quad g(\\pi/2)=2$",
+     "en": "Evaluate the same input in both formulas.\n$f(\\pi/2)=0,\\quad g(\\pi/2)=2$"
+    },
+    {
+     "zh": "辨認水平及垂直伸縮。\n$T_f=\\pi,\\quad T_g=2\\pi$",
+     "en": "Identify horizontal versus vertical scaling.\n$T_f=\\pi,\\quad T_g=2\\pi$"
+    },
+    {
+     "zh": "反例及參數解釋用途不同，兩者皆有用。",
+     "en": "A counterexample and parameter explanation serve different purposes and both are useful."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "選產生不同角及高度的輸入。",
+     "en": "Choose an input giving different angles and heights."
+    },
+    {
+     "zh": "試 x=π/2。",
+     "en": "Try x=π/2."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "同一輸入代入兩式。",
+     "en": "Evaluate the same input in both formulas."
+    },
+    {
+     "zh": "辨認水平及垂直伸縮。",
+     "en": "Identify horizontal versus vertical scaling."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-transformations-exercise-6",
+   "number": 9,
+   "lessonId": "trig-transformations",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "此函數有最小正週期嗎？說明。\n$y=0\\sin(3x+1)+4$",
+    "en": "Does this function have a least positive period? Explain.\n$y=0\\sin(3x+1)+4$"
+   },
+   "answer": {
+    "zh": "沒有最小正週期。",
+    "en": "No least positive period."
+   },
+   "steps": [
+    {
+     "zh": "辨認常數函數。\n$y=4$",
+     "en": "Identify the constant function.\n$y=4$"
+    },
+    {
+     "zh": "任何正平移均保留它，故沒有最小正平移。\n$T>0\\Rightarrow f(x+T)=f(x)$",
+     "en": "Every positive shift preserves it, so no smallest positive shift exists.\n$T>0\\Rightarrow f(x+T)=f(x)$"
+    },
+    {
+     "zh": "非恆定正弦曲線週期公式要求振幅及頻率非零。",
+     "en": "The nonconstant-sinusoid period formula requires nonzero amplitude and frequency."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用 2π/ω 前先化簡。",
+     "en": "Simplify before applying 2π/ω."
+    },
+    {
+     "zh": "輸出總為 4。",
+     "en": "The output is always 4."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "辨認常數函數。",
+     "en": "Identify the constant function."
+    },
+    {
+     "zh": "任何正平移均保留它，故沒有最小正平移。",
+     "en": "Every positive shift preserves it, so no smallest positive shift exists."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-transformations-exercise-7",
+   "number": 10,
+   "lessonId": "trig-transformations",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "相鄰極大值在 π/8、5π/8，求正 ω。\n$y=D+A\\sin(\\omega x+\\phi),\\quad A\\ne0$",
+    "en": "Adjacent maxima occur at π/8 and 5π/8. Find positive ω.\n$y=D+A\\sin(\\omega x+\\phi),\\quad A\\ne0$"
+   },
+   "answer": {
+    "zh": "4。",
+    "en": "4."
+   },
+   "steps": [
+    {
+     "zh": "量度週期。\n$T=5\\pi/8-\\pi/8=\\pi/2$",
+     "en": "Measure the cycle.\n$T=5\\pi/8-\\pi/8=\\pi/2$"
+    },
+    {
+     "zh": "反求週期頻率關係。\n$\\omega=2\\pi/T=4$",
+     "en": "Invert the period-frequency relation.\n$\\omega=2\\pi/T=4$"
+    },
+    {
+     "zh": "非相鄰極大值會留下整數週期歧義。",
+     "en": "Nonadjacent maxima would leave a whole-number cycle ambiguity."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "相鄰極大值相距一最小週期。",
+     "en": "Adjacent maxima are one least period apart."
+    },
+    {
+     "zh": "距離為 π/2。",
+     "en": "Their separation is π/2."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-transformations-exercise-8",
+   "number": 11,
+   "lessonId": "trig-transformations",
+   "chapter": "c1-5",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求最小非負的向上零點。\n$y=\\sin(3x-\\pi)$",
+    "en": "Find the smallest nonnegative upward zero crossing.\n$y=\\sin(3x-\\pi)$"
+   },
+   "answer": {
+    "zh": "π/3。",
+    "en": "π/3."
+   },
+   "steps": [
+    {
+     "zh": "定位向上交點，不是所有零點。\n$3x-\\pi=2k\\pi$",
+     "en": "Locate upward rather than all zero crossings.\n$3x-\\pi=2k\\pi$"
+    },
+    {
+     "zh": "選最小非負代表。\n$x=\\pi/3$",
+     "en": "Choose the smallest nonnegative representative.\n$x=\\pi/3$"
+    },
+    {
+     "zh": "x=0 是零點但向下穿越，所以方向重要。",
+     "en": "x=0 is a zero but crosses downward, so direction is essential."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "正頻率正弦在相角為 0 的 2π 倍數時向上過零。",
+     "en": "A positive-frequency sine rises through phase zero modulo 2π."
+    },
+    {
+     "zh": "解 3x−π=2kπ，選首個允許 x。",
+     "en": "Solve 3x−π=2kπ and choose the first allowed x."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "定位向上交點，不是所有零點。",
+     "en": "Locate upward rather than all zero crossings."
+    },
+    {
+     "zh": "選最小非負代表。",
+     "en": "Choose the smallest nonnegative representative."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-transformations-exercise-9",
+   "number": 12,
+   "lessonId": "trig-transformations",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "潮汐模型以小時 t 計。在 0≤t≤24 何時高度不超過 3 米？列模型週期及所有區間。\n$H(t)=4+2\\cos(\\pi t/6)$",
+    "en": "A tide model uses hours t. During 0≤t≤24, when is the height at most 3 m? State the model period and all intervals.\n$H(t)=4+2\\cos(\\pi t/6)$"
+   },
+   "answer": {
+    "zh": "週期 12 小時；[4,8] 及 [16,20] 小時高度≤3 米。",
+    "en": "Period 12 h; height≤3 m on [4,8] and [16,20] h."
+   },
+   "steps": [
+    {
+     "zh": "讀以小時計的週期。\n$T=2\\pi/(\\pi/6)=12$",
+     "en": "Read the period in hours.\n$T=2\\pi/(\\pi/6)=12$"
+    },
+    {
+     "zh": "把相角區間轉為時間，再重複一次。\n$t\\in[4,8]\\cup[16,20]$",
+     "en": "Convert the phase interval to time and repeat once.\n$t\\in[4,8]\\cup[16,20]$"
+    },
+    {
+     "zh": "水平變量是時間；相角為無量綱角 πt/6。",
+     "en": "The horizontal variable is time; the phase is the dimensionless angle πt/6."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把高度門檻轉成餘弦不等式。",
+     "en": "Convert the height threshold into a cosine inequality."
+    },
+    {
+     "zh": "一相角週期內 cos θ≤−1/2 在 2π/3 至 4π/3。",
+     "en": "In one phase cycle cos θ≤−1/2 from 2π/3 to 4π/3."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "讀以小時計的週期。",
+     "en": "Read the period in hours."
+    },
+    {
+     "zh": "把相角區間轉為時間，再重複一次。",
+     "en": "Convert the phase interval to time and repeat once."
+    }
+   ]
+  },
+  {
+   "id": "skill-trig-transformations-exercise-10",
+   "number": 13,
+   "lessonId": "trig-transformations",
+   "chapter": "c1-5",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "裝置只在整數時刻抽樣，總記錄 2。構造符合所有記錄的常數及非恆定正弦模型，再建議一個可區分它們的量測。\n$y(n)=2,\\quad n\\in\\mathbb Z$",
+    "en": "A device samples only at integer times and always records 2. Construct a constant model and a nonconstant sinusoidal model fitting every record, then suggest one extra measurement that distinguishes them.\n$y(n)=2,\\quad n\\in\\mathbb Z$"
+   },
+   "answer": {
+    "zh": "模型 f=2 及 g=2+sin(2πt)；在 t=1/4 量測。",
+    "en": "Models f=2 and g=2+sin(2πt); measure at t=1/4."
+   },
+   "steps": [
+    {
+     "zh": "構造兩相容模型。\n$f(t)=2,\\quad g(t)=2+\\sin(2\\pi t)$",
+     "en": "Construct two compatible models.\n$f(t)=2,\\quad g(t)=2+\\sin(2\\pi t)$"
+    },
+    {
+     "zh": "檢驗每個整數樣本。\n$g(n)=2+\\sin(2\\pi n)=2$",
+     "en": "Verify every integer sample.\n$g(n)=2+\\sin(2\\pi n)=2$"
+    },
+    {
+     "zh": "選未抽樣的四分之一周時刻。\n$f(1/4)=2,\\quad g(1/4)=3$",
+     "en": "Choose an unsampled quarter-cycle time.\n$f(1/4)=2,\\quad g(1/4)=3$"
+    },
+    {
+     "zh": "相同樣本不能證明連續訊號恆定；新增量測提供區分檢驗。",
+     "en": "Equal samples do not prove a constant continuous signal; the new measurement is a discriminating test."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "完整週期振盪可在每個整數消失。",
+     "en": "A full-cycle oscillation can vanish at every integer."
+    },
+    {
+     "zh": "試加 sin(2πt)。",
+     "en": "Try adding sin(2πt)."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "構造兩相容模型。",
+     "en": "Construct two compatible models."
+    },
+    {
+     "zh": "檢驗每個整數樣本。",
+     "en": "Verify every integer sample."
+    },
+    {
+     "zh": "選未抽樣的四分之一周時刻。",
+     "en": "Choose an unsampled quarter-cycle time."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-trig-transformations-1",
+   "number": 14,
+   "lessonId": "trig-transformations",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "水平平移為何？\n$y=\\sin(2x+\\pi/3)$\nA. 左移 π/3\nB. 右移 π/6\nC. 左移 π/6\nD. 上移 π/3",
+    "en": "What is the horizontal shift?\n$y=\\sin(2x+\\pi/3)$\nA. Left π/3\nB. Right π/6\nC. Left π/6\nD. Up π/3"
+   },
+   "answer": {
+    "zh": "C：左移 π/6。",
+    "en": "C: left π/6."
+   },
+   "steps": [
+    {
+     "zh": "提出整個角係數。\n$2(x+\\pi/6)$",
+     "en": "Factor the full angle.\n$2(x+\\pi/6)$"
+    },
+    {
+     "zh": "讀向左位移。\n$h=-\\pi/6$",
+     "en": "Read the leftward displacement.\n$h=-\\pi/6$"
+    },
+    {
+     "zh": "除以頻率及方向都重要。",
+     "en": "Both division by frequency and direction matter."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "提出 2。",
+     "en": "Factor 2."
+    },
+    {
+     "zh": "位移在 x−h 內有相反符號。",
+     "en": "The displacement has the opposite sign inside x−h."
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 提出 ω=2；實際水平距離為相位除以頻率。",
+     "en": "A · Factor out ω=2; the actual horizontal distance is phase divided by frequency."
+    },
+    {
+     "zh": "B · x+π/6 內加號對應左移。",
+     "en": "B · The plus sign inside x+π/6 corresponds to a leftward shift."
+    },
+    {
+     "zh": "D · 正弦內的項改輸入相位；垂直平移加在外部。",
+     "en": "D · A term inside the sine changes the input phase; vertical shift is added outside."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-trig-transformations-2",
+   "number": 15,
+   "lessonId": "trig-transformations",
+   "chapter": "c1-5",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "常數函數的最小正週期為何？\n$y=4$\nA. 2π\nB. 0\nC. 4\nD. 沒有最小正週期",
+    "en": "For a constant function, what is the least positive period?\n$y=4$\nA. 2π\nB. 0\nC. 4\nD. No least positive period"
+   },
+   "answer": {
+    "zh": "D：不存在。",
+    "en": "D: none exists."
+   },
+   "steps": [
+    {
+     "zh": "比較平移輸出。\n$f(x+T)=4=f(x)$",
+     "en": "Compare shifted outputs.\n$f(x+T)=4=f(x)$"
+    },
+    {
+     "zh": "沒有最小正選擇。\n$T/2<T\\quad(T>0)$",
+     "en": "There is no smallest positive choice.\n$T/2<T\\quad(T>0)$"
+    },
+    {
+     "zh": "零不是正週期；2π 亦非最小。",
+     "en": "Zero is not a positive period, and choosing 2π is not least."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "任何正平移均成立。",
+     "en": "Every positive shift works."
+    },
+    {
+     "zh": "任何所提正週期，其一半亦成立。",
+     "en": "For any proposed positive period, half of it also works."
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 函數為常數，所有正平移均成立，沒有最小者。",
+     "en": "A · The function is constant, so every positive shift works and none is least."
+    },
+    {
+     "zh": "B · 零不是正數；而任何正候選值都可再減半。",
+     "en": "B · Zero is not positive; moreover every positive candidate can be halved."
+    },
+    {
+     "zh": "C · 輸出高度 4 與水平重複距離無關。",
+     "en": "C · The output height 4 is unrelated to a horizontal repeat distance."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "模型中的振幅、週期及相位",
+    "en": "Amplitude, period and phase in models"
+   },
+   "body": {
+    "zh": "區分振幅、垂直平移、角頻率及水平平移。",
+    "en": "Distinguish amplitude, vertical shift, angular frequency and horizontal shift."
+   },
+   "steps": [
+    {
+     "zh": "由足夠觀測還原正弦模型，辨認抽樣資料不足的情況。",
+     "en": "Reconstruct a sinusoid from sufficient observations and recognise when samples are insufficient."
+    }
+   ],
+   "notes": {
+    "zh": "讀水平平移前提出係數。\n模型保留時間單位。",
+    "en": "Factor before reading horizontal shift.\nRetain time units in a model."
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 提出 ω=2；實際水平距離為相位除以頻率。\nB · x+π/6 內加號對應左移。\nD · 正弦內的項改輸入相位；垂直平移加在外部。",
+    "en": "A · Factor out ω=2; the actual horizontal distance is phase divided by frequency.\nB · The plus sign inside x+π/6 corresponds to a leftward shift.\nD · A term inside the sine changes the input phase; vertical shift is added outside."
+   },
+   "questionId": "diagnostic-trig-transformations-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 函數為常數，所有正平移均成立，沒有最小者。\nB · 零不是正數；而任何正候選值都可再減半。\nC · 輸出高度 4 與水平重複距離無關。",
+    "en": "A · The function is constant, so every positive shift works and none is least.\nB · Zero is not positive; moreover every positive candidate can be halved.\nC · The output height 4 is unrelated to a horizontal repeat distance."
+   },
+   "questionId": "diagnostic-trig-transformations-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "哪個滑桿改週期而不改振幅及中線？",
+    "en": "Which slider changes period without changing amplitude or midline?"
+   },
+   "steps": [
+    {
+     "zh": "分解 ωx+φ，比較實際平移 −φ/ω 及相位設定。",
+     "en": "Factor ωx+φ and compare the actual shift −φ/ω with the phase setting."
+    }
+   ],
+   "notes": {
+    "zh": "相位錯誤時，直接解 ωx+φ=0，再比較所稱平移。",
+    "en": "For phase errors, solve ωx+φ=0 directly, then compare with the claimed shift."
+   }
+  },
+  {
+   "title": {
+    "zh": "四參數、四作用",
+    "en": "Four parameters, four roles"
+   },
+   "body": {
+    "zh": "兩種改變均可改圖像高度，但只有一種改變中線。",
+    "en": "Two different changes can alter a graph height but only one changes the midline."
+   },
+   "steps": [
+    {
+     "zh": "振幅為 |A|；頻率縮放輸入，故水平平移為 −φ/ω，而非 −φ。",
+     "en": "Amplitude is |A|; frequency scales the input, so the horizontal shift is −φ/ω, not −φ."
+    },
+    {
+     "zh": "提出角係數顯示平移。\n$\\omega x+\\phi=\\omega(x+\\phi/\\omega)$",
+     "en": "Factor the angle coefficient to expose the shift.\n$\\omega x+\\phi=\\omega(x+\\phi/\\omega)$"
+    },
+    {
+     "zh": "完整輸入週期令相角增加 2π。\n$T=2\\pi/|\\omega|$",
+     "en": "A full input cycle increases phase by 2π.\n$T=2\\pi/|\\omega|$"
+    }
+   ],
+   "notes": {
+    "zh": "連結公式參數與中線、極值、週期括號及平移零點。",
+    "en": "Match formula parameters to midline, extrema, period brackets and shifted zero crossings."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$y=D+A\\sin(\\omega x+\\phi)$",
+    "en": "$y=D+A\\sin(\\omega x+\\phi)$"
+   },
+   "steps": [
+    {
+     "zh": "非恆定正弦曲線要求 A≠0、ω≠0；x、φ 角單位須一致。",
+     "en": "For a nonconstant sinusoid A≠0 and ω≠0; x,φ must use consistent angle units."
+    },
+    {
+     "zh": "sin(2x+π/3) 左移 π/6，不是 π/3。",
+     "en": "sin(2x+π/3) shifts left π/6, not left π/3."
+    }
+   ],
+   "notes": {
+    "zh": "哪項觀測固定交點方向？",
+    "en": "What observation fixes the direction of a crossing?"
+   }
+  },
+  {
+   "title": {
+    "zh": "還原與不足抽樣",
+    "en": "Reconstruction and insufficient samples"
+   },
+   "body": {
+    "zh": "配合公式須解釋量測時刻及記錄高度。",
+    "en": "A fitted formula must explain the measurement times as well as the recorded heights."
+   },
+   "steps": [
+    {
+     "zh": "極值給振幅及中線；完整重複相位確定週期，但有限抽樣等值不代表常數曲線。",
+     "en": "Extrema give amplitude and midline; a full repeated phase fixes a period, while finitely sampled equal values need not imply a constant curve."
+    },
+    {
+     "zh": "由極值求垂直參數。\n$y_{\\max}=D+|A|,\\quad y_{\\min}=D-|A|$",
+     "en": "Recover vertical parameters from extremes.\n$y_{\\max}=D+|A|,\\quad y_{\\min}=D-|A|$"
+    },
+    {
+     "zh": "在整數時刻，完整週期振盪可能不可見。\n$\\sin(2\\pi n)=0,\\quad n\\in\\mathbb Z$",
+     "en": "At integer times, a whole-cycle oscillation may be invisible.\n$\\sin(2\\pi n)=0,\\quad n\\in\\mathbb Z$"
+    }
+   ],
+   "notes": {
+    "zh": "比較連續曲線、抽樣點及極值表。",
+    "en": "Compare a continuous curve with its sampled points and a table of extrema."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$D=(y_{\\max}+y_{\\min})/2,\\quad |A|=(y_{\\max}-y_{\\min})/2$",
+    "en": "$D=(y_{\\max}+y_{\\min})/2,\\quad |A|=(y_{\\max}-y_{\\min})/2$"
+   },
+   "steps": [
+    {
+     "zh": "確定最小週期須真正相鄰極大值；常數函數沒有最小正週期。",
+     "en": "Adjacent maxima must truly be adjacent to identify the least period; a constant function has no least positive period."
+    },
+    {
+     "zh": "記錄 y(n)=2 無法區分 y=2 及 y=2+sin(2πt)。",
+     "en": "The records y(n)=2 do not distinguish y=2 from y=2+sin(2πt)."
+    }
+   ],
+   "notes": {
+    "zh": "哪項觀測固定交點方向？",
+    "en": "What observation fixes the direction of a crossing?"
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "y = 3 sin(2x) − 1 的最大、最小值？",
+    "en": "Find the extrema of y = 3 sin(2x) − 1."
+   },
+   "steps": [
+    {
+     "zh": "由 −1 ≤ sin(2x) ≤ 1 得 −4 ≤ y ≤ 2。",
+     "en": "Scale and shift the sine bounds for −4 ≤ y ≤ 2."
+    },
+    {
+     "zh": "中線 −1 上下各移振幅 3，兩端都可達到。",
+     "en": "Move one amplitude of 3 above and below the midline −1. Both values occur."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n由 −1 ≤ sin(2x) ≤ 1 得 −4 ≤ y ≤ 2。\n中線 −1 上下各移振幅 3，兩端都可達到。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nScale and shift the sine bounds for −4 ≤ y ≤ 2.\nMove one amplitude of 3 above and below the midline −1. Both values occur."
+   }
+  },
+  {
+   "title": {
+    "zh": "每隔多久重複？",
+    "en": "How often does it repeat?"
+   },
+   "body": {
+    "zh": "先固定 b = 1，改變振幅。再把 b 改為 2。對比相鄰兩個最高點的橫距。",
+    "en": "With b = 1 vary the amplitude. Then set b = 2. Compare the spacing of consecutive peaks."
+   },
+   "steps": [
+    {
+     "zh": "振幅非零時，橫距由 2π 減至 π。",
+     "en": "With nonzero amplitude, the spacing falls from 2π to π."
+    }
+   ],
+   "notes": {
+    "zh": "比較振幅為零時為何不能用最高點間距。",
+    "en": "Ask why measuring between peaks fails at zero amplitude."
+   },
+   "interactive": {
+    "type": "trig"
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "從角內提出 2。",
+    "en": "Factor 2 from the angle."
+   },
+   "questionId": "skill-trig-transformations-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用中點、半極差，再用週期。",
+    "en": "Use midpoint and half-range, then period."
+   },
+   "questionId": "skill-trig-transformations-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用值域求 A、D，週期求 ω。",
+    "en": "Use range for A,D and the cycle for ω."
+   },
+   "questionId": "skill-trig-transformations-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "y = 3 sin(2x) − 1 的最大、最小值？\n把 2x 改為 4x，周期減半。",
+    "en": "Find the extrema of y = 3 sin(2x) − 1.\nReplacing 2x by 4x halves the period."
+   },
+   "steps": [
+    {
+     "zh": "角速度加倍，完成一周所需自變量減半。",
+     "en": "The argument advances twice as fast."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n角速度加倍，完成一周所需自變量減半。\n相位 φ 與水平平移 −φ/ω 是不同量。\n負 A 反射曲線，不使振幅負。",
+    "en": "True\nThe argument advances twice as fast.\nPhase φ and horizontal shift −φ/ω are different quantities.\nNegative A reflects the curve but does not make amplitude negative."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 角速度加倍，完成一周所需自變量減半。",
+      "en": "Correct. The argument advances twice as fast."
+     },
+     {
+      "zh": "再檢查條件。 角速度加倍，完成一周所需自變量減半。",
+      "en": "Recheck the conditions. The argument advances twice as fast."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "振幅是到中線的非負距離。",
+    "en": "Amplitude is a nonnegative distance from the midline."
+   },
+   "questionId": "skill-trig-transformations-exercise-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "一個正弦週期需相角改變 2π。",
+    "en": "One sine cycle needs an angle change 2π."
+   },
+   "questionId": "skill-trig-transformations-exercise-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "提出 2。",
+    "en": "Factor 2."
+   },
+   "questionId": "skill-trig-transformations-exercise-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "由 −1≤sin x≤1 開始。",
+    "en": "Start with −1≤sin x≤1."
+   },
+   "questionId": "skill-trig-transformations-exercise-4"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "選產生不同角及高度的輸入。",
+    "en": "Choose an input giving different angles and heights."
+   },
+   "questionId": "skill-trig-transformations-exercise-5"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用 2π/ω 前先化簡。",
+    "en": "Simplify before applying 2π/ω."
+   },
+   "questionId": "skill-trig-transformations-exercise-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "相鄰極大值相距一最小週期。",
+    "en": "Adjacent maxima are one least period apart."
+   },
+   "questionId": "skill-trig-transformations-exercise-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "正頻率正弦在相角為 0 的 2π 倍數時向上過零。",
+    "en": "A positive-frequency sine rises through phase zero modulo 2π."
+   },
+   "questionId": "skill-trig-transformations-exercise-8"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把高度門檻轉成餘弦不等式。",
+    "en": "Convert the height threshold into a cosine inequality."
+   },
+   "questionId": "skill-trig-transformations-exercise-9"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "令 A=0 或 ω=0，解釋為何沒有最小正週期。",
+    "en": "Set A=0 or ω=0 and explain why no least positive period remains."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "y=−3sin(2x)+1，求振幅、值域及最小週期。預期 3、[−2,4]、π。",
+    "en": "For y=−3sin(2x)+1, give amplitude, range and least period. Expected 3, [−2,4], π."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "完整週期振盪可在每個整數消失。\n2 分：參數作用。\n2 分：證據及歧義。",
+    "en": "A full-cycle oscillation can vanish at every integer.\n2 marks: parameter roles.\n2 marks: evidence and ambiguity."
+   },
+   "questionId": "skill-trig-transformations-exercise-10"
+  }
+ ]
+}

@@ -1,0 +1,971 @@
+{
+ "id": "c1-4-2",
+ "chapter": "c1-4",
+ "kind": "lesson",
+ "title": {
+  "zh": "指數函數",
+  "en": "Exponential functions"
+ },
+ "path": "teaching/senior-math/lessons/c1-4-2/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握指數函數。",
+  "en": "Build understanding of exponential functions through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "c1-4-2-example-1",
+   "number": 1,
+   "lessonId": "c1-4-2",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求正的指數底數。\n$f(x)=a^x,\\quad f(2)=4$",
+    "en": "Find the positive exponential base.\n$f(x)=a^x,\\quad f(2)=4$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "$a^2=4,\\quad a>0\\Rightarrow a=2$",
+     "en": "$a^2=4,\\quad a>0\\Rightarrow a=2$"
+    },
+    {
+     "zh": "負的代數平方根不是合適的指數底數。",
+     "en": "The negative algebraic square root is not an admissible exponential base."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "實數指數底數為正。",
+     "en": "A real exponential base is positive."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-2-example-2",
+   "number": 2,
+   "lessonId": "c1-4-2",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "解指數方程。\n$2^x=2^{4}$",
+    "en": "Solve the exponential equation.\n$2^x=2^{4}$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "$x=4$",
+     "en": "$x=4$"
+    },
+    {
+     "zh": "底數為正且不等於一。",
+     "en": "The base is positive and not one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "嚴格單調指數函數輸出相等，輸入亦相等。",
+     "en": "Equal outputs of a strictly monotone exponential have equal inputs."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-2-example-3",
+   "number": 3,
+   "lessonId": "c1-4-2",
+   "chapter": "c1-4",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "解釋為何底數一不列入通常的指數增減分類。\n$f(x)=1^x$",
+    "en": "Explain why an exponential model with base one is excluded from the usual increasing/decreasing classification.\n$f(x)=1^x$"
+   },
+   "answer": {
+    "zh": "它是常數函數 1。",
+    "en": "It is the constant function 1."
+   },
+   "steps": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "$1^x=1\\quad(\\forall x\\in\\mathbb R)$",
+     "en": "$1^x=1\\quad(\\forall x\\in\\mathbb R)$"
+    },
+    {
+     "zh": "它並非嚴格單調，亦不能在整條實軸建立反函數。",
+     "en": "It is not strictly monotone and has no inverse on the full real line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "比較兩個不同輸入。",
+     "en": "Check two different inputs."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-2-number-4",
+   "number": 4,
+   "lessonId": "c1-4-2",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求正的指數底數。\n$f(x)=a^x,\\quad f(2)=9$",
+    "en": "Find the positive exponential base.\n$f(x)=a^x,\\quad f(2)=9$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "$a^2=9,\\quad a>0\\Rightarrow a=3$",
+     "en": "$a^2=9,\\quad a>0\\Rightarrow a=3$"
+    },
+    {
+     "zh": "負的代數平方根不是合適的指數底數。",
+     "en": "The negative algebraic square root is not an admissible exponential base."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "實數指數底數為正。",
+     "en": "A real exponential base is positive."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-2-number-5",
+   "number": 5,
+   "lessonId": "c1-4-2",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "解指數方程。\n$2^x=2^{5}$",
+    "en": "Solve the exponential equation.\n$2^x=2^{5}$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "$x=5$",
+     "en": "$x=5$"
+    },
+    {
+     "zh": "底數為正且不等於一。",
+     "en": "The base is positive and not one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "嚴格單調指數函數輸出相等，輸入亦相等。",
+     "en": "Equal outputs of a strictly monotone exponential have equal inputs."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-2-written-6",
+   "number": 6,
+   "lessonId": "c1-4-2",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "x<y，比較兩值。\n$f(t)=(1/3)^t$",
+    "en": "Compare the two values for x<y.\n$f(t)=(1/3)^t$"
+   },
+   "answer": {
+    "zh": "f(x)>f(y)。",
+    "en": "f(x)>f(y)."
+   },
+   "steps": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "$0<1/3<1;\\quad x<y\\Rightarrow (1/3)^x>(1/3)^y$",
+     "en": "$0<1/3<1;\\quad x<y\\Rightarrow (1/3)^x>(1/3)^y$"
+    },
+    {
+     "zh": "函數遞減，因此輸入與輸出次序相反。",
+     "en": "The order reverses because the function decreases."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "底數介乎零與一時為衰減。",
+     "en": "A base between zero and one gives decay."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-2-written-7",
+   "number": 7,
+   "lessonId": "c1-4-2",
+   "chapter": "c1-4",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "寫出值域及水平漸近線。\n$y=2^x+3$",
+    "en": "State the range and horizontal asymptote.\n$y=2^x+3$"
+   },
+   "answer": {
+    "zh": "值域 y>3；漸近線 y=3。",
+    "en": "Range: y>3; asymptote: y=3."
+   },
+   "steps": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "$2^x>0\\Rightarrow y>3;\\quad 2^x\\to0\\ (x\\to-\\infty)$",
+     "en": "$2^x>0\\Rightarrow y>3;\\quad 2^x\\to0\\ (x\\to-\\infty)$"
+    },
+    {
+     "zh": "漸近線可逼近但不會被取到。",
+     "en": "The asymptote is approached but never reached."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "把正的指數圖像向上平移。",
+     "en": "Shift the positive exponential graph upward."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-2-number-8",
+   "number": 8,
+   "lessonId": "c1-4-2",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 y 軸截距。\n$y=3\\cdot3^x$",
+    "en": "Find the y-intercept.\n$y=3\\cdot3^x$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "$y(0)=3\\cdot3^0=3$",
+     "en": "$y(0)=3\\cdot3^0=3$"
+    },
+    {
+     "zh": "外部倍數把圖像作縱向伸縮。",
+     "en": "The outside multiplier scales the graph vertically."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "y 軸截距處 x=0。",
+     "en": "At a y-intercept, x=0."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-2-number-9",
+   "number": 9,
+   "lessonId": "c1-4-2",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "某量起初為 3，每小時倍增，求 3 小時後數量。",
+    "en": "A quantity starts at 3 and doubles each hour. Find it after 3 hours."
+   },
+   "answer": {
+    "zh": "所求值為 24。",
+    "en": "The requested value is 24."
+   },
+   "steps": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "$N(3)=3\\cdot2^3=24$",
+     "en": "$N(3)=3\\cdot2^3=24$"
+    },
+    {
+     "zh": "倍增是乘法增長，不是增加固定數量。",
+     "en": "Doubling is multiplicative growth, not addition of a fixed amount."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "連續三次乘同一倍數。",
+     "en": "Apply the same multiplicative factor three times."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-2-written-10",
+   "number": 10,
+   "lessonId": "c1-4-2",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "證明兩指數函數之差是奇函數。\n$g(x)=2^x-2^{-x}$",
+    "en": "Prove that the difference of these two exponentials is odd.\n$g(x)=2^x-2^{-x}$"
+   },
+   "answer": {
+    "zh": "g 在 R 為奇函數。",
+    "en": "g is odd on R."
+   },
+   "steps": [
+    {
+     "zh": "兩項均把 x 換成 −x。",
+     "en": "Replace x by −x in both terms."
+    },
+    {
+     "zh": "$g(-x)=2^{-x}-2^x=-g(x)$",
+     "en": "$g(-x)=2^{-x}-2^x=-g(x)$"
+    },
+    {
+     "zh": "兩個非奇函數之差仍可為奇函數。",
+     "en": "A difference of non-odd functions can still be odd."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "兩項均把 x 換成 −x。",
+     "en": "Replace x by −x in both terms."
+    },
+    {
+     "zh": "兩項交換位置。",
+     "en": "The two terms exchange positions."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-2-number-11",
+   "number": 11,
+   "lessonId": "c1-4-2",
+   "chapter": "c1-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求正的指數底數。\n$f(x)=a^x,\\quad f(2)=16$",
+    "en": "Find the positive exponential base.\n$f(x)=a^x,\\quad f(2)=16$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "$a^2=16,\\quad a>0\\Rightarrow a=4$",
+     "en": "$a^2=16,\\quad a>0\\Rightarrow a=4$"
+    },
+    {
+     "zh": "負的代數平方根不是合適的指數底數。",
+     "en": "The negative algebraic square root is not an admissible exponential base."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "實數指數底數為正。",
+     "en": "A real exponential base is positive."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-2-number-12",
+   "number": 12,
+   "lessonId": "c1-4-2",
+   "chapter": "c1-4",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "解指數方程。\n$2^x=2^{6}$",
+    "en": "Solve the exponential equation.\n$2^x=2^{6}$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "$x=6$",
+     "en": "$x=6$"
+    },
+    {
+     "zh": "底數為正且不等於一。",
+     "en": "The base is positive and not one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "嚴格單調指數函數輸出相等，輸入亦相等。",
+     "en": "Equal outputs of a strictly monotone exponential have equal inputs."
+    }
+   ]
+  },
+  {
+   "id": "c1-4-2-written-13",
+   "number": 13,
+   "lessonId": "c1-4-2",
+   "chapter": "c1-4",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "x<y，比較兩值。\n$f(t)=(1/4)^t$",
+    "en": "Compare the two values for x<y.\n$f(t)=(1/4)^t$"
+   },
+   "answer": {
+    "zh": "f(x)>f(y)。",
+    "en": "f(x)>f(y)."
+   },
+   "steps": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "$0<1/4<1;\\quad x<y\\Rightarrow (1/4)^x>(1/4)^y$",
+     "en": "$0<1/4<1;\\quad x<y\\Rightarrow (1/4)^x>(1/4)^y$"
+    },
+    {
+     "zh": "函數遞減，因此輸入與輸出次序相反。",
+     "en": "The order reverses because the function decreases."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "辨識底數，判斷指數圖像增長或衰減。",
+     "en": "Identify the base and whether the exponential graph grows or decays."
+    },
+    {
+     "zh": "底數介乎零與一時為衰減。",
+     "en": "A base between zero and one gives decay."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "指數函數",
+    "en": "Exponential functions"
+   },
+   "body": {
+    "zh": "解讀及運用指數函數，並檢查定義域。",
+    "en": "Interpret and use exponential functions with domain checks."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "解讀及運用指數函數，並檢查定義域。\n底數：實數指數函數底數為正且不等於一。\n增長與衰減：底數大於一時遞增；介乎零與一時遞減。",
+    "en": "Interpret and use exponential functions with domain checks.\nBase: A real exponential base is positive and different from one.\nGrowth and decay: Bases above one increase; bases between zero and one decrease."
+   }
+  },
+  {
+   "title": {
+    "zh": "底數",
+    "en": "Base"
+   },
+   "body": {
+    "zh": "實數指數函數底數為正且不等於一。",
+    "en": "A real exponential base is positive and different from one."
+   },
+   "steps": [
+    {
+     "zh": "$y=a^x$",
+     "en": "$y=a^x$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：實數指數函數底數為正且不等於一。",
+    "en": "Expected reasoning: A real exponential base is positive and different from one."
+   }
+  },
+  {
+   "title": {
+    "zh": "增長與衰減",
+    "en": "Growth and decay"
+   },
+   "body": {
+    "zh": "底數大於一時遞增；介乎零與一時遞減。",
+    "en": "Bases above one increase; bases between zero and one decrease."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：實數指數函數底數為正且不等於一。",
+    "en": "Expected reasoning: A real exponential base is positive and different from one."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "比較 $2^{-3}$ 和 $(1/2)^2$。",
+    "en": "Compare $2^{-3}$ and $(1/2)^2$."
+   },
+   "steps": [
+    {
+     "zh": "化為 1/8 和 1/4，第一個較小。",
+     "en": "Compare 1/8 and 1/4. The first is smaller."
+    },
+    {
+     "zh": "改用底 1/2，比較指數 3 和 2，底在 0 與 1 之間，次序相反。",
+     "en": "Use base 1/2 and compare exponents 3 and 2. A base between 0 and 1 reverses order."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n化為 1/8 和 1/4，第一個較小。\n改用底 1/2，比較指數 3 和 2，底在 0 與 1 之間，次序相反。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nCompare 1/8 and 1/4. The first is smaller.\nUse base 1/2 and compare exponents 3 and 2. A base between 0 and 1 reverses order."
+   }
+  },
+  {
+   "title": {
+    "zh": "同一高度",
+    "en": "Same height"
+   },
+   "body": {
+    "zh": "選取一點。附近是否還有另一個輸入，給出同一個函數值？",
+    "en": "Choose a point. Is there another nearby input with the same function value?"
+   },
+   "steps": [
+    {
+     "zh": "沿水平方向檢查其他交點，再以代數核對。",
+     "en": "Look along the horizontal line for other intersections. Verify algebraically."
+    }
+   ],
+   "notes": {
+    "zh": "比較局部與整個定義域。有限視窗不足以證明單調性。",
+    "en": "Compare local and global behaviour. A finite plot alone cannot prove monotonicity."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "2^x",
+    "params": [],
+    "probe": true,
+    "x": 0
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識底數，判斷指數圖像增長或衰減。",
+    "en": "Identify the base and whether the exponential graph grows or decays."
+   },
+   "questionId": "c1-4-2-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識底數，判斷指數圖像增長或衰減。",
+    "en": "Identify the base and whether the exponential graph grows or decays."
+   },
+   "questionId": "c1-4-2-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識底數，判斷指數圖像增長或衰減。",
+    "en": "Identify the base and whether the exponential graph grows or decays."
+   },
+   "questionId": "c1-4-2-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "比較 $2^{-3}$ 和 $(1/2)^2$。\n底數 1 時，指數不同仍可得到同一值。",
+    "en": "Compare $2^{-3}$ and $(1/2)^2$.\nA base of 1 gives the same value at different exponents."
+   },
+   "steps": [
+    {
+     "zh": "1 的任何實數次方都是 1。",
+     "en": "Every real power of 1 equals 1."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n1 的任何實數次方都是 1。\n指數函數不會取到零漸近線。",
+    "en": "True\nEvery real power of 1 equals 1.\nAn exponential never reaches its zero asymptote."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 1 的任何實數次方都是 1。",
+      "en": "Correct. Every real power of 1 equals 1."
+     },
+     {
+      "zh": "再檢查條件。 1 的任何實數次方都是 1。",
+      "en": "Recheck the conditions. Every real power of 1 equals 1."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識底數，判斷指數圖像增長或衰減。",
+    "en": "Identify the base and whether the exponential graph grows or decays."
+   },
+   "questionId": "c1-4-2-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識底數，判斷指數圖像增長或衰減。",
+    "en": "Identify the base and whether the exponential graph grows or decays."
+   },
+   "questionId": "c1-4-2-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識底數，判斷指數圖像增長或衰減。",
+    "en": "Identify the base and whether the exponential graph grows or decays."
+   },
+   "questionId": "c1-4-2-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識底數，判斷指數圖像增長或衰減。",
+    "en": "Identify the base and whether the exponential graph grows or decays."
+   },
+   "questionId": "c1-4-2-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識底數，判斷指數圖像增長或衰減。",
+    "en": "Identify the base and whether the exponential graph grows or decays."
+   },
+   "questionId": "c1-4-2-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識底數，判斷指數圖像增長或衰減。",
+    "en": "Identify the base and whether the exponential graph grows or decays."
+   },
+   "questionId": "c1-4-2-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "兩項均把 x 換成 −x。",
+    "en": "Replace x by −x in both terms."
+   },
+   "questionId": "c1-4-2-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識底數，判斷指數圖像增長或衰減。",
+    "en": "Identify the base and whether the exponential graph grows or decays."
+   },
+   "questionId": "c1-4-2-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識底數，判斷指數圖像增長或衰減。",
+    "en": "Identify the base and whether the exponential graph grows or decays."
+   },
+   "questionId": "c1-4-2-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "辨識底數，判斷指數圖像增長或衰減。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Identify the base and whether the exponential graph grows or decays.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "c1-4-2-written-13"
+  }
+ ]
+}

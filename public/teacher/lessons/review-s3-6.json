@@ -1,0 +1,942 @@
+{
+ "id": "review-s3-6",
+ "chapter": "s3-6",
+ "kind": "lesson",
+ "title": {
+  "zh": "計數原理：混合複習",
+  "en": "Counting principles: mixed review"
+ },
+ "path": "teaching/senior-math/lessons/review-s3-6/",
+ "count": 15,
+ "summary": {
+  "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+  "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+ },
+ "questions": [
+  {
+   "id": "review-s3-6-number-1",
+   "number": 1,
+   "lessonId": "review-s3-6",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "選一本書：有 t 本數學及3本歷史，沒有重複。共有多少選擇？\n$t=20$",
+    "en": "Choose one book: t mathematics titles or 3 history titles, with no overlap. How many choices?\n$t=20$"
+   },
+   "answer": {
+    "zh": "所求值為 23。",
+    "en": "The requested value is 23."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=20+3=23$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=20+3=23$"
+    },
+    {
+     "zh": "兩個學科分類是互斥的替代選擇。",
+     "en": "The two subject cases are disjoint alternatives."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$N=t+3$",
+     "en": "Use this intermediate relation.\n$N=t+3$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-6-number-2",
+   "number": 2,
+   "lessonId": "review-s3-6",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "從 m 人中選沒有次序的三人委員會。\n$m=15$",
+    "en": "Choose an unordered committee of 3 from m people.\n$m=15$"
+   },
+   "answer": {
+    "zh": "所求值為 455。",
+    "en": "The requested value is 455."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=15(14)(13)/6=455$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=15(14)(13)/6=455$"
+    },
+    {
+     "zh": "每個委員會曾被計為六種次序。",
+     "en": "Each committee was counted in six possible orders."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C_m^3=P_m^3/3!$",
+     "en": "Use this intermediate relation.\n$C_m^3=P_m^3/3!$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-6-number-3",
+   "number": 3,
+   "lessonId": "review-s3-6",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 (2+x)^m 的所有係數之和。\n$m=4$",
+    "en": "Find the sum of all coefficients of (2+x)^m.\n$m=4$"
+   },
+   "answer": {
+    "zh": "所求值為 81。",
+    "en": "The requested value is 81."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(2+1)^{4}=81$",
+     "en": "Apply the stated relation and retain its conditions.\n$(2+1)^{4}=81$"
+    },
+    {
+     "zh": "完整係數和用 x=1；只有兩個基本係數都是一時才為2^m。",
+     "en": "Use x=1 for the full coefficient sum, not 2^m unless both base coefficients equal one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "代入 x=1。",
+     "en": "Substitute x=1."
+    }
+   ]
+  },
+  {
+   "id": "review-s3-6-number-4",
+   "number": 4,
+   "lessonId": "review-s3-6",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "t+8 名學生中，t 人學美術、8人學音樂、3人兩者都學。多少人至少學一科？\n$t=23$",
+    "en": "Among t+8 students, t study art, 8 study music and 3 study both. How many study either subject?\n$t=23$"
+   },
+   "answer": {
+    "zh": "所求值為 28。",
+    "en": "The requested value is 28."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=23+8-3=28$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=23+8-3=28$"
+    },
+    {
+     "zh": "交集被計入兩次，所以減去一次。",
+     "en": "Subtract the overlap once because it was counted twice."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$|A\\cup B|=|A|+|B|-|A\\cap B|$",
+     "en": "Use this intermediate relation.\n$|A\\cup B|=|A|+|B|-|A\\cap B|$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-6-number-5",
+   "number": 5,
+   "lessonId": "review-s3-6",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "從 m 個不同的人中選主席及秘書。求分配數。\n$m=7$",
+    "en": "Choose a president and secretary from m distinct people. Count assignments.\n$m=7$"
+   },
+   "answer": {
+    "zh": "所求值為 42。",
+    "en": "The requested value is 42."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=7(7-1)=42$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=7(7-1)=42$"
+    },
+    {
+     "zh": "兩個職位不同，因此次序重要。",
+     "en": "The two offices are different, so order matters."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$P_m^2=m(m-1)$",
+     "en": "Use this intermediate relation.\n$P_m^2=m(m-1)$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-6-number-6",
+   "number": 6,
+   "lessonId": "review-s3-6",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 (1+x)^m 中 x² 的係數。\n$m=7$",
+    "en": "Find the coefficient of x² in (1+x)^m.\n$m=7$"
+   },
+   "answer": {
+    "zh": "所求值為 21。",
+    "en": "The requested value is 21."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$[x^2]=21$",
+     "en": "Apply the stated relation and retain its conditions.\n$[x^2]=21$"
+    },
+    {
+     "zh": "所選兩個因子的無序組合決定此項。",
+     "en": "The unordered pair of chosen factors determines the term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C_m^2=m(m-1)/2$",
+     "en": "Use this intermediate relation.\n$C_m^2=m(m-1)/2$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-6-number-7",
+   "number": 7,
+   "lessonId": "review-s3-6",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "t+8 名學生中，t 人學美術、8人學音樂、3人兩者都學。多少人至少學一科？\n$t=26$",
+    "en": "Among t+8 students, t study art, 8 study music and 3 study both. How many study either subject?\n$t=26$"
+   },
+   "answer": {
+    "zh": "所求值為 31。",
+    "en": "The requested value is 31."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=26+8-3=31$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=26+8-3=31$"
+    },
+    {
+     "zh": "交集被計入兩次，所以減去一次。",
+     "en": "Subtract the overlap once because it was counted twice."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$|A\\cup B|=|A|+|B|-|A\\cap B|$",
+     "en": "Use this intermediate relation.\n$|A\\cup B|=|A|+|B|-|A\\cap B|$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-6-number-8",
+   "number": 8,
+   "lessonId": "review-s3-6",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "從 m 人選三人委員會，須包含指定的一人。共有多少選法？\n$m=10$",
+    "en": "From m people, form a 3-person committee that includes a specified person.\n$m=10$"
+   },
+   "answer": {
+    "zh": "所求值為 36。",
+    "en": "The requested value is 36."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=C_{9}^2=36$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=C_{9}^2=36$"
+    },
+    {
+     "zh": "只須從其餘人中選另外兩位成員。",
+     "en": "Select only the remaining two members from the other people."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C_{m-1}^2$",
+     "en": "Use this intermediate relation.\n$C_{m-1}^2$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-6-number-9",
+   "number": 9,
+   "lessonId": "review-s3-6",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "m≥1 時，求二項式係數的交替和。\n$\\sum_{r=0}^{10}(-1)^rC_{10}^r$",
+    "en": "Find the alternating sum of binomial coefficients for m≥1.\n$\\sum_{r=0}^{10}(-1)^rC_{10}^r$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(1-1)^{10}=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$(1-1)^{10}=0$"
+    },
+    {
+     "zh": "指數為正，因此此代入沒有歧義。",
+     "en": "The exponent is positive, so the substitution is unambiguous."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "在 (1+x)^m 中代入 x=−1。",
+     "en": "Substitute x=-1 in (1+x)^m."
+    }
+   ]
+  },
+  {
+   "id": "review-s3-6-number-10",
+   "number": 10,
+   "lessonId": "review-s3-6",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "t+8 名學生中，t 人學美術、8人學音樂、3人兩者都學。多少人至少學一科？\n$t=29$",
+    "en": "Among t+8 students, t study art, 8 study music and 3 study both. How many study either subject?\n$t=29$"
+   },
+   "answer": {
+    "zh": "所求值為 34。",
+    "en": "The requested value is 34."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=29+8-3=34$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=29+8-3=34$"
+    },
+    {
+     "zh": "交集被計入兩次，所以減去一次。",
+     "en": "Subtract the overlap once because it was counted twice."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$|A\\cup B|=|A|+|B|-|A\\cap B|$",
+     "en": "Use this intermediate relation.\n$|A\\cup B|=|A|+|B|-|A\\cap B|$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-6-number-11",
+   "number": 11,
+   "lessonId": "review-s3-6",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "從 m 人選三人委員會，須包含指定的一人。共有多少選法？\n$m=13$",
+    "en": "From m people, form a 3-person committee that includes a specified person.\n$m=13$"
+   },
+   "answer": {
+    "zh": "所求值為 66。",
+    "en": "The requested value is 66."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=C_{12}^2=66$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=C_{12}^2=66$"
+    },
+    {
+     "zh": "只須從其餘人中選另外兩位成員。",
+     "en": "Select only the remaining two members from the other people."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$C_{m-1}^2$",
+     "en": "Use this intermediate relation.\n$C_{m-1}^2$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-6-number-12",
+   "number": 12,
+   "lessonId": "review-s3-6",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "m≥1 時，求二項式係數的交替和。\n$\\sum_{r=0}^{13}(-1)^rC_{13}^r$",
+    "en": "Find the alternating sum of binomial coefficients for m≥1.\n$\\sum_{r=0}^{13}(-1)^rC_{13}^r$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(1-1)^{13}=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$(1-1)^{13}=0$"
+    },
+    {
+     "zh": "指數為正，因此此代入沒有歧義。",
+     "en": "The exponent is positive, so the substitution is unambiguous."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "在 (1+x)^m 中代入 x=−1。",
+     "en": "Substitute x=-1 in (1+x)^m."
+    }
+   ]
+  },
+  {
+   "id": "review-s3-6-number-13",
+   "number": 13,
+   "lessonId": "review-s3-6",
+   "chapter": "s3-6",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "三位密碼使用 t 個符號，可重複。排除三位完全相同的密碼後，有多少？\n$t=32$",
+    "en": "Passwords of length 3 use t symbols with repetition allowed. Exclude those with all symbols identical. Count remaining passwords.\n$t=32$"
+   },
+   "answer": {
+    "zh": "所求值為 32736。",
+    "en": "The requested value is 32736."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=32768-32=32736$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=32768-32=32736$"
+    },
+    {
+     "zh": "每個符號各有一個全相同密碼，不是總共只有一個。",
+     "en": "The excluded all-identical passwords are one per symbol, not one total."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$N=t^3-t$",
+     "en": "Use this intermediate relation.\n$N=t^3-t$"
+    }
+   ]
+  },
+  {
+   "id": "review-s3-6-number-14",
+   "number": 14,
+   "lessonId": "review-s3-6",
+   "chapter": "s3-6",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "m 個不同的人排成一列，A、B 必須相鄰。共有多少排法？\n$m=5$",
+    "en": "Arrange m distinct people in a line with A and B adjacent.\n$m=5$"
+   },
+   "answer": {
+    "zh": "所求值為 48。",
+    "en": "The requested value is 48."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=2(m-1)!=48$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=2(m-1)!=48$"
+    },
+    {
+     "zh": "把區塊內 AB、BA 的兩種次序乘入。",
+     "en": "Multiply by two for AB and BA inside the block."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "把 A、B 視為一個區塊。",
+     "en": "Treat A,B as one block."
+    }
+   ]
+  },
+  {
+   "id": "review-s3-6-number-15",
+   "number": 15,
+   "lessonId": "review-s3-6",
+   "chapter": "s3-6",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "m≥1 時，求二項式係數的交替和。\n$\\sum_{r=0}^{5}(-1)^rC_{5}^r$",
+    "en": "Find the alternating sum of binomial coefficients for m≥1.\n$\\sum_{r=0}^{5}(-1)^rC_{5}^r$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(1-1)^{5}=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$(1-1)^{5}=0$"
+    },
+    {
+     "zh": "指數為正，因此此代入沒有歧義。",
+     "en": "The exponent is positive, so the substitution is unambiguous."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "在 (1+x)^m 中代入 x=−1。",
+     "en": "Substitute x=-1 in (1+x)^m."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "計數原理：混合複習",
+    "en": "Counting principles: mixed review"
+   },
+   "body": {
+    "zh": "不依賴題目排列提示，綜合運用本章知識。",
+    "en": "Connect the chapter skills without relying on the order of the exercises."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較成立的方法，並標示各自條件。",
+    "en": "Compare valid methods and annotate their conditions."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "用 0、1、2 不重複地排兩位數，有多少個？",
+    "en": "Form two-digit numbers from 0,1,2 without repetition. How many?"
+   },
+   "steps": [
+    {
+     "zh": "十位有 2 種，個位有 2 種，共 4 種。",
+     "en": "Choose from two tens digits and two remaining units for 4."
+    },
+    {
+     "zh": "列出 10、12、20、21。",
+     "en": "List 10, 12, 20, 21."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n十位有 2 種，個位有 2 種，共 4 種。\n列出 10、12、20、21。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nChoose from two tens digits and two remaining units for 4.\nList 10, 12, 20, 21."
+   }
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "用 0、1、2 不重複地排兩位數，有多少個？\n若可重複，變為 6 種。",
+    "en": "Form two-digit numbers from 0,1,2 without repetition. How many?\nAllowing repetition gives 6."
+   },
+   "steps": [
+    {
+     "zh": "十位仍有 2 種，個位增至 3 種。",
+     "en": "There are two tens choices and three unit choices."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n十位仍有 2 種，個位增至 3 種。",
+    "en": "True\nThere are two tens choices and three unit choices."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 十位仍有 2 種，個位增至 3 種。",
+      "en": "Correct. There are two tens choices and three unit choices."
+     },
+     {
+      "zh": "再檢查條件。 十位仍有 2 種，個位增至 3 種。",
+      "en": "Recheck the conditions. There are two tens choices and three unit choices."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 1",
+    "en": "Foundation · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "review-s3-6-number-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 2",
+    "en": "Foundation · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "review-s3-6-number-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 3",
+    "en": "Foundation · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "review-s3-6-number-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "review-s3-6-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "review-s3-6-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "review-s3-6-number-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 7",
+    "en": "Practice · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "review-s3-6-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "review-s3-6-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "review-s3-6-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "review-s3-6-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "review-s3-6-number-11"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 12",
+    "en": "Practice · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "review-s3-6-number-12"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 13",
+    "en": "Transfer · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "review-s3-6-number-13"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 14",
+    "en": "Transfer · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "review-s3-6-number-14"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 15",
+    "en": "Exit check · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。\n分別檢核方法、條件、推理與結果解釋。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap.\nCheck the method, conditions, reasoning and interpretation separately."
+   },
+   "questionId": "review-s3-6-number-15"
+  }
+ ]
+}

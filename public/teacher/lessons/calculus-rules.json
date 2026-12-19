@@ -1,0 +1,1226 @@
+{
+ "id": "calculus-rules",
+ "chapter": "skills-calculus",
+ "kind": "skill",
+ "title": {
+  "zh": "求導法則與定義域",
+  "en": "Derivative rules and domains"
+ },
+ "path": "teaching/senior-math/skills/calculus-rules/",
+ "count": 15,
+ "summary": {
+  "zh": "按式子結構選冪、乘積、商或鏈式法則，保留定義域。",
+  "en": "Choose power, product, quotient or chain rules from the expression structure, retaining domains."
+ },
+ "parents": [
+  "s2-5-2"
+ ],
+ "questions": [
+  {
+   "id": "skill-calculus-rules-example-1",
+   "number": 1,
+   "lessonId": "calculus-rules",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "f=3x⁴−2x+5，求 f′(2)。\n$f(x)=3x^4-2x+5$",
+    "en": "Find f′(2) for f=3x⁴−2x+5.\n$f(x)=3x^4-2x+5$"
+   },
+   "answer": {
+    "zh": "所求值為 94。",
+    "en": "The requested value is 94."
+   },
+   "steps": [
+    {
+     "zh": "逐項求導，常數的導數為零。",
+     "en": "Differentiate term by term; a constant differentiates to zero."
+    },
+    {
+     "zh": "$f'=12x^3-2$",
+     "en": "$f'=12x^3-2$"
+    },
+    {
+     "zh": "$f'(2)=96-2=94$",
+     "en": "$f'(2)=96-2=94$"
+    },
+    {
+     "zh": "須同時把次方降低及乘上原次方。",
+     "en": "Keep the exponent decrease as well as its multiplier."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "逐項求導，常數的導數為零。",
+     "en": "Differentiate term by term; a constant differentiates to zero."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=12x^3-2$",
+     "en": "Start from this intermediate relation.\n$f'=12x^3-2$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-rules-example-2",
+   "number": 2,
+   "lessonId": "calculus-rules",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求 (x²+1)(x−2) 的導數。\n$f=(x^2+1)(x-2)$",
+    "en": "Find the derivative of (x²+1)(x−2).\n$f=(x^2+1)(x-2)$"
+   },
+   "answer": {
+    "zh": "f′=3x²−4x+1。",
+    "en": "f′=3x²−4x+1."
+   },
+   "steps": [
+    {
+     "zh": "每個因子各貢獻一個求導項。",
+     "en": "Each factor contributes a derivative term."
+    },
+    {
+     "zh": "$f'=2x(x-2)+(x^2+1)$",
+     "en": "$f'=2x(x-2)+(x^2+1)$"
+    },
+    {
+     "zh": "$f'=3x^2-4x+1$",
+     "en": "$f'=3x^2-4x+1$"
+    },
+    {
+     "zh": "把導數相乘會遺漏兩個交叉項。",
+     "en": "The product of the derivatives would omit both cross contributions."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "每個因子各貢獻一個求導項。",
+     "en": "Each factor contributes a derivative term."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=2x(x-2)+(x^2+1)$",
+     "en": "Start from this intermediate relation.\n$f'=2x(x-2)+(x^2+1)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "每個因子各貢獻一個求導項。",
+     "en": "Each factor contributes a derivative term."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "把導數相乘會遺漏兩個交叉項。",
+     "en": "The product of the derivatives would omit both cross contributions."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-rules-example-3",
+   "number": 3,
+   "lessonId": "calculus-rules",
+   "chapter": "skills-calculus",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "F(x)=g(x²)，F′(2)=24。求 g′(4)，說明為何答案不是 24。\n$F'(2)=24;\\ F(x)=g(x^2)$",
+    "en": "For F(x)=g(x²), F′(2)=24. Find g′(4) and explain why g′(4)=24 is wrong.\n$F'(2)=24;\\ F(x)=g(x^2)$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "除去內層導數因子。",
+     "en": "Undo the inner derivative factor."
+    },
+    {
+     "zh": "$F'(x)=2xg'(x^2)$",
+     "en": "$F'(x)=2xg'(x^2)$"
+    },
+    {
+     "zh": "$24=4g'(4)\\implies g'(4)=6$",
+     "en": "$24=4g'(4)\\implies g'(4)=6$"
+    },
+    {
+     "zh": "F′ 及 g′ 對不同的自變量求導。",
+     "en": "F′ and g′ are derivatives with respect to different inputs."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "除去內層導數因子。",
+     "en": "Undo the inner derivative factor."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$F'(x)=2xg'(x^2)$",
+     "en": "Start from this intermediate relation.\n$F'(x)=2xg'(x^2)$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-rules-practice-4",
+   "number": 4,
+   "lessonId": "calculus-rules",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求常數函數 f(x)=7 的導數。",
+    "en": "Find the derivative of the constant function f(x)=7."
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "任何非零自變量增量都不改變函數值。",
+     "en": "No output change occurs for any nonzero input increment."
+    },
+    {
+     "zh": "$[f(x+h)-f(x)]/h=(7-7)/h$",
+     "en": "$[f(x+h)-f(x)]/h=(7-7)/h$"
+    },
+    {
+     "zh": "$f'(x)=0$",
+     "en": "$f'(x)=0$"
+    },
+    {
+     "zh": "常數的導數為零，不是該常數。",
+     "en": "A constant derivative is zero, not the same constant."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "任何非零自變量增量都不改變函數值。",
+     "en": "No output change occurs for any nonzero input increment."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$[f(x+h)-f(x)]/h=(7-7)/h$",
+     "en": "Start from this intermediate relation.\n$[f(x+h)-f(x)]/h=(7-7)/h$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-rules-practice-5",
+   "number": 5,
+   "lessonId": "calculus-rules",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "f=x⁵，求 f′(−1)。\n$f=x^5$",
+    "en": "Find f′(−1) for f=x⁵.\n$f=x^5$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "使用冪法則，再計算偶次方。",
+     "en": "Apply the power rule and evaluate the even power."
+    },
+    {
+     "zh": "$f'=5x^4$",
+     "en": "$f'=5x^4$"
+    },
+    {
+     "zh": "$f'(-1)=5$",
+     "en": "$f'(-1)=5$"
+    },
+    {
+     "zh": "自變量為負不代表導數必為負。",
+     "en": "A negative input does not force a negative derivative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用冪法則，再計算偶次方。",
+     "en": "Apply the power rule and evaluate the even power."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=5x^4$",
+     "en": "Start from this intermediate relation.\n$f'=5x^4$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-rules-practice-6",
+   "number": 6,
+   "lessonId": "calculus-rules",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "f=(2x+1)³，求 f′(0)。\n$f=(2x+1)^3$",
+    "en": "Find f′(0) for f=(2x+1)³.\n$f=(2x+1)^3$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "對外層求導，再乘內層導數。",
+     "en": "Differentiate the outside and multiply by the inside derivative."
+    },
+    {
+     "zh": "$f'=3(2x+1)^2(2)$",
+     "en": "$f'=3(2x+1)^2(2)$"
+    },
+    {
+     "zh": "$f'(0)=6$",
+     "en": "$f'(0)=6$"
+    },
+    {
+     "zh": "漏掉內層因子會得到正確變化率的一半。",
+     "en": "Omitting the inner factor gives half the correct rate."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "對外層求導，再乘內層導數。",
+     "en": "Differentiate the outside and multiply by the inside derivative."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=3(2x+1)^2(2)$",
+     "en": "Start from this intermediate relation.\n$f'=3(2x+1)^2(2)$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-rules-practice-7",
+   "number": 7,
+   "lessonId": "calculus-rules",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "f=(x+1)/(x−1)，求 f′(2)。\n$f=(x+1)/(x-1);\\ x\\ne1$",
+    "en": "Find f′(2) for f=(x+1)/(x−1).\n$f=(x+1)/(x-1);\\ x\\ne1$"
+   },
+   "answer": {
+    "zh": "所求值為 -2。",
+    "en": "The requested value is -2."
+   },
+   "steps": [
+    {
+     "zh": "按商法則的次序相減。",
+     "en": "Subtract the numerator terms in the quotient-rule order."
+    },
+    {
+     "zh": "$f'=[(x-1)-(x+1)]/(x-1)^2$",
+     "en": "$f'=[(x-1)-(x+1)]/(x-1)^2$"
+    },
+    {
+     "zh": "$f'(2)=-2$",
+     "en": "$f'(2)=-2$"
+    },
+    {
+     "zh": "把導數相除會得到 1，並非商法則。",
+     "en": "Dividing the derivatives would give 1 and is not a quotient rule."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "按商法則的次序相減。",
+     "en": "Subtract the numerator terms in the quotient-rule order."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=[(x-1)-(x+1)]/(x-1)^2$",
+     "en": "Start from this intermediate relation.\n$f'=[(x-1)-(x+1)]/(x-1)^2$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-rules-practice-8",
+   "number": 8,
+   "lessonId": "calculus-rules",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求 ln(3x−2) 的導數，並寫出實定義域。\n$f=\\ln(3x-2)$",
+    "en": "Differentiate ln(3x−2), stating its real domain.\n$f=\\ln(3x-2)$"
+   },
+   "answer": {
+    "zh": "f′=3/(3x−2)，x>2/3。",
+    "en": "f′=3/(3x−2), x>2/3."
+   },
+   "steps": [
+    {
+     "zh": "使用鏈式法則時保留真數為正的條件。",
+     "en": "Retain the positive argument condition alongside the chain rule."
+    },
+    {
+     "zh": "$f'=3/(3x-2)$",
+     "en": "$f'=3/(3x-2)$"
+    },
+    {
+     "zh": "$3x-2>0\\implies x>2/3$",
+     "en": "$3x-2>0\\implies x>2/3$"
+    },
+    {
+     "zh": "分母非零不足以滿足對數的定義域。",
+     "en": "A nonzero denominator alone is weaker than the logarithm domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用鏈式法則時保留真數為正的條件。",
+     "en": "Retain the positive argument condition alongside the chain rule."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=3/(3x-2)$",
+     "en": "Start from this intermediate relation.\n$f'=3/(3x-2)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用鏈式法則時保留真數為正的條件。",
+     "en": "Retain the positive argument condition alongside the chain rule."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "分母非零不足以滿足對數的定義域。",
+     "en": "A nonzero denominator alone is weaker than the logarithm domain."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-rules-practice-9",
+   "number": 9,
+   "lessonId": "calculus-rules",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "x 使用弧度，求 sin(2x) 的導數。\n$f=\\sin(2x)$",
+    "en": "Find the derivative of sin(2x), where x is in radians.\n$f=\\sin(2x)$"
+   },
+   "answer": {
+    "zh": "f′=2cos(2x)。",
+    "en": "f′=2cos(2x)."
+   },
+   "steps": [
+    {
+     "zh": "使用弧度求導公式及內層因子 2。",
+     "en": "Use the radians derivative and the inner factor 2."
+    },
+    {
+     "zh": "$f'=\\cos(2x)(2)$",
+     "en": "$f'=\\cos(2x)(2)$"
+    },
+    {
+     "zh": "$f'=2\\cos(2x)$",
+     "en": "$f'=2\\cos(2x)$"
+    },
+    {
+     "zh": "若自變量以度數表示，須另乘 π/180。",
+     "en": "Degree-based variables introduce an additional π/180 factor."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用弧度求導公式及內層因子 2。",
+     "en": "Use the radians derivative and the inner factor 2."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=\\cos(2x)(2)$",
+     "en": "Start from this intermediate relation.\n$f'=\\cos(2x)(2)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "使用弧度求導公式及內層因子 2。",
+     "en": "Use the radians derivative and the inner factor 2."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "若自變量以度數表示，須另乘 π/180。",
+     "en": "Degree-based variables introduce an additional π/180 factor."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-rules-practice-10",
+   "number": 10,
+   "lessonId": "calculus-rules",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求 e^(−x) 的導數。\n$f=e^{-x}$",
+    "en": "Find the derivative of e^(−x).\n$f=e^{-x}$"
+   },
+   "answer": {
+    "zh": "f′=−e^(−x)。",
+    "en": "f′=−e^(−x)."
+   },
+   "steps": [
+    {
+     "zh": "內層 −x 的導數為 −1。",
+     "en": "The inside function −x has derivative −1."
+    },
+    {
+     "zh": "$f'=e^{-x}(-1)$",
+     "en": "$f'=e^{-x}(-1)$"
+    },
+    {
+     "zh": "$f'=-e^{-x}$",
+     "en": "$f'=-e^{-x}$"
+    },
+    {
+     "zh": "指數函數值仍為正，但此處變化率為負。",
+     "en": "The exponential remains positive although its rate here is negative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "內層 −x 的導數為 −1。",
+     "en": "The inside function −x has derivative −1."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=e^{-x}(-1)$",
+     "en": "Start from this intermediate relation.\n$f'=e^{-x}(-1)$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "內層 −x 的導數為 −1。",
+     "en": "The inside function −x has derivative −1."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "指數函數值仍為正，但此處變化率為負。",
+     "en": "The exponential remains positive although its rate here is negative."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-rules-practice-11",
+   "number": 11,
+   "lessonId": "calculus-rules",
+   "chapter": "skills-calculus",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "f=x²(x−3)，求 f′(1)。\n$f=x^2(x-3)$",
+    "en": "Find f′(1) for f=x²(x−3).\n$f=x^2(x-3)$"
+   },
+   "answer": {
+    "zh": "所求值為 -3。",
+    "en": "The requested value is -3."
+   },
+   "steps": [
+    {
+     "zh": "對兩個因子求導，或先展開。",
+     "en": "Differentiate both factors or expand first."
+    },
+    {
+     "zh": "$f'=2x(x-3)+x^2$",
+     "en": "$f'=2x(x-3)+x^2$"
+    },
+    {
+     "zh": "$f'(1)=-4+1=-3$",
+     "en": "$f'(1)=-4+1=-3$"
+    },
+    {
+     "zh": "建立完整導數後才代入。",
+     "en": "Substitute only after the full derivative has been formed."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "對兩個因子求導，或先展開。",
+     "en": "Differentiate both factors or expand first."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=2x(x-3)+x^2$",
+     "en": "Start from this intermediate relation.\n$f'=2x(x-3)+x^2$"
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-rules-practice-12",
+   "number": 12,
+   "lessonId": "calculus-rules",
+   "chapter": "skills-calculus",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "學生把 x·x 的導數寫成 1·1。補回遺漏項並解釋錯誤。\n$f=x\\cdot x$",
+    "en": "A student differentiates x·x as 1·1. Find the missing terms and explain the error.\n$f=x\\cdot x$"
+   },
+   "answer": {
+    "zh": "f′=1·x+x·1=2x；導數相乘不是乘積法則。",
+    "en": "f′=1·x+x·1=2x; derivative products are not the product rule."
+   },
+   "steps": [
+    {
+     "zh": "分別追蹤其中一個因子的改變。",
+     "en": "Track a change in either factor while the other remains."
+    },
+    {
+     "zh": "$\\Delta(x^2)=2x\\Delta x+(\\Delta x)^2$",
+     "en": "$\\Delta(x^2)=2x\\Delta x+(\\Delta x)^2$"
+    },
+    {
+     "zh": "$f'=\\lim_{h\\to0}(2x+h)=2x$",
+     "en": "$f'=\\lim_{h\\to0}(2x+h)=2x$"
+    },
+    {
+     "zh": "例如 x=0 的導數為 0 而不是 1。",
+     "en": "For example x=0 gives derivative 0 rather than 1."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分別追蹤其中一個因子的改變。",
+     "en": "Track a change in either factor while the other remains."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$\\Delta(x^2)=2x\\Delta x+(\\Delta x)^2$",
+     "en": "Start from this intermediate relation.\n$\\Delta(x^2)=2x\\Delta x+(\\Delta x)^2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "分別追蹤其中一個因子的改變。",
+     "en": "Track a change in either factor while the other remains."
+    },
+    {
+     "zh": "列出中間關係，連同限制解釋結論。",
+     "en": "Give the intermediate relations and explain the conclusion with its restrictions."
+    },
+    {
+     "zh": "例如 x=0 的導數為 0 而不是 1。",
+     "en": "For example x=0 gives derivative 0 rather than 1."
+    }
+   ]
+  },
+  {
+   "id": "skill-calculus-rules-practice-13",
+   "number": 13,
+   "lessonId": "calculus-rules",
+   "chapter": "skills-calculus",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "f(x)=(ax+1)³，求使 f′(0)=12 的所有實數 a。\n$f=(ax+1)^3$",
+    "en": "For f(x)=(ax+1)³, find all real a such that f′(0)=12.\n$f=(ax+1)^3$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "用未知參數表示所求導數。",
+     "en": "Express the requested derivative in terms of the unknown parameter."
+    },
+    {
+     "zh": "$f'(x)=3a(ax+1)^2$",
+     "en": "$f'(x)=3a(ax+1)^2$"
+    },
+    {
+     "zh": "$f'(0)=3a=12\\implies a=4$",
+     "en": "$f'(0)=3a=12\\implies a=4$"
+    },
+    {
+     "zh": "內層導數取決於 a，不能忽略參數。",
+     "en": "The inner derivative depends on a, not on x alone."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "用未知參數表示所求導數。",
+     "en": "Express the requested derivative in terms of the unknown parameter."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'(x)=3a(ax+1)^2$",
+     "en": "Start from this intermediate relation.\n$f'(x)=3a(ax+1)^2$"
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-calculus-rules-1",
+   "number": 14,
+   "lessonId": "calculus-rules",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "f=(3x+1)²，求 f′(0)。\n$f=(3x+1)^2$\nA. 2\nB. 3\nC. 9\nD. 6",
+    "en": "Find f′(0) for f=(3x+1)².\n$f=(3x+1)^2$\nA. 2\nB. 3\nC. 9\nD. 6"
+   },
+   "answer": {
+    "zh": "D. 6",
+    "en": "D. 6"
+   },
+   "steps": [
+    {
+     "zh": "保留外層及內層導數。",
+     "en": "Keep both the outer derivative and inner derivative."
+    },
+    {
+     "zh": "$f'=6(3x+1)$",
+     "en": "$f'=6(3x+1)$"
+    },
+    {
+     "zh": "$f'(0)=6$",
+     "en": "$f'(0)=6$"
+    },
+    {
+     "zh": "內層因子為 3。",
+     "en": "The inner factor is 3."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "保留外層及內層導數。",
+     "en": "Keep both the outer derivative and inner derivative."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f'=6(3x+1)$",
+     "en": "Start from this intermediate relation.\n$f'=6(3x+1)$"
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 複合函數求導時漏掉內層導數。",
+     "en": "A · Omits the inner derivative in a composition."
+    },
+    {
+     "zh": "B · 只保留內層導數，漏掉外層變化率。",
+     "en": "B · Keeps only the inner derivative and omits the outer rate."
+    },
+    {
+     "zh": "C · 把內層係數平方，而非只乘一次。",
+     "en": "C · Squares the inner coefficient instead of multiplying once."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-calculus-rules-2",
+   "number": 15,
+   "lessonId": "calculus-rules",
+   "chapter": "skills-calculus",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "求 x²·x³ 的導數。\n$f=x^2x^3$\nA. 6x³\nB. 5x⁴\nC. x⁵\nD. 5x⁵",
+    "en": "Find the derivative of x²·x³.\n$f=x^2x^3$\nA. 6x³\nB. 5x⁴\nC. x⁵\nD. 5x⁵"
+   },
+   "answer": {
+    "zh": "B. 5x⁴",
+    "en": "B. 5x⁴"
+   },
+   "steps": [
+    {
+     "zh": "先合併次方，再求導。",
+     "en": "First combine the powers, then differentiate."
+    },
+    {
+     "zh": "$f=x^5$",
+     "en": "$f=x^5$"
+    },
+    {
+     "zh": "$f'=5x^4$",
+     "en": "$f'=5x^4$"
+    },
+    {
+     "zh": "把 2x 及 3x² 相乘是錯誤法則。",
+     "en": "Multiplying 2x and 3x² gives the wrong rule."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先合併次方，再求導。",
+     "en": "First combine the powers, then differentiate."
+    },
+    {
+     "zh": "先從這個中間關係式入手。\n$f=x^5$",
+     "en": "Start from this intermediate relation.\n$f=x^5$"
+    }
+   ],
+   "misconceptions": [
+    {
+     "zh": "A · 把導數相乘，沒有相加兩個乘積法則項。",
+     "en": "A · Multiplies derivatives instead of adding the two product-rule contributions."
+    },
+    {
+     "zh": "C · 未求導便返回原函數。",
+     "en": "C · Returns the original function without differentiating."
+    },
+    {
+     "zh": "D · 只乘次方而未降低指數。",
+     "en": "D · Multiplies by the power without decreasing the exponent."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "求導法則與定義域",
+    "en": "Derivative rules and domains"
+   },
+   "body": {
+    "zh": "按式子結構選冪、乘積、商或鏈式法則，保留定義域。",
+    "en": "Choose power, product, quotient or chain rules from the expression structure, retaining domains."
+   },
+   "steps": [
+    {
+     "zh": "反求未知內層變化率，檢查遺漏的導數因子。",
+     "en": "Recover an unknown inner rate and audit missing derivative factors."
+    }
+   ],
+   "notes": {
+    "zh": "依結構求導",
+    "en": "Differentiate the structure"
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 複合函數求導時漏掉內層導數。\nB · 只保留內層導數，漏掉外層變化率。\nC · 把內層係數平方，而非只乘一次。",
+    "en": "A · Omits the inner derivative in a composition.\nB · Keeps only the inner derivative and omits the outer rate.\nC · Squares the inner coefficient instead of multiplying once."
+   },
+   "questionId": "diagnostic-calculus-rules-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "A · 把導數相乘，沒有相加兩個乘積法則項。\nC · 未求導便返回原函數。\nD · 只乘次方而未降低指數。",
+    "en": "A · Multiplies derivatives instead of adding the two product-rule contributions.\nC · Returns the original function without differentiating.\nD · Multiplies by the power without decreasing the exponent."
+   },
+   "questionId": "diagnostic-calculus-rules-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "對 (kx+1)³，預測 k 變號時零處導數。",
+    "en": "For (kx+1)³, predict the derivative at zero when k changes sign."
+   },
+   "steps": [
+    {
+     "zh": "比較正確的 3k(kx+1)² 與漏掉 k 的式子。",
+     "en": "Compare the correct 3k(kx+1)² with the expression missing k."
+    }
+   ],
+   "notes": {
+    "zh": "示例回答：每個因子各貢獻 1·x，總和為 2x。\n返回首個例題，找出遺漏條件，再不看解答完成一道新題。",
+    "en": "Sample response: each factor contributes 1·x, so the sum is 2x.\nReturn to the first example, identify the missing condition, then solve one fresh task without viewing its solution."
+   }
+  },
+  {
+   "title": {
+    "zh": "依結構求導",
+    "en": "Differentiate the structure"
+   },
+   "body": {
+    "zh": "相乘或嵌套量須追蹤每個改變的來源。",
+    "en": "Multiplying or nesting quantities requires tracing where their changes come from."
+   },
+   "steps": [
+    {
+     "zh": "乘積透過任一因子改變，複合函數的變化率須經內層傳遞。",
+     "en": "A product changes through either factor; a composition passes the rate through its inner input."
+    },
+    {
+     "zh": "$\\Delta(uv)=u\\Delta v+v\\Delta u+\\Delta u\\Delta v$",
+     "en": "$\\Delta(uv)=u\\Delta v+v\\Delta u+\\Delta u\\Delta v$"
+    },
+    {
+     "zh": "$(u/v)'=(u'v-uv')/v^2$",
+     "en": "$(u/v)'=(u'v-uv')/v^2$"
+    }
+   ],
+   "notes": {
+    "zh": "式子樹、展開多項式、內層變化率表及導數曲線。",
+    "en": "Expression tree, expanded polynomial, inner-rate table and derivative curve."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$(uv)'=u'v+uv';\\ (f\\circ g)'=f'(g)g'$",
+    "en": "$(uv)'=u'v+uv';\\ (f\\circ g)'=f'(g)g'$"
+   },
+   "steps": [
+    {
+     "zh": "分量導數須存在，商的分母須非零。",
+     "en": "Both component derivatives must exist; quotient denominators stay nonzero."
+    },
+    {
+     "zh": "實對數真數須為正，此處三角求導使用弧度。",
+     "en": "Real logarithms require positive arguments; trigonometric derivatives here use radians."
+    },
+    {
+     "zh": "x·x 的導數相乘得 1，但正確導數為 2x。",
+     "en": "For x·x, multiplying derivatives gives 1, but the true derivative is 2x."
+    }
+   ],
+   "notes": {
+    "zh": "追問：保留外層及內層導數。 再解釋 2 為何不成立。\n追問：先合併次方，再求導。 再解釋 6x³ 為何不成立。",
+    "en": "Follow-up: Keep both the outer derivative and inner derivative. Then explain why 2 fails.\nFollow-up: First combine the powers, then differentiate. Then explain why 6x³ fails."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 $(x+1)^2$ 在 x = 2 的導數。",
+    "en": "Differentiate $(x+1)^2$ at 2."
+   },
+   "steps": [
+    {
+     "zh": "鏈式法則得 2(x + 1)，代入得 6。",
+     "en": "The chain rule gives 2(x + 1), equal to 6 at 2."
+    },
+    {
+     "zh": "先展開為 x² + 2x + 1 再逐項微分。",
+     "en": "Expand x² + 2x + 1 and differentiate termwise."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n鏈式法則得 2(x + 1)，代入得 6。\n先展開為 x² + 2x + 1 再逐項微分。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe chain rule gives 2(x + 1), equal to 6 at 2.\nExpand x² + 2x + 1 and differentiate termwise."
+   }
+  },
+  {
+   "title": {
+    "zh": "同一高度",
+    "en": "Same height"
+   },
+   "body": {
+    "zh": "選取一點。附近是否還有另一個輸入，給出同一個函數值？",
+    "en": "Choose a point. Is there another nearby input with the same function value?"
+   },
+   "steps": [
+    {
+     "zh": "沿水平方向檢查其他交點，再以代數核對。",
+     "en": "Look along the horizontal line for other intersections. Verify algebraically."
+    }
+   ],
+   "notes": {
+    "zh": "比較局部與整個定義域。有限視窗不足以證明單調性。",
+    "en": "Compare local and global behaviour. A finite plot alone cannot prove monotonicity."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "(x+1)^2",
+    "params": [],
+    "probe": true,
+    "x": -1
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "逐項求導，常數的導數為零。",
+    "en": "Differentiate term by term; a constant differentiates to zero."
+   },
+   "questionId": "skill-calculus-rules-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "每個因子各貢獻一個求導項。",
+    "en": "Each factor contributes a derivative term."
+   },
+   "questionId": "skill-calculus-rules-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "除去內層導數因子。",
+    "en": "Undo the inner derivative factor."
+   },
+   "questionId": "skill-calculus-rules-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 $(x+1)^2$ 在 x = 2 的導數。\n改為 (2x + 1)²，導數為 2(2x + 1)。",
+    "en": "Differentiate $(x+1)^2$ at 2.\nThe derivative of (2x + 1)² is 2(2x + 1)."
+   },
+   "steps": [
+    {
+     "zh": "內層導數為 2，須再乘 2。",
+     "en": "The inner derivative contributes another factor of 2."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n內層導數為 2，須再乘 2。\n漏掉內層導數。\n把原運算法則直接套用為導數相乘或相除。",
+    "en": "False\nThe inner derivative contributes another factor of 2.\nOmitting the inner derivative.\nMultiplying or dividing derivatives as if the original arithmetic rules still apply."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 內層導數為 2，須再乘 2。",
+      "en": "Recheck the conditions. The inner derivative contributes another factor of 2."
+     },
+     {
+      "zh": "答對了。 內層導數為 2，須再乘 2。",
+      "en": "Correct. The inner derivative contributes another factor of 2."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "任何非零自變量增量都不改變函數值。",
+    "en": "No output change occurs for any nonzero input increment."
+   },
+   "questionId": "skill-calculus-rules-practice-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用冪法則，再計算偶次方。",
+    "en": "Apply the power rule and evaluate the even power."
+   },
+   "questionId": "skill-calculus-rules-practice-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "對外層求導，再乘內層導數。",
+    "en": "Differentiate the outside and multiply by the inside derivative."
+   },
+   "questionId": "skill-calculus-rules-practice-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "按商法則的次序相減。",
+    "en": "Subtract the numerator terms in the quotient-rule order."
+   },
+   "questionId": "skill-calculus-rules-practice-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用鏈式法則時保留真數為正的條件。",
+    "en": "Retain the positive argument condition alongside the chain rule."
+   },
+   "questionId": "skill-calculus-rules-practice-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用弧度求導公式及內層因子 2。",
+    "en": "Use the radians derivative and the inner factor 2."
+   },
+   "questionId": "skill-calculus-rules-practice-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "內層 −x 的導數為 −1。",
+    "en": "The inside function −x has derivative −1."
+   },
+   "questionId": "skill-calculus-rules-practice-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "對兩個因子求導，或先展開。",
+    "en": "Differentiate both factors or expand first."
+   },
+   "questionId": "skill-calculus-rules-practice-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分別追蹤其中一個因子的改變。",
+    "en": "Track a change in either factor while the other remains."
+   },
+   "questionId": "skill-calculus-rules-practice-12"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "k=0 時解釋為何函數為常數且導數為零。",
+    "en": "At k=0, explain why the function is constant and its derivative vanishes."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "課末：(3x+1)² 的導數為 6(3x+1)，ln(3x−2) 須 x>2/3。",
+    "en": "Exit: (3x+1)² differentiates to 6(3x+1), and ln(3x−2) needs x>2/3."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "用未知參數表示所求導數。\n表示法及條件\n連貫數學推理",
+    "en": "Express the requested derivative in terms of the unknown parameter.\nRepresentation and conditions\nConnected mathematical reasoning"
+   },
+   "questionId": "skill-calculus-rules-practice-13"
+  }
+ ]
+}

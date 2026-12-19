@@ -1,0 +1,1119 @@
+{
+ "id": "vectors-geometric",
+ "chapter": "c2-6",
+ "kind": "skill",
+ "title": {
+  "zh": "向量作為位移",
+  "en": "Vectors as displacements"
+ },
+ "path": "teaching/senior-math/skills/vectors-geometric/",
+ "count": 15,
+ "summary": {
+  "zh": "平移、相加及數乘箭頭，分辨路程與淨位移。",
+  "en": "Translate, add and scale arrows; distinguish a journey from its net displacement."
+ },
+ "parents": [
+  "c2-6-1"
+ ],
+ "questions": [
+  {
+   "id": "skill-vectors-geometric-example-1",
+   "number": 1,
+   "lessonId": "vectors-geometric",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "先向東走3，再向北走4，求合位移長度。\n$u=(3,0),\\ v=(0,4)$",
+    "en": "Find the resultant displacement length after moving east 3 and north 4.\n$u=(3,0),\\ v=(0,4)$"
+   },
+   "answer": {
+    "zh": "位移長度為5。",
+    "en": "The displacement length is 5."
+   },
+   "steps": [
+    {
+     "zh": "分別相加水平及垂直位移。\n$u+v=(3,4)$",
+     "en": "Add horizontal and vertical displacements.\n$u+v=(3,4)$"
+    },
+    {
+     "zh": "用直角三角形，不是路程。\n$|u+v|=\\sqrt{3^2+4^2}=5$",
+     "en": "Use the right triangle, not the walked distance.\n$|u+v|=\\sqrt{3^2+4^2}=5$"
+    },
+    {
+     "zh": "路程為7，但位移量度起終點的直線連接。",
+     "en": "The distance walked is 7, but displacement measures the straight connection."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把箭頭首尾相接。",
+     "en": "Join the arrows head to tail."
+    },
+    {
+     "zh": "合位移連接起點與終點。",
+     "en": "The resultant joins the first and last points."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-geometric-example-2",
+   "number": 2,
+   "lessonId": "vectors-geometric",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求D，使CD表示與AB相同的向量。\n$A=(1,2),B=(4,6),C=(-2,1)$",
+    "en": "Find D so that CD represents the same vector as AB.\n$A=(1,2),B=(4,6),C=(-2,1)$"
+   },
+   "answer": {
+    "zh": "D=(1,5)。",
+    "en": "D=(1,5)."
+   },
+   "steps": [
+    {
+     "zh": "計算原位移。\n$B-A=(3,4)$",
+     "en": "Compute the original displacement.\n$B-A=(3,4)$"
+    },
+    {
+     "zh": "把它加到新起點。\n$D=C+(3,4)=(1,5)$",
+     "en": "Add it to the new start.\n$D=C+(3,4)=(1,5)$"
+    },
+    {
+     "zh": "相等自由向量不必共用起點。",
+     "en": "Equal free vectors need not share a starting point."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "比較終點減起點。",
+     "en": "Compare end minus start."
+    },
+    {
+     "zh": "平移整枝箭頭，不旋轉。",
+     "en": "Translate the whole arrow without rotating it."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "D=(1,5)。",
+     "en": "D=(1,5)."
+    },
+    {
+     "zh": "相等自由向量不必共用起點。",
+     "en": "Equal free vectors need not share a starting point."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-geometric-example-3",
+   "number": 3,
+   "lessonId": "vectors-geometric",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "|u+v|=|u|+|v|是否對每對向量成立？反駁或證明。\n$u=(1,0),\\ v=(-1,0)$",
+    "en": "Does |u+v|=|u|+|v| hold for every pair? Refute or prove.\n$u=(1,0),\\ v=(-1,0)$"
+   },
+   "answer": {
+    "zh": "不成立；這對反向單位向量是反例。",
+    "en": "False; these opposing unit vectors are a counterexample."
+   },
+   "steps": [
+    {
+     "zh": "反向位移相互抵消。\n$u+v=(0,0)$",
+     "en": "Opposite displacements cancel.\n$u+v=(0,0)$"
+    },
+    {
+     "zh": "兩個模均為正。\n$0=|u+v|<|u|+|v|=2$",
+     "en": "The two norms are positive.\n$0=|u+v|<|u|+|v|=2$"
+    },
+    {
+     "zh": "模不能對加法分配。",
+     "en": "A norm does not distribute over addition."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用所示反向箭頭。",
+     "en": "Use the displayed opposing arrows."
+    },
+    {
+     "zh": "分別計算兩邊。",
+     "en": "Calculate each side separately."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "不成立；這對反向單位向量是反例。",
+     "en": "False; these opposing unit vectors are a counterexample."
+    },
+    {
+     "zh": "模不能對加法分配。",
+     "en": "A norm does not distribute over addition."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-geometric-number-4",
+   "number": 4,
+   "lessonId": "vectors-geometric",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求箭頭長度。\n$v=(-6,8)$",
+    "en": "Find the arrow length.\n$v=(-6,8)$"
+   },
+   "answer": {
+    "zh": "長度10。",
+    "en": "Length 10."
+   },
+   "steps": [
+    {
+     "zh": "使用歐氏長度。\n$|v|^2=36+64$",
+     "en": "Use the Euclidean length.\n$|v|^2=36+64$"
+    },
+    {
+     "zh": "取非負平方根。\n$|v|=10$",
+     "en": "Take the nonnegative root.\n$|v|=10$"
+    },
+    {
+     "zh": "不可因分量為負便減去其平方。",
+     "en": "Do not subtract squared lengths because a component is negative."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "負分量表示方向。",
+     "en": "A negative component is a direction."
+    },
+    {
+     "zh": "兩個分量均須平方。",
+     "en": "Square both components."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-geometric-number-5",
+   "number": 5,
+   "lessonId": "vectors-geometric",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "乘以−3後，求向量長度。\n$|v|=2$",
+    "en": "Find the length after multiplication by −3.\n$|v|=2$"
+   },
+   "answer": {
+    "zh": "長度6。",
+    "en": "Length 6."
+   },
+   "steps": [
+    {
+     "zh": "分清長度與方向。\n$|-3v|=|-3||v|$",
+     "en": "Separate length from orientation.\n$|-3v|=|-3||v|$"
+    },
+    {
+     "zh": "代入已知長度。\n$3\\cdot2=6$",
+     "en": "Apply the given length.\n$3\\cdot2=6$"
+    },
+    {
+     "zh": "向量長度不能是−6。",
+     "en": "A vector length cannot be −6."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "負號反轉方向。",
+     "en": "The sign reverses direction."
+    },
+    {
+     "zh": "長度乘以倍數的絕對值。",
+     "en": "Length scales by the absolute multiplier."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-geometric-written-6",
+   "number": 6,
+   "lessonId": "vectors-geometric",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "化簡沿三角形ABC一周的位移。\n$\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CA}$",
+    "en": "Simplify the displacement around triangle ABC.\n$\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CA}$"
+   },
+   "answer": {
+    "zh": "零向量。",
+    "en": "The zero vector."
+   },
+   "steps": [
+    {
+     "zh": "首兩箭頭由A連到C。\n$AB+BC=AC$",
+     "en": "The first two arrows join A to C.\n$AB+BC=AC$"
+    },
+    {
+     "zh": "最後一箭頭返回A。\n$AC+CA=\\mathbf0$",
+     "en": "The final arrow returns to A.\n$AC+CA=\\mathbf0$"
+    },
+    {
+     "zh": "零位移不表示路程為零。",
+     "en": "Zero displacement does not imply zero travelled distance."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先合併首兩枝箭頭。",
+     "en": "First combine the first two arrows."
+    },
+    {
+     "zh": "終點在哪裏？",
+     "en": "Where is the final point?"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "零向量。",
+     "en": "The zero vector."
+    },
+    {
+     "zh": "零位移不表示路程為零。",
+     "en": "Zero displacement does not imply zero travelled distance."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-geometric-written-7",
+   "number": 7,
+   "lessonId": "vectors-geometric",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "給出同方向的單位向量。\n$v=(0,-5)$",
+    "en": "Give a unit vector pointing in the same direction.\n$v=(0,-5)$"
+   },
+   "answer": {
+    "zh": "(0,−1)。",
+    "en": "(0,−1)."
+   },
+   "steps": [
+    {
+     "zh": "計算非零模。\n$|v|=5$",
+     "en": "Compute the nonzero norm.\n$|v|=5$"
+    },
+    {
+     "zh": "把兩分量單位化。\n$v/|v|=(0,-1)$",
+     "en": "Normalize both components.\n$v/|v|=(0,-1)$"
+    },
+    {
+     "zh": "除以−5會反轉方向。",
+     "en": "Dividing by −5 would reverse direction."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "除以正長度。",
+     "en": "Divide by the positive length."
+    },
+    {
+     "zh": "保留下方方向。",
+     "en": "Keep the downward direction."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "(0,−1)。",
+     "en": "(0,−1)."
+    },
+    {
+     "zh": "除以−5會反轉方向。",
+     "en": "Dividing by −5 would reverse direction."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-geometric-written-8",
+   "number": 8,
+   "lessonId": "vectors-geometric",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "平行四邊形ABCD中，以u=AB、v=AD表示AC及BD。\n$\\overrightarrow{AB}=u,\\ \\overrightarrow{AD}=v$",
+    "en": "In parallelogram ABCD, express AC and BD using u=AB and v=AD.\n$\\overrightarrow{AB}=u,\\ \\overrightarrow{AD}=v$"
+   },
+   "answer": {
+    "zh": "AC=u+v，BD=v−u。",
+    "en": "AC=u+v and BD=v−u."
+   },
+   "steps": [
+    {
+     "zh": "對角頂點的位置為u+v。\n$AC=u+v$",
+     "en": "The opposite vertex has position u+v.\n$AC=u+v$"
+    },
+    {
+     "zh": "另一對角線由u指向v。\n$BD=v-u$",
+     "en": "The other diagonal runs from u to v.\n$BD=v-u$"
+    },
+    {
+     "zh": "兩對角線不會都等於u+v；其端點不同。",
+     "en": "Both diagonals are not u+v; their endpoints differ."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "以A作共同原點。",
+     "en": "Use A as the common origin."
+    },
+    {
+     "zh": "對BD，須用D減B。",
+     "en": "For BD, subtract B from D."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "AC=u+v，BD=v−u。",
+     "en": "AC=u+v and BD=v−u."
+    },
+    {
+     "zh": "兩對角線不會都等於u+v；其端點不同。",
+     "en": "Both diagonals are not u+v; their endpoints differ."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-geometric-number-9",
+   "number": 9,
+   "lessonId": "vectors-geometric",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "向東3、向北4、向西3，求位移的模。",
+    "en": "Walk east 3, north 4, west 3. Find displacement magnitude."
+   },
+   "answer": {
+    "zh": "位移為4；路程為10。",
+    "en": "Displacement 4; walked distance 10."
+   },
+   "steps": [
+    {
+     "zh": "相加有符號位移。\n$(3,0)+(0,4)+(-3,0)=(0,4)$",
+     "en": "Sum signed displacements.\n$(3,0)+(0,4)+(-3,0)=(0,4)$"
+    },
+    {
+     "zh": "量度合向量。\n$|(0,4)|=4$",
+     "en": "Measure the resultant.\n$|(0,4)|=4$"
+    },
+    {
+     "zh": "只有問路程時才用10。",
+     "en": "Use 10 only when asked for distance travelled."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "抵消反向水平移動。",
+     "en": "Cancel the opposing horizontal movements."
+    },
+    {
+     "zh": "只剩一個分量。",
+     "en": "Only one component survives."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-geometric-number-10",
+   "number": 10,
+   "lessonId": "vectors-geometric",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "兩單位向量滿足u+v=0，求夾角，單位為度。\n$|u|=|v|=1$",
+    "en": "Two unit vectors satisfy u+v=0. Find their angle in degrees.\n$|u|=|v|=1$"
+   },
+   "answer": {
+    "zh": "180°。",
+    "en": "180°."
+   },
+   "steps": [
+    {
+     "zh": "兩者方向相反。\n$v=-u$",
+     "en": "They point in opposite directions.\n$v=-u$"
+    },
+    {
+     "zh": "夾角為半周。\n$\\theta=180^\\circ$",
+     "en": "The angle is a half turn.\n$\\theta=180^\\circ$"
+    },
+    {
+     "zh": "相反向量並非垂直。",
+     "en": "Opposite vectors are not perpendicular."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "整理為v=−u。",
+     "en": "Rearrange to v=−u."
+    },
+    {
+     "zh": "兩向量均非零。",
+     "en": "The vectors are nonzero."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-geometric-written-11",
+   "number": 11,
+   "lessonId": "vectors-geometric",
+   "chapter": "c2-6",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "學生以零向量的長度作除數，嘗試把零向量單位化。解釋失敗原因。\n$v=(0,0)$",
+    "en": "A student normalizes the zero vector by dividing by its length. Explain the failure.\n$v=(0,0)$"
+   },
+   "answer": {
+    "zh": "單位化沒有定義。",
+    "en": "Normalization is undefined."
+   },
+   "steps": [
+    {
+     "zh": "零向量的模為零。\n$|v|=0$",
+     "en": "Zero has length zero.\n$|v|=0$"
+    },
+    {
+     "zh": "除以零不能產生方向或單位向量。\n$v/|v|\\text{ is undefined}$",
+     "en": "Division by zero gives no direction or unit vector.\n$v/|v|\\text{ is undefined}$"
+    },
+    {
+     "zh": "任意指定方向是改變問題，不是把零向量單位化。",
+     "en": "Assigning an arbitrary direction changes the question rather than normalizing zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先求分母。",
+     "en": "Find the denominator first."
+    },
+    {
+     "zh": "單位向量的長度須為一。",
+     "en": "A unit vector must have length one."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "單位化沒有定義。",
+     "en": "Normalization is undefined."
+    },
+    {
+     "zh": "任意指定方向是改變問題，不是把零向量單位化。",
+     "en": "Assigning an arbitrary direction changes the question rather than normalizing zero."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-geometric-number-12",
+   "number": 12,
+   "lessonId": "vectors-geometric",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "機械人先移動(2,1)，再移動(1,3)。求返回起點的最短路程。",
+    "en": "A robot moves by (2,1) then (1,3). Find the shortest possible return distance to its start."
+   },
+   "answer": {
+    "zh": "最短為5，沿直線返回可達到。",
+    "en": "Minimum 5, attained by a straight return."
+   },
+   "steps": [
+    {
+     "zh": "回程位移為合位移的相反向量。\n$r=-(3,4)=(-3,-4)$",
+     "en": "The return displacement is the negative sum.\n$r=-(3,4)=(-3,-4)$"
+    },
+    {
+     "zh": "直線回程可達到下界。\n$d_{\\min}=|r|=5$",
+     "en": "A straight return attains the lower bound.\n$d_{\\min}=|r|=5$"
+    },
+    {
+     "zh": "倒序沿原路返回可行，但並非最短。",
+     "en": "Reversing both original moves is valid but is not the shortest route."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "找出機械人相對起點的位置。",
+     "en": "Locate the robot relative to its start."
+    },
+    {
+     "zh": "任何折線回程均不少於直線距離。",
+     "en": "Any bent return path is at least the straight distance."
+    }
+   ]
+  },
+  {
+   "id": "skill-vectors-geometric-written-13",
+   "number": 13,
+   "lessonId": "vectors-geometric",
+   "chapter": "c2-6",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "水流向東3米／秒；船相對水的速率為5米／秒。選擇船速向量使航線正北，並求橫越20米河面的時間。\n$\\text{east}=x,\\ \\text{north}=y$",
+    "en": "A current moves east at 3 m/s. A boat moves at 5 m/s relative to water. Choose its velocity to travel due north across a 20 m river, and find the time.\n$\\text{east}=x,\\ \\text{north}=y$"
+   },
+   "answer": {
+    "zh": "船速向量(−3,4)米／秒；過河時間5秒。",
+    "en": "Boat velocity (−3,4) m/s; crossing time 5 s."
+   },
+   "steps": [
+    {
+     "zh": "正北航線要求船提供−3的水平分量。\n$v_x=-3$",
+     "en": "Due north requires the boat to supply −3 horizontally.\n$v_x=-3$"
+    },
+    {
+     "zh": "取正的垂直分量。\n$v_y=\\sqrt{25-9}=4$",
+     "en": "Choose the positive vertical root.\n$v_y=\\sqrt{25-9}=4$"
+    },
+    {
+     "zh": "對地速度為(0,4)，時間為路程除以速率。\n$t=20/4=5\\text{ s}$",
+     "en": "Ground velocity is (0,4), so time is distance over speed.\n$t=20/4=5\\text{ s}$"
+    },
+    {
+     "zh": "船頭指向正北，不代表對地航線正北。",
+     "en": "Pointing the boat due north does not produce a due-north ground path."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "在水平方向抵消水流。",
+     "en": "Cancel the current horizontally."
+    },
+    {
+     "zh": "用固定速率求北向分量。",
+     "en": "Use the fixed speed to obtain the north component."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "船速向量(−3,4)米／秒；過河時間5秒。",
+     "en": "Boat velocity (−3,4) m/s; crossing time 5 s."
+    },
+    {
+     "zh": "船頭指向正北，不代表對地航線正北。",
+     "en": "Pointing the boat due north does not produce a due-north ground path."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-vectors-geometric-1",
+   "number": 14,
+   "lessonId": "vectors-geometric",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "不論畫圖起點在哪裏，哪個向量等於(2,−1)？\nA. $(2,-1)$\nB. $(-2,1)$\nC. $(1,-2)$\nD. $(2,1)$",
+    "en": "Which vector equals (2,−1), regardless of its drawn start?\nA. $(2,-1)$\nB. $(-2,1)$\nC. $(1,-2)$\nD. $(2,1)$"
+   },
+   "answer": {
+    "zh": "A. A。",
+    "en": "A. A."
+   },
+   "steps": [
+    {
+     "zh": "比較水平及垂直位移。\n$(2,-1)=(2,-1)$",
+     "en": "Compare horizontal and vertical displacements.\n$(2,-1)=(2,-1)$"
+    },
+    {
+     "zh": "只有A保留兩者的符號與長度。",
+     "en": "Only A preserves both signs and lengths."
+    },
+    {
+     "zh": "自由箭頭的位置無關，方向則有關。",
+     "en": "The position of a free arrow is irrelevant; orientation is not."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "相等須保留兩個分量。",
+     "en": "Equality preserves both components."
+    },
+    {
+     "zh": "平移不改變分量。",
+     "en": "A translation changes neither component."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-vectors-geometric-2",
+   "number": 15,
+   "lessonId": "vectors-geometric",
+   "chapter": "c2-6",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "若|u|=4，求|−2u|。\nA. $-8$\nB. $2$\nC. $8$\nD. $6$",
+    "en": "If |u|=4, what is |−2u|?\nA. $-8$\nB. $2$\nC. $8$\nD. $6$"
+   },
+   "answer": {
+    "zh": "C：8。",
+    "en": "C: 8."
+   },
+   "steps": [
+    {
+     "zh": "長度乘二。\n$|-2u|=2|u|$",
+     "en": "Multiply lengths by two.\n$|-2u|=2|u|$"
+    },
+    {
+     "zh": "代入已知模。\n$2\\cdot4=8$",
+     "en": "Apply the given norm.\n$2\\cdot4=8$"
+    },
+    {
+     "zh": "負號只反轉箭頭。",
+     "en": "The minus sign reverses the arrow only."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分清符號與倍數。",
+     "en": "Separate the sign from the scale."
+    },
+    {
+     "zh": "使用倍數的絕對值。",
+     "en": "Use the absolute multiplier."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "向量作為位移",
+    "en": "Vectors as displacements"
+   },
+   "body": {
+    "zh": "不依賴起點表示位移。",
+    "en": "Represent a displacement independently of its starting point."
+   },
+   "steps": [
+    {
+     "zh": "使用首尾相接法及長度的絕對倍數。",
+     "en": "Use head-to-tail addition and absolute scaling of lengths."
+    },
+    {
+     "zh": "選擇符合方向限制的速度。",
+     "en": "Choose a velocity that meets a directional constraint."
+    }
+   ],
+   "notes": {
+    "zh": "畫向東3、向北4及單一斜線，標示路程7、位移5。\n寫出船速＋水流＝對地速度，再令水平分量為零。",
+    "en": "Draw east 3, north 4 and the single diagonal; label distance 7 and displacement 5.\nDisplay boat + current = ground velocity, then impose the zero horizontal component."
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "相等須保留兩個分量。",
+    "en": "Equality preserves both components."
+   },
+   "questionId": "diagnostic-vectors-geometric-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分清符號與倍數。",
+    "en": "Separate the sign from the scale."
+   },
+   "questionId": "diagnostic-vectors-geometric-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "預測向量乘負數後，哪些特徵會改變。",
+    "en": "Predict which features change when a vector is multiplied by a negative scalar."
+   },
+   "steps": [
+    {
+     "zh": "模型從不同起點畫u及tu，表格分開有符號分量與長度。",
+     "en": "The model plots u and tu from different starts; the table separates signed components from lengths."
+    }
+   ],
+   "notes": {
+    "zh": "用兩枝反向紙箭頭，分別量度其模及零合向量。",
+    "en": "Use two opposite paper arrows, then separately measure the two lengths and the zero resultant."
+   }
+  },
+  {
+   "title": {
+    "zh": "箭頭為何可以搬動",
+    "en": "Why an arrow can move"
+   },
+   "body": {
+    "zh": "路線可多次轉彎，淨位移卻只需起點與終點。",
+    "en": "A route can contain many turns but its net displacement needs only the start and finish."
+   },
+   "steps": [
+    {
+     "zh": "位移記錄位置變化；同時平移兩端點保留變化，交換兩端點則取相反向量。",
+     "en": "A displacement records change in position. Translating both endpoints preserves that change; reversing them negates it."
+    },
+    {
+     "zh": "連接路線的中間位置相消。\n$(B-A)+(C-B)=C-A$",
+     "en": "Intermediate positions cancel in a joined route.\n$(B-A)+(C-B)=C-A$"
+    },
+    {
+     "zh": "數乘長度平方含t²，取非負平方根便是|t|。\n$|tu|=\\sqrt{t^2(u_x^2+u_y^2)}=|t||u|$",
+     "en": "Squaring a scaled length produces t², so its nonnegative square root is |t|.\n$|tu|=\\sqrt{t^2(u_x^2+u_y^2)}=|t||u|$"
+    }
+   ],
+   "notes": {
+    "zh": "箭頭圖→有序分量→淨位移→模。",
+    "en": "Drawn arrow → ordered components → net displacement → magnitude."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$\\overrightarrow{AB}=B-A,\\quad|t u|=|t||u|$",
+    "en": "$\\overrightarrow{AB}=B-A,\\quad|t u|=|t||u|$"
+   },
+   "steps": [
+    {
+     "zh": "只可把非零向量單位化。",
+     "en": "Normalize only a nonzero vector."
+    },
+    {
+     "zh": "相等向量須同方向且同長度。",
+     "en": "Equal vectors have both the same direction and the same length."
+    },
+    {
+     "zh": "兩枝反向單位箭頭的合向量為零，但模之和為二。",
+     "en": "Two opposite unit arrows have resultant zero, although the sum of their lengths is two."
+    }
+   ],
+   "notes": {
+    "zh": "若水流比船快，還能正北航行嗎？用分量平方解釋。",
+    "en": "If the current is faster than the boat, can a due-north path still exist? Explain with a squared component."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "從 A(1,2) 經 B(4,2) 到 C(4,6)，總位移？",
+    "en": "Travel from A(1,2) via B(4,2) to C(4,6). Find displacement."
+   },
+   "steps": [
+    {
+     "zh": "將 (3,0) 和 (0,4) 相加得 (3,4)。",
+     "en": "Add (3,0) and (0,4) to get (3,4)."
+    },
+    {
+     "zh": "直接用 C 的坐標減 A 的坐標。",
+     "en": "Subtract the coordinates of A from C directly."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n將 (3,0) 和 (0,4) 相加得 (3,4)。\n直接用 C 的坐標減 A 的坐標。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nAdd (3,0) and (0,4) to get (3,4).\nSubtract the coordinates of A from C directly."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把箭頭首尾相接。",
+    "en": "Join the arrows head to tail."
+   },
+   "questionId": "skill-vectors-geometric-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較終點減起點。",
+    "en": "Compare end minus start."
+   },
+   "questionId": "skill-vectors-geometric-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用所示反向箭頭。",
+    "en": "Use the displayed opposing arrows."
+   },
+   "questionId": "skill-vectors-geometric-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "從 A(1,2) 經 B(4,2) 到 C(4,6)，總位移？\n總位移的模等於路程 7。",
+    "en": "Travel from A(1,2) via B(4,2) to C(4,6). Find displacement.\nThe displacement magnitude equals the path length 7."
+   },
+   "steps": [
+    {
+     "zh": "位移長度是 5。",
+     "en": "The displacement has magnitude 5."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n位移長度是 5。\n負號改變方向，不令長度變負。\n路程與位移的模回答不同問題。",
+    "en": "False\nThe displacement has magnitude 5.\nA minus sign changes direction, not the sign of a length.\nWalking distance and displacement magnitude answer different questions."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 位移長度是 5。",
+      "en": "Recheck the conditions. The displacement has magnitude 5."
+     },
+     {
+      "zh": "答對了。 位移長度是 5。",
+      "en": "Correct. The displacement has magnitude 5."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "負分量表示方向。",
+    "en": "A negative component is a direction."
+   },
+   "questionId": "skill-vectors-geometric-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "負號反轉方向。",
+    "en": "The sign reverses direction."
+   },
+   "questionId": "skill-vectors-geometric-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先合併首兩枝箭頭。",
+    "en": "First combine the first two arrows."
+   },
+   "questionId": "skill-vectors-geometric-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "除以正長度。",
+    "en": "Divide by the positive length."
+   },
+   "questionId": "skill-vectors-geometric-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "以A作共同原點。",
+    "en": "Use A as the common origin."
+   },
+   "questionId": "skill-vectors-geometric-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "抵消反向水平移動。",
+    "en": "Cancel the opposing horizontal movements."
+   },
+   "questionId": "skill-vectors-geometric-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "整理為v=−u。",
+    "en": "Rearrange to v=−u."
+   },
+   "questionId": "skill-vectors-geometric-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先求分母。",
+    "en": "Find the denominator first."
+   },
+   "questionId": "skill-vectors-geometric-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "找出機械人相對起點的位置。",
+    "en": "Locate the robot relative to its start."
+   },
+   "questionId": "skill-vectors-geometric-number-12"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "設定使數乘後位移為零但原向量非零，解釋為何此時不能取單位方向。",
+    "en": "Choose controls producing zero displacement but a nonzero original vector; explain why unit direction then fails."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "寫一項平移箭頭保留的量，及一項箭頭未記錄的路線特性。",
+    "en": "State one quantity preserved by translating an arrow and one route property it does not encode."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "在水平方向抵消水流。\n分別評核方向選擇、有符號分量及非負模。示例：(−3,4)＋(3,0)＝(0,4)，故過河時間20/4。",
+    "en": "Cancel the current horizontally.\nCredit the chosen orientation, signed components and a nonnegative magnitude separately. Sample: (−3,4)+(3,0)=(0,4), so crossing time is 20/4."
+   },
+   "questionId": "skill-vectors-geometric-written-13"
+  }
+ ]
+}

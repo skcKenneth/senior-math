@@ -1,0 +1,1069 @@
+{
+ "id": "sup-inverse-functions",
+ "chapter": "supplement",
+ "kind": "lesson",
+ "title": {
+  "zh": "反函數與定義域限制",
+  "en": "Inverse functions and domain restrictions"
+ },
+ "path": "teaching/senior-math/lessons/sup-inverse-functions/",
+ "count": 13,
+ "summary": {
+  "zh": "透過定義、對照例子及有理據的應用，掌握反函數與定義域限制。",
+  "en": "Build understanding of inverse functions and domain restrictions through definitions, contrasting cases and justified applications."
+ },
+ "questions": [
+  {
+   "id": "sup-inverse-functions-example-1",
+   "number": 1,
+   "lessonId": "sup-inverse-functions",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求一次函數的反函數。\n$f(x)=2x+3$",
+    "en": "Find the inverse of the linear function.\n$f(x)=2x+3$"
+   },
+   "answer": {
+    "zh": "f⁻¹(x)=(x−3)/2。",
+    "en": "f⁻¹(x)=(x−3)/2."
+   },
+   "steps": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "$y=2x+3\\iff x=(y-3)/2$",
+     "en": "$y=2x+3\\iff x=(y-3)/2$"
+    },
+    {
+     "zh": "反函數不是倒數 1/f(x)。",
+     "en": "An inverse function is not the reciprocal 1/f(x)."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "先減去常數，再除以非零斜率。",
+     "en": "Undo addition before dividing by the nonzero slope."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-inverse-functions-example-2",
+   "number": 2,
+   "lessonId": "sup-inverse-functions",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求反函數及其定義域。\n$f(x)=\\frac{1}{x-2}$",
+    "en": "Find the inverse and its domain.\n$f(x)=\\frac{1}{x-2}$"
+   },
+   "answer": {
+    "zh": "f⁻¹(x)=2+1/x，x≠0。",
+    "en": "f⁻¹(x)=2+1/x, x≠0."
+   },
+   "steps": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "$y(x-2)=1;\\quad x=2+1/y;\\quad y\\ne0$",
+     "en": "$y(x-2)=1;\\quad x=2+1/y;\\quad y\\ne0$"
+    },
+    {
+     "zh": "原值域成為反函數的定義域。",
+     "en": "The original range becomes the inverse domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "原函數不會輸出零。",
+     "en": "The original function never outputs zero."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-inverse-functions-example-3",
+   "number": 3,
+   "lessonId": "sup-inverse-functions",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "求分式一次函數的反函數，列出全部排除值。\n$f(x)=\\frac{x+2}{x-1}$",
+    "en": "Find the inverse of the fractional linear function with all exclusions.\n$f(x)=\\frac{x+2}{x-1}$"
+   },
+   "answer": {
+    "zh": "f⁻¹(x)=(x+2)/(x−1)，x≠1。",
+    "en": "f⁻¹(x)=(x+2)/(x−1), x≠1."
+   },
+   "steps": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "$yx-y=x+2;\\quad x(y-1)=y+2;\\quad x=\\frac{y+2}{y-1}$",
+     "en": "$yx-y=x+2;\\quad x(y-1)=y+2;\\quad x=\\frac{y+2}{y-1}$"
+    },
+    {
+     "zh": "輸出 1 會要求 2=−1，但此式不成立。",
+     "en": "The output 1 would require 2=−1, which is false."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "先解方程，再留意此法則的反函數為自身。",
+     "en": "Solve the equation before noticing that this rule is its own inverse."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-inverse-functions-written-4",
+   "number": 4,
+   "lessonId": "sup-inverse-functions",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求一次函數的反函數。\n$f(x)=3x+3$",
+    "en": "Find the inverse of the linear function.\n$f(x)=3x+3$"
+   },
+   "answer": {
+    "zh": "f⁻¹(x)=(x−3)/3。",
+    "en": "f⁻¹(x)=(x−3)/3."
+   },
+   "steps": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "$y=3x+3\\iff x=(y-3)/3$",
+     "en": "$y=3x+3\\iff x=(y-3)/3$"
+    },
+    {
+     "zh": "反函數不是倒數 1/f(x)。",
+     "en": "An inverse function is not the reciprocal 1/f(x)."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "先減去常數，再除以非零斜率。",
+     "en": "Undo addition before dividing by the nonzero slope."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-inverse-functions-written-5",
+   "number": 5,
+   "lessonId": "sup-inverse-functions",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "求反函數及其定義域。\n$f(x)=\\frac{1}{x-3}$",
+    "en": "Find the inverse and its domain.\n$f(x)=\\frac{1}{x-3}$"
+   },
+   "answer": {
+    "zh": "f⁻¹(x)=3+1/x，x≠0。",
+    "en": "f⁻¹(x)=3+1/x, x≠0."
+   },
+   "steps": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "$y(x-3)=1;\\quad x=3+1/y;\\quad y\\ne0$",
+     "en": "$y(x-3)=1;\\quad x=3+1/y;\\quad y\\ne0$"
+    },
+    {
+     "zh": "原值域成為反函數的定義域。",
+     "en": "The original range becomes the inverse domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "原函數不會輸出零。",
+     "en": "The original function never outputs zero."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-inverse-functions-written-6",
+   "number": 6,
+   "lessonId": "sup-inverse-functions",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "在指定限制定義域求反函數。\n$f(x)=(x-3)^2;\\quad x\\ge3$",
+    "en": "Find the inverse on the stated restricted domain.\n$f(x)=(x-3)^2;\\quad x\\ge3$"
+   },
+   "answer": {
+    "zh": "f⁻¹(x)=3+√x，x≥0。",
+    "en": "f⁻¹(x)=3+√x, x≥0."
+   },
+   "steps": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "$x-3\\ge0;\\quad x=3+\\sqrt y$",
+     "en": "$x-3\\ge0;\\quad x=3+\\sqrt y$"
+    },
+    {
+     "zh": "不限制定義域的二次函數不能在整條實軸建立反函數。",
+     "en": "The unrestricted quadratic does not have an inverse function on the whole real line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "定義域選定正平方根分支。",
+     "en": "The domain selects the positive square-root branch."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-inverse-functions-number-7",
+   "number": 7,
+   "lessonId": "sup-inverse-functions",
+   "chapter": "supplement",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求反函數複合在 5 的值。\n$f(x)=3x+3;\\quad f^{-1}(f(5))$",
+    "en": "Evaluate the inverse composition at 5.\n$f(x)=3x+3;\\quad f^{-1}(f(5))$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "$f(5)=18;\\quad f^{-1}(18)=5$",
+     "en": "$f(5)=18;\\quad f^{-1}(18)=5$"
+    },
+    {
+     "zh": "離開相關定義域與值域時，複合次序及適用條件不可忽略。",
+     "en": "Composition order matters outside the relevant domain and range."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "反函數在原定義域撤銷原對應法則。",
+     "en": "An inverse undoes the original rule on its domain."
+    }
+   ]
+  },
+  {
+   "id": "sup-inverse-functions-written-8",
+   "number": 8,
+   "lessonId": "sup-inverse-functions",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "f(x)=x² 在實數上能否有反函數？給出反例。\n$f:\\mathbb R\\to[0,\\infty);\\quad f(x)=x^2$",
+    "en": "Can f(x)=x² on the real line have an inverse function? Give a counterexample.\n$f:\\mathbb R\\to[0,\\infty);\\quad f(x)=x^2$"
+   },
+   "answer": {
+    "zh": "不能：f(1)=f(−1)=1。",
+    "en": "No: f(1)=f(−1)=1."
+   },
+   "steps": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "$1\\ne-1;\\quad f(1)=f(-1)$",
+     "en": "$1\\ne-1;\\quad f(1)=f(-1)$"
+    },
+    {
+     "zh": "對指定值域為滿射，並不代表單射。",
+     "en": "Surjectivity onto the stated range alone does not give injectivity."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "找不同輸入對應同一輸出。",
+     "en": "Find distinct inputs with the same output."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-inverse-functions-written-9",
+   "number": 9,
+   "lessonId": "sup-inverse-functions",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "分別選 x≤3 及 x≥3，求兩個反函數分支。\n$y=(x-3)^2$",
+    "en": "Find both inverse branches by choosing x≤3 or x≥3.\n$y=(x-3)^2$"
+   },
+   "answer": {
+    "zh": "x≤3：f⁻¹(y)=3−√y；x≥3：f⁻¹(y)=3+√y，y≥0。",
+    "en": "x≤3: f⁻¹(y)=3−√y; x≥3: f⁻¹(y)=3+√y, y≥0."
+   },
+   "steps": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "$x-3=\\pm\\sqrt y$",
+     "en": "$x-3=\\pm\\sqrt y$"
+    },
+    {
+     "zh": "沒有定義域而寫 ±，不能定義反函數。",
+     "en": "Writing ± without a domain does not define an inverse function."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "一個限制後的函數只選一個分支，不同時選兩個。",
+     "en": "A single restricted function uses one branch, not both."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-inverse-functions-written-10",
+   "number": 10,
+   "lessonId": "sup-inverse-functions",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求分式一次函數的反函數，列出全部排除值。\n$f(x)=\\frac{x+3}{x-1}$",
+    "en": "Find the inverse of the fractional linear function with all exclusions.\n$f(x)=\\frac{x+3}{x-1}$"
+   },
+   "answer": {
+    "zh": "f⁻¹(x)=(x+3)/(x−1)，x≠1。",
+    "en": "f⁻¹(x)=(x+3)/(x−1), x≠1."
+   },
+   "steps": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "$yx-y=x+3;\\quad x(y-1)=y+3;\\quad x=\\frac{y+3}{y-1}$",
+     "en": "$yx-y=x+3;\\quad x(y-1)=y+3;\\quad x=\\frac{y+3}{y-1}$"
+    },
+    {
+     "zh": "輸出 1 會要求 3=−1，但此式不成立。",
+     "en": "The output 1 would require 3=−1, which is false."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "先解方程，再留意此法則的反函數為自身。",
+     "en": "Solve the equation before noticing that this rule is its own inverse."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-inverse-functions-written-11",
+   "number": 11,
+   "lessonId": "sup-inverse-functions",
+   "chapter": "supplement",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求一次函數的反函數。\n$f(x)=4x+3$",
+    "en": "Find the inverse of the linear function.\n$f(x)=4x+3$"
+   },
+   "answer": {
+    "zh": "f⁻¹(x)=(x−3)/4。",
+    "en": "f⁻¹(x)=(x−3)/4."
+   },
+   "steps": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "$y=4x+3\\iff x=(y-3)/4$",
+     "en": "$y=4x+3\\iff x=(y-3)/4$"
+    },
+    {
+     "zh": "反函數不是倒數 1/f(x)。",
+     "en": "An inverse function is not the reciprocal 1/f(x)."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "先減去常數，再除以非零斜率。",
+     "en": "Undo addition before dividing by the nonzero slope."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-inverse-functions-written-12",
+   "number": 12,
+   "lessonId": "sup-inverse-functions",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "求反函數及其定義域。\n$f(x)=\\frac{1}{x-4}$",
+    "en": "Find the inverse and its domain.\n$f(x)=\\frac{1}{x-4}$"
+   },
+   "answer": {
+    "zh": "f⁻¹(x)=4+1/x，x≠0。",
+    "en": "f⁻¹(x)=4+1/x, x≠0."
+   },
+   "steps": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "$y(x-4)=1;\\quad x=4+1/y;\\quad y\\ne0$",
+     "en": "$y(x-4)=1;\\quad x=4+1/y;\\quad y\\ne0$"
+    },
+    {
+     "zh": "原值域成為反函數的定義域。",
+     "en": "The original range becomes the inverse domain."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "原函數不會輸出零。",
+     "en": "The original function never outputs zero."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "sup-inverse-functions-written-13",
+   "number": 13,
+   "lessonId": "sup-inverse-functions",
+   "chapter": "supplement",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "在指定限制定義域求反函數。\n$f(x)=(x-4)^2;\\quad x\\ge4$",
+    "en": "Find the inverse on the stated restricted domain.\n$f(x)=(x-4)^2;\\quad x\\ge4$"
+   },
+   "answer": {
+    "zh": "f⁻¹(x)=4+√x，x≥0。",
+    "en": "f⁻¹(x)=4+√x, x≥0."
+   },
+   "steps": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "$x-4\\ge0;\\quad x=4+\\sqrt y$",
+     "en": "$x-4\\ge0;\\quad x=4+\\sqrt y$"
+    },
+    {
+     "zh": "不限制定義域的二次函數不能在整條實軸建立反函數。",
+     "en": "The unrestricted quadratic does not have an inverse function on the whole real line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "指定單射定義域，解出輸入，再交換變量。",
+     "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+    },
+    {
+     "zh": "定義域選定正平方根分支。",
+     "en": "The domain selects the positive square-root branch."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "反函數與定義域限制",
+    "en": "Inverse functions and domain restrictions"
+   },
+   "body": {
+    "zh": "計算前選取等價方法並交代排除條件。",
+    "en": "Choose an equivalent method and explain exclusions before calculating."
+   },
+   "steps": [
+    {
+     "zh": "連結不同表示法，說明每步理由，並處理邊界情況。",
+     "en": "Connect representations and justify the steps, including boundary cases."
+    },
+    {
+     "zh": "能解釋解法，並把概念用於改變了的情境。",
+     "en": "Explain a solution and apply the idea to a changed situation."
+    }
+   ],
+   "notes": {
+    "zh": "計算前選取等價方法並交代排除條件。\n撤銷對應法則：反函數交換原定義域與值域，要求原對應為單射。\n選取分支：把二次函數限制於頂點任一側，可建立可逆法則。",
+    "en": "Choose an equivalent method and explain exclusions before calculating.\nUndoing a rule: An inverse exchanges the original domain and range and requires a one-to-one rule.\nChoosing a branch: Restricting a quadratic to either side of its vertex creates an invertible rule."
+   }
+  },
+  {
+   "title": {
+    "zh": "撤銷對應法則",
+    "en": "Undoing a rule"
+   },
+   "body": {
+    "zh": "反函數交換原定義域與值域，要求原對應為單射。",
+    "en": "An inverse exchanges the original domain and range and requires a one-to-one rule."
+   },
+   "steps": [
+    {
+     "zh": "$f^{-1}(f(x))=x$",
+     "en": "$f^{-1}(f(x))=x$"
+    }
+   ],
+   "notes": {
+    "zh": "預期理由：反函數交換原定義域與值域，要求原對應為單射。",
+    "en": "Expected reasoning: An inverse exchanges the original domain and range and requires a one-to-one rule."
+   }
+  },
+  {
+   "title": {
+    "zh": "選取分支",
+    "en": "Choosing a branch"
+   },
+   "body": {
+    "zh": "把二次函數限制於頂點任一側，可建立可逆法則。",
+    "en": "Restricting a quadratic to either side of its vertex creates an invertible rule."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "預期理由：反函數交換原定義域與值域，要求原對應為單射。",
+    "en": "Expected reasoning: An inverse exchanges the original domain and range and requires a one-to-one rule."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "限制 x ≥ 0，求 f(x) = x² 的反函數。",
+    "en": "Invert f(x) = x² on x ≥ 0."
+   },
+   "steps": [
+    {
+     "zh": "由 y = x² 解出非負的 x = √y。",
+     "en": "Solve y = x² for the nonnegative root x = √y."
+    },
+    {
+     "zh": "關於直線 y = x 反射右半拋物線，得 y = √x。",
+     "en": "Reflect the right half of the parabola in y = x to obtain y = √x."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n由 y = x² 解出非負的 x = √y。\n關於直線 y = x 反射右半拋物線，得 y = √x。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nSolve y = x² for the nonnegative root x = √y.\nReflect the right half of the parabola in y = x to obtain y = √x."
+   }
+  },
+  {
+   "title": {
+    "zh": "同一高度",
+    "en": "Same height"
+   },
+   "body": {
+    "zh": "選取一點。附近是否還有另一個輸入，給出同一個函數值？",
+    "en": "Choose a point. Is there another nearby input with the same function value?"
+   },
+   "steps": [
+    {
+     "zh": "沿水平方向檢查其他交點，再以代數核對。",
+     "en": "Look along the horizontal line for other intersections. Verify algebraically."
+    }
+   ],
+   "notes": {
+    "zh": "比較局部與整個定義域。有限視窗不足以證明單調性。",
+    "en": "Compare local and global behaviour. A finite plot alone cannot prove monotonicity."
+   },
+   "interactive": {
+    "type": "graph",
+    "expr": "x^2",
+    "params": [],
+    "probe": true,
+    "x": 1
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "指定單射定義域，解出輸入，再交換變量。",
+    "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+   },
+   "questionId": "sup-inverse-functions-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "指定單射定義域，解出輸入，再交換變量。",
+    "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+   },
+   "questionId": "sup-inverse-functions-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "指定單射定義域，解出輸入，再交換變量。",
+    "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+   },
+   "questionId": "sup-inverse-functions-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "限制 x ≥ 0，求 f(x) = x² 的反函數。\n原定義域改為 x ≤ 0，反函數仍相同。",
+    "en": "Invert f(x) = x² on x ≥ 0.\nChoosing x ≤ 0 instead leaves the inverse unchanged."
+   },
+   "steps": [
+    {
+     "zh": "必須選負分支 y = −√x。",
+     "en": "Choose the nonpositive branch y = −√x."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n必須選負分支 y = −√x。\n代數產生的候選解可能違反原定義域或符號條件。",
+    "en": "False\nChoose the nonpositive branch y = −√x.\nA candidate produced by algebra may violate the original domain or sign condition."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 必須選負分支 y = −√x。",
+      "en": "Recheck the conditions. Choose the nonpositive branch y = −√x."
+     },
+     {
+      "zh": "答對了。 必須選負分支 y = −√x。",
+      "en": "Correct. Choose the nonpositive branch y = −√x."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "指定單射定義域，解出輸入，再交換變量。",
+    "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+   },
+   "questionId": "sup-inverse-functions-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "指定單射定義域，解出輸入，再交換變量。",
+    "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+   },
+   "questionId": "sup-inverse-functions-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "指定單射定義域，解出輸入，再交換變量。",
+    "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+   },
+   "questionId": "sup-inverse-functions-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "指定單射定義域，解出輸入，再交換變量。",
+    "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+   },
+   "questionId": "sup-inverse-functions-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "指定單射定義域，解出輸入，再交換變量。",
+    "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+   },
+   "questionId": "sup-inverse-functions-written-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "指定單射定義域，解出輸入，再交換變量。",
+    "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+   },
+   "questionId": "sup-inverse-functions-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "指定單射定義域，解出輸入，再交換變量。",
+    "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+   },
+   "questionId": "sup-inverse-functions-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "指定單射定義域，解出輸入，再交換變量。",
+    "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+   },
+   "questionId": "sup-inverse-functions-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "指定單射定義域，解出輸入，再交換變量。",
+    "en": "Specify a one-to-one domain, solve for the input, then exchange the variables."
+   },
+   "questionId": "sup-inverse-functions-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "指定單射定義域，解出輸入，再交換變量。\n1：辨識已知條件及所求。\n1：選取合適定義、表示或方法。",
+    "en": "Specify a one-to-one domain, solve for the input, then exchange the variables.\n1: identify the givens and required quantity.\n1: choose a valid definition, representation or method."
+   },
+   "questionId": "sup-inverse-functions-written-13"
+  }
+ ]
+}

@@ -1,0 +1,890 @@
+{
+ "id": "s2-4-2",
+ "chapter": "s2-4",
+ "kind": "lesson",
+ "title": {
+  "zh": "等差數列",
+  "en": "Arithmetic sequences"
+ },
+ "path": "teaching/senior-math/lessons/s2-4-2/",
+ "count": 13,
+ "summary": {
+  "zh": "推導等差數列的項與和，解決含下標的等差模型。",
+  "en": "Derive terms and sums and solve indexed arithmetic models."
+ },
+ "questions": [
+  {
+   "id": "s2-4-2-example-1",
+   "number": 1,
+   "lessonId": "s2-4-2",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求 a6。\n$a_1=2,\\quad d=3$",
+    "en": "Find a6.\n$a_1=2,\\quad d=3$"
+   },
+   "answer": {
+    "zh": "所求值為 17。",
+    "en": "The requested value is 17."
+   },
+   "steps": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_6=2+15=17$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_6=2+15=17$"
+    },
+    {
+     "zh": "第六項在首項後有五個公差。",
+     "en": "The sixth term is five differences after the first."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a_6=a_1+5d$",
+     "en": "Use this intermediate relation.\n$a_6=a_1+5d$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-2-example-2",
+   "number": 2,
+   "lessonId": "s2-4-2",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "2、5、8、… 中，有多少項不大於3t+2？\n$t=3$",
+    "en": "How many terms of 2,5,8,… are at most 3t+2?\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n\\le4\\Rightarrow N=4$",
+     "en": "Apply the stated relation and retain its conditions.\n$n\\le4\\Rightarrow N=4$"
+    },
+    {
+     "zh": "等於上界的最後一項須計入。",
+     "en": "The inclusive endpoint is counted."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "使用此中間關係式。\n$2+3(n-1)\\le3t+2$",
+     "en": "Use this intermediate relation.\n$2+3(n-1)\\le3t+2$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-2-example-3",
+   "number": 3,
+   "lessonId": "s2-4-2",
+   "chapter": "s2-4",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "戲院有 t 排；首排10個座位，每後一排多2個。求總座位數。\n$t=4$",
+    "en": "A theatre has t rows; the first has 10 seats and each next row has 2 more. Find the total seats.\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求值為 52。",
+    "en": "The requested value is 52."
+   },
+   "steps": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_t=16$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_t=16$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_t=4(10+16)/2=52$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_t=4(10+16)/2=52$"
+    },
+    {
+     "zh": "排數為正整數，不需作連續模型的四捨五入。",
+     "en": "The discrete row count is positive and integral; no continuous rounding is needed."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a_t=10+2(t-1)$",
+     "en": "Use this intermediate relation.\n$a_t=10+2(t-1)$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-2-number-4",
+   "number": 4,
+   "lessonId": "s2-4-2",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 a6。\n$a_1=5,\\quad d=3$",
+    "en": "Find a6.\n$a_1=5,\\quad d=3$"
+   },
+   "answer": {
+    "zh": "所求值為 20。",
+    "en": "The requested value is 20."
+   },
+   "steps": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_6=5+15=20$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_6=5+15=20$"
+    },
+    {
+     "zh": "第六項在首項後有五個公差。",
+     "en": "The sixth term is five differences after the first."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a_6=a_1+5d$",
+     "en": "Use this intermediate relation.\n$a_6=a_1+5d$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-2-number-5",
+   "number": 5,
+   "lessonId": "s2-4-2",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求公差。\n$a_2=6,\\quad a_5=18$",
+    "en": "Find the common difference.\n$a_2=6,\\quad a_5=18$"
+   },
+   "answer": {
+    "zh": "所求值為 4。",
+    "en": "The requested value is 4."
+   },
+   "steps": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$3d=12\\Rightarrow d=4$",
+     "en": "Apply the stated relation and retain its conditions.\n$3d=12\\Rightarrow d=4$"
+    },
+    {
+     "zh": "公差次數由下標差決定，不是由較大的下標決定。",
+     "en": "Index distance, not the larger index, counts the differences."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a_5-a_2=3d$",
+     "en": "Use this intermediate relation.\n$a_5-a_2=3d$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-2-number-6",
+   "number": 6,
+   "lessonId": "s2-4-2",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 S4。\n$a_1=7,\\quad d=2$",
+    "en": "Find S4.\n$a_1=7,\\quad d=2$"
+   },
+   "answer": {
+    "zh": "所求值為 40。",
+    "en": "The requested value is 40."
+   },
+   "steps": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_4=2(14+6)=40$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_4=2(14+6)=40$"
+    },
+    {
+     "zh": "先求首末項平均，再乘以項數。",
+     "en": "Average the first and last term, then multiply by the number of terms."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_4=4[2a_1+3d]/2$",
+     "en": "Use this intermediate relation.\n$S_4=4[2a_1+3d]/2$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-2-number-7",
+   "number": 7,
+   "lessonId": "s2-4-2",
+   "chapter": "s2-4",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "已知 S9，求 a5。\n$S_9=72$",
+    "en": "Find a5 when S9 is given.\n$S_9=72$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_5=72/9=8$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_5=72/9=8$"
+    },
+    {
+     "zh": "九項時第五項為中項。",
+     "en": "With nine terms, the fifth is the middle term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_9=9a_5$",
+     "en": "Use this intermediate relation.\n$S_9=9a_5$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-2-number-8",
+   "number": 8,
+   "lessonId": "s2-4-2",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "已知 S9，求 a5。\n$S_9=81$",
+    "en": "Find a5 when S9 is given.\n$S_9=81$"
+   },
+   "answer": {
+    "zh": "所求值為 9。",
+    "en": "The requested value is 9."
+   },
+   "steps": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_5=81/9=9$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_5=81/9=9$"
+    },
+    {
+     "zh": "九項時第五項為中項。",
+     "en": "With nine terms, the fifth is the middle term."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_9=9a_5$",
+     "en": "Use this intermediate relation.\n$S_9=9a_5$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-2-number-9",
+   "number": 9,
+   "lessonId": "s2-4-2",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "2、5、8、… 中，有多少項不大於3t+2？\n$t=10$",
+    "en": "How many terms of 2,5,8,… are at most 3t+2?\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求值為 11。",
+    "en": "The requested value is 11."
+   },
+   "steps": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$n\\le11\\Rightarrow N=11$",
+     "en": "Apply the stated relation and retain its conditions.\n$n\\le11\\Rightarrow N=11$"
+    },
+    {
+     "zh": "等於上界的最後一項須計入。",
+     "en": "The inclusive endpoint is counted."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "使用此中間關係式。\n$2+3(n-1)\\le3t+2$",
+     "en": "Use this intermediate relation.\n$2+3(n-1)\\le3t+2$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-2-number-10",
+   "number": 10,
+   "lessonId": "s2-4-2",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 t、t−1、t−2、… 中所有正數項之和。\n$t=11$",
+    "en": "Find the sum of all positive terms in t,t−1,t−2,… .\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求值為 66。",
+    "en": "The requested value is 66."
+   },
+   "steps": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=11$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=11$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S=11(11+1)/2=66$",
+     "en": "Apply the stated relation and retain its conditions.\n$S=11(11+1)/2=66$"
+    },
+    {
+     "zh": "零不增加部分和，負項則會減少部分和。",
+     "en": "Zero does not add to the sum, and negative terms would decrease it."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "使用此中間關係式。\n$t+(t-1)+\\cdots+1$",
+     "en": "Use this intermediate relation.\n$t+(t-1)+\\cdots+1$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-2-number-11",
+   "number": 11,
+   "lessonId": "s2-4-2",
+   "chapter": "s2-4",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "戲院有 t 排；首排10個座位，每後一排多2個。求總座位數。\n$t=12$",
+    "en": "A theatre has t rows; the first has 10 seats and each next row has 2 more. Find the total seats.\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求值為 252。",
+    "en": "The requested value is 252."
+   },
+   "steps": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_t=32$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_t=32$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_t=12(10+32)/2=252$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_t=12(10+32)/2=252$"
+    },
+    {
+     "zh": "排數為正整數，不需作連續模型的四捨五入。",
+     "en": "The discrete row count is positive and integral; no continuous rounding is needed."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a_t=10+2(t-1)$",
+     "en": "Use this intermediate relation.\n$a_t=10+2(t-1)$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-2-number-12",
+   "number": 12,
+   "lessonId": "s2-4-2",
+   "chapter": "s2-4",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "求 t、t−1、t−2、… 中所有正數項之和。\n$t=13$",
+    "en": "Find the sum of all positive terms in t,t−1,t−2,… .\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求值為 91。",
+    "en": "The requested value is 91."
+   },
+   "steps": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=13$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=13$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S=13(13+1)/2=91$",
+     "en": "Apply the stated relation and retain its conditions.\n$S=13(13+1)/2=91$"
+    },
+    {
+     "zh": "零不增加部分和，負項則會減少部分和。",
+     "en": "Zero does not add to the sum, and negative terms would decrease it."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "使用此中間關係式。\n$t+(t-1)+\\cdots+1$",
+     "en": "Use this intermediate relation.\n$t+(t-1)+\\cdots+1$"
+    }
+   ]
+  },
+  {
+   "id": "s2-4-2-number-13",
+   "number": 13,
+   "lessonId": "s2-4-2",
+   "chapter": "s2-4",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "戲院有 t 排；首排10個座位，每後一排多2個。求總座位數。\n$t=14$",
+    "en": "A theatre has t rows; the first has 10 seats and each next row has 2 more. Find the total seats.\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求值為 322。",
+    "en": "The requested value is 322."
+   },
+   "steps": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a_t=36$",
+     "en": "Apply the stated relation and retain its conditions.\n$a_t=36$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_t=14(10+36)/2=322$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_t=14(10+36)/2=322$"
+    },
+    {
+     "zh": "排數為正整數，不需作連續模型的四捨五入。",
+     "en": "The discrete row count is positive and integral; no continuous rounding is needed."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用公差及等差數列求和公式。",
+     "en": "Use the common difference and the arithmetic-sum formula."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a_t=10+2(t-1)$",
+     "en": "Use this intermediate relation.\n$a_t=10+2(t-1)$"
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "等差數列",
+    "en": "Arithmetic sequences"
+   },
+   "body": {
+    "zh": "推導等差數列的項與和，解決含下標的等差模型。",
+    "en": "Derive terms and sums and solve indexed arithmetic models."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：推導等差數列的項與和，解決含下標的等差模型。\n適用條件：n 項的有限和只有 n−1 個相鄰公差。",
+    "en": "Defining relation: Derive terms and sums and solve indexed arithmetic models.\nConditions: A finite sum contains n terms, hence n−1 differences."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "推導等差數列的項與和，解決含下標的等差模型。",
+    "en": "Derive terms and sums and solve indexed arithmetic models."
+   },
+   "steps": [
+    {
+     "zh": "$a_n=a_1+(n-1)d;\\quad S_n=n(a_1+a_n)/2$",
+     "en": "$a_n=a_1+(n-1)d;\\quad S_n=n(a_1+a_n)/2$"
+    }
+   ],
+   "notes": {
+    "zh": "中項公式取決於項數為奇數。",
+    "en": "A middle-term identity depends on the number of terms being odd."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "n 項的有限和只有 n−1 個相鄰公差。",
+    "en": "A finite sum contains n terms, hence n−1 differences."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "中項公式取決於項數為奇數。",
+    "en": "A middle-term identity depends on the number of terms being odd."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "首項 3，公差 2。前十項和是多少？",
+    "en": "Find the sum of ten terms starting at 3 with common difference 2."
+   },
+   "steps": [
+    {
+     "zh": "末項 21，首尾配成 5 對，每對 24，和為 120。",
+     "en": "The last term is 21. Five pairs of 24 give 120."
+    },
+    {
+     "zh": "逐項拆為 3 和增量，得 30 + 2(0+⋯+9) = 120。",
+     "en": "Split into starting values and increments, giving 30 + 2(0+⋯+9) = 120."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n末項 21，首尾配成 5 對，每對 24，和為 120。\n逐項拆為 3 和增量，得 30 + 2(0+⋯+9) = 120。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe last term is 21. Five pairs of 24 give 120.\nSplit into starting values and increments, giving 30 + 2(0+⋯+9) = 120."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公差及等差數列求和公式。",
+    "en": "Use the common difference and the arithmetic-sum formula."
+   },
+   "questionId": "s2-4-2-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公差及等差數列求和公式。",
+    "en": "Use the common difference and the arithmetic-sum formula."
+   },
+   "questionId": "s2-4-2-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公差及等差數列求和公式。",
+    "en": "Use the common difference and the arithmetic-sum formula."
+   },
+   "questionId": "s2-4-2-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "首項 3，公差 2。前十項和是多少？\n若每項都加 1，前十項和增加 10。",
+    "en": "Find the sum of ten terms starting at 3 with common difference 2.\nAdding 1 to each term increases the sum by 10."
+   },
+   "steps": [
+    {
+     "zh": "十項各多一個單位。",
+     "en": "All ten terms gain one unit."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n十項各多一個單位。\n中項公式取決於項數為奇數。",
+    "en": "True\nAll ten terms gain one unit.\nA middle-term identity depends on the number of terms being odd."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 十項各多一個單位。",
+      "en": "Correct. All ten terms gain one unit."
+     },
+     {
+      "zh": "再檢查條件。 十項各多一個單位。",
+      "en": "Recheck the conditions. All ten terms gain one unit."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公差及等差數列求和公式。",
+    "en": "Use the common difference and the arithmetic-sum formula."
+   },
+   "questionId": "s2-4-2-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公差及等差數列求和公式。",
+    "en": "Use the common difference and the arithmetic-sum formula."
+   },
+   "questionId": "s2-4-2-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公差及等差數列求和公式。",
+    "en": "Use the common difference and the arithmetic-sum formula."
+   },
+   "questionId": "s2-4-2-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公差及等差數列求和公式。",
+    "en": "Use the common difference and the arithmetic-sum formula."
+   },
+   "questionId": "s2-4-2-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公差及等差數列求和公式。",
+    "en": "Use the common difference and the arithmetic-sum formula."
+   },
+   "questionId": "s2-4-2-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公差及等差數列求和公式。",
+    "en": "Use the common difference and the arithmetic-sum formula."
+   },
+   "questionId": "s2-4-2-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公差及等差數列求和公式。",
+    "en": "Use the common difference and the arithmetic-sum formula."
+   },
+   "questionId": "s2-4-2-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公差及等差數列求和公式。",
+    "en": "Use the common difference and the arithmetic-sum formula."
+   },
+   "questionId": "s2-4-2-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公差及等差數列求和公式。",
+    "en": "Use the common difference and the arithmetic-sum formula."
+   },
+   "questionId": "s2-4-2-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用公差及等差數列求和公式。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Use the common difference and the arithmetic-sum formula.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s2-4-2-number-13"
+  }
+ ]
+}

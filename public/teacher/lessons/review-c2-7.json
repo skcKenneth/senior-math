@@ -1,0 +1,1088 @@
+{
+ "id": "review-c2-7",
+ "chapter": "c2-7",
+ "kind": "lesson",
+ "title": {
+  "zh": "複數：綜合評估",
+  "en": "Complex numbers: mixed assessment"
+ },
+ "path": "teaching/senior-math/lessons/review-c2-7/",
+ "count": 15,
+ "summary": {
+  "zh": "混合評量：辨認方法、說明理由，再訂正自己的推理。",
+  "en": "A mixed assessment: identify the method, justify it and revise your reasoning."
+ },
+ "questions": [
+  {
+   "id": "review-c2-7-number-1",
+   "number": 1,
+   "lessonId": "review-c2-7",
+   "chapter": "c2-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求虛部。\n$z=7-9i$",
+    "en": "Find the imaginary part.\n$z=7-9i$"
+   },
+   "answer": {
+    "zh": "所求值為 -9。",
+    "en": "The requested value is -9."
+   },
+   "steps": [
+    {
+     "zh": "使用 z=a+bi，a、b 為實數且 i²=−1，區分部分與項。",
+     "en": "Use z=a+bi with real a,b and i²=−1; distinguish parts from terms."
+    },
+    {
+     "zh": "$\\operatorname{Im}z=-9$",
+     "en": "$\\operatorname{Im}z=-9$"
+    },
+    {
+     "zh": "虛部不是整項 bi。",
+     "en": "The imaginary part is not the whole term bi."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用 z=a+bi，a、b 為實數且 i²=−1，區分部分與項。",
+     "en": "Use z=a+bi with real a,b and i²=−1; distinguish parts from terms."
+    },
+    {
+     "zh": "虛部是 i 前的實數係數。",
+     "en": "The imaginary part is the real coefficient of i."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-7-written-2",
+   "number": 2,
+   "lessonId": "review-c2-7",
+   "chapter": "c2-7",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "化簡商。\n$\\frac{7+7i}{1+i}$",
+    "en": "Simplify the quotient.\n$\\frac{7+7i}{1+i}$"
+   },
+   "answer": {
+    "zh": "7。",
+    "en": "7."
+   },
+   "steps": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$\\frac{7(1+i)}{1+i}=7$",
+     "en": "$\\frac{7(1+i)}{1+i}=7$"
+    },
+    {
+     "zh": "1+i 非零，所以可以約去。",
+     "en": "The factor 1+i is nonzero, so cancellation is legal."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "把分子因式分解。",
+     "en": "Factor the numerator."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-7-number-3",
+   "number": 3,
+   "lessonId": "review-c2-7",
+   "chapter": "c2-7",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "用棣美弗公式求實部。\n$[7(\\cos(\\pi/3)+i\\sin(\\pi/3))]^3$",
+    "en": "Find the real part using de Moivre’s formula.\n$[7(\\cos(\\pi/3)+i\\sin(\\pi/3))]^3$"
+   },
+   "answer": {
+    "zh": "所求值為 -343。",
+    "en": "The requested value is -343."
+   },
+   "steps": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "$343(\\cos\\pi+i\\sin\\pi)=-343$",
+     "en": "$343(\\cos\\pi+i\\sin\\pi)=-343$"
+    },
+    {
+     "zh": "模乘方時必須同時把角乘相應倍數。",
+     "en": "The angle multiplication must accompany the modulus power."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "模取三次方，角乘三。",
+     "en": "Cube the modulus and triple the angle."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-7-written-4",
+   "number": 4,
+   "lessonId": "review-c2-7",
+   "chapter": "c2-7",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "寫出共軛複數。\n$z=8-3i$",
+    "en": "Write the conjugate.\n$z=8-3i$"
+   },
+   "answer": {
+    "zh": "8+3i。",
+    "en": "8+3i."
+   },
+   "steps": [
+    {
+     "zh": "使用 z=a+bi，a、b 為實數且 i²=−1，區分部分與項。",
+     "en": "Use z=a+bi with real a,b and i²=−1; distinguish parts from terms."
+    },
+    {
+     "zh": "$\\overline z=8+3i$",
+     "en": "$\\overline z=8+3i$"
+    },
+    {
+     "zh": "只有虛數項變號。",
+     "en": "Only the sign of the imaginary term changes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用 z=a+bi，a、b 為實數且 i²=−1，區分部分與項。",
+     "en": "Use z=a+bi with real a,b and i²=−1; distinguish parts from terms."
+    },
+    {
+     "zh": "把複平面點沿實軸反射。",
+     "en": "Reflect the complex-plane point across the real axis."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-7-written-5",
+   "number": 5,
+   "lessonId": "review-c2-7",
+   "chapter": "c2-7",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "在複數範圍解二次方程。\n$z^2-16z+65=0$",
+    "en": "Solve the quadratic over the complex numbers.\n$z^2-16z+65=0$"
+   },
+   "answer": {
+    "zh": "z=8±i。",
+    "en": "z=8±i."
+   },
+   "steps": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$(z-8)^2=-1\\Rightarrow z=8±i$",
+     "en": "$(z-8)^2=-1\\Rightarrow z=8±i$"
+    },
+    {
+     "zh": "兩根代入原多項式均得零。",
+     "en": "Substituting either root gives zero in the original polynomial."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "配方。",
+     "en": "Complete the square."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-7-written-6",
+   "number": 6,
+   "lessonId": "review-c2-7",
+   "chapter": "c2-7",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：同一正模下，幅角 θ 與 θ+2π 代表不同複數嗎？說明。 乙：計算冪。\n$\\begin{gathered}\\text{B: }i^{42}\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Are arguments θ and θ+2π different complex numbers at the same positive modulus? Explain. Part B: Evaluate the power.\n$\\begin{gathered}\\text{B: }i^{42}\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：不是；一整周不改變正弦與餘弦。 乙：所求值為 -1。",
+    "en": "A: No; sine and cosine are unchanged by one full turn. B: The requested value is -1."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "$r(\\cos(\\theta+2\\pi)+i\\sin(\\theta+2\\pi))=r(\\cos\\theta+i\\sin\\theta)$",
+     "en": "$r(\\cos(\\theta+2\\pi)+i\\sin(\\theta+2\\pi))=r(\\cos\\theta+i\\sin\\theta)$"
+    },
+    {
+     "zh": "複數固定，但表示法不唯一。",
+     "en": "A representation is not unique even though the complex number is fixed."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$i^{42}=(i^4)^{10}i^2=-1$",
+     "en": "$i^{42}=(i^4)^{10}i^2=-1$"
+    },
+    {
+     "zh": "把指數按模四化簡。",
+     "en": "Reduce the exponent modulo four."
+    },
+    {
+     "zh": "複數固定，但表示法不唯一。 把指數按模四化簡。",
+     "en": "A representation is not unique even though the complex number is fixed. Reduce the exponent modulo four."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：使用模與幅角，並記得幅角可相差整周。",
+     "en": "A: Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "乙：展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "B: Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-7-number-7",
+   "number": 7,
+   "lessonId": "review-c2-7",
+   "chapter": "c2-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "複數為零，求 a+b。\n$(a-9)+(b+2)i=0$",
+    "en": "Find the sum a+b when the complex number is zero.\n$(a-9)+(b+2)i=0$"
+   },
+   "answer": {
+    "zh": "所求值為 7。",
+    "en": "The requested value is 7."
+   },
+   "steps": [
+    {
+     "zh": "使用 z=a+bi，a、b 為實數且 i²=−1，區分部分與項。",
+     "en": "Use z=a+bi with real a,b and i²=−1; distinguish parts from terms."
+    },
+    {
+     "zh": "$a=9,\\quad b=-2\\Rightarrow a+b=7$",
+     "en": "$a=9,\\quad b=-2\\Rightarrow a+b=7$"
+    },
+    {
+     "zh": "只有一部分為零不足以令複數為零。",
+     "en": "One zero part alone does not make the complex number zero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用 z=a+bi，a、b 為實數且 i²=−1，區分部分與項。",
+     "en": "Use z=a+bi with real a,b and i²=−1; distinguish parts from terms."
+    },
+    {
+     "zh": "實部與虛部均須為零。",
+     "en": "Both real and imaginary parts must vanish."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-7-number-8",
+   "number": 8,
+   "lessonId": "review-c2-7",
+   "chapter": "c2-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求乘積的實部。\n$(9+i)(2-i)$",
+    "en": "Find the real part of the product.\n$(9+i)(2-i)$"
+   },
+   "answer": {
+    "zh": "所求值為 19。",
+    "en": "The requested value is 19."
+   },
+   "steps": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$(9+i)(2-i)=19+-7i$",
+     "en": "$(9+i)(2-i)=19+-7i$"
+    },
+    {
+     "zh": "把實數項與 i 的係數分開。",
+     "en": "Separate the real terms from the coefficient of i."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "i(−i) 等於 +1。",
+     "en": "The product i(−i) equals +1."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-7-number-9",
+   "number": 9,
+   "lessonId": "review-c2-7",
+   "chapter": "c2-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求乘積的模。\n$|z_1|=9,\\quad|z_2|=3$",
+    "en": "Find the modulus of the product.\n$|z_1|=9,\\quad|z_2|=3$"
+   },
+   "answer": {
+    "zh": "所求值為 27。",
+    "en": "The requested value is 27."
+   },
+   "steps": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "$|z_1z_2|=|z_1||z_2|=27$",
+     "en": "$|z_1z_2|=|z_1||z_2|=27$"
+    },
+    {
+     "zh": "幅角相加，長度相乘。",
+     "en": "Arguments add, but lengths multiply."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "相乘會把模相乘。",
+     "en": "Multiplication multiplies moduli."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-7-number-10",
+   "number": 10,
+   "lessonId": "review-c2-7",
+   "chapter": "c2-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求模。\n$z=30+40i$",
+    "en": "Find the modulus.\n$z=30+40i$"
+   },
+   "answer": {
+    "zh": "所求值為 50。",
+    "en": "The requested value is 50."
+   },
+   "steps": [
+    {
+     "zh": "使用 z=a+bi，a、b 為實數且 i²=−1，區分部分與項。",
+     "en": "Use z=a+bi with real a,b and i²=−1; distinguish parts from terms."
+    },
+    {
+     "zh": "$|z|=\\sqrt{(30)^2+(40)^2}=50$",
+     "en": "$|z|=\\sqrt{(30)^2+(40)^2}=50$"
+    },
+    {
+     "zh": "模是到原點的非負距離。",
+     "en": "Modulus is the nonnegative distance from the origin."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用 z=a+bi，a、b 為實數且 i²=−1，區分部分與項。",
+     "en": "Use z=a+bi with real a,b and i²=−1; distinguish parts from terms."
+    },
+    {
+     "zh": "把 z 視為複平面上的點。",
+     "en": "Interpret z as a point in the complex plane."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-7-number-11",
+   "number": 11,
+   "lessonId": "review-c2-7",
+   "chapter": "c2-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "計算冪。\n$i^{42}$",
+    "en": "Evaluate the power.\n$i^{42}$"
+   },
+   "answer": {
+    "zh": "所求值為 -1。",
+    "en": "The requested value is -1."
+   },
+   "steps": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$i^{42}=(i^4)^{10}i^2=-1$",
+     "en": "$i^{42}=(i^4)^{10}i^2=-1$"
+    },
+    {
+     "zh": "把指數按模四化簡。",
+     "en": "Reduce the exponent modulo four."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "i 的冪每四次重複。",
+     "en": "Powers of i repeat every four exponents."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-7-number-12",
+   "number": 12,
+   "lessonId": "review-c2-7",
+   "chapter": "c2-7",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求商的模。\n$|z_1|=30,\\quad|z_2|=3$",
+    "en": "Find the modulus of the quotient.\n$|z_1|=30,\\quad|z_2|=3$"
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "$|z_1/z_2|=|z_1|/|z_2|=10$",
+     "en": "$|z_1/z_2|=|z_1|/|z_2|=10$"
+    },
+    {
+     "zh": "相除時幅角相減。",
+     "en": "Arguments subtract under division."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "除數必須非零。",
+     "en": "The divisor must be nonzero."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-7-written-13",
+   "number": 13,
+   "lessonId": "review-c2-7",
+   "chapter": "c2-7",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "在複數範圍求解。\n$z^2+121=0$",
+    "en": "Solve over the complex numbers.\n$z^2+121=0$"
+   },
+   "answer": {
+    "zh": "z=±11i。",
+    "en": "z=±11i."
+   },
+   "steps": [
+    {
+     "zh": "使用 z=a+bi，a、b 為實數且 i²=−1，區分部分與項。",
+     "en": "Use z=a+bi with real a,b and i²=−1; distinguish parts from terms."
+    },
+    {
+     "zh": "$z^2=-121;\\quad (±11i)^2=-121$",
+     "en": "$z^2=-121;\\quad (±11i)^2=-121$"
+    },
+    {
+     "zh": "11>0，因此 11i 與 −11i 是兩個不同的根。",
+     "en": "The roots 11i and −11i are distinct because 11>0."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用 z=a+bi，a、b 為實數且 i²=−1，區分部分與項。",
+     "en": "Use z=a+bi with real a,b and i²=−1; distinguish parts from terms."
+    },
+    {
+     "zh": "使用 i²=−1。",
+     "en": "Use i²=−1."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-7-number-14",
+   "number": 14,
+   "lessonId": "review-c2-7",
+   "chapter": "c2-7",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "完成兩部分並說明所用條件。甲：化簡總和並解釋約去。 乙：寫出共軛複數。\n$\\begin{gathered}\\text{A: }1+i+i^2+i^3\\\\\\text{B: }z=8-3i\\end{gathered}$",
+    "en": "Solve both parts and justify the conditions used. Part A: Simplify the sum and explain the cancellation. Part B: Write the conjugate.\n$\\begin{gathered}\\text{A: }1+i+i^2+i^3\\\\\\text{B: }z=8-3i\\end{gathered}$"
+   },
+   "answer": {
+    "zh": "甲：所求值為 0。 乙：8+3i。",
+    "en": "A: The requested value is 0. B: 8+3i."
+   },
+   "steps": [
+    {
+     "zh": "甲部推理",
+     "en": "Part A reasoning"
+    },
+    {
+     "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "$1+i-1-i=0$",
+     "en": "$1+i-1-i=0$"
+    },
+    {
+     "zh": "單位圓上四點以兩對相反點抵消。",
+     "en": "The four points cancel in opposite pairs on the unit circle."
+    },
+    {
+     "zh": "乙部推理",
+     "en": "Part B reasoning"
+    },
+    {
+     "zh": "使用 z=a+bi，a、b 為實數且 i²=−1，區分部分與項。",
+     "en": "Use z=a+bi with real a,b and i²=−1; distinguish parts from terms."
+    },
+    {
+     "zh": "$\\overline z=8+3i$",
+     "en": "$\\overline z=8+3i$"
+    },
+    {
+     "zh": "只有虛數項變號。",
+     "en": "Only the sign of the imaginary term changes."
+    },
+    {
+     "zh": "單位圓上四點以兩對相反點抵消。 只有虛數項變號。",
+     "en": "The four points cancel in opposite pairs on the unit circle. Only the sign of the imaginary term changes."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "甲：展開時使用 i²=−1，分母含複數時乘共軛。",
+     "en": "A: Expand with i²=−1 and use a conjugate to remove a complex denominator."
+    },
+    {
+     "zh": "乙：使用 z=a+bi，a、b 為實數且 i²=−1，區分部分與項。",
+     "en": "B: Use z=a+bi with real a,b and i²=−1; distinguish parts from terms."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "按所述限制解甲部。",
+     "en": "Solve part A with its stated restrictions."
+    },
+    {
+     "zh": "以合適表示解乙部。",
+     "en": "Solve part B using an appropriate representation."
+    },
+    {
+     "zh": "兩部分均須交代理由及檢查條件。",
+     "en": "Give the reasoning and check conditions in both parts."
+    }
+   ]
+  },
+  {
+   "id": "review-c2-7-written-15",
+   "number": 15,
+   "lessonId": "review-c2-7",
+   "chapter": "c2-7",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "寫出三角表示。\n$z=11i$",
+    "en": "Give a polar representation.\n$z=11i$"
+   },
+   "answer": {
+    "zh": "11(cos(π/2)+i sin(π/2))。",
+    "en": "11(cos(π/2)+i sin(π/2))."
+   },
+   "steps": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "$|z|=11,\\quad\\arg z=\\pi/2+2n\\pi$",
+     "en": "$|z|=11,\\quad\\arg z=\\pi/2+2n\\pi$"
+    },
+    {
+     "zh": "所選幅角是無限多個代表之一。",
+     "en": "A chosen argument is one representative from infinitely many."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用模與幅角，並記得幅角可相差整周。",
+     "en": "Use modulus and argument, remembering that arguments differ by full turns."
+    },
+    {
+     "zh": "點在正虛軸。",
+     "en": "The point lies on the positive imaginary axis."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出所用定義、條件或模型。",
+     "en": "State the relevant definition, condition or model."
+    },
+    {
+     "zh": "給出有效計算、證明或反例。",
+     "en": "Show a valid calculation, proof or counterexample."
+    },
+    {
+     "zh": "連同限制解釋結論。",
+     "en": "Interpret the conclusion with its restrictions."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "複數：綜合評估",
+    "en": "Complex numbers: mixed assessment"
+   },
+   "body": {
+    "zh": "不依賴題目排列提示，綜合運用本章知識。",
+    "en": "Connect the chapter skills without relying on the order of the exercises."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "比較成立的方法，並標示各自條件。",
+    "en": "Compare valid methods and annotate their conditions."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 $i^{15}$。",
+    "en": "Evaluate $i^{15}$."
+   },
+   "steps": [
+    {
+     "zh": "指數除以 4 餘 3，得 i³ = −i。",
+     "en": "The exponent is 3 modulo 4, giving i³ = −i."
+    },
+    {
+     "zh": "因 i¹⁶ = 1，所求為 1/i。",
+     "en": "Since i¹⁶ = 1, divide by i."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n指數除以 4 餘 3，得 i³ = −i。\n因 i¹⁶ = 1，所求為 1/i。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe exponent is 3 modulo 4, giving i³ = −i.\nSince i¹⁶ = 1, divide by i."
+   }
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 $i^{15}$。\n把次方增加 4，結果不變。",
+    "en": "Evaluate $i^{15}$.\nIncreasing the exponent by 4 preserves the result."
+   },
+   "steps": [
+    {
+     "zh": "i 的四次方為 1。",
+     "en": "The fourth power of i is 1."
+    }
+   ],
+   "notes": {
+    "zh": "成立\ni 的四次方為 1。",
+    "en": "True\nThe fourth power of i is 1."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 i 的四次方為 1。",
+      "en": "Correct. The fourth power of i is 1."
+     },
+     {
+      "zh": "再檢查條件。 i 的四次方為 1。",
+      "en": "Recheck the conditions. The fourth power of i is 1."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 1",
+    "en": "Foundation · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用 z=a+bi，a、b 為實數且 i²=−1，區分部分與項。",
+    "en": "Use z=a+bi with real a,b and i²=−1; distinguish parts from terms."
+   },
+   "questionId": "review-c2-7-number-1"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 2",
+    "en": "Foundation · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+    "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+   },
+   "questionId": "review-c2-7-written-2"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 3",
+    "en": "Foundation · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用模與幅角，並記得幅角可相差整周。",
+    "en": "Use modulus and argument, remembering that arguments differ by full turns."
+   },
+   "questionId": "review-c2-7-number-3"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用 z=a+bi，a、b 為實數且 i²=−1，區分部分與項。",
+    "en": "Use z=a+bi with real a,b and i²=−1; distinguish parts from terms."
+   },
+   "questionId": "review-c2-7-written-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+    "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+   },
+   "questionId": "review-c2-7-written-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：使用模與幅角，並記得幅角可相差整周。",
+    "en": "A: Use modulus and argument, remembering that arguments differ by full turns."
+   },
+   "questionId": "review-c2-7-written-6"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 7",
+    "en": "Practice · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用 z=a+bi，a、b 為實數且 i²=−1，區分部分與項。",
+    "en": "Use z=a+bi with real a,b and i²=−1; distinguish parts from terms."
+   },
+   "questionId": "review-c2-7-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+    "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+   },
+   "questionId": "review-c2-7-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用模與幅角，並記得幅角可相差整周。",
+    "en": "Use modulus and argument, remembering that arguments differ by full turns."
+   },
+   "questionId": "review-c2-7-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用 z=a+bi，a、b 為實數且 i²=−1，區分部分與項。",
+    "en": "Use z=a+bi with real a,b and i²=−1; distinguish parts from terms."
+   },
+   "questionId": "review-c2-7-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "展開時使用 i²=−1，分母含複數時乘共軛。",
+    "en": "Expand with i²=−1 and use a conjugate to remove a complex denominator."
+   },
+   "questionId": "review-c2-7-number-11"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 12",
+    "en": "Practice · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用模與幅角，並記得幅角可相差整周。",
+    "en": "Use modulus and argument, remembering that arguments differ by full turns."
+   },
+   "questionId": "review-c2-7-number-12"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 13",
+    "en": "Transfer · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用 z=a+bi，a、b 為實數且 i²=−1，區分部分與項。",
+    "en": "Use z=a+bi with real a,b and i²=−1; distinguish parts from terms."
+   },
+   "questionId": "review-c2-7-written-13"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 14",
+    "en": "Transfer · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "甲：展開時使用 i²=−1，分母含複數時乘共軛。",
+    "en": "A: Expand with i²=−1 and use a conjugate to remove a complex denominator."
+   },
+   "questionId": "review-c2-7-number-14"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 15",
+    "en": "Exit check · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用模與幅角，並記得幅角可相差整周。\n分別檢核方法、條件、推理與結果解釋。",
+    "en": "Use modulus and argument, remembering that arguments differ by full turns.\nCheck the method, conditions, reasoning and interpretation separately."
+   },
+   "questionId": "review-c2-7-written-15"
+  }
+ ]
+}

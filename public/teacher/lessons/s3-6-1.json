@@ -1,0 +1,894 @@
+{
+ "id": "s3-6-1",
+ "chapter": "s3-6",
+ "kind": "lesson",
+ "title": {
+  "zh": "分類加法與分步乘法計數原理",
+  "en": "Addition and multiplication counting principles"
+ },
+ "path": "teaching/senior-math/lessons/s3-6-1/",
+ "count": 13,
+ "summary": {
+  "zh": "對互斥分類及連續選擇作計數，避免重複或漏算。",
+  "en": "Count disjoint alternatives and sequential choices without overlap or omission."
+ },
+ "questions": [
+  {
+   "id": "s3-6-1-example-1",
+   "number": 1,
+   "lessonId": "s3-6-1",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "選一本書：有 t 本數學及3本歷史，沒有重複。共有多少選擇？\n$t=2$",
+    "en": "Choose one book: t mathematics titles or 3 history titles, with no overlap. How many choices?\n$t=2$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=2+3=5$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=2+3=5$"
+    },
+    {
+     "zh": "兩個學科分類是互斥的替代選擇。",
+     "en": "The two subject cases are disjoint alternatives."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$N=t+3$",
+     "en": "Use this intermediate relation.\n$N=t+3$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-1-example-2",
+   "number": 2,
+   "lessonId": "s3-6-1",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "第一步有 t 個選擇各接2條路，另有3個選擇各接5條路。求總路徑數。\n$t=3$",
+    "en": "There are t first-stage choices with 2 continuations each, and 3 other choices with 5 continuations each. Count paths.\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求值為 21。",
+    "en": "The requested value is 21."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=6+15=21$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=6+15=21$"
+    },
+    {
+     "zh": "分支大小不相等，須把各分支乘積相加。",
+     "en": "Unequal branch sizes require addition of branch products."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$N=2t+3\\cdot5$",
+     "en": "Use this intermediate relation.\n$N=2t+3\\cdot5$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-1-example-3",
+   "number": 3,
+   "lessonId": "s3-6-1",
+   "chapter": "s3-6",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "用0至t−1組成不重複數字的兩位數，2≤t≤9。共有多少？\n$t=6$",
+    "en": "Use digits 0,…,t−1 to form two-digit numbers without repeated digits, where 2≤t≤9. Count them.\n$t=6$"
+   },
+   "answer": {
+    "zh": "所求值為 25。",
+    "en": "The requested value is 25."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\text{first choices}=5$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\text{first choices}=5$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\text{second choices}=5$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\text{second choices}=5$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=25$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=25$"
+    },
+    {
+     "zh": "首位不能為零；第二位可為零，但不能重複首位。",
+     "en": "The first digit cannot be zero; the second may be zero but cannot repeat the first."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$(t-1)(t-1)$",
+     "en": "Use this intermediate relation.\n$(t-1)(t-1)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-1-number-4",
+   "number": 4,
+   "lessonId": "s3-6-1",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "選一本書：有 t 本數學及3本歷史，沒有重複。共有多少選擇？\n$t=5$",
+    "en": "Choose one book: t mathematics titles or 3 history titles, with no overlap. How many choices?\n$t=5$"
+   },
+   "answer": {
+    "zh": "所求值為 8。",
+    "en": "The requested value is 8."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=5+3=8$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=5+3=8$"
+    },
+    {
+     "zh": "兩個學科分類是互斥的替代選擇。",
+     "en": "The two subject cases are disjoint alternatives."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$N=t+3$",
+     "en": "Use this intermediate relation.\n$N=t+3$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-1-number-5",
+   "number": 5,
+   "lessonId": "s3-6-1",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "從 t 件上衣及4條褲，各選一件。共有多少套搭配？\n$t=6$",
+    "en": "Choose one of t shirts and one of 4 trousers. How many outfits?\n$t=6$"
+   },
+   "answer": {
+    "zh": "所求值為 24。",
+    "en": "The requested value is 24."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=24$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=24$"
+    },
+    {
+     "zh": "每件上衣都容許四種褲子的選擇。",
+     "en": "Every shirt permits all four trouser choices."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$N=t\\cdot4$",
+     "en": "Use this intermediate relation.\n$N=t\\cdot4$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-1-number-6",
+   "number": 6,
+   "lessonId": "s3-6-1",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "代碼由 t 個字母之一及其後一個0–9數字組成。共有多少代碼？\n$t=7$",
+    "en": "A code is one of t letters followed by a digit 0–9. How many codes?\n$t=7$"
+   },
+   "answer": {
+    "zh": "所求值為 70。",
+    "en": "The requested value is 70."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=70$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=70$"
+    },
+    {
+     "zh": "此代碼第二個符號沒有首位數字不可為零的限制。",
+     "en": "A leading-zero restriction does not apply to the second symbol in this code."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$N=t\\cdot10$",
+     "en": "Use this intermediate relation.\n$N=t\\cdot10$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-1-number-7",
+   "number": 7,
+   "lessonId": "s3-6-1",
+   "chapter": "s3-6",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "t+8 名學生中，t 人學美術、8人學音樂、3人兩者都學。多少人至少學一科？\n$t=8$",
+    "en": "Among t+8 students, t study art, 8 study music and 3 study both. How many study either subject?\n$t=8$"
+   },
+   "answer": {
+    "zh": "所求值為 13。",
+    "en": "The requested value is 13."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=8+8-3=13$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=8+8-3=13$"
+    },
+    {
+     "zh": "交集被計入兩次，所以減去一次。",
+     "en": "Subtract the overlap once because it was counted twice."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$|A\\cup B|=|A|+|B|-|A\\cap B|$",
+     "en": "Use this intermediate relation.\n$|A\\cup B|=|A|+|B|-|A\\cap B|$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-1-number-8",
+   "number": 8,
+   "lessonId": "s3-6-1",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "t+8 名學生中，t 人學美術、8人學音樂、3人兩者都學。多少人至少學一科？\n$t=9$",
+    "en": "Among t+8 students, t study art, 8 study music and 3 study both. How many study either subject?\n$t=9$"
+   },
+   "answer": {
+    "zh": "所求值為 14。",
+    "en": "The requested value is 14."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=9+8-3=14$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=9+8-3=14$"
+    },
+    {
+     "zh": "交集被計入兩次，所以減去一次。",
+     "en": "Subtract the overlap once because it was counted twice."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$|A\\cup B|=|A|+|B|-|A\\cap B|$",
+     "en": "Use this intermediate relation.\n$|A\\cup B|=|A|+|B|-|A\\cap B|$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-1-number-9",
+   "number": 9,
+   "lessonId": "s3-6-1",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "第一步有 t 個選擇各接2條路，另有3個選擇各接5條路。求總路徑數。\n$t=10$",
+    "en": "There are t first-stage choices with 2 continuations each, and 3 other choices with 5 continuations each. Count paths.\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求值為 35。",
+    "en": "The requested value is 35."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=20+15=35$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=20+15=35$"
+    },
+    {
+     "zh": "分支大小不相等，須把各分支乘積相加。",
+     "en": "Unequal branch sizes require addition of branch products."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$N=2t+3\\cdot5$",
+     "en": "Use this intermediate relation.\n$N=2t+3\\cdot5$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-1-number-10",
+   "number": 10,
+   "lessonId": "s3-6-1",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "三位密碼使用 t 個符號，可重複。排除三位完全相同的密碼後，有多少？\n$t=11$",
+    "en": "Passwords of length 3 use t symbols with repetition allowed. Exclude those with all symbols identical. Count remaining passwords.\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求值為 1320。",
+    "en": "The requested value is 1320."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=1331-11=1320$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=1331-11=1320$"
+    },
+    {
+     "zh": "每個符號各有一個全相同密碼，不是總共只有一個。",
+     "en": "The excluded all-identical passwords are one per symbol, not one total."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$N=t^3-t$",
+     "en": "Use this intermediate relation.\n$N=t^3-t$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-1-number-11",
+   "number": 11,
+   "lessonId": "s3-6-1",
+   "chapter": "s3-6",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "用0至t−1組成不重複數字的兩位數，2≤t≤9。共有多少？\n$t=7$",
+    "en": "Use digits 0,…,t−1 to form two-digit numbers without repeated digits, where 2≤t≤9. Count them.\n$t=7$"
+   },
+   "answer": {
+    "zh": "所求值為 36。",
+    "en": "The requested value is 36."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\text{first choices}=6$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\text{first choices}=6$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\text{second choices}=6$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\text{second choices}=6$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=36$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=36$"
+    },
+    {
+     "zh": "首位不能為零；第二位可為零，但不能重複首位。",
+     "en": "The first digit cannot be zero; the second may be zero but cannot repeat the first."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$(t-1)(t-1)$",
+     "en": "Use this intermediate relation.\n$(t-1)(t-1)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-1-number-12",
+   "number": 12,
+   "lessonId": "s3-6-1",
+   "chapter": "s3-6",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "三位密碼使用 t 個符號，可重複。排除三位完全相同的密碼後，有多少？\n$t=13$",
+    "en": "Passwords of length 3 use t symbols with repetition allowed. Exclude those with all symbols identical. Count remaining passwords.\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求值為 2184。",
+    "en": "The requested value is 2184."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=2197-13=2184$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=2197-13=2184$"
+    },
+    {
+     "zh": "每個符號各有一個全相同密碼，不是總共只有一個。",
+     "en": "The excluded all-identical passwords are one per symbol, not one total."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$N=t^3-t$",
+     "en": "Use this intermediate relation.\n$N=t^3-t$"
+    }
+   ]
+  },
+  {
+   "id": "s3-6-1-number-13",
+   "number": 13,
+   "lessonId": "s3-6-1",
+   "chapter": "s3-6",
+   "level": "extension",
+   "role": "number",
+   "stem": {
+    "zh": "用0至t−1組成不重複數字的兩位數，2≤t≤9。共有多少？\n$t=2$",
+    "en": "Use digits 0,…,t−1 to form two-digit numbers without repeated digits, where 2≤t≤9. Count them.\n$t=2$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\text{first choices}=1$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\text{first choices}=1$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\text{second choices}=1$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\text{second choices}=1$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$N=1$",
+     "en": "Apply the stated relation and retain its conditions.\n$N=1$"
+    },
+    {
+     "zh": "首位不能為零；第二位可為零，但不能重複首位。",
+     "en": "The first digit cannot be zero; the second may be zero but cannot repeat the first."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+     "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+    },
+    {
+     "zh": "使用此中間關係式。\n$(t-1)(t-1)$",
+     "en": "Use this intermediate relation.\n$(t-1)(t-1)$"
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "分類加法與分步乘法計數原理",
+    "en": "Addition and multiplication counting principles"
+   },
+   "body": {
+    "zh": "對互斥分類及連續選擇作計數，避免重複或漏算。",
+    "en": "Count disjoint alternatives and sequential choices without overlap or omission."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：對互斥分類及連續選擇作計數，避免重複或漏算。\n適用條件：加法要求分類互斥；步驟數須對各分支成立，否則須分開計算。",
+    "en": "Defining relation: Count disjoint alternatives and sequential choices without overlap or omission.\nConditions: Addition requires disjoint cases; stage counts must hold for each branch or use separate branches."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "對互斥分類及連續選擇作計數，避免重複或漏算。",
+    "en": "Count disjoint alternatives and sequential choices without overlap or omission."
+   },
+   "steps": [
+    {
+     "zh": "$N=\\sum N_i\\quad\\text{or}\\quad N=\\prod N_i$",
+     "en": "$N=\\sum N_i\\quad\\text{or}\\quad N=\\prod N_i$"
+    }
+   ],
+   "notes": {
+    "zh": "描述了兩種選擇，不代表必定相乘。",
+    "en": "Having two choices to describe does not automatically mean multiply."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "加法要求分類互斥；步驟數須對各分支成立，否則須分開計算。",
+    "en": "Addition requires disjoint cases; stage counts must hold for each branch or use separate branches."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "描述了兩種選擇，不代表必定相乘。",
+    "en": "Having two choices to describe does not automatically mean multiply."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "3 件上衣、2 條褲，另有 1 套連身衣。共有多少種完整衣著？",
+    "en": "Three tops, two trousers and one jumpsuit. How many complete outfits?"
+   },
+   "steps": [
+    {
+     "zh": "先乘得 6 種上下裝，再加連身衣得 7。",
+     "en": "Multiply for 6 two-piece outfits. Add the jumpsuit for 7."
+    },
+    {
+     "zh": "每條褲可配 3 件上衣，按褲分支計 3 + 3 + 1。",
+     "en": "Branch by trousers to count 3 + 3 + 1."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n先乘得 6 種上下裝，再加連身衣得 7。\n每條褲可配 3 件上衣，按褲分支計 3 + 3 + 1。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nMultiply for 6 two-piece outfits. Add the jumpsuit for 7.\nBranch by trousers to count 3 + 3 + 1."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-1-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-1-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-1-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "3 件上衣、2 條褲，另有 1 套連身衣。共有多少種完整衣著？\n若必須穿上衣及褲，便只有 6 種。",
+    "en": "Three tops, two trousers and one jumpsuit. How many complete outfits?\nRequiring a top and trousers leaves 6 outfits."
+   },
+   "steps": [
+    {
+     "zh": "連身衣不屬該分支。",
+     "en": "The jumpsuit is excluded."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n連身衣不屬該分支。\n描述了兩種選擇，不代表必定相乘。",
+    "en": "True\nThe jumpsuit is excluded.\nHaving two choices to describe does not automatically mean multiply."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 連身衣不屬該分支。",
+      "en": "Correct. The jumpsuit is excluded."
+     },
+     {
+      "zh": "再檢查條件。 連身衣不屬該分支。",
+      "en": "Recheck the conditions. The jumpsuit is excluded."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-1-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-1-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-1-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-1-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-1-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-1-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-1-number-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-1-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap."
+   },
+   "questionId": "s3-6-1-number-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "判斷選擇屬互斥分類或連續步驟，再檢查重複計數。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Decide whether choices are alternative cases or successive stages, then check overlap.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s3-6-1-number-13"
+  }
+ ]
+}

@@ -1,0 +1,1153 @@
+{
+ "id": "conics-intersections",
+ "chapter": "s1-3",
+ "kind": "skill",
+ "title": {
+  "zh": "圓錐曲線交點、弦與逆問題",
+  "en": "Conic intersections, chords and inverse problems"
+ },
+ "path": "teaching/senior-math/skills/conics-intersections/",
+ "count": 15,
+ "summary": {
+  "zh": "檢查次數及定義域後解直線曲線聯立式；用韋達求中點軌跡，由中點還原弦。",
+  "en": "Solve line–conic systems with degree and domain checks; use Vieta for midpoint loci and reconstruct a chord from its midpoint."
+ },
+ "parents": [
+  "s1-3-1",
+  "s1-3-2",
+  "s1-3-3"
+ ],
+ "questions": [
+  {
+   "id": "skill-conics-intersections-example-1",
+   "number": 1,
+   "lessonId": "conics-intersections",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求橢圓與直線的兩個交點。\n$x^2/9+y^2/4=1,\\ y=1$",
+    "en": "Find both intersections of the ellipse and the line.\n$x^2/9+y^2/4=1,\\ y=1$"
+   },
+   "answer": {
+    "zh": "(±3√3/2,1)。",
+    "en": "(±3√3/2,1)."
+   },
+   "steps": [
+    {
+     "zh": "餘下二次式只含x。\n$x^2/9=3/4$",
+     "en": "The remaining quadratic is in x only.\n$x^2/9=3/4$"
+    },
+    {
+     "zh": "把每個x配上原y。\n$(x,y)=(\\pm3\\sqrt3/2,1)$",
+     "en": "Pair each x with the original y.\n$(x,y)=(\\pm3\\sqrt3/2,1)$"
+    },
+    {
+     "zh": "只有x根，不是完整交點。",
+     "en": "An x-root alone is not a complete intersection point."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "代入固定y坐標。",
+     "en": "Substitute the fixed y-coordinate."
+    },
+    {
+     "zh": "保留平方根兩個符號。",
+     "en": "Recover both square-root signs."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "(±3√3/2,1)。",
+     "en": "(±3√3/2,1)."
+    },
+    {
+     "zh": "只有x根，不是完整交點。",
+     "en": "An x-root alone is not a complete intersection point."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-intersections-example-2",
+   "number": 2,
+   "lessonId": "conics-intersections",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "求交點，並保留頂點。\n$y^2=4x,\\ y=x$",
+    "en": "Find the intersections, retaining the vertex.\n$y^2=4x,\\ y=x$"
+   },
+   "answer": {
+    "zh": "(0,0)及(4,4)。",
+    "en": "(0,0) and (4,4)."
+   },
+   "steps": [
+    {
+     "zh": "方程包含零根。\n$x^2-4x=x(x-4)=0$",
+     "en": "The equation includes a zero root.\n$x^2-4x=x(x-4)=0$"
+    },
+    {
+     "zh": "把每根代回y=x。\n$(x,y)=(0,0),(4,4)$",
+     "en": "Return each root to y=x.\n$(x,y)=(0,0),(4,4)$"
+    },
+    {
+     "zh": "除以x會漏掉頂點。",
+     "en": "Dividing by x would lose the vertex."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "代入y=x。",
+     "en": "Substitute y=x."
+    },
+    {
+     "zh": "因式分解，不要除以x。",
+     "en": "Factor without dividing by x."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "(0,0)及(4,4)。",
+     "en": "(0,0) and (4,4)."
+    },
+    {
+     "zh": "除以x會漏掉頂點。",
+     "en": "Dividing by x would lose the vertex."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-intersections-example-3",
+   "number": 3,
+   "lessonId": "conics-intersections",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "對全部實數k，分類與y=x+k的交點，解釋一個交點為何不足以判斷相切。\n$x^2-y^2=1$",
+    "en": "Classify intersections with y=x+k for all real k. Explain why counting one point is insufficient for tangency.\n$x^2-y^2=1$"
+   },
+   "answer": {
+    "zh": "k=0時無交點；k≠0時有一個非相切交點。",
+    "en": "No intersection for k=0; one nontangent intersection for k≠0."
+   },
+   "steps": [
+    {
+     "zh": "二次項抵消。\n$-2kx-k^2=1$",
+     "en": "The quadratic cancels.\n$-2kx-k^2=1$"
+    },
+    {
+     "zh": "k零時矛盾；非零時有一個有限交點。\n$x=-(1+k^2)/(2k),\\ y=(k^2-1)/(2k)$",
+     "en": "Zero k is inconsistent; nonzero k gives one finite point.\n$x=-(1+k^2)/(2k),\\ y=(k^2-1)/(2k)$"
+    },
+    {
+     "zh": "斜率一不可能是切線方向，否則要求曲線上x=y。",
+     "en": "Slope one cannot be a tangent direction because that would require x=y on this curve."
+    },
+    {
+     "zh": "判別式檢驗先假設方程確實為二次。",
+     "en": "A discriminant test presupposes an actual quadratic."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "代入後須檢查首項係數。",
+     "en": "Keep the leading coefficient after substitution."
+    },
+    {
+     "zh": "相除前分開k=0。",
+     "en": "Separate k=0 before dividing."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "k=0時無交點；k≠0時有一個非相切交點。",
+     "en": "No intersection for k=0; one nontangent intersection for k≠0."
+    },
+    {
+     "zh": "判別式檢驗先假設方程確實為二次。",
+     "en": "A discriminant test presupposes an actual quadratic."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-intersections-number-4",
+   "number": 4,
+   "lessonId": "conics-intersections",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求y=0截出的弦長。\n$x^2/9+y^2/4=1$",
+    "en": "Find the chord length cut by y=0.\n$x^2/9+y^2/4=1$"
+   },
+   "answer": {
+    "zh": "長度6。",
+    "en": "Length 6."
+   },
+   "steps": [
+    {
+     "zh": "令y=0，得x=±3。\n$x^2=9$",
+     "en": "Set y=0 to obtain x=±3.\n$x^2=9$"
+    },
+    {
+     "zh": "量度兩頂點之間。\n$L=3-(-3)=6$",
+     "en": "Measure between both vertices.\n$L=3-(-3)=6$"
+    },
+    {
+     "zh": "一條半軸只是這條弦的一半。",
+     "en": "One semiaxis is only half this chord."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "端點位於長軸。",
+     "en": "The endpoints are on the major axis."
+    },
+    {
+     "zh": "把其坐標相減。",
+     "en": "Subtract their coordinates."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-intersections-number-5",
+   "number": 5,
+   "lessonId": "conics-intersections",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "有多少個實交點？\n$x^2/9+y^2/4=1,\\ y=3$",
+    "en": "How many real intersections are there?\n$x^2/9+y^2/4=1,\\ y=3$"
+   },
+   "answer": {
+    "zh": "零個交點。",
+    "en": "Zero intersections."
+   },
+   "steps": [
+    {
+     "zh": "代入y=3。\n$x^2/9=1-9/4=-5/4$",
+     "en": "Substitute y=3.\n$x^2/9=1-9/4=-5/4$"
+    },
+    {
+     "zh": "沒有實數x滿足。",
+     "en": "No real x satisfies it."
+    },
+    {
+     "zh": "不可把負數開成實數平方根。",
+     "en": "Do not take a real square root of a negative number."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "y項已大於一。",
+     "en": "The y-term already exceeds one."
+    },
+    {
+     "zh": "實數平方不能為負。",
+     "en": "A real square cannot be negative."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-intersections-written-6",
+   "number": 6,
+   "lessonId": "conics-intersections",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "證明y=x+1與y²=4x相切，並求切點。",
+    "en": "Show that y=x+1 is tangent to y²=4x and find the contact point."
+   },
+   "answer": {
+    "zh": "在(1,2)相切。",
+    "en": "Tangent at (1,2)."
+   },
+   "steps": [
+    {
+     "zh": "消元式為完全平方。\n$(x+1)^2=4x\\Rightarrow(x-1)^2=0$",
+     "en": "The substituted equation is a perfect square.\n$(x+1)^2=4x\\Rightarrow(x-1)^2=0$"
+    },
+    {
+     "zh": "代回並檢查斜率。\n$(x,y)=(1,2),\\ 2y y\\prime=4\\Rightarrow y\\prime=1$",
+     "en": "Back-substitute and check the slope.\n$(x,y)=(1,2),\\ 2y y\\prime=4\\Rightarrow y\\prime=1$"
+    },
+    {
+     "zh": "須檢查二次首項係數非零。",
+     "en": "One must check that the quadratic leading coefficient is nonzero."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "代入並整理成真正二次方程。",
+     "en": "Substitute and collect a genuine quadratic."
+    },
+    {
+     "zh": "此處重根辨認切點。",
+     "en": "A repeated root identifies the contact point here."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "在(1,2)相切。",
+     "en": "Tangent at (1,2)."
+    },
+    {
+     "zh": "須檢查二次首項係數非零。",
+     "en": "One must check that the quadratic leading coefficient is nonzero."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-intersections-written-7",
+   "number": 7,
+   "lessonId": "conics-intersections",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "解釋為何通過橢圓中心的任何弦，其中點都是中心。\n$x^2/9+y^2/4=1$",
+    "en": "Explain why the midpoint of any chord through the centre of an ellipse is the centre.\n$x^2/9+y^2/4=1$"
+   },
+   "answer": {
+    "zh": "中點為(0,0)。",
+    "en": "The midpoint is (0,0)."
+   },
+   "steps": [
+    {
+     "zh": "兩端點形成相反點對。\n$B=-A$",
+     "en": "The two endpoints occur as opposite pairs.\n$B=-A$"
+    },
+    {
+     "zh": "平均即中心。\n$(A+B)/2=(0,0)$",
+     "en": "Their average is the centre.\n$(A+B)/2=(0,0)$"
+    },
+    {
+     "zh": "此推理要求弦經中心，不適用任意弦。",
+     "en": "This argument requires a central chord, not an arbitrary chord."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "方程在(x,y)→(−x,−y)下不變。",
+     "en": "The equation is unchanged under (x,y)→(−x,−y)."
+    },
+    {
+     "zh": "過原點直線亦保留此對稱。",
+     "en": "A line through the origin also retains that symmetry."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "中點為(0,0)。",
+     "en": "The midpoint is (0,0)."
+    },
+    {
+     "zh": "此推理要求弦經中心，不適用任意弦。",
+     "en": "This argument requires a central chord, not an arbitrary chord."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-intersections-number-8",
+   "number": 8,
+   "lessonId": "conics-intersections",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "y=x+b與橢圓相切時，求b²。\n$x^2/9+y^2/4=1$",
+    "en": "For tangency with y=x+b, find b².\n$x^2/9+y^2/4=1$"
+   },
+   "answer": {
+    "zh": "b²=13，故b=±√13。",
+    "en": "b²=13, giving b=±√13."
+   },
+   "steps": [
+    {
+     "zh": "去分母。\n$13x^2+18bx+9b^2-36=0$",
+     "en": "Clear denominators.\n$13x^2+18bx+9b^2-36=0$"
+    },
+    {
+     "zh": "解判別式為零的方程。\n$\\Delta=144(13-b^2)=0$",
+     "en": "Solve the zero-discriminant equation.\n$\\Delta=144(13-b^2)=0$"
+    },
+    {
+     "zh": "有兩條平行切線，分處兩側。",
+     "en": "Two parallel tangents exist, one on each side."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "代入並保留參數b。",
+     "en": "Substitute and keep the parameter b."
+    },
+    {
+     "zh": "令二次判別式為零。",
+     "en": "Set the quadratic discriminant to zero."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-intersections-written-9",
+   "number": 9,
+   "lessonId": "conics-intersections",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "不逐一解兩端點，求弦中點。\n$x^2/9+y^2/4=1,\\ y=x+1$",
+    "en": "Find the midpoint of the chord without solving both endpoints.\n$x^2/9+y^2/4=1,\\ y=x+1$"
+   },
+   "answer": {
+    "zh": "M=(−9/13,4/13)。",
+    "en": "M=(−9/13,4/13)."
+   },
+   "steps": [
+    {
+     "zh": "代入後得根和−18/13。\n$13x^2+18x-27=0$",
+     "en": "Substitution gives root sum −18/13.\n$13x^2+18x-27=0$"
+    },
+    {
+     "zh": "把根和減半，再用y=x+1。\n$M=(-9/13,4/13)$",
+     "en": "Halve the sum and use y=x+1.\n$M=(-9/13,4/13)$"
+    },
+    {
+     "zh": "弦中點通常在橢圓內，不在其上。",
+     "en": "The midpoint is generally inside the ellipse, not on it."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用二次根之和。",
+     "en": "Use the sum of quadratic roots."
+    },
+    {
+     "zh": "直線把平均y與平均x連結。",
+     "en": "The line relates the average y to average x."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "M=(−9/13,4/13)。",
+     "en": "M=(−9/13,4/13)."
+    },
+    {
+     "zh": "弦中點通常在橢圓內，不在其上。",
+     "en": "The midpoint is generally inside the ellipse, not on it."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-intersections-written-10",
+   "number": 10,
+   "lessonId": "conics-intersections",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "求右頂點切線，並解釋y=mx+b為何不能表示它。\n$x^2/9+y^2/4=1$",
+    "en": "Find the tangent at the right vertex and explain why y=mx+b cannot describe it.\n$x^2/9+y^2/4=1$"
+   },
+   "answer": {
+    "zh": "x=3。",
+    "en": "x=3."
+   },
+   "steps": [
+    {
+     "zh": "切線方程固定x。\n$x=3$",
+     "en": "The tangent equation fixes x.\n$x=3$"
+    },
+    {
+     "zh": "其斜率未定義，沒有有限m適用。",
+     "en": "Its slope is undefined, so no finite m works."
+    },
+    {
+     "zh": "斜率式參數表示會漏掉垂直線。",
+     "en": "Slope-form parameterizations omit vertical lines."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "右頂點為(3,0)。",
+     "en": "The right vertex is (3,0)."
+    },
+    {
+     "zh": "該處切線垂直水平半徑。",
+     "en": "A tangent there is perpendicular to the horizontal radius."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "x=3。",
+     "en": "x=3."
+    },
+    {
+     "zh": "斜率式參數表示會漏掉垂直線。",
+     "en": "Slope-form parameterizations omit vertical lines."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-intersections-number-11",
+   "number": 11,
+   "lessonId": "conics-intersections",
+   "chapter": "s1-3",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求y=1所截弦長的平方。\n$x^2/9+y^2/4=1$",
+    "en": "Find the squared length of the chord cut by y=1.\n$x^2/9+y^2/4=1$"
+   },
+   "answer": {
+    "zh": "L²=27。",
+    "en": "L²=27."
+   },
+   "steps": [
+    {
+     "zh": "求x坐標平方。\n$x^2=27/4$",
+     "en": "Find the squared x-coordinate.\n$x^2=27/4$"
+    },
+    {
+     "zh": "把整條弦長平方。\n$L^2=4x^2=27$",
+     "en": "Square the full chord length.\n$L^2=4x^2=27$"
+    },
+    {
+     "zh": "長度加倍，平方變四倍。",
+     "en": "Doubling a length quadruples its square."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "端點有相反x坐標。",
+     "en": "The endpoints have opposite x-coordinates."
+    },
+    {
+     "zh": "水平差為正根兩倍。",
+     "en": "The horizontal difference is twice either positive root."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-intersections-written-12",
+   "number": 12,
+   "lessonId": "conics-intersections",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "所有過P=(0,1)的直線與橢圓形成弦。求其中點M=(h,k)的軌跡，須包括垂直線。\n$x^2/9+y^2/4=1$",
+    "en": "All lines through P=(0,1) cut the ellipse in a chord. Find the locus of its midpoint M=(h,k), including the vertical line case.\n$x^2/9+y^2/4=1$"
+   },
+   "answer": {
+    "zh": "完整橢圓h²/(9/16)+(k−1/2)²/(1/4)=1。",
+    "en": "The complete ellipse h²/(9/16)+(k−1/2)²/(1/4)=1."
+   },
+   "steps": [
+    {
+     "zh": "消元二次式給出中點參數。\n$h=-9m/(4+9m^2),\\ k=4/(4+9m^2)$",
+     "en": "The substituted quadratic gives the midpoint parametrization.\n$h=-9m/(4+9m^2),\\ k=4/(4+9m^2)$"
+    },
+    {
+     "zh": "消去m並配方。\n$h^2/9+k(k-1)/4=0$",
+     "en": "Eliminate m and complete a square.\n$h^2/9+k(k-1)/4=0$"
+    },
+    {
+     "zh": "有限m給k>0；垂直弦補入(0,0)。其餘軌跡點可還原m=−4h/(9k)。\n$h^2/(9/16)+(k-1/2)^2/(1/4)=1$",
+     "en": "Finite m gives k>0; the vertical chord adds (0,0). All other locus points recover m=−4h/(9k).\n$h^2/(9/16)+(k-1/2)^2/(1/4)=1$"
+    },
+    {
+     "zh": "只作消元，會掩蓋斜率形式漏掉的點。",
+     "en": "Elimination alone can hide a missing point caused by slope form."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "對y=mx+1用韋達求h、k。",
+     "en": "For y=mx+1 use Vieta to obtain h,k."
+    },
+    {
+     "zh": "消去m，再補回遺漏的垂直情況。",
+     "en": "Eliminate m, then restore any missing vertical case."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "完整橢圓h²/(9/16)+(k−1/2)²/(1/4)=1。",
+     "en": "The complete ellipse h²/(9/16)+(k−1/2)²/(1/4)=1."
+    },
+    {
+     "zh": "只作消元，會掩蓋斜率形式漏掉的點。",
+     "en": "Elimination alone can hide a missing point caused by slope form."
+    }
+   ]
+  },
+  {
+   "id": "skill-conics-intersections-written-13",
+   "number": 13,
+   "lessonId": "conics-intersections",
+   "chapter": "s1-3",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "y²=4x的一條弦，中點為(2,1)。還原弦所在直線及兩端點。",
+    "en": "A chord of y²=4x has midpoint (2,1). Recover the chord line and both endpoints."
+   },
+   "answer": {
+    "zh": "弦線2x−y=3；端點(2±√7/2,1±√7)，符號相配。",
+    "en": "Chord line 2x−y=3; endpoints (2±√7/2,1±√7) with matching signs."
+   },
+   "steps": [
+    {
+     "zh": "中點條件給和2及平方和16。\n$y_1+y_2=2,\\ y_1^2+y_2^2=16\\Rightarrow y_1y_2=-6$",
+     "en": "Midpoint conditions give sum 2 and sum of squares 16.\n$y_1+y_2=2,\\ y_1^2+y_2^2=16\\Rightarrow y_1y_2=-6$"
+    },
+    {
+     "zh": "縱坐標滿足同一二次式。\n$y^2-2y-6=0\\Rightarrow y=1\\pm\\sqrt7$",
+     "en": "The ordinates solve one quadratic.\n$y^2-2y-6=0\\Rightarrow y=1\\pm\\sqrt7$"
+    },
+    {
+     "zh": "用x=y²/4，並匹配符號。\n$(x,y)=(2\\pm\\sqrt7/2,1\\pm\\sqrt7),\\ 2x-y=3$",
+     "en": "Use x=y²/4 and match signs.\n$(x,y)=(2\\pm\\sqrt7/2,1\\pm\\sqrt7),\\ 2x-y=3$"
+    },
+    {
+     "zh": "兩個±符號相連，不是可獨立選成四點。",
+     "en": "The two ± signs are linked, not independent choices giving four points."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "設端點縱坐標為y₁、y₂。",
+     "en": "Let the endpoint ordinates be y₁,y₂."
+    },
+    {
+     "zh": "用縱坐標和及中點x坐標求乘積。",
+     "en": "Use their sum and the midpoint x-coordinate to obtain their product."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "弦線2x−y=3；端點(2±√7/2,1±√7)，符號相配。",
+     "en": "Chord line 2x−y=3; endpoints (2±√7/2,1±√7) with matching signs."
+    },
+    {
+     "zh": "兩個±符號相連，不是可獨立選成四點。",
+     "en": "The two ± signs are linked, not independent choices giving four points."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-conics-intersections-1",
+   "number": 14,
+   "lessonId": "conics-intersections",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "選出y²=4x及y=x的所有交點。\nA. $(4,4)$\nB. $(0,0)$\nC. $(0,0),(4,4)$\nD. $(0,0),(4,-4)$",
+    "en": "Choose all intersections of y²=4x and y=x.\nA. $(4,4)$\nB. $(0,0)$\nC. $(0,0),(4,4)$\nD. $(0,0),(4,-4)$"
+   },
+   "answer": {
+    "zh": "C. C。",
+    "en": "C. C."
+   },
+   "steps": [
+    {
+     "zh": "保留兩根。\n$x=0,4$",
+     "en": "Retain both roots.\n$x=0,4$"
+    },
+    {
+     "zh": "各自使用y=x。\n$(x,y)=(0,0),(4,4)$",
+     "en": "Use y=x for each.\n$(x,y)=(0,0),(4,4)$"
+    },
+    {
+     "zh": "交點是聯立方程的解，不只是消元式的解。",
+     "en": "An intersection is a solution of a system, not of just the eliminated equation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "分解x(x−4)=0。",
+     "en": "Factor x(x−4)=0."
+    },
+    {
+     "zh": "每點須滿足兩方程。",
+     "en": "Every point must satisfy both equations."
+    }
+   ]
+  },
+  {
+   "id": "diagnostic-conics-intersections-2",
+   "number": 15,
+   "lessonId": "conics-intersections",
+   "chapter": "s1-3",
+   "level": "foundation",
+   "role": "diagnostic",
+   "stem": {
+    "zh": "代入直線後得0x²+2x−4=0，會有多少個實交點？\nA. $0$\nB. $1$\nC. $2$\nD. $\\infty$",
+    "en": "After line substitution the equation is 0x²+2x−4=0. How many real intersections follow?\nA. $0$\nB. $1$\nC. $2$\nD. $\\infty$"
+   },
+   "answer": {
+    "zh": "B：一個交點；單憑此不能推出相切。",
+    "en": "B: one intersection; tangency does not follow from this alone."
+   },
+   "steps": [
+    {
+     "zh": "方程為一次。\n$x=2$",
+     "en": "The equation is linear.\n$x=2$"
+    },
+    {
+     "zh": "直線給一個對應縱坐標。",
+     "en": "A line gives one corresponding ordinate."
+    },
+    {
+     "zh": "判別式準則要求二次係數非零。",
+     "en": "The discriminant criterion requires a nonzero quadratic coefficient."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "先辨認實際次數。",
+     "en": "Identify the actual degree first."
+    },
+    {
+     "zh": "解2x−4=0。",
+     "en": "Solve 2x−4=0."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "圓錐曲線交點、弦與逆問題",
+    "en": "Conic intersections, chords and inverse problems"
+   },
+   "body": {
+    "zh": "保留所有根並代回原聯立式。",
+    "en": "Retain all roots and substitute them into the original system."
+   },
+   "steps": [
+    {
+     "zh": "只對真正二次方程使用判別式。",
+     "en": "Use the discriminant only for an actual quadratic."
+    },
+    {
+     "zh": "利用根和根積，避免不必要地逐一求端點。",
+     "en": "Use root sums and products without unnecessarily solving every endpoint."
+    }
+   ],
+   "notes": {
+    "zh": "把次數檢查寫在判別式之前，根後寫代回檢查。\n中點軌跡另留一格處理垂直弦及反向參數還原。",
+    "en": "Place degree check before discriminant, then back-substitution after roots.\nFor the midpoint locus, reserve a box for the vertical chord and the reverse parametrization."
+   }
+  },
+  {
+   "title": {
+    "zh": "診斷 · 14",
+    "en": "Diagnose · 14"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "分解x(x−4)=0。",
+    "en": "Factor x(x−4)=0."
+   },
+   "questionId": "diagnostic-conics-intersections-1"
+  },
+  {
+   "title": {
+    "zh": "診斷 · 15",
+    "en": "Diagnose · 15"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "先辨認實際次數。",
+    "en": "Identify the actual degree first."
+   },
+   "questionId": "diagnostic-conics-intersections-2"
+  },
+  {
+   "title": {
+    "zh": "預測與驗證",
+    "en": "Predict and check"
+   },
+   "body": {
+    "zh": "預測截距經過相切值時交點數如何改變。",
+    "en": "Predict intersection count as the line intercept passes its tangent values."
+   },
+   "steps": [
+    {
+     "zh": "模型列出實際二次式、判別式及中點，另提供垂直線模式。",
+     "en": "The model reports the actual quadratic, discriminant and midpoint, and offers a separate vertical-line mode."
+    }
+   ],
+   "notes": {
+    "zh": "先分解x(x−4)＝0，不先除法；逐點代入y＝x。",
+    "en": "Factor x(x−4)=0 before any division; check each point in y=x."
+   }
+  },
+  {
+   "title": {
+    "zh": "消元須注意可逆性",
+    "en": "Elimination preserves a system only when its operations are reversible"
+   },
+   "body": {
+    "zh": "中點題通常只需根和；逆向求弦題可能同時需要根和與根積。",
+    "en": "A midpoint question usually needs the sum of roots, while an inverse chord question may need both sum and product."
+   },
+   "steps": [
+    {
+     "zh": "代入直線後，先檢查次數再數根。真正二次式可用韋達求中點；斜率參數形式須另補垂直線。",
+     "en": "After substituting a line, inspect the degree before counting roots. For a genuine quadratic, Vieta provides the midpoint; a slope parametrization must restore vertical lines separately."
+    },
+    {
+     "zh": "把y＝mx＋b代入橢圓方程。\n$(4+9m^2)x^2+18mbx+9b^2-36=0$",
+     "en": "Substitute y=mx+b in the ellipse equation.\n$(4+9m^2)x^2+18mbx+9b^2-36=0$"
+    },
+    {
+     "zh": "有兩交點時，毋須逐一開根便可求平均。\n$x_M=-9mb/(4+9m^2)$",
+     "en": "For two intersections, average the roots without extracting them individually.\n$x_M=-9mb/(4+9m^2)$"
+    }
+   ],
+   "notes": {
+    "zh": "聯立式↔消元方程↔根的關係↔弦的幾何。",
+    "en": "System ↔ eliminated equation ↔ root relations ↔ chord geometry."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用範圍",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "$Ax^2+Bx+C=0,\\quad x_1+x_2=-B/A\\quad(A\\ne0)$",
+    "en": "$Ax^2+Bx+C=0,\\quad x_1+x_2=-B/A\\quad(A\\ne0)$"
+   },
+   "steps": [
+    {
+     "zh": "除以變量前須檢查零情況。",
+     "en": "Do not divide by a variable without checking its zero case."
+    },
+    {
+     "zh": "以判別式判相切，須假設二次係數非零。",
+     "en": "Tangency via a discriminant assumes a nonzero quadratic coefficient."
+    },
+    {
+     "zh": "軌跡推導須有必要性及充分性，並補遺漏參數情況。",
+     "en": "A locus derivation needs both necessity and sufficiency, including omitted parameter cases."
+    },
+    {
+     "zh": "把x²＝4x除以x會漏掉原點交點。",
+     "en": "Dividing x²=4x by x loses the intersection at the origin."
+    }
+   ],
+   "notes": {
+    "zh": "拋物線逆向弦題中，哪個資料決定斜率？",
+    "en": "Which datum determines the slope in the inverse-parabola chord problem?"
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "求 y = x 與 x² + y² = 8 的交點。",
+    "en": "Intersect y = x with x² + y² = 8."
+   },
+   "steps": [
+    {
+     "zh": "代入得 2x² = 8，交點為 (2,2)、(−2,−2)。",
+     "en": "Substitution gives 2x² = 8 and points (2,2), (−2,−2)."
+    },
+    {
+     "zh": "沿單位方向 (1,1)/√2，從圓心向兩側各走 √8。",
+     "en": "Move √8 from the centre along both senses of (1,1)/√2."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n代入得 2x² = 8，交點為 (2,2)、(−2,−2)。\n沿單位方向 (1,1)/√2，從圓心向兩側各走 √8。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nSubstitution gives 2x² = 8 and points (2,2), (−2,−2).\nMove √8 from the centre along both senses of (1,1)/√2."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "代入固定y坐標。",
+    "en": "Substitute the fixed y-coordinate."
+   },
+   "questionId": "skill-conics-intersections-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "代入y=x。",
+    "en": "Substitute y=x."
+   },
+   "questionId": "skill-conics-intersections-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "代入後須檢查首項係數。",
+    "en": "Keep the leading coefficient after substitution."
+   },
+   "questionId": "skill-conics-intersections-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "求 y = x 與 x² + y² = 8 的交點。\n只取正平方根仍可找齊交點。",
+    "en": "Intersect y = x with x² + y² = 8.\nTaking only the positive root finds all intersections."
+   },
+   "steps": [
+    {
+     "zh": "負方向還有另一個交點。",
+     "en": "The opposite direction gives the other point."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n負方向還有另一個交點。\n降次後有一實根，不能據此判相切。\n軌跡方程可能多出點，或漏掉垂直情況的一點。",
+    "en": "False\nThe opposite direction gives the other point.\nOne real root after degree loss does not establish tangency.\nA locus equation may include extra points or omit a vertical-case point."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 負方向還有另一個交點。",
+      "en": "Recheck the conditions. The opposite direction gives the other point."
+     },
+     {
+      "zh": "答對了。 負方向還有另一個交點。",
+      "en": "Correct. The opposite direction gives the other point."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "端點位於長軸。",
+    "en": "The endpoints are on the major axis."
+   },
+   "questionId": "skill-conics-intersections-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "y項已大於一。",
+    "en": "The y-term already exceeds one."
+   },
+   "questionId": "skill-conics-intersections-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "代入並整理成真正二次方程。",
+    "en": "Substitute and collect a genuine quadratic."
+   },
+   "questionId": "skill-conics-intersections-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "方程在(x,y)→(−x,−y)下不變。",
+    "en": "The equation is unchanged under (x,y)→(−x,−y)."
+   },
+   "questionId": "skill-conics-intersections-written-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "代入並保留參數b。",
+    "en": "Substitute and keep the parameter b."
+   },
+   "questionId": "skill-conics-intersections-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用二次根之和。",
+    "en": "Use the sum of quadratic roots."
+   },
+   "questionId": "skill-conics-intersections-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "右頂點為(3,0)。",
+    "en": "The right vertex is (3,0)."
+   },
+   "questionId": "skill-conics-intersections-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "端點有相反x坐標。",
+    "en": "The endpoints have opposite x-coordinates."
+   },
+   "questionId": "skill-conics-intersections-number-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "對y=mx+1用韋達求h、k。",
+    "en": "For y=mx+1 use Vieta to obtain h,k."
+   },
+   "questionId": "skill-conics-intersections-written-12"
+  },
+  {
+   "title": {
+    "zh": "變式",
+    "en": "Change the conditions"
+   },
+   "body": {
+    "zh": "選一割線並移至相切，解釋邊界上兩端點及中點為何重合。",
+    "en": "Choose a secant and move it to tangency; explain why the two endpoints and their midpoint coincide at the boundary."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "說出用Δ＝0判相切前須補的檢查。",
+    "en": "State the extra check needed before using Δ=0 as a tangency test."
+   }
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "設端點縱坐標為y₁、y₂。\n評核次數、完整保根、代回及雙向軌跡論證。示例：有限m涵蓋k>0；垂直弦補上(0,0)，完成中點軌跡。",
+    "en": "Let the endpoint ordinates be y₁,y₂.\nCredit degree, full root retention, back-substitution and a two-way locus argument. Sample: finite m covers k>0; the vertical chord supplies (0,0), completing the midpoint locus."
+   },
+   "questionId": "skill-conics-intersections-written-13"
+  }
+ ]
+}

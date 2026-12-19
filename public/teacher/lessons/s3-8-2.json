@@ -1,0 +1,948 @@
+{
+ "id": "s3-8-2",
+ "chapter": "s3-8",
+ "kind": "lesson",
+ "title": {
+  "zh": "一元線性回歸模型及其應用",
+  "en": "Linear regression and applications"
+ },
+ "path": "teaching/senior-math/lessons/s3-8-2/",
+ "count": 13,
+ "summary": {
+  "zh": "配適最小二乘直線，區分預測、殘差及外推。",
+  "en": "Fit a least-squares line and distinguish prediction, residual and extrapolation."
+ },
+ "questions": [
+  {
+   "id": "s3-8-2-example-1",
+   "number": 1,
+   "lessonId": "s3-8-2",
+   "chapter": "s3-8",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "求配適斜率。\n$S_{xx}=2,\\quad S_{xy}=4$",
+    "en": "Find the fitted slope.\n$S_{xx}=2,\\quad S_{xy}=4$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$b=4/2=2$",
+     "en": "Apply the stated relation and retain its conditions.\n$b=4/2=2$"
+    },
+    {
+     "zh": "分母為預測變量 x 的變異。",
+     "en": "The denominator is the variation in the predictor x."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$b=S_{xy}/S_{xx}$",
+     "en": "Use this intermediate relation.\n$b=S_{xy}/S_{xx}$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-2-example-2",
+   "number": 2,
+   "lessonId": "s3-8-2",
+   "chapter": "s3-8",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "x=−1、0、1；y=−t、0、t。求最小二乘斜率。\n$t=3$",
+    "en": "For x=−1,0,1 and y=−t,0,t, find the least-squares slope.\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_{xx}=2,\\quad S_{xy}=6$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_{xx}=2,\\quad S_{xy}=6$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$b=3$",
+     "en": "Apply the stated relation and retain its conditions.\n$b=3$"
+    },
+    {
+     "zh": "計算乘積時須保留配對次序。",
+     "en": "Preserve the paired order when calculating products."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\bar x=\\bar y=0$",
+     "en": "Use this intermediate relation.\n$\\bar x=\\bar y=0$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-2-example-3",
+   "number": 3,
+   "lessonId": "s3-8-2",
+   "chapter": "s3-8",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "x=−1、0、1；y=t、0、t。求回歸直線，並解釋其遺漏的模式。\n$t=4$",
+    "en": "For x=−1,0,1 and y=t,0,t, find the fitted line and explain what it misses.\n$t=4$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\hat y=8/3$",
+    "en": "The requested relation or conclusion is shown below.\n$\\hat y=8/3$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$b=0,\\quad a=8/3$",
+     "en": "Apply the stated relation and retain its conditions.\n$b=0,\\quad a=8/3$"
+    },
+    {
+     "zh": "零斜率遺漏 U 形關係，因此須連同散點圖檢視。",
+     "en": "The zero slope misses a U-shaped relation, so inspect the scatter as well as the line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_{xy}=0,\\quad \\bar y=2t/3$",
+     "en": "Use this intermediate relation.\n$S_{xy}=0,\\quad \\bar y=2t/3$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-8-2-number-4",
+   "number": 4,
+   "lessonId": "s3-8-2",
+   "chapter": "s3-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求配適斜率。\n$S_{xx}=2,\\quad S_{xy}=10$",
+    "en": "Find the fitted slope.\n$S_{xx}=2,\\quad S_{xy}=10$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$b=10/2=5$",
+     "en": "Apply the stated relation and retain its conditions.\n$b=10/2=5$"
+    },
+    {
+     "zh": "分母為預測變量 x 的變異。",
+     "en": "The denominator is the variation in the predictor x."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$b=S_{xy}/S_{xx}$",
+     "en": "Use this intermediate relation.\n$b=S_{xy}/S_{xx}$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-2-number-5",
+   "number": 5,
+   "lessonId": "s3-8-2",
+   "chapter": "s3-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求截距。\n$\\bar x=2,\\quad\\bar y=15,\\quad b=6$",
+    "en": "Find the intercept.\n$\\bar x=2,\\quad\\bar y=15,\\quad b=6$"
+   },
+   "answer": {
+    "zh": "所求值為 3。",
+    "en": "The requested value is 3."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$a=15-2(6)=3$",
+     "en": "Apply the stated relation and retain its conditions.\n$a=15-2(6)=3$"
+    },
+    {
+     "zh": "配適直線通過數據中心點。",
+     "en": "The fitted line passes through the data centroid."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$a=\\bar y-b\\bar x$",
+     "en": "Use this intermediate relation.\n$a=\\bar y-b\\bar x$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-2-number-6",
+   "number": 6,
+   "lessonId": "s3-8-2",
+   "chapter": "s3-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "用配適直線預測 x=2 時的 y。\n$\\hat y=3+7x$",
+    "en": "Use the fitted line to predict y at x=2.\n$\\hat y=3+7x$"
+   },
+   "answer": {
+    "zh": "所求值為 17。",
+    "en": "The requested value is 17."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\hat y=17$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\hat y=17$"
+    },
+    {
+     "zh": "這是配適預測值，不是觀察結果。",
+     "en": "This is a fitted prediction rather than the observed response."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\hat y(2)=3+2t$",
+     "en": "Use this intermediate relation.\n$\\hat y(2)=3+2t$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-2-number-7",
+   "number": 7,
+   "lessonId": "s3-8-2",
+   "chapter": "s3-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "x=2 時觀察 y=2t+5，回歸式 ŷ=3+tx。求殘差。\n$t=8$",
+    "en": "An observation at x=2 has y=2t+5. Find its residual under ŷ=3+tx.\n$t=8$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$e=21-(19)=2$",
+     "en": "Apply the stated relation and retain its conditions.\n$e=21-(19)=2$"
+    },
+    {
+     "zh": "正殘差表示觀察點在配適直線上方。",
+     "en": "A positive residual means the observation is above the fitted line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$e=y-\\hat y$",
+     "en": "Use this intermediate relation.\n$e=y-\\hat y$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-2-number-8",
+   "number": 8,
+   "lessonId": "s3-8-2",
+   "chapter": "s3-8",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "x=2 時觀察 y=2t+5，回歸式 ŷ=3+tx。求殘差。\n$t=9$",
+    "en": "An observation at x=2 has y=2t+5. Find its residual under ŷ=3+tx.\n$t=9$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$e=23-(21)=2$",
+     "en": "Apply the stated relation and retain its conditions.\n$e=23-(21)=2$"
+    },
+    {
+     "zh": "正殘差表示觀察點在配適直線上方。",
+     "en": "A positive residual means the observation is above the fitted line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$e=y-\\hat y$",
+     "en": "Use this intermediate relation.\n$e=y-\\hat y$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-2-number-9",
+   "number": 9,
+   "lessonId": "s3-8-2",
+   "chapter": "s3-8",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "x=−1、0、1；y=−t、0、t。求最小二乘斜率。\n$t=10$",
+    "en": "For x=−1,0,1 and y=−t,0,t, find the least-squares slope.\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求值為 10。",
+    "en": "The requested value is 10."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_{xx}=2,\\quad S_{xy}=20$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_{xx}=2,\\quad S_{xy}=20$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$b=10$",
+     "en": "Apply the stated relation and retain its conditions.\n$b=10$"
+    },
+    {
+     "zh": "計算乘積時須保留配對次序。",
+     "en": "Preserve the paired order when calculating products."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\bar x=\\bar y=0$",
+     "en": "Use this intermediate relation.\n$\\bar x=\\bar y=0$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-2-written-10",
+   "number": 10,
+   "lessonId": "s3-8-2",
+   "chapter": "s3-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "數據只在0≤x≤t內觀察。評估 x=10t 的預測。\n$t=11$",
+    "en": "Data were observed only for 0≤x≤t. Assess a prediction at x=10t.\n$t=11$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{extrapolation requires additional justification}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{extrapolation requires additional justification}$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$110>11$",
+     "en": "Apply the stated relation and retain its conditions.\n$110>11$"
+    },
+    {
+     "zh": "樣本範圍內配適良好，不能驗證遠距外推。",
+     "en": "A good fit inside the sample range does not verify a far-out extrapolation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "比較目標 x 與觀察區間。",
+     "en": "Compare the target x with the observed interval."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-8-2-written-11",
+   "number": 11,
+   "lessonId": "s3-8-2",
+   "chapter": "s3-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "x=−1、0、1；y=t、0、t。求回歸直線，並解釋其遺漏的模式。\n$t=12$",
+    "en": "For x=−1,0,1 and y=t,0,t, find the fitted line and explain what it misses.\n$t=12$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\hat y=24/3$",
+    "en": "The requested relation or conclusion is shown below.\n$\\hat y=24/3$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$b=0,\\quad a=24/3$",
+     "en": "Apply the stated relation and retain its conditions.\n$b=0,\\quad a=24/3$"
+    },
+    {
+     "zh": "零斜率遺漏 U 形關係，因此須連同散點圖檢視。",
+     "en": "The zero slope misses a U-shaped relation, so inspect the scatter as well as the line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_{xy}=0,\\quad \\bar y=2t/3$",
+     "en": "Use this intermediate relation.\n$S_{xy}=0,\\quad \\bar y=2t/3$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-8-2-written-12",
+   "number": 12,
+   "lessonId": "s3-8-2",
+   "chapter": "s3-8",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "數據只在0≤x≤t內觀察。評估 x=10t 的預測。\n$t=13$",
+    "en": "Data were observed only for 0≤x≤t. Assess a prediction at x=10t.\n$t=13$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{extrapolation requires additional justification}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{extrapolation requires additional justification}$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$130>13$",
+     "en": "Apply the stated relation and retain its conditions.\n$130>13$"
+    },
+    {
+     "zh": "樣本範圍內配適良好，不能驗證遠距外推。",
+     "en": "A good fit inside the sample range does not verify a far-out extrapolation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "比較目標 x 與觀察區間。",
+     "en": "Compare the target x with the observed interval."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-8-2-written-13",
+   "number": 13,
+   "lessonId": "s3-8-2",
+   "chapter": "s3-8",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "x=−1、0、1；y=t、0、t。求回歸直線，並解釋其遺漏的模式。\n$t=14$",
+    "en": "For x=−1,0,1 and y=t,0,t, find the fitted line and explain what it misses.\n$t=14$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\hat y=28/3$",
+    "en": "The requested relation or conclusion is shown below.\n$\\hat y=28/3$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$b=0,\\quad a=28/3$",
+     "en": "Apply the stated relation and retain its conditions.\n$b=0,\\quad a=28/3$"
+    },
+    {
+     "zh": "零斜率遺漏 U 形關係，因此須連同散點圖檢視。",
+     "en": "The zero slope misses a U-shaped relation, so inspect the scatter as well as the line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_{xy}=0,\\quad \\bar y=2t/3$",
+     "en": "Use this intermediate relation.\n$S_{xy}=0,\\quad \\bar y=2t/3$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "一元線性回歸模型及其應用",
+    "en": "Linear regression and applications"
+   },
+   "body": {
+    "zh": "配適最小二乘直線，區分預測、殘差及外推。",
+    "en": "Fit a least-squares line and distinguish prediction, residual and extrapolation."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：配適最小二乘直線，區分預測、殘差及外推。\n適用條件：Sxx>0；超出觀察 x 範圍的外推須另作論證，預測不是確定結果。",
+    "en": "Defining relation: Fit a least-squares line and distinguish prediction, residual and extrapolation.\nConditions: Sxx>0; extrapolation beyond observed x needs separate justification and predictions are not certain outcomes."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "配適最小二乘直線，區分預測、殘差及外推。",
+    "en": "Fit a least-squares line and distinguish prediction, residual and extrapolation."
+   },
+   "steps": [
+    {
+     "zh": "$\\hat y=a+bx;\\quad b=S_{xy}/S_{xx};\\quad a=\\bar y-b\\bar x$",
+     "en": "$\\hat y=a+bx;\\quad b=S_{xy}/S_{xx};\\quad a=\\bar y-b\\bar x$"
+    }
+   ],
+   "notes": {
+    "zh": "殘差為觀察值減預測值，不是相反。",
+    "en": "Residual means observed minus predicted, not the reverse."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "Sxx>0；超出觀察 x 範圍的外推須另作論證，預測不是確定結果。",
+    "en": "Sxx>0; extrapolation beyond observed x needs separate justification and predictions are not certain outcomes."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "殘差為觀察值減預測值，不是相反。",
+    "en": "Residual means observed minus predicted, not the reverse."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "直線 y = 2x + 1 擬合數據，觀察點為 (3,9)。求殘差。",
+    "en": "The fit is y = 2x + 1. Find the residual at observation (3,9)."
+   },
+   "steps": [
+    {
+     "zh": "預測為 7，實測減預測為 2。",
+     "en": "The prediction is 7, so observed minus fitted is 2."
+    },
+    {
+     "zh": "在同一 x 位置，由直線向上 2 個單位到達觀察點。",
+     "en": "At the same x, move 2 units up from the line to the observation."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n預測為 7，實測減預測為 2。\n在同一 x 位置，由直線向上 2 個單位到達觀察點。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe prediction is 7, so observed minus fitted is 2.\nAt the same x, move 2 units up from the line to the observation."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-2-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-2-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-2-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "直線 y = 2x + 1 擬合數據，觀察點為 (3,9)。求殘差。\n殘差是到直線的垂直最短距離。",
+    "en": "The fit is y = 2x + 1. Find the residual at observation (3,9).\nA residual is the shortest perpendicular distance to the line."
+   },
+   "steps": [
+    {
+     "zh": "普通最小二乘的殘差沿 y 方向計算，並保留正負號。",
+     "en": "Ordinary least-squares residuals are signed vertical differences."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n普通最小二乘的殘差沿 y 方向計算，並保留正負號。\n殘差為觀察值減預測值，不是相反。",
+    "en": "False\nOrdinary least-squares residuals are signed vertical differences.\nResidual means observed minus predicted, not the reverse."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 普通最小二乘的殘差沿 y 方向計算，並保留正負號。",
+      "en": "Recheck the conditions. Ordinary least-squares residuals are signed vertical differences."
+     },
+     {
+      "zh": "答對了。 普通最小二乘的殘差沿 y 方向計算，並保留正負號。",
+      "en": "Correct. Ordinary least-squares residuals are signed vertical differences."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-2-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-2-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-2-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-2-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-2-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-2-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-2-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-2-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-2-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Use the paired-data summaries, preserving which observations belong together.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s3-8-2-written-13"
+  }
+ ]
+}

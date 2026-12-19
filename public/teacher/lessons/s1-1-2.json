@@ -1,0 +1,962 @@
+{
+ "id": "s1-1-2",
+ "chapter": "s1-1",
+ "kind": "lesson",
+ "title": {
+  "zh": "空間向量基本定理",
+  "en": "The fundamental theorem of space vectors"
+ },
+ "path": "teaching/senior-math/lessons/s1-1-2/",
+ "count": 13,
+ "summary": {
+  "zh": "辨認基底，運用向量座標的唯一性及仿射組合。",
+  "en": "Recognise a basis and use unique vector coordinates and affine combinations."
+ },
+ "questions": [
+  {
+   "id": "s1-1-2-example-1",
+   "number": 1,
+   "lessonId": "s1-1-2",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "在標準基底中，求 e3 的係數。\n$v=2e_1-e_2+2e_3$",
+    "en": "In the standard basis, find the coefficient of e3.\n$v=2e_1-e_2+2e_3$"
+   },
+   "answer": {
+    "zh": "所求值為 2。",
+    "en": "The requested value is 2."
+   },
+   "steps": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(x,y,z)=(2,-1,2)$",
+     "en": "Apply the stated relation and retain its conditions.\n$(x,y,z)=(2,-1,2)$"
+    },
+    {
+     "zh": "基底係數是相對該基底的座標。",
+     "en": "A basis coefficient is a coordinate relative to that basis."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "使用此中間關係式。\n$v=(x,y,z)$",
+     "en": "Use this intermediate relation.\n$v=(x,y,z)$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-2-example-2",
+   "number": 2,
+   "lessonId": "s1-1-2",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "P=αA+βB+γC 為仿射組合，α=1/(t+1)、β=1/2。求 γ。\n$t=3$",
+    "en": "P=αA+βB+γC is affine, α=1/(t+1), β=1/2. Find γ.\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求值為 0.25。",
+    "en": "The requested value is 0.25."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\gamma=1-1/4-1/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\gamma=1-1/4-1/2$"
+    },
+    {
+     "zh": "仿射權重之和為一。",
+     "en": "Affine weights sum to one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$α+β+γ=1$",
+     "en": "Use this intermediate relation.\n$α+β+γ=1$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-2-example-3",
+   "number": 3,
+   "lessonId": "s1-1-2",
+   "chapter": "s1-1",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "說明這三個向量為何不能給出唯一係數。\n$e_1=(1,0,0), e_2=(0,1,0), e_3=(4,1,0)$",
+    "en": "Explain why these three vectors do not give unique coefficients.\n$e_1=(1,0,0), e_2=(0,1,0), e_3=(4,1,0)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$e_3=4e_1+e_2$",
+    "en": "The requested relation or conclusion is shown below.\n$e_3=4e_1+e_2$"
+   },
+   "steps": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(4,1,0)=4(1,0,0)+(0,1,0)$",
+     "en": "Apply the stated relation and retain its conditions.\n$(4,1,0)=4(1,0,0)+(0,1,0)$"
+    },
+    {
+     "zh": "相依的三向量容許不止一種表示。",
+     "en": "The dependent triple permits more than one representation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "使用此中間關係式。\n$e_3=te_1+e_2$",
+     "en": "Use this intermediate relation.\n$e_3=te_1+e_2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-1-2-number-4",
+   "number": 4,
+   "lessonId": "s1-1-2",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "在標準基底中，求 e3 的係數。\n$v=2e_1-e_2+5e_3$",
+    "en": "In the standard basis, find the coefficient of e3.\n$v=2e_1-e_2+5e_3$"
+   },
+   "answer": {
+    "zh": "所求值為 5。",
+    "en": "The requested value is 5."
+   },
+   "steps": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(x,y,z)=(2,-1,5)$",
+     "en": "Apply the stated relation and retain its conditions.\n$(x,y,z)=(2,-1,5)$"
+    },
+    {
+     "zh": "基底係數是相對該基底的座標。",
+     "en": "A basis coefficient is a coordinate relative to that basis."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "使用此中間關係式。\n$v=(x,y,z)$",
+     "en": "Use this intermediate relation.\n$v=(x,y,z)$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-2-number-5",
+   "number": 5,
+   "lessonId": "s1-1-2",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "當 e1=(1,0,0)、e2=(1,1,0)、e3=(0,0,1) 時，求 v 的 e1 係數。\n$v=(8,2,3)$",
+    "en": "Find the coefficient of e1 when e1=(1,0,0), e2=(1,1,0), e3=(0,0,1).\n$v=(8,2,3)$"
+   },
+   "answer": {
+    "zh": "所求值為 6。",
+    "en": "The requested value is 6."
+   },
+   "steps": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=2,\\quad z=3,\\quad x=8-2=6$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=2,\\quad z=3,\\quad x=8-2=6$"
+    },
+    {
+     "zh": "幾何向量不變，換基底仍會改變其係數。",
+     "en": "Changing the basis changes coefficients even when the geometric vector is unchanged."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "使用此中間關係式。\n$(x+y,y,z)=v$",
+     "en": "Use this intermediate relation.\n$(x+y,y,z)=v$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-2-written-6",
+   "number": 6,
+   "lessonId": "s1-1-2",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "written",
+   "stem": {
+    "zh": "判斷 e1、e2、e3 是否為基底。\n$e_1=(1,0,0),\\ e_2=(0,1,0),\\ e_3=(7,2,0)$",
+    "en": "Decide whether e1,e2,e3 form a basis.\n$e_1=(1,0,0),\\ e_2=(0,1,0),\\ e_3=(7,2,0)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$e_3=7e_1+2e_2$",
+    "en": "The requested relation or conclusion is shown below.\n$e_3=7e_1+2e_2$"
+   },
+   "steps": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$e_3=7e_1+2e_2$",
+     "en": "Apply the stated relation and retain its conditions.\n$e_3=7e_1+2e_2$"
+    },
+    {
+     "zh": "它們只張成一個平面，不能表示 (0,0,1)。",
+     "en": "They span only a plane and cannot represent (0,0,1)."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "所有第三分量均為零。",
+     "en": "All third components are zero."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-1-2-number-7",
+   "number": 7,
+   "lessonId": "s1-1-2",
+   "chapter": "s1-1",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "求 λ，使第三向量位於前兩向量張成的平面。\n$a=(1,0,0),\\ b=(0,1,0),\\ c=(8,2,\\lambda)$",
+    "en": "Find λ so that the third vector lies in the plane spanned by the first two.\n$a=(1,0,0),\\ b=(0,1,0),\\ c=(8,2,\\lambda)$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$c=(x,y,0)\\Rightarrow\\lambda=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$c=(x,y,0)\\Rightarrow\\lambda=0$"
+    },
+    {
+     "zh": "a、b 張成的平面之第三座標為零。",
+     "en": "The plane spanned by a and b has zero third coordinate."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "使用此中間關係式。\n$c=xa+yb$",
+     "en": "Use this intermediate relation.\n$c=xa+yb$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-2-number-8",
+   "number": 8,
+   "lessonId": "s1-1-2",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "求 λ，使第三向量位於前兩向量張成的平面。\n$a=(1,0,0),\\ b=(0,1,0),\\ c=(9,2,\\lambda)$",
+    "en": "Find λ so that the third vector lies in the plane spanned by the first two.\n$a=(1,0,0),\\ b=(0,1,0),\\ c=(9,2,\\lambda)$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$c=(x,y,0)\\Rightarrow\\lambda=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$c=(x,y,0)\\Rightarrow\\lambda=0$"
+    },
+    {
+     "zh": "a、b 張成的平面之第三座標為零。",
+     "en": "The plane spanned by a and b has zero third coordinate."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "使用此中間關係式。\n$c=xa+yb$",
+     "en": "Use this intermediate relation.\n$c=xa+yb$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-2-number-9",
+   "number": 9,
+   "lessonId": "s1-1-2",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "P=αA+βB+γC 為仿射組合，α=1/(t+1)、β=1/2。求 γ。\n$t=10$",
+    "en": "P=αA+βB+γC is affine, α=1/(t+1), β=1/2. Find γ.\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求值為 0.409090909091。",
+    "en": "The requested value is 0.409090909091."
+   },
+   "steps": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\gamma=1-1/11-1/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\gamma=1-1/11-1/2$"
+    },
+    {
+     "zh": "仿射權重之和為一。",
+     "en": "Affine weights sum to one."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "把幾何條件轉成座標方程。",
+     "en": "Translate the geometric condition into a coordinate equation."
+    },
+    {
+     "zh": "使用此中間關係式。\n$α+β+γ=1$",
+     "en": "Use this intermediate relation.\n$α+β+γ=1$"
+    }
+   ]
+  },
+  {
+   "id": "s1-1-2-written-10",
+   "number": 10,
+   "lessonId": "s1-1-2",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "用所給基底表示 v。\n$e_1=(1,1,0),\\ e_2=(1,-1,0),\\ e_3=(0,0,1),\\ v=(22,2,3)$",
+    "en": "Find the representation of v in the given basis.\n$e_1=(1,1,0),\\ e_2=(1,-1,0),\\ e_3=(0,0,1),\\ v=(22,2,3)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$v=12e_1+10e_2+3e_3$",
+    "en": "The requested relation or conclusion is shown below.\n$v=12e_1+10e_2+3e_3$"
+   },
+   "steps": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2x=24\\Rightarrow x=12$",
+     "en": "Apply the stated relation and retain its conditions.\n$2x=24\\Rightarrow x=12$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=10,\\quad z=3$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=10,\\quad z=3$"
+    },
+    {
+     "zh": "聯立分量方程求解；獨立性保證表示唯一。",
+     "en": "Solve the simultaneous component equations; uniqueness follows from independence."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x+y=2t,\\quad x-y=2$",
+     "en": "Use this intermediate relation.\n$x+y=2t,\\quad x-y=2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-1-2-written-11",
+   "number": 11,
+   "lessonId": "s1-1-2",
+   "chapter": "s1-1",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "說明這三個向量為何不能給出唯一係數。\n$e_1=(1,0,0), e_2=(0,1,0), e_3=(12,1,0)$",
+    "en": "Explain why these three vectors do not give unique coefficients.\n$e_1=(1,0,0), e_2=(0,1,0), e_3=(12,1,0)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$e_3=12e_1+e_2$",
+    "en": "The requested relation or conclusion is shown below.\n$e_3=12e_1+e_2$"
+   },
+   "steps": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(12,1,0)=12(1,0,0)+(0,1,0)$",
+     "en": "Apply the stated relation and retain its conditions.\n$(12,1,0)=12(1,0,0)+(0,1,0)$"
+    },
+    {
+     "zh": "相依的三向量容許不止一種表示。",
+     "en": "The dependent triple permits more than one representation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "使用此中間關係式。\n$e_3=te_1+e_2$",
+     "en": "Use this intermediate relation.\n$e_3=te_1+e_2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-1-2-written-12",
+   "number": 12,
+   "lessonId": "s1-1-2",
+   "chapter": "s1-1",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "用所給基底表示 v。\n$e_1=(1,1,0),\\ e_2=(1,-1,0),\\ e_3=(0,0,1),\\ v=(26,2,3)$",
+    "en": "Find the representation of v in the given basis.\n$e_1=(1,1,0),\\ e_2=(1,-1,0),\\ e_3=(0,0,1),\\ v=(26,2,3)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$v=14e_1+12e_2+3e_3$",
+    "en": "The requested relation or conclusion is shown below.\n$v=14e_1+12e_2+3e_3$"
+   },
+   "steps": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$2x=28\\Rightarrow x=14$",
+     "en": "Apply the stated relation and retain its conditions.\n$2x=28\\Rightarrow x=14$"
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$y=12,\\quad z=3$",
+     "en": "Apply the stated relation and retain its conditions.\n$y=12,\\quad z=3$"
+    },
+    {
+     "zh": "聯立分量方程求解；獨立性保證表示唯一。",
+     "en": "Solve the simultaneous component equations; uniqueness follows from independence."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "使用此中間關係式。\n$x+y=2t,\\quad x-y=2$",
+     "en": "Use this intermediate relation.\n$x+y=2t,\\quad x-y=2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s1-1-2-written-13",
+   "number": 13,
+   "lessonId": "s1-1-2",
+   "chapter": "s1-1",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "說明這三個向量為何不能給出唯一係數。\n$e_1=(1,0,0), e_2=(0,1,0), e_3=(14,1,0)$",
+    "en": "Explain why these three vectors do not give unique coefficients.\n$e_1=(1,0,0), e_2=(0,1,0), e_3=(14,1,0)$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$e_3=14e_1+e_2$",
+    "en": "The requested relation or conclusion is shown below.\n$e_3=14e_1+e_2$"
+   },
+   "steps": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$(14,1,0)=14(1,0,0)+(0,1,0)$",
+     "en": "Apply the stated relation and retain its conditions.\n$(14,1,0)=14(1,0,0)+(0,1,0)$"
+    },
+    {
+     "zh": "相依的三向量容許不止一種表示。",
+     "en": "The dependent triple permits more than one representation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用向量分量及分配律。",
+     "en": "Use vector components and the distributive laws."
+    },
+    {
+     "zh": "使用此中間關係式。\n$e_3=te_1+e_2$",
+     "en": "Use this intermediate relation.\n$e_3=te_1+e_2$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "空間向量基本定理",
+    "en": "The fundamental theorem of space vectors"
+   },
+   "body": {
+    "zh": "辨認基底，運用向量座標的唯一性及仿射組合。",
+    "en": "Recognise a basis and use unique vector coordinates and affine combinations."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "基底：三個不共面的向量可唯一表示空間中的每個向量。\n獨立性與仿射點：基底必須線性獨立；用平面上的點作仿射組合時，權重之和須為一。",
+    "en": "Basis: Three noncoplanar vectors span space uniquely.\nIndependence and affine points: A basis must be independent. Weights representing a point in a plane sum to one."
+   }
+  },
+  {
+   "title": {
+    "zh": "基底",
+    "en": "Basis"
+   },
+   "body": {
+    "zh": "三個不共面的向量可唯一表示空間中的每個向量。",
+    "en": "Three noncoplanar vectors span space uniquely."
+   },
+   "steps": [
+    {
+     "zh": "$v=xe_1+ye_2+ze_3$",
+     "en": "$v=xe_1+ye_2+ze_3$"
+    }
+   ],
+   "notes": {
+    "zh": "不是任意三個向量都能組成基底。",
+    "en": "Three vectors are not automatically a basis merely because there are three of them."
+   }
+  },
+  {
+   "title": {
+    "zh": "獨立性與仿射點",
+    "en": "Independence and affine points"
+   },
+   "body": {
+    "zh": "基底必須線性獨立；用平面上的點作仿射組合時，權重之和須為一。",
+    "en": "A basis must be independent. Weights representing a point in a plane sum to one."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "不是任意三個向量都能組成基底。",
+    "en": "Three vectors are not automatically a basis merely because there are three of them."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "向量 (1,0,0)、(0,1,0)、(1,1,0) 能作空間基底嗎？",
+    "en": "Do (1,0,0), (0,1,0), (1,1,0) form a basis of space?"
+   },
+   "steps": [
+    {
+     "zh": "第三個是首兩個的和，三者線性相關。",
+     "en": "The third is the sum of the first two. They are dependent."
+    },
+    {
+     "zh": "任何組合的第三分量都是 0，不能表示 (0,0,1)。",
+     "en": "All combinations have last coordinate 0 and miss (0,0,1)."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n第三個是首兩個的和，三者線性相關。\n任何組合的第三分量都是 0，不能表示 (0,0,1)。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nThe third is the sum of the first two. They are dependent.\nAll combinations have last coordinate 0 and miss (0,0,1)."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量分量及分配律。",
+    "en": "Use vector components and the distributive laws."
+   },
+   "questionId": "s1-1-2-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-1-2-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量分量及分配律。",
+    "en": "Use vector components and the distributive laws."
+   },
+   "questionId": "s1-1-2-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "向量 (1,0,0)、(0,1,0)、(1,1,0) 能作空間基底嗎？\n第三個改成 (1,1,1) 就可以。",
+    "en": "Do (1,0,0), (0,1,0), (1,1,0) form a basis of space?\nChanging the third to (1,1,1) works."
+   },
+   "steps": [
+    {
+     "zh": "減去首兩個便得第三個坐標單位向量。",
+     "en": "Subtract the first two to recover the third unit vector."
+    }
+   ],
+   "notes": {
+    "zh": "成立\n減去首兩個便得第三個坐標單位向量。\n不是任意三個向量都能組成基底。",
+    "en": "True\nSubtract the first two to recover the third unit vector.\nThree vectors are not automatically a basis merely because there are three of them."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 0,
+    "feedback": [
+     {
+      "zh": "答對了。 減去首兩個便得第三個坐標單位向量。",
+      "en": "Correct. Subtract the first two to recover the third unit vector."
+     },
+     {
+      "zh": "再檢查條件。 減去首兩個便得第三個坐標單位向量。",
+      "en": "Recheck the conditions. Subtract the first two to recover the third unit vector."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量分量及分配律。",
+    "en": "Use vector components and the distributive laws."
+   },
+   "questionId": "s1-1-2-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量分量及分配律。",
+    "en": "Use vector components and the distributive laws."
+   },
+   "questionId": "s1-1-2-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量分量及分配律。",
+    "en": "Use vector components and the distributive laws."
+   },
+   "questionId": "s1-1-2-written-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量分量及分配律。",
+    "en": "Use vector components and the distributive laws."
+   },
+   "questionId": "s1-1-2-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量分量及分配律。",
+    "en": "Use vector components and the distributive laws."
+   },
+   "questionId": "s1-1-2-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "把幾何條件轉成座標方程。",
+    "en": "Translate the geometric condition into a coordinate equation."
+   },
+   "questionId": "s1-1-2-number-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量分量及分配律。",
+    "en": "Use vector components and the distributive laws."
+   },
+   "questionId": "s1-1-2-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量分量及分配律。",
+    "en": "Use vector components and the distributive laws."
+   },
+   "questionId": "s1-1-2-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量分量及分配律。",
+    "en": "Use vector components and the distributive laws."
+   },
+   "questionId": "s1-1-2-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用向量分量及分配律。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Use vector components and the distributive laws.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s1-1-2-written-13"
+  }
+ ]
+}

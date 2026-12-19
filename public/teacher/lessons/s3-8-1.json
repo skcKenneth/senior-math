@@ -1,0 +1,968 @@
+{
+ "id": "s3-8-1",
+ "chapter": "s3-8",
+ "kind": "lesson",
+ "title": {
+  "zh": "成對數據的統計相關性",
+  "en": "Correlation of paired data"
+ },
+ "path": "teaching/senior-math/lessons/s3-8-1/",
+ "count": 13,
+ "summary": {
+  "zh": "解釋散點模式，從中心化配對摘要計算相關係數。",
+  "en": "Interpret scatter patterns and compute a correlation from centered paired summaries."
+ },
+ "questions": [
+  {
+   "id": "s3-8-1-example-1",
+   "number": 1,
+   "lessonId": "s3-8-1",
+   "chapter": "s3-8",
+   "level": "foundation",
+   "role": "example",
+   "stem": {
+    "zh": "由中心化摘要求 r。\n$S_{xx}=4,\\quad S_{yy}=4,\\quad S_{xy}=2$",
+    "en": "Find r from centered summaries.\n$S_{xx}=4,\\quad S_{yy}=4,\\quad S_{xy}=2$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r=2/(4)=1/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$r=2/(4)=1/2$"
+    },
+    {
+     "zh": "分母尺度使用正平方根。",
+     "en": "The positive square root gives the denominator scale."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$r=S_{xy}/\\sqrt{S_{xx}S_{yy}}$",
+     "en": "Use this intermediate relation.\n$r=S_{xy}/\\sqrt{S_{xx}S_{yy}}$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-1-example-2",
+   "number": 2,
+   "lessonId": "s3-8-1",
+   "chapter": "s3-8",
+   "level": "standard",
+   "role": "example",
+   "stem": {
+    "zh": "說明把所有 y 值加 t 是否改變 r。\n$t=3$",
+    "en": "Explain whether adding t to all y-values changes r.\n$t=3$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$r\\text{ unchanged}$",
+    "en": "The requested relation or conclusion is shown below.\n$r\\text{ unchanged}$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_{xy},S_{yy}\\text{ unchanged}$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_{xy},S_{yy}\\text{ unchanged}$"
+    },
+    {
+     "zh": "平移不改變中心偏差，因此不改變相關。",
+     "en": "Correlation is invariant under translation because centered deviations are unchanged."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$(y_i+t)-(\\bar y+t)=y_i-\\bar y$",
+     "en": "Use this intermediate relation.\n$(y_i+t)-(\\bar y+t)=y_i-\\bar y$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-8-1-example-3",
+   "number": 3,
+   "lessonId": "s3-8-1",
+   "chapter": "s3-8",
+   "level": "extension",
+   "role": "example",
+   "stem": {
+    "zh": "全部 x 值均為 t 時，可計算皮爾遜 r 嗎？說明。\n$x_i=4$",
+    "en": "Can Pearson r be computed when all x-values equal t? Explain.\n$x_i=4$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$r\\text{ undefined}$",
+    "en": "The requested relation or conclusion is shown below.\n$r\\text{ undefined}$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r=S_{xy}/\\sqrt{0\\cdot S_{yy}}$",
+     "en": "Apply the stated relation and retain its conditions.\n$r=S_{xy}/\\sqrt{0\\cdot S_{yy}}$"
+    },
+    {
+     "zh": "常數變量沒有變異，不能用來衡量線性相關。",
+     "en": "A constant variable has no variation against which to measure linear correlation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_{xx}=0$",
+     "en": "Use this intermediate relation.\n$S_{xx}=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-8-1-number-4",
+   "number": 4,
+   "lessonId": "s3-8-1",
+   "chapter": "s3-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "由中心化摘要求 r。\n$S_{xx}=4,\\quad S_{yy}=25,\\quad S_{xy}=5$",
+    "en": "Find r from centered summaries.\n$S_{xx}=4,\\quad S_{yy}=25,\\quad S_{xy}=5$"
+   },
+   "answer": {
+    "zh": "所求值為 0.5。",
+    "en": "The requested value is 0.5."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r=5/(10)=1/2$",
+     "en": "Apply the stated relation and retain its conditions.\n$r=5/(10)=1/2$"
+    },
+    {
+     "zh": "分母尺度使用正平方根。",
+     "en": "The positive square root gives the denominator scale."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$r=S_{xy}/\\sqrt{S_{xx}S_{yy}}$",
+     "en": "Use this intermediate relation.\n$r=S_{xy}/\\sqrt{S_{xx}S_{yy}}$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-1-number-5",
+   "number": 5,
+   "lessonId": "s3-8-1",
+   "chapter": "s3-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "若 y=tx+2 且 x 並非常數，求 r。\n$t=6$",
+    "en": "Find r when y=tx+2 and x varies.\n$t=6$"
+   },
+   "answer": {
+    "zh": "所求值為 1。",
+    "en": "The requested value is 1."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r=t/|t|=1$",
+     "en": "Apply the stated relation and retain its conditions.\n$r=t/|t|=1$"
+    },
+    {
+     "zh": "正斜率給出完全正線性相關。",
+     "en": "The positive slope gives perfect positive linear correlation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_{xy}=tS_{xx};\\quad S_{yy}=t^2S_{xx}$",
+     "en": "Use this intermediate relation.\n$S_{xy}=tS_{xx};\\quad S_{yy}=t^2S_{xx}$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-1-number-6",
+   "number": 6,
+   "lessonId": "s3-8-1",
+   "chapter": "s3-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "若 y=−tx+2 且 x 並非常數，求 r。\n$t=7$",
+    "en": "Find r when y=−tx+2 and x varies.\n$t=7$"
+   },
+   "answer": {
+    "zh": "所求值為 -1。",
+    "en": "The requested value is -1."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r=-1$",
+     "en": "Apply the stated relation and retain its conditions.\n$r=-1$"
+    },
+    {
+     "zh": "相關係數記錄方向，不只是接近直線的程度。",
+     "en": "Correlation records direction, not just closeness to a line."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_{xy}=-tS_{xx}$",
+     "en": "Use this intermediate relation.\n$S_{xy}=-tS_{xx}$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-1-number-7",
+   "number": 7,
+   "lessonId": "s3-8-1",
+   "chapter": "s3-8",
+   "level": "foundation",
+   "role": "number",
+   "stem": {
+    "zh": "配對數據 (−1,t)、(0,0)、(1,t)，求 Sxy。\n$t=8$",
+    "en": "For pairs (−1,t),(0,0),(1,t), find Sxy.\n$t=8$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_{xy}=-1(8-16/3)+1(8-16/3)=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_{xy}=-1(8-16/3)+1(8-16/3)=0$"
+    },
+    {
+     "zh": "即使模式是非線性的，對稱性仍使中心乘積相消。",
+     "en": "Symmetry cancels the centered products even though the pattern is nonlinear."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\bar x=0;\\quad S_{xy}=\\sum x_i(y_i-\\bar y)$",
+     "en": "Use this intermediate relation.\n$\\bar x=0;\\quad S_{xy}=\\sum x_i(y_i-\\bar y)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-1-number-8",
+   "number": 8,
+   "lessonId": "s3-8-1",
+   "chapter": "s3-8",
+   "level": "standard",
+   "role": "number",
+   "stem": {
+    "zh": "配對數據 (−1,t)、(0,0)、(1,t)，求 Sxy。\n$t=9$",
+    "en": "For pairs (−1,t),(0,0),(1,t), find Sxy.\n$t=9$"
+   },
+   "answer": {
+    "zh": "所求值為 0。",
+    "en": "The requested value is 0."
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_{xy}=-1(9-18/3)+1(9-18/3)=0$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_{xy}=-1(9-18/3)+1(9-18/3)=0$"
+    },
+    {
+     "zh": "即使模式是非線性的，對稱性仍使中心乘積相消。",
+     "en": "Symmetry cancels the centered products even though the pattern is nonlinear."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$\\bar x=0;\\quad S_{xy}=\\sum x_i(y_i-\\bar y)$",
+     "en": "Use this intermediate relation.\n$\\bar x=0;\\quad S_{xy}=\\sum x_i(y_i-\\bar y)$"
+    }
+   ]
+  },
+  {
+   "id": "s3-8-1-written-9",
+   "number": 9,
+   "lessonId": "s3-8-1",
+   "chapter": "s3-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "說明把所有 y 值加 t 是否改變 r。\n$t=10$",
+    "en": "Explain whether adding t to all y-values changes r.\n$t=10$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$r\\text{ unchanged}$",
+    "en": "The requested relation or conclusion is shown below.\n$r\\text{ unchanged}$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$S_{xy},S_{yy}\\text{ unchanged}$",
+     "en": "Apply the stated relation and retain its conditions.\n$S_{xy},S_{yy}\\text{ unchanged}$"
+    },
+    {
+     "zh": "平移不改變中心偏差，因此不改變相關。",
+     "en": "Correlation is invariant under translation because centered deviations are unchanged."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$(y_i+t)-(\\bar y+t)=y_i-\\bar y$",
+     "en": "Use this intermediate relation.\n$(y_i+t)-(\\bar y+t)=y_i-\\bar y$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-8-1-written-10",
+   "number": 10,
+   "lessonId": "s3-8-1",
+   "chapter": "s3-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "觀察調查得出所列讀書時間與分數的正相關。這能證明因果效應嗎？\n$r=0.4$",
+    "en": "An observational survey reports the displayed positive correlation between study time and score. Does it prove a causal effect?\n$r=0.4$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{association does not establish causation}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{association does not establish causation}$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\text{Prior preparation may influence both variables.}$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\text{Prior preparation may influence both variables.}$"
+    },
+    {
+     "zh": "觀察相關的大小不能取代因果設計或合理控制混淆因素。",
+     "en": "The size of an observational correlation does not replace a causal design or justified control of confounding."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "考慮混雜因素及研究設計。",
+     "en": "Consider confounding and study design."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-8-1-written-11",
+   "number": 11,
+   "lessonId": "s3-8-1",
+   "chapter": "s3-8",
+   "level": "standard",
+   "role": "written",
+   "stem": {
+    "zh": "全部 x 值均為 t 時，可計算皮爾遜 r 嗎？說明。\n$x_i=12$",
+    "en": "Can Pearson r be computed when all x-values equal t? Explain.\n$x_i=12$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$r\\text{ undefined}$",
+    "en": "The requested relation or conclusion is shown below.\n$r\\text{ undefined}$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r=S_{xy}/\\sqrt{0\\cdot S_{yy}}$",
+     "en": "Apply the stated relation and retain its conditions.\n$r=S_{xy}/\\sqrt{0\\cdot S_{yy}}$"
+    },
+    {
+     "zh": "常數變量沒有變異，不能用來衡量線性相關。",
+     "en": "A constant variable has no variation against which to measure linear correlation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_{xx}=0$",
+     "en": "Use this intermediate relation.\n$S_{xx}=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-8-1-written-12",
+   "number": 12,
+   "lessonId": "s3-8-1",
+   "chapter": "s3-8",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "觀察調查得出所列讀書時間與分數的正相關。這能證明因果效應嗎？\n$r=0.6$",
+    "en": "An observational survey reports the displayed positive correlation between study time and score. Does it prove a causal effect?\n$r=0.6$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$\\text{association does not establish causation}$",
+    "en": "The requested relation or conclusion is shown below.\n$\\text{association does not establish causation}$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$\\text{Prior preparation may influence both variables.}$",
+     "en": "Apply the stated relation and retain its conditions.\n$\\text{Prior preparation may influence both variables.}$"
+    },
+    {
+     "zh": "觀察相關的大小不能取代因果設計或合理控制混淆因素。",
+     "en": "The size of an observational correlation does not replace a causal design or justified control of confounding."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "考慮混雜因素及研究設計。",
+     "en": "Consider confounding and study design."
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  },
+  {
+   "id": "s3-8-1-written-13",
+   "number": 13,
+   "lessonId": "s3-8-1",
+   "chapter": "s3-8",
+   "level": "extension",
+   "role": "written",
+   "stem": {
+    "zh": "全部 x 值均為 t 時，可計算皮爾遜 r 嗎？說明。\n$x_i=14$",
+    "en": "Can Pearson r be computed when all x-values equal t? Explain.\n$x_i=14$"
+   },
+   "answer": {
+    "zh": "所求關係或結論如下。\n$r\\text{ undefined}$",
+    "en": "The requested relation or conclusion is shown below.\n$r\\text{ undefined}$"
+   },
+   "steps": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "運用所列關係式，並保留適用條件。\n$r=S_{xy}/\\sqrt{0\\cdot S_{yy}}$",
+     "en": "Apply the stated relation and retain its conditions.\n$r=S_{xy}/\\sqrt{0\\cdot S_{yy}}$"
+    },
+    {
+     "zh": "常數變量沒有變異，不能用來衡量線性相關。",
+     "en": "A constant variable has no variation against which to measure linear correlation."
+    }
+   ],
+   "hints": [
+    {
+     "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+     "en": "Use the paired-data summaries, preserving which observations belong together."
+    },
+    {
+     "zh": "使用此中間關係式。\n$S_{xx}=0$",
+     "en": "Use this intermediate relation.\n$S_{xx}=0$"
+    }
+   ],
+   "rubric": [
+    {
+     "zh": "寫出有效的定義或模型及其假設。",
+     "en": "State a valid definition or model and its assumptions."
+    },
+    {
+     "zh": "展示中間數學關係，不只寫出結論。",
+     "en": "Show the intermediate mathematical relations, not only the final claim."
+    },
+    {
+     "zh": "檢查排除值、單位或結果的意義。",
+     "en": "Check exclusions, units or the interpretation of the result."
+    }
+   ]
+  }
+ ],
+ "slides": [
+  {
+   "title": {
+    "zh": "成對數據的統計相關性",
+    "en": "Correlation of paired data"
+   },
+   "body": {
+    "zh": "解釋散點模式，從中心化配對摘要計算相關係數。",
+    "en": "Interpret scatter patterns and compute a correlation from centered paired summaries."
+   },
+   "steps": [
+    {
+     "zh": "在新情境中說明方法的理由，並檢查適用條件。",
+     "en": "Justify the method and check the conditions in a new situation."
+    }
+   ],
+   "notes": {
+    "zh": "定義關係：解釋散點模式，從中心化配對摘要計算相關係數。\n適用條件：兩個中心平方和均須為正；相關描述線性關聯，不證明因果。",
+    "en": "Defining relation: Interpret scatter patterns and compute a correlation from centered paired summaries.\nConditions: Both centered sums of squares must be positive; correlation measures linear association and does not establish causation."
+   }
+  },
+  {
+   "title": {
+    "zh": "定義關係",
+    "en": "Defining relation"
+   },
+   "body": {
+    "zh": "解釋散點模式，從中心化配對摘要計算相關係數。",
+    "en": "Interpret scatter patterns and compute a correlation from centered paired summaries."
+   },
+   "steps": [
+    {
+     "zh": "$r=S_{xy}/\\sqrt{S_{xx}S_{yy}}$",
+     "en": "$r=S_{xy}/\\sqrt{S_{xx}S_{yy}}$"
+    }
+   ],
+   "notes": {
+    "zh": "相關係數為零不能排除非線性關係。",
+    "en": "Zero correlation does not rule out a nonlinear relationship."
+   }
+  },
+  {
+   "title": {
+    "zh": "適用條件",
+    "en": "Conditions"
+   },
+   "body": {
+    "zh": "兩個中心平方和均須為正；相關描述線性關聯，不證明因果。",
+    "en": "Both centered sums of squares must be positive; correlation measures linear association and does not establish causation."
+   },
+   "steps": [],
+   "notes": {
+    "zh": "相關係數為零不能排除非線性關係。",
+    "en": "Zero correlation does not rule out a nonlinear relationship."
+   }
+  },
+  {
+   "title": {
+    "zh": "一題兩種思路",
+    "en": "Two approaches"
+   },
+   "body": {
+    "zh": "數據 (−1,1)、(0,0)、(1,1) 的相關係數 r 是多少？",
+    "en": "Find r for (−1,1), (0,0), (1,1)."
+   },
+   "steps": [
+    {
+     "zh": "平均 x 為零，各項 xy 的和為零，兩組都有變異，故 r = 0。",
+     "en": "Mean x is zero and products sum to zero. Both variables vary, so r = 0."
+    },
+    {
+     "zh": "每個正 x 都有對稱的負 x，中心化乘積互相抵消。",
+     "en": "Mirror pairs have opposite centred products, so they cancel."
+    }
+   ],
+   "notes": {
+    "zh": "先遮去兩個解法，聽取學生的第一步，再比較兩個論證的依據。\n平均 x 為零，各項 xy 的和為零，兩組都有變異，故 r = 0。\n每個正 x 都有對稱的負 x，中心化乘積互相抵消。",
+    "en": "Hide both approaches first. Ask for a first step and compare the justification in each approach.\nMean x is zero and products sum to zero. Both variables vary, so r = 0.\nMirror pairs have opposite centred products, so they cancel."
+   }
+  },
+  {
+   "title": {
+    "zh": "例題 · 1",
+    "en": "Example · 1"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-1-example-1"
+  },
+  {
+   "title": {
+    "zh": "例題 · 2",
+    "en": "Example · 2"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-1-example-2"
+  },
+  {
+   "title": {
+    "zh": "例題 · 3",
+    "en": "Example · 3"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-1-example-3"
+  },
+  {
+   "title": {
+    "zh": "改變條件",
+    "en": "Change one condition"
+   },
+   "body": {
+    "zh": "數據 (−1,1)、(0,0)、(1,1) 的相關係數 r 是多少？\nr = 0 代表這三點沒有任何關係。",
+    "en": "Find r for (−1,1), (0,0), (1,1).\nZero r rules out any relationship here."
+   },
+   "steps": [
+    {
+     "zh": "三點都符合 y = x²。",
+     "en": "All three points satisfy y = x²."
+    }
+   ],
+   "notes": {
+    "zh": "不成立\n三點都符合 y = x²。\n相關係數為零不能排除非線性關係。",
+    "en": "False\nAll three points satisfy y = x².\nZero correlation does not rule out a nonlinear relationship."
+   },
+   "interactive": {
+    "type": "quiz",
+    "choices": [
+     {
+      "zh": "成立",
+      "en": "True"
+     },
+     {
+      "zh": "不成立",
+      "en": "False"
+     }
+    ],
+    "correct": 1,
+    "feedback": [
+     {
+      "zh": "再檢查條件。 三點都符合 y = x²。",
+      "en": "Recheck the conditions. All three points satisfy y = x²."
+     },
+     {
+      "zh": "答對了。 三點都符合 y = x²。",
+      "en": "Correct. All three points satisfy y = x²."
+     }
+    ]
+   }
+  },
+  {
+   "title": {
+    "zh": "基礎 · 4",
+    "en": "Foundation · 4"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-1-number-4"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 5",
+    "en": "Foundation · 5"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-1-number-5"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 6",
+    "en": "Foundation · 6"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-1-number-6"
+  },
+  {
+   "title": {
+    "zh": "基礎 · 7",
+    "en": "Foundation · 7"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-1-number-7"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 8",
+    "en": "Practice · 8"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-1-number-8"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 9",
+    "en": "Practice · 9"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-1-written-9"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 10",
+    "en": "Practice · 10"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-1-written-10"
+  },
+  {
+   "title": {
+    "zh": "鞏固 · 11",
+    "en": "Practice · 11"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-1-written-11"
+  },
+  {
+   "title": {
+    "zh": "遷移 · 12",
+    "en": "Transfer · 12"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。",
+    "en": "Use the paired-data summaries, preserving which observations belong together."
+   },
+   "questionId": "s3-8-1-written-12"
+  },
+  {
+   "title": {
+    "zh": "離堂題 · 13",
+    "en": "Exit check · 13"
+   },
+   "body": {
+    "zh": "",
+    "en": ""
+   },
+   "steps": [],
+   "notes": {
+    "zh": "使用配對數據摘要，保留各觀察值之間的配對。\n1分：選取正確表示法及條件。\n1分：建立中間關係式。",
+    "en": "Use the paired-data summaries, preserving which observations belong together.\n1 mark: choose the correct representation and conditions.\n1 mark: establish the intermediate relation."
+   },
+   "questionId": "s3-8-1-written-13"
+  }
+ ]
+}
